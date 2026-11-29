@@ -1,53 +1,5 @@
 [
 {
-"ad_id": "autoru_1160968801-e7a09a1e",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2115",
-"year": 2011,
-"price": 230000,
-"market_price": 114500,
-"url": "https://auto.ru/cars/used/sale/vaz/2115/1160968801-e7a09a1e/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2165520/h-SN72C4MSpLpGbQtQwuF2llA3OcvfNoatSmlJFDXQlvZ02mt5FEH8ZNwct0HZEqHv_ceapVqm9GJky5quOpUSZg4_TpS54LNYzmwjrySw7T8ZWRnvqsJhQUfBc4Mz0xl_dJ8IaYA_2wopRvPJ5T_lJltjmdoVKcw578DNz7Gwu-jes/1200x900n",
-"mileage_km": 241600,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T07:24:05.012105+00:00"
-},
-{
-"ad_id": "autoru_1160969381-f6e8bb54",
-"source": "autoru",
-"brand": "Peugeot",
-"model": "406",
-"year": 2000,
-"price": 160000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/peugeot/406/1160969381-f6e8bb54/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20272960/217bed68c20813c1cced2746eaf25e8d/1200x900n",
-"mileage_km": 420000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T07:24:05.012092+00:00"
-},
-{
-"ad_id": "autoru_1160718259-35a44d7d",
-"source": "autoru",
-"brand": "УАЗ",
-"model": "3151",
-"year": 1997,
-"price": 280000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
-"mileage_km": 38200,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Грибановский",
-"seen_at": "2026-11-29T07:24:05.012071+00:00"
-},
-{
 "ad_id": "autoru_1160963789-596bea96",
 "source": "autoru",
 "brand": "Ford",
@@ -61,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:24:05.012025+00:00"
+"seen_at": "2026-11-29T07:35:15.791315+00:00"
 },
 {
 "ad_id": "autoru_1160968280-9e623056",
@@ -77,7 +29,55 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:24:05.012003+00:00"
+"seen_at": "2026-11-29T07:35:15.791296+00:00"
+},
+{
+"ad_id": "autoru_1160968801-e7a09a1e",
+"source": "autoru",
+"brand": "Chevrolet",
+"model": "Aveo",
+"year": 2011,
+"price": 230000,
+"market_price": 114500,
+"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1160978889-ebf76b9c/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2165520/dSQ8EaGpdLf9YWoo685MFF2SmRxdkvzIERO_b8FGXkwiXGuJsfJcrinW5BgdpPc2uAdwjkqTx8fIxJSDZaPcLJ0of_OASICzqWnP4WwA4OiXiAs349bi4QW0QsjqHbHeC5FudqJ76Aoen8ETr1JgICYEQ-613U9cANtM4o6CQQR_EQ/1200x900n",
+"mileage_km": 241600,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T07:35:15.791258+00:00"
+},
+{
+"ad_id": "autoru_1160969381-f6e8bb54",
+"source": "autoru",
+"brand": "Peugeot",
+"model": "406",
+"year": 2000,
+"price": 160000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/peugeot/406/1160969381-f6e8bb54/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20272960/217bed68c20813c1cced2746eaf25e8d/1200x900n",
+"mileage_km": 420000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T07:35:15.791245+00:00"
+},
+{
+"ad_id": "autoru_1160718259-35a44d7d",
+"source": "autoru",
+"brand": "УАЗ",
+"model": "3151",
+"year": 1997,
+"price": 280000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
+"mileage_km": 38200,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Грибановский",
+"seen_at": "2026-11-29T07:35:15.791226+00:00"
 },
 {
 "ad_id": "autoru_1160979374-4c112c2f",
@@ -93,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:24:05.011923+00:00"
+"seen_at": "2026-11-29T07:35:15.791198+00:00"
 },
 {
 "ad_id": "autoru_1160981944-693a5f63",
@@ -109,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Калач",
-"seen_at": "2026-11-29T07:23:49.759882+00:00"
+"seen_at": "2026-11-29T07:35:15.791148+00:00"
 },
 {
 "ad_id": "autoru_1160988955-62da8edb",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:23:49.759855+00:00"
+"seen_at": "2026-11-29T07:34:56.505550+00:00"
 },
 {
 "ad_id": "autoru_1160990631-e7d08690",
@@ -141,6 +141,22 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:23:49.759812+00:00"
+"seen_at": "2026-11-29T07:34:56.505525+00:00"
+},
+{
+"ad_id": "autoru_1160995406-358380fd",
+"source": "autoru",
+"brand": "Opel",
+"model": "Corsa",
+"year": 2007,
+"price": 380000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/opel/corsa/1160995406-358380fd/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/20606978/faKXy2MoS1A7YY068txmvWEuRgBZyoMflows6Dq69eWOk5ZgH7aeADHYf2jrEq0UzXNEgpTGxTCGLM4iu5UjYvqBxAHFlw3U3m2G1MQQ5vjM5Ogvi05fViJmkGOb70e2QhWsYUV9ExztJ0ASq2nTc06iQe9iWZWcD3l70UsyFCNqM7A/1200x900n",
+"mileage_km": 276000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Острогожск",
+"seen_at": "2026-11-29T07:34:56.505471+00:00"
 }
 ]
