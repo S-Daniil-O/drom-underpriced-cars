@@ -6554,10 +6554,42 @@
    "topic": 2720,
    "title": "Renault Duster, 2021 · №91",
    "tried": true
+  },
+  "cdt-396765": {
+   "n": 92,
+   "url": "https://torgi.cdtrf.ru/trades/396765",
+   "name": "Ford Ecosport, 2014",
+   "vin": "Z6FLXXECHLEB00618",
+   "target": 572400,
+   "card": 2729,
+   "added": "2026-11-29T09:18",
+   "end": "2027-02-16T23:59",
+   "sent": {},
+   "btn": 4,
+   "head": 2730,
+   "msgs": [],
+   "topic": 2728,
+   "title": "Ford Ecosport, 2014 · до 16.02 · №92"
+  },
+  "mets-248578-1": {
+   "n": 93,
+   "url": "https://m-ets.ru/248578-1",
+   "name": "Lifan X60, 2013",
+   "vin": "X9W215800D0013086",
+   "target": 216000,
+   "card": 2732,
+   "added": "2026-11-29T09:18",
+   "end": null,
+   "sent": {},
+   "btn": 4,
+   "head": 2733,
+   "msgs": [],
+   "topic": 2731,
+   "title": "Lifan X60, 2013 · №93"
   }
  },
- "offset": 177674782,
- "seq": 91,
+ "offset": 177674784,
+ "seq": 93,
  "forum": -1004498088083,
  "owners": [
   1188456401
