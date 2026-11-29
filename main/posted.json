@@ -5343,5 +5343,20 @@
     "mileage_km": 250000,
     "owners_display": null,
     "image_url": "https://s31.auto.drom.ru/photo/v2/2OIt-J1sY1jlBfccchsgslDn_2pKxa-GYzX1QS8oFgHuHfP1ipRGahW9cayQgL4Jz23tKWT8QObG-R6l/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2121_4x4_niva/749833516.html": {
+    "posted_at": "2026-11-29T21:31:25.654071+00:00",
+    "message_id": 387,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "4x4 2121 Нива",
+    "year": 2018,
+    "price": 700000,
+    "median_price": 900000.0,
+    "median_sample_size": 1364,
+    "price_rating": "нормальная цена",
+    "mileage_km": 67000,
+    "owners_display": "2",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/OGC-MpnfviqUh020jX6L9WSFrMYdUvdja7-bt2M6-ZwtO7K7K42feWn7jDSKouX8n7fW5kJg0Hz5ysN3/gen272wb.jpg"
   }
 }
