@@ -10538,5 +10538,35 @@
     "mileage_km": 275000,
     "owners_display": "4 и более",
     "image_url": "https://s31.auto.drom.ru/photo/v2/59RQWufejAMAyTEsIKdkiVqZsGxIDKB29MZYO614ctNSFtPN3FvLG5SHaj7tzBFokbNSbgpoGa9NpeUI/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/21099/644960079.html": {
+    "posted_at": "2026-11-29T23:18:06.644504+00:00",
+    "message_id": 751,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "21099",
+    "year": 1999,
+    "price": 75000,
+    "median_price": 126225.0,
+    "median_sample_size": 1667,
+    "price_rating": null,
+    "mileage_km": 250000,
+    "owners_display": "4 и более",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/STy8RP7ze4ereF8gGTkxTGrppfc3lNzz7Qrn4f6JamikNOHwNTbkK3LHQOACKCB2-jOszWiqvilbDGyu/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2107/122649151.html": {
+    "posted_at": "2026-11-29T23:18:08.625286+00:00",
+    "message_id": 752,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2107",
+    "year": 2007,
+    "price": 125000,
+    "median_price": 155250.0,
+    "median_sample_size": 5095,
+    "price_rating": null,
+    "mileage_km": 36000,
+    "owners_display": "2",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/aEJD2Tt8xbc1UM0NUwI21bu3siRu4Hwb5JJoWDT5q-eUgW5nF3Dp0HkG1wxw733-U5bqSq5LfBdtA0qA/gen272wb.jpg"
   }
 }
