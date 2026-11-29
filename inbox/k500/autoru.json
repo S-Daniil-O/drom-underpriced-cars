@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1160968280-9e623056",
-"source": "autoru",
-"brand": "Kia",
-"model": "Cerato",
-"year": 2007,
-"price": 439000,
-"market_price": 451500,
-"url": "https://auto.ru/cars/used/sale/kia/cerato/1160968280-9e623056/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17637180/b7ddbacac225ff5337f9b1059c8f07cb/1200x900n",
-"mileage_km": 147935,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T15:04:34.732132+00:00"
-},
-{
 "ad_id": "autoru_1160968801-e7a09a1e",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -24,12 +8,12 @@
 "price": 230000,
 "market_price": 114500,
 "url": "https://auto.ru/cars/used/sale/vaz/2115/1160968801-e7a09a1e/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2165520/1QIxSre2d-VmYHI6fiyoXaSCwFDuCn3TDtsg3y8NL9HPfQFr7HNnXhD2kyG4x9HCIdAYnp_Tbn1ghMgi1q7aji2JVAoafsiv48wia0PhrcmKRMZbSNbGYmsP0iQ_ryKM71a431ey6AV7NsMqE2NMcpVyDLwV8LjsQ4NfVtG2TIDj4g8/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2165520/l2EFgLkgWxpC1De-y1rUOTbY0-ShOVciYdfo3HvN-9cEbgL4YrCu2mYuMuHXDyZlY8dnpEYzblI4uMsuTZt7NL5NKfFVZsCtoywf5f3PpUb-seoXpAy-q_cHR3l3r4vGrWTf8yQ-wLcNyOTvS2SUuY8S-ON3owZ5LyQBKetwtxp6cPE/1200x900n",
 "mileage_km": 241600,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T15:04:34.732117+00:00"
+"seen_at": "2026-11-29T15:15:51.340777+00:00"
 },
 {
 "ad_id": "autoru_1160969381-f6e8bb54",
@@ -45,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T15:04:34.732104+00:00"
+"seen_at": "2026-11-29T15:15:51.340763+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -61,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-11-29T15:04:34.732086+00:00"
+"seen_at": "2026-11-29T15:15:51.340743+00:00"
 },
 {
 "ad_id": "autoru_1160979374-4c112c2f",
@@ -77,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T15:04:34.732045+00:00"
+"seen_at": "2026-11-29T15:15:51.340701+00:00"
 },
 {
 "ad_id": "autoru_1160981944-693a5f63",
@@ -93,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Калач",
-"seen_at": "2026-11-29T15:04:34.732007+00:00"
+"seen_at": "2026-11-29T15:15:51.340662+00:00"
 },
 {
 "ad_id": "autoru_1160988955-62da8edb",
@@ -109,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T15:04:17.575082+00:00"
+"seen_at": "2026-11-29T15:15:32.686279+00:00"
 },
 {
 "ad_id": "autoru_1160990631-e7d08690",
@@ -125,7 +109,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T15:04:17.575037+00:00"
+"seen_at": "2026-11-29T15:15:32.686237+00:00"
+},
+{
+"ad_id": "autoru_1160968280-9e623056",
+"source": "autoru",
+"brand": "Kia",
+"model": "Cerato",
+"year": 2007,
+"price": 439000,
+"market_price": 451500,
+"url": "https://auto.ru/cars/used/sale/kia/cerato/1160968280-9e623056/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17637180/b7ddbacac225ff5337f9b1059c8f07cb/1200x900n",
+"mileage_km": 147935,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T15:04:34.732132+00:00"
 },
 {
 "ad_id": "autoru_1160963789-596bea96",
