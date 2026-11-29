@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T13:11:59.751947+00:00"
+"seen_at": "2026-11-29T13:23:11.522530+00:00"
 },
 {
 "ad_id": "autoru_1160968801-e7a09a1e",
@@ -24,12 +24,12 @@
 "price": 230000,
 "market_price": 114500,
 "url": "https://auto.ru/cars/used/sale/vaz/2115/1160968801-e7a09a1e/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2165520/CgrTbqIpceiWvfzf6FNH8SQcNwx6D6isXAg8guOJt2dHVthIO2G1pDWI_MnsY47zkLwxm76mdlMmnr9h45Anc-gWPwXZ_oMHxej40RJHUVC-DUbiQjg3danJ8nSL-mvhC_1A3LXApyxdkMpur0WeIGs9vcJfGUcCntLd0BHRYjqW0mE/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2165520/yKR_8_OXGmlYO66xdYQ7u-w7TnlCKKztf7jtcLUzmo1T1T1ikktQ9coVku9k6Nlp__gsGvBmSGU1okp_KZa4elnSJXl8WITEojxdu2dsabMzfwVHSl3KIvIoFtpqzdOXBMCNNjBBg3CIYpSEukAK8FUxcQUazKuv8UxLTcjCrcbxBwY/1200x900n",
 "mileage_km": 241600,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T13:11:59.751929+00:00"
+"seen_at": "2026-11-29T13:23:11.522513+00:00"
 },
 {
 "ad_id": "autoru_1160969381-f6e8bb54",
@@ -45,7 +45,55 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T13:11:59.751916+00:00"
+"seen_at": "2026-11-29T13:23:11.522497+00:00"
+},
+{
+"ad_id": "autoru_1160981944-693a5f63",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2105",
+"year": 2008,
+"price": 175000,
+"market_price": 89500,
+"url": "https://auto.ru/cars/used/sale/vaz/2105/1160981944-693a5f63/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18986119/b40028b17b817c8781056e0848d55564/1200x900n",
+"mileage_km": 90000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Калач",
+"seen_at": "2026-11-29T13:23:11.522449+00:00"
+},
+{
+"ad_id": "autoru_1160988955-62da8edb",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2112",
+"year": 2004,
+"price": 85000,
+"market_price": 91500,
+"url": "https://auto.ru/cars/used/sale/vaz/2112/1160988955-62da8edb/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/16149001/98804c64a85bb3f532088a2efce6a79a/1200x900n",
+"mileage_km": 241000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T13:22:56.711250+00:00"
+},
+{
+"ad_id": "autoru_1160990631-e7d08690",
+"source": "autoru",
+"brand": "Chevrolet",
+"model": "Aveo",
+"year": 2013,
+"price": 400000,
+"market_price": 389500,
+"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1160990631-e7d08690/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/9c3beff0be97258a4f49eba3cd54e861/1200x900n",
+"mileage_km": 300000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T13:22:56.711208+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -78,54 +126,6 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-11-29T13:11:59.751851+00:00"
-},
-{
-"ad_id": "autoru_1160981944-693a5f63",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2105",
-"year": 2008,
-"price": 175000,
-"market_price": 89500,
-"url": "https://auto.ru/cars/used/sale/vaz/2105/1160981944-693a5f63/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18986119/b40028b17b817c8781056e0848d55564/1200x900n",
-"mileage_km": 90000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Калач",
-"seen_at": "2026-11-29T13:11:59.751809+00:00"
-},
-{
-"ad_id": "autoru_1160988955-62da8edb",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2112",
-"year": 2004,
-"price": 85000,
-"market_price": 91500,
-"url": "https://auto.ru/cars/used/sale/vaz/2112/1160988955-62da8edb/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/16149001/98804c64a85bb3f532088a2efce6a79a/1200x900n",
-"mileage_km": 241000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T13:11:42.804499+00:00"
-},
-{
-"ad_id": "autoru_1160990631-e7d08690",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Aveo",
-"year": 2013,
-"price": 400000,
-"market_price": 389500,
-"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1160990631-e7d08690/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/9c3beff0be97258a4f49eba3cd54e861/1200x900n",
-"mileage_km": 300000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T13:11:42.804459+00:00"
 },
 {
 "ad_id": "autoru_1160963789-596bea96",
