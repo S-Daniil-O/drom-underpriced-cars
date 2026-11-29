@@ -1,35 +1,19 @@
 [
 {
-"ad_id": "autoru_1160718259-35a44d7d",
-"source": "autoru",
-"brand": "УАЗ",
-"model": "3151",
-"year": 1997,
-"price": 280000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
-"mileage_km": 38200,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Грибановский",
-"seen_at": "2026-11-29T18:27:39.352995+00:00"
-},
-{
 "ad_id": "autoru_1160979374-4c112c2f",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
-"model": "2110",
+"model": "2121 (4x4)",
 "year": 1991,
 "price": 120000,
 "market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2110/1160976458-9755eb77/",
+"url": "https://auto.ru/cars/used/sale/vaz/2121/1160979374-4c112c2f/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/15416179/2bfe213df5495784ba49dc34e3257491/1200x900n",
 "mileage_km": 160000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T18:27:39.352973+00:00"
+"seen_at": "2026-11-29T18:38:50.697589+00:00"
 },
 {
 "ad_id": "autoru_1160981944-693a5f63",
@@ -45,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Калач",
-"seen_at": "2026-11-29T18:27:39.352954+00:00"
+"seen_at": "2026-11-29T18:38:50.697568+00:00"
 },
 {
 "ad_id": "autoru_1160988955-62da8edb",
@@ -61,23 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T18:27:39.352891+00:00"
-},
-{
-"ad_id": "autoru_1160996058-8b363cd5",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2110",
-"year": 2002,
-"price": 250000,
-"market_price": 86000,
-"url": "https://auto.ru/cars/used/sale/vaz/2110/1160996058-8b363cd5/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20394542/8f4b04f21768c9cdcea6f3877e44cc97/1200x900n",
-"mileage_km": 180000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T18:27:17.764651+00:00"
+"seen_at": "2026-11-29T18:38:50.697504+00:00"
 },
 {
 "ad_id": "autoru_1160990631-e7d08690",
@@ -93,7 +61,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T18:27:17.764599+00:00"
+"seen_at": "2026-11-29T18:38:32.440662+00:00"
+},
+{
+"ad_id": "autoru_1160996058-8b363cd5",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2110",
+"year": 2002,
+"price": 250000,
+"market_price": 86000,
+"url": "https://auto.ru/cars/used/sale/vaz/2110/1160996058-8b363cd5/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20394542/8f4b04f21768c9cdcea6f3877e44cc97/1200x900n",
+"mileage_km": 180000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T18:38:32.440611+00:00"
+},
+{
+"ad_id": "autoru_1160718259-35a44d7d",
+"source": "autoru",
+"brand": "УАЗ",
+"model": "3151",
+"year": 1997,
+"price": 280000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
+"mileage_km": 38200,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Грибановский",
+"seen_at": "2026-11-29T18:27:39.352995+00:00"
 },
 {
 "ad_id": "autoru_1160969381-f6e8bb54",
