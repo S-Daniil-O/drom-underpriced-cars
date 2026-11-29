@@ -13,23 +13,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-11-29T17:53:41.590865+00:00"
+"seen_at": "2026-11-29T18:04:57.691787+00:00"
 },
 {
 "ad_id": "autoru_1160979374-4c112c2f",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
-"model": "2121 (4x4)",
+"model": "2110",
 "year": 1991,
 "price": 120000,
 "market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2121/1160979374-4c112c2f/",
+"url": "https://auto.ru/cars/used/sale/vaz/2110/1160976458-9755eb77/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/15416179/2bfe213df5495784ba49dc34e3257491/1200x900n",
 "mileage_km": 160000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T17:53:41.590829+00:00"
+"seen_at": "2026-11-29T18:04:57.691762+00:00"
 },
 {
 "ad_id": "autoru_1160981944-693a5f63",
@@ -45,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Калач",
-"seen_at": "2026-11-29T17:53:41.590810+00:00"
+"seen_at": "2026-11-29T18:04:57.691744+00:00"
 },
 {
 "ad_id": "autoru_1160988955-62da8edb",
@@ -61,23 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T17:53:41.590762+00:00"
-},
-{
-"ad_id": "autoru_1160996058-8b363cd5",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2110",
-"year": 2002,
-"price": 250000,
-"market_price": 86000,
-"url": "https://auto.ru/cars/used/sale/vaz/2110/1160996058-8b363cd5/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20394542/8f4b04f21768c9cdcea6f3877e44cc97/1200x900n",
-"mileage_km": 180000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T17:53:22.184223+00:00"
+"seen_at": "2026-11-29T18:04:57.691678+00:00"
 },
 {
 "ad_id": "autoru_1160990631-e7d08690",
@@ -93,7 +77,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T17:53:22.184170+00:00"
+"seen_at": "2026-11-29T18:04:40.605696+00:00"
+},
+{
+"ad_id": "autoru_1160996058-8b363cd5",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2110",
+"year": 2002,
+"price": 250000,
+"market_price": 86000,
+"url": "https://auto.ru/cars/used/sale/vaz/2110/1160996058-8b363cd5/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20394542/8f4b04f21768c9cdcea6f3877e44cc97/1200x900n",
+"mileage_km": 180000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T18:04:40.605647+00:00"
 },
 {
 "ad_id": "autoru_1160969381-f6e8bb54",
