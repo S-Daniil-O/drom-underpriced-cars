@@ -1,37 +1,5 @@
 [
 {
-"ad_id": "autoru_1160963789-596bea96",
-"source": "autoru",
-"brand": "Ford",
-"model": "Fusion",
-"year": 2007,
-"price": 400000,
-"market_price": 311500,
-"url": "https://auto.ru/cars/used/sale/ford/fusion/1160963789-596bea96/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2000154/c35bfb13b9644302cdacff2b297a4d20/1200x900n",
-"mileage_km": 234000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T07:12:45.030751+00:00"
-},
-{
-"ad_id": "autoru_1160968280-9e623056",
-"source": "autoru",
-"brand": "Kia",
-"model": "Cerato",
-"year": 2007,
-"price": 439000,
-"market_price": 451500,
-"url": "https://auto.ru/cars/used/sale/kia/cerato/1160968280-9e623056/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17637180/b7ddbacac225ff5337f9b1059c8f07cb/1200x900n",
-"mileage_km": 147935,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T07:12:45.030732+00:00"
-},
-{
 "ad_id": "autoru_1160968801-e7a09a1e",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -40,12 +8,12 @@
 "price": 230000,
 "market_price": 114500,
 "url": "https://auto.ru/cars/used/sale/vaz/2115/1160968801-e7a09a1e/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2165520/gcpn3bW953F07FlQgRiXFoSamqV2N5aRbE69mIWWJaPBIL2SLV5AWnw2z4iETJ2hVZF5uN9c1Yk_OB4hOTzFOumdXZJnnjkeje7cfctV1kemccpL0Q8AfPtLnL1q8MVm0TTb14dgr-NmD0jrxDscr6JbSN0n6ddPTng6MqR8QEEmx7w/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2165520/h-SN72C4MSpLpGbQtQwuF2llA3OcvfNoatSmlJFDXQlvZ02mt5FEH8ZNwct0HZEqHv_ceapVqm9GJky5quOpUSZg4_TpS54LNYzmwjrySw7T8ZWRnvqsJhQUfBc4Mz0xl_dJ8IaYA_2wopRvPJ5T_lJltjmdoVKcw578DNz7Gwu-jes/1200x900n",
 "mileage_km": 241600,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:12:45.030715+00:00"
+"seen_at": "2026-11-29T07:24:05.012105+00:00"
 },
 {
 "ad_id": "autoru_1160969381-f6e8bb54",
@@ -61,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:12:45.030698+00:00"
+"seen_at": "2026-11-29T07:24:05.012092+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -77,7 +45,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-11-29T07:12:45.030676+00:00"
+"seen_at": "2026-11-29T07:24:05.012071+00:00"
+},
+{
+"ad_id": "autoru_1160963789-596bea96",
+"source": "autoru",
+"brand": "Ford",
+"model": "Fusion",
+"year": 2007,
+"price": 400000,
+"market_price": 311500,
+"url": "https://auto.ru/cars/used/sale/ford/fusion/1160963789-596bea96/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2000154/c35bfb13b9644302cdacff2b297a4d20/1200x900n",
+"mileage_km": 234000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T07:24:05.012025+00:00"
+},
+{
+"ad_id": "autoru_1160968280-9e623056",
+"source": "autoru",
+"brand": "Kia",
+"model": "Cerato",
+"year": 2007,
+"price": 439000,
+"market_price": 451500,
+"url": "https://auto.ru/cars/used/sale/kia/cerato/1160968280-9e623056/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17637180/b7ddbacac225ff5337f9b1059c8f07cb/1200x900n",
+"mileage_km": 147935,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T07:24:05.012003+00:00"
 },
 {
 "ad_id": "autoru_1160979374-4c112c2f",
@@ -93,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:12:45.030607+00:00"
+"seen_at": "2026-11-29T07:24:05.011923+00:00"
 },
 {
 "ad_id": "autoru_1160981944-693a5f63",
@@ -109,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Калач",
-"seen_at": "2026-11-29T07:12:30.136904+00:00"
+"seen_at": "2026-11-29T07:23:49.759882+00:00"
 },
 {
 "ad_id": "autoru_1160988955-62da8edb",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:12:30.136881+00:00"
+"seen_at": "2026-11-29T07:23:49.759855+00:00"
 },
 {
 "ad_id": "autoru_1160990631-e7d08690",
@@ -141,6 +141,6 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T07:12:30.136839+00:00"
+"seen_at": "2026-11-29T07:23:49.759812+00:00"
 }
 ]
