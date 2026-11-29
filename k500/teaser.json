@@ -3535,13 +3535,6 @@
     "vk_post_id": 371,
     "vk_deleted_at": "2026-11-29T21:30:41.021375+00:00"
   },
-  "https://auto.drom.ru/voronezh/mazda/demio/874929489.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-11-26T21:40:25.923044+00:00"
-  },
   "https://auto.drom.ru/voronezh/lada/2105/501660179.html": {
     "posted_at": "2026-11-27T05:57:08.485315+00:00",
     "message_id": 496,
@@ -3741,5 +3734,14 @@
     "deleted_at": null,
     "rejected": true,
     "checked_at": "2026-11-29T21:31:42.448685+00:00"
+  },
+  "https://auto.drom.ru/voronezh/renault/logan/140715615.html": {
+    "posted_at": "2026-11-29T21:48:22.275485+00:00",
+    "message_id": 514,
+    "deleted_at": null,
+    "rejected": false,
+    "checked_at": "2026-11-29T21:48:22.275485+00:00",
+    "vk_post_id": 384,
+    "vk_deleted_at": null
   }
 }

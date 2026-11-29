@@ -10508,5 +10508,20 @@
     "mileage_km": 100000,
     "owners_display": "4 и более",
     "image_url": "https://s31.auto.drom.ru/photo/v2/Av1AiLRMpryxLoSQl0NQ3c0EH9v_bFfUOpnnE17Nemh09yEJjISDFZZcTD5TeltYmY6ckUytigch7_1k/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/renault/logan/140715615.html": {
+    "posted_at": "2026-11-29T21:48:17.445390+00:00",
+    "message_id": 749,
+    "deleted_at": null,
+    "brand": "Renault",
+    "model": "Logan",
+    "year": 2005,
+    "price": 190000,
+    "median_price": 200000.0,
+    "median_sample_size": 144,
+    "price_rating": "отличная цена",
+    "mileage_km": 325000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/PSUGCB0EmE9kpG4YJw67vxg90IGSdIhdxciLKfFsDy3De4u95xBOOsKc69mBq7dUflMEvxAWuQ9ZyhMS/gen272wb.jpg"
   }
 }
