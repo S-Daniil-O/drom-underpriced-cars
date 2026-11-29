@@ -10523,5 +10523,20 @@
     "mileage_km": 325000,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/PSUGCB0EmE9kpG4YJw67vxg90IGSdIhdxciLKfFsDy3De4u95xBOOsKc69mBq7dUflMEvxAWuQ9ZyhMS/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/mitsubishi/aspire/928868548.html": {
+    "posted_at": "2026-11-29T23:03:01.801956+00:00",
+    "message_id": 750,
+    "deleted_at": null,
+    "brand": "Mitsubishi",
+    "model": "Aspire",
+    "year": 2002,
+    "price": 260000,
+    "median_price": 338208.75,
+    "median_sample_size": 819,
+    "price_rating": null,
+    "mileage_km": 275000,
+    "owners_display": "4 и более",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/59RQWufejAMAyTEsIKdkiVqZsGxIDKB29MZYO614ctNSFtPN3FvLG5SHaj7tzBFokbNSbgpoGa9NpeUI/gen272wb.jpg"
   }
 }
