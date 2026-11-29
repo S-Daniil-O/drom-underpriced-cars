@@ -1,85 +1,5 @@
 [
 {
-"ad_id": "autoru_1160793365-e7ea7d2a",
-"source": "autoru",
-"brand": "УАЗ",
-"model": "Патриот",
-"year": 2024,
-"price": 1355000,
-"market_price": 1312500,
-"url": "https://auto.ru/cars/used/sale/uaz/patriot/1160918649-f7aecfb4/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17674678/d4cfc50f7a99e990242843c1c13ff0dc/1200x900n",
-"mileage_km": 20000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-11-29T20:08:02.437145+00:00"
-},
-{
-"ad_id": "autoru_1160319878-b96ee2e0",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Solaris",
-"year": 2022,
-"price": 1499000,
-"market_price": 1543500,
-"url": "https://auto.ru/cars/used/sale/hyundai/solaris/1160319878-b96ee2e0/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/947a70f467150ef7efa0431eeb2d1916/1200x900n",
-"mileage_km": 48000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T20:08:02.437133+00:00"
-},
-{
-"ad_id": "autoru_1160988021-93da0578",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2024,
-"price": 980000,
-"market_price": 733500,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1160988021-93da0578/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17698338/7165b74378498417ecff0599045d1a13/1200x900n",
-"mileage_km": 17000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Павловск",
-"seen_at": "2026-11-29T20:08:02.437107+00:00"
-},
-{
-"ad_id": "autoru_1160988026-88105f2f",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "XRAY",
-"year": 2021,
-"price": 970000,
-"market_price": 897000,
-"url": "https://auto.ru/cars/used/sale/vaz/xray/1160988026-88105f2f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/1924530/ea4437d425a1fb9a0cf43d55392a64cb/1200x900n",
-"mileage_km": 47700,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T20:08:02.437096+00:00"
-},
-{
-"ad_id": "autoru_1160590322-36e317de",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2026,
-"price": 780000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1160590322-36e317de/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20467659/f7cd7ba478549d82052a2c24e0cdf57a/1200x900n",
-"mileage_km": 1,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-29T20:08:02.437080+00:00"
-},
-{
 "ad_id": "autoru_1160626519-809ff3dd",
 "source": "autoru",
 "brand": "Chery",
@@ -93,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:08:02.437059+00:00"
+"seen_at": "2026-11-29T20:19:19.386386+00:00"
 },
 {
 "ad_id": "autoru_1160975973-78372164",
@@ -109,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:08:02.437048+00:00"
+"seen_at": "2026-11-29T20:19:19.386375+00:00"
 },
 {
 "ad_id": "autoru_1160981756-dca56bbf",
@@ -125,7 +45,87 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:08:02.437023+00:00"
+"seen_at": "2026-11-29T20:19:19.386351+00:00"
+},
+{
+"ad_id": "autoru_1160793365-e7ea7d2a",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Vesta",
+"year": 2024,
+"price": 1355000,
+"market_price": 1312500,
+"url": "https://auto.ru/cars/used/sale/vaz/vesta/1160793365-e7ea7d2a/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17674678/d4cfc50f7a99e990242843c1c13ff0dc/1200x900n",
+"mileage_km": 20000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-11-29T20:19:19.386341+00:00"
+},
+{
+"ad_id": "autoru_1160319878-b96ee2e0",
+"source": "autoru",
+"brand": "Hyundai",
+"model": "Solaris",
+"year": 2022,
+"price": 1499000,
+"market_price": 1543500,
+"url": "https://auto.ru/cars/used/sale/hyundai/solaris/1160319878-b96ee2e0/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/947a70f467150ef7efa0431eeb2d1916/1200x900n",
+"mileage_km": 48000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T20:19:19.386328+00:00"
+},
+{
+"ad_id": "autoru_1160988021-93da0578",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2024,
+"price": 980000,
+"market_price": 733500,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1160988021-93da0578/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17698338/7165b74378498417ecff0599045d1a13/1200x900n",
+"mileage_km": 17000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Павловск",
+"seen_at": "2026-11-29T20:19:19.386305+00:00"
+},
+{
+"ad_id": "autoru_1160988026-88105f2f",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "XRAY",
+"year": 2021,
+"price": 970000,
+"market_price": 897000,
+"url": "https://auto.ru/cars/used/sale/vaz/xray/1160988026-88105f2f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/1924530/ea4437d425a1fb9a0cf43d55392a64cb/1200x900n",
+"mileage_km": 47700,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T20:19:19.386294+00:00"
+},
+{
+"ad_id": "autoru_1160590322-36e317de",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2026,
+"price": 780000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1160590322-36e317de/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20467659/f7cd7ba478549d82052a2c24e0cdf57a/1200x900n",
+"mileage_km": 1,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-29T20:19:19.386279+00:00"
 },
 {
 "ad_id": "autoru_1160749524-ba7f469f",
@@ -141,7 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:08:02.437009+00:00"
+"seen_at": "2026-11-29T20:19:19.386257+00:00"
 },
 {
 "ad_id": "autoru_1160804929-8e973751",
@@ -157,7 +157,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:08:02.436992+00:00"
+"seen_at": "2026-11-29T20:19:19.386240+00:00"
 },
 {
 "ad_id": "autoru_1160993368-02a3284c",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:08:02.436956+00:00"
+"seen_at": "2026-11-29T20:19:19.386206+00:00"
 },
 {
 "ad_id": "autoru_1160994797-76ca74c1",
@@ -189,7 +189,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:07:42.681117+00:00"
+"seen_at": "2026-11-29T20:19:00.081309+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -205,7 +205,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:07:42.681098+00:00"
+"seen_at": "2026-11-29T20:19:00.081291+00:00"
 },
 {
 "ad_id": "autoru_1160940104-690af0a3",
@@ -216,12 +216,12 @@
 "price": 1360000,
 "market_price": 1113500,
 "url": "https://auto.ru/cars/used/sale/skoda/yeti/1160940104-690af0a3/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/20785675/UJVSgQHdrAHd1f6_4k2LkOv8LKNTsFlKJenboztAA3R2vEqnZEjK5komPIk7uuq5ee3Pre_IxyE57UcStoZnr48UDDybK1DvXkhUCRwC9DusQRZKa4gguE_HtY72NJ_NiD4z1SUJ9-QrMhsbqyWZS3DFLEpHWJM_DNnYiSAU-TNPbQ4/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/20785675/IeTI4piqp7Tn3VXfYQTtOe6a7lzEZmqUcl-HEC653EMZ85zBOUXcO-QejU9d5ROEQHxHk_huRhTi4LQ1fXsAZB8jh1ne_zxfUQynMMK_CJILBcv1W3tyUWqvEgRS0McfG8fg_-_sE5w2QlPXuMw0ZBLGprm3NelAESgMfKkm0smbYg/1200x900n",
 "mileage_km": 74717,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:07:42.681086+00:00"
+"seen_at": "2026-11-29T20:19:00.081279+00:00"
 },
 {
 "ad_id": "autoru_1160969955-15dc8858",
@@ -237,7 +237,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:07:42.681062+00:00"
+"seen_at": "2026-11-29T20:19:00.081257+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -253,7 +253,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:07:42.681045+00:00"
+"seen_at": "2026-11-29T20:19:00.081241+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -269,7 +269,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:07:42.681035+00:00"
+"seen_at": "2026-11-29T20:19:00.081232+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -285,23 +285,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:07:42.681023+00:00"
-},
-{
-"ad_id": "autoru_1160966402-c55d6b0c",
-"source": "autoru",
-"brand": "Toyota",
-"model": "Land Cruiser Prado",
-"year": 1999,
-"price": 1180000,
-"market_price": 853000,
-"url": "https://auto.ru/cars/used/sale/toyota/land_cruiser_prado/1160966402-c55d6b0c/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2078760/zBAq8FPhCiOx8dUC5Cn1qAU5UyQbembqqtGDfxpgVYBZ2jozaEIxA6wCrle3oMuGFGNq3fLvjxSNbrGMGdJi-x7OuC4OuNNeCFyL8ofFL4Yfkp7hEArsWKTLQOlp7AL0TTRfgplx8_wqMFfP4R2ssQNH-o3Jez12XPj2RsQg5L4UhMw/1200x900n",
-"mileage_km": 368000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Новоподклетное",
-"seen_at": "2026-11-29T20:07:42.680983+00:00"
+"seen_at": "2026-11-29T20:19:00.081220+00:00"
 },
 {
 "ad_id": "autoru_1161000355-f8058e82",
@@ -317,7 +301,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-29T20:07:42.680929+00:00"
+"seen_at": "2026-11-29T20:19:00.081191+00:00"
+},
+{
+"ad_id": "autoru_1160966402-c55d6b0c",
+"source": "autoru",
+"brand": "Toyota",
+"model": "Land Cruiser Prado",
+"year": 1999,
+"price": 1180000,
+"market_price": 853000,
+"url": "https://auto.ru/cars/used/sale/toyota/land_cruiser_prado/1160966402-c55d6b0c/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2078760/OTh0m1IG9v1Zco_QWRAch6FQkTEnN3pwPF0rKyT935AvPfwvf7XgRfTxo4plPih7dWwbKeLyKN-ZeRB0CRC4tHC-sCPjZRp444_iMXzFidqm_Na707R5Zd2_179ox0VPJK_TXvm2t67m8KWJFdUgm7XbwZXnAZdfMXH9K2ESRl9QpQ/1200x900n",
+"mileage_km": 368000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Новоподклетное",
+"seen_at": "2026-11-29T20:19:00.081132+00:00"
 },
 {
 "ad_id": "autoru_1161001329-aec8f1a4",
