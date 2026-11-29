@@ -3186,7 +3186,8 @@
     "period:24.11.2026 10:00": 1,
     "req:1": 1,
     "period:27.11.2026 10:00": 1,
-    "req:2": 1
+    "req:2": 1,
+    "warn": 1
    },
    "btn": 4,
    "head": null,
@@ -5126,7 +5127,8 @@
    "added": "2026-11-24T21:18",
    "end": "2026-11-30T10:00",
    "sent": {
-    "period:25.11.2026 10:00": 1
+    "period:25.11.2026 10:00": 1,
+    "warn": 1
    },
    "btn": 4,
    "head": 2363,
@@ -6873,7 +6875,8 @@
    "head": 2763,
    "msgs": [],
    "topic": 2761,
-   "title": "Chevrolet Aveo, 2013 · №100"
+   "title": "Chevrolet Aveo, 2013 · №100",
+   "tried": true
   }
  },
  "offset": 177674804,
