@@ -10493,5 +10493,20 @@
     "mileage_km": 250000,
     "owners_display": null,
     "image_url": "https://s31.auto.drom.ru/photo/v2/Hyt0kwJhWoC79iil7jLZS82T1mW1mlBdfAMx9y2y15SKhnlUQnIp_yfk5PeMxj_tFYDMNve8hN5pHeuM/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2110/654777716.html": {
+    "posted_at": "2026-11-29T18:45:29.777617+00:00",
+    "message_id": 748,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2110",
+    "year": 2001,
+    "price": 65000,
+    "median_price": 151200.00000000003,
+    "median_sample_size": 6432,
+    "price_rating": null,
+    "mileage_km": 100000,
+    "owners_display": "4 и более",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/Av1AiLRMpryxLoSQl0NQ3c0EH9v_bFfUOpnnE17Nemh09yEJjISDFZZcTD5TeltYmY6ckUytigch7_1k/gen272wb.jpg"
   }
 }
