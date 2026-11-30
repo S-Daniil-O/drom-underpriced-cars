@@ -5388,5 +5388,20 @@
     "mileage_km": 113000,
     "owners_display": "1",
     "image_url": "https://s12.auto.drom.ru/photo/v2/jj-DhcrdtQ3U1XVvEi9ez48tB-qkyiiBqQfLT-xCOMTQJ3dCHVGNzbVyGLymf-LHik1ZTayEoV_k-hBc/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/kia/rio/913046740.html": {
+    "posted_at": "2026-11-30T19:49:35.178948+00:00",
+    "message_id": 390,
+    "deleted_at": null,
+    "brand": "Kia",
+    "model": "Rio",
+    "year": 2017,
+    "price": 820000,
+    "median_price": 1084420.0,
+    "median_sample_size": 5417,
+    "price_rating": "нормальная цена",
+    "mileage_km": 250000,
+    "owners_display": null,
+    "image_url": "https://s31.auto.drom.ru/photo/v2/QHcCvxLVZmhIieO5aaLk8WEy_UmZFt6immlXF4AiQnsxWP-rzpHnriCkbD8goM3DRsUyjaZ138TanX-n/gen272wb.jpg"
   }
 }
