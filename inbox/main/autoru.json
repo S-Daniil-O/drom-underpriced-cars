@@ -1,19 +1,35 @@
 [
 {
-"ad_id": "autoru_1160749524-ba7f469f",
+"ad_id": "autoru_1160847771-0e8f35b1",
 "source": "autoru",
 "brand": "Hyundai",
 "model": "Elantra",
+"year": 2023,
+"price": 1390000,
+"market_price": 1670000,
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160847771-0e8f35b1/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2166065/230c5344f454a60687ed2940c557ca4b/1200x900n",
+"mileage_km": 24000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-30T21:59:46.641961+00:00"
+},
+{
+"ad_id": "autoru_1160749524-ba7f469f",
+"source": "autoru",
+"brand": "Lexus",
+"model": "RX",
 "year": 2004,
 "price": 550000,
 "market_price": 247000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160749524-ba7f469f/",
+"url": "https://auto.ru/cars/used/sale/lexus/rx/1161000797-c7f69187/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/2155444/33a49ae9a98d702e0c8c9660eb231305/1200x900n",
 "mileage_km": 141800,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T21:48:36.072984+00:00"
+"seen_at": "2026-11-30T21:59:46.641916+00:00"
 },
 {
 "ad_id": "autoru_1160804929-8e973751",
@@ -29,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T21:48:36.072971+00:00"
+"seen_at": "2026-11-30T21:59:46.641899+00:00"
 },
 {
 "ad_id": "autoru_1160993368-02a3284c",
@@ -45,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T21:48:36.072960+00:00"
+"seen_at": "2026-11-30T21:59:46.641885+00:00"
 },
 {
 "ad_id": "autoru_1160994797-76ca74c1",
@@ -61,39 +77,71 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T21:48:36.072940+00:00"
-},
-{
-"ad_id": "autoru_1160847771-0e8f35b1",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
-"year": 2023,
-"price": 1390000,
-"market_price": 1670000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160847771-0e8f35b1/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2166065/230c5344f454a60687ed2940c557ca4b/1200x900n",
-"mileage_km": 24000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-30T21:48:36.072878+00:00"
+"seen_at": "2026-11-30T21:59:46.641861+00:00"
 },
 {
 "ad_id": "autoru_1160940104-690af0a3",
 "source": "autoru",
-"brand": "Skoda",
-"model": "Yeti",
+"brand": "Nissan",
+"model": "Tiida",
 "year": 2014,
 "price": 1360000,
 "market_price": 1113500,
-"url": "https://auto.ru/cars/used/sale/skoda/yeti/1160940104-690af0a3/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/20785675/gnIlx-DcXfeCDQilnUrvkqE43tCTYjxRPXbkYz179Ogu2wtfp5_cBhMOW0eONKh40qNq-sidiYpY7luVYTyFP3UWA2bXCKE_zZiv8wT3ia3RXM9-LGSBquclfWjSiyfd0FhKl1cBia4-NPEoWaAugLK3Kt57B0P6O5NdrrG-wnyJWnw/1200x900n",
+"url": "https://auto.ru/cars/used/sale/nissan/tiida/1160995468-6e20eaf0/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/20785675/0qodvKT_OLDhW8JCetH9IYMzqLF9VIsBl664_LqNcpbLeYXb6KAklRIegxFAuSkw2WidBA0C9LFTdmWbhKPypbKyyzXwbafRM-iYyUe_1EwThJ5WbNKN26dbzMfyB5S70vT27Pt3PbCjBOVUIgPeKAfqHcGPXpPAQF4OPsDOy1pPNf4/1200x900n",
 "mileage_km": 74717,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T21:48:36.072841+00:00"
+"seen_at": "2026-11-30T21:59:46.641819+00:00"
+},
+{
+"ad_id": "autoru_1161014264-3ea098c7",
+"source": "autoru",
+"brand": "Ford",
+"model": "C-MAX",
+"year": 2008,
+"price": 538000,
+"market_price": 354500,
+"url": "https://auto.ru/cars/used/sale/ford/c_max/1161014264-3ea098c7/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2127079/559b7840fa0199656103b5a03d87b81c/1200x900n",
+"mileage_km": 327154,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Давыдовка",
+"seen_at": "2026-11-30T21:59:26.342160+00:00"
+},
+{
+"ad_id": "autoru_1160847336-8715d84f",
+"source": "autoru",
+"brand": "Renault Samsung",
+"model": "XM3",
+"year": 2023,
+"price": 1458000,
+"market_price": 1851500,
+"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
+"mileage_km": 39000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-30T21:59:26.342138+00:00"
+},
+{
+"ad_id": "autoru_1160969955-15dc8858",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Tiguan",
+"year": 2014,
+"price": 1261000,
+"market_price": 1172000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/tiguan/1160969955-15dc8858/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/5227498/bf6abd5d2331b40b28cf67c07450eeff/1200x900n",
+"mileage_km": 226000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-30T21:59:26.342082+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -176,22 +224,6 @@
 "seen_at": "2026-11-30T21:48:19.082502+00:00"
 },
 {
-"ad_id": "autoru_1160969955-15dc8858",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Tiguan",
-"year": 2014,
-"price": 1261000,
-"market_price": 1172000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/tiguan/1160969955-15dc8858/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/5227498/bf6abd5d2331b40b28cf67c07450eeff/1200x900n",
-"mileage_km": 226000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-30T21:48:19.082494+00:00"
-},
-{
 "ad_id": "autoru_1160847555-6a01a8c6",
 "source": "autoru",
 "brand": "Haval",
@@ -224,22 +256,6 @@
 "seen_at": "2026-11-30T21:48:19.082474+00:00"
 },
 {
-"ad_id": "autoru_1160847336-8715d84f",
-"source": "autoru",
-"brand": "Renault Samsung",
-"model": "XM3",
-"year": 2023,
-"price": 1458000,
-"market_price": 1851500,
-"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
-"mileage_km": 39000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-30T21:48:19.082463+00:00"
-},
-{
 "ad_id": "autoru_1161010439-c1aee97c",
 "source": "autoru",
 "brand": "Suzuki",
@@ -254,22 +270,6 @@
 "seller_type": "PRIVATE",
 "city": "Лиски",
 "seen_at": "2026-11-30T21:48:19.082452+00:00"
-},
-{
-"ad_id": "autoru_1161014264-3ea098c7",
-"source": "autoru",
-"brand": "Ford",
-"model": "C-MAX",
-"year": 2008,
-"price": 538000,
-"market_price": 354500,
-"url": "https://auto.ru/cars/used/sale/ford/c_max/1161014264-3ea098c7/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2127079/559b7840fa0199656103b5a03d87b81c/1200x900n",
-"mileage_km": 327154,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Давыдовка",
-"seen_at": "2026-11-30T21:48:19.082426+00:00"
 },
 {
 "ad_id": "autoru_1160966402-c55d6b0c",
