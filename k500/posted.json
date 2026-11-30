@@ -10658,5 +10658,20 @@
     "mileage_km": null,
     "owners_display": null,
     "image_url": "https://s31.auto.drom.ru/photo/v2/-nyqa4m3By3f7qozbeSp5sO1OV1DnxTz5N2G8ke6LJRpyRurC0NsqVGkUGEGUs9JC_AXGzDBJwz5-nM9/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2107/235934186.html": {
+    "posted_at": "2026-11-30T15:33:34.322658+00:00",
+    "message_id": 759,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2107",
+    "year": 1997,
+    "price": 75000,
+    "median_price": 96220.00000000001,
+    "median_sample_size": 3138,
+    "price_rating": null,
+    "mileage_km": 65000,
+    "owners_display": "2",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/gS0RtHoL47K7ZPOXQ5s_928rVFuEEotVqG5vafyENxTOiCsjl6Tpid26_ulAFFFkSXEwP7kKx4LNjjkg/gen272wb.jpg"
   }
 }
