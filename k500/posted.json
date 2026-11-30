@@ -10598,5 +10598,35 @@
     "mileage_km": 225000,
     "owners_display": null,
     "image_url": "https://s31.auto.drom.ru/photo/v2/gAkFouCtU6s8ry8j2gAHtf0sppGuwB8Vf6zconUX26D9Kuqk9XEkSLP0Mp8aflnI6vdbRXS5unC1yx9A/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/daewoo/nexia/265551793.html": {
+    "posted_at": "2026-11-30T08:12:00.892237+00:00",
+    "message_id": 755,
+    "deleted_at": null,
+    "brand": "Daewoo",
+    "model": "Nexia",
+    "year": 2010,
+    "price": 150000,
+    "median_price": 193705.0,
+    "median_sample_size": 8,
+    "price_rating": null,
+    "mileage_km": 165000,
+    "owners_display": "3",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/Plo8i0ULsw5tlYrGS7yM1SzsEM3x8SRW4GoSAQO4lucchmbZOxOZxyedvdqtD0Be_0H_bvMMfwTi_-oC/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/opel/zafira/530385811.html": {
+    "posted_at": "2026-11-30T08:12:02.717640+00:00",
+    "message_id": 756,
+    "deleted_at": null,
+    "brand": "Opel",
+    "model": "Zafira",
+    "year": 2008,
+    "price": 330000,
+    "median_price": 432600.0,
+    "median_sample_size": 50,
+    "price_rating": null,
+    "mileage_km": 378000,
+    "owners_display": "1",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/RAnHd49Q6RyKHT5itSOmto3z-IrkkuhThkDvfLzJxByciKSyaZFGiho_1zz3wh3ORtlIwCXy7qWLVJBm/gen272wb.jpg"
   }
 }
