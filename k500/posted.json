@@ -10673,5 +10673,20 @@
     "mileage_km": 65000,
     "owners_display": "2",
     "image_url": "https://s12.auto.drom.ru/photo/v2/gS0RtHoL47K7ZPOXQ5s_928rVFuEEotVqG5vafyENxTOiCsjl6Tpid26_ulAFFFkSXEwP7kKx4LNjjkg/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/audi/a6/617915902.html": {
+    "posted_at": "2026-11-30T20:34:34.302649+00:00",
+    "message_id": 760,
+    "deleted_at": null,
+    "brand": "Audi",
+    "model": "A6",
+    "year": 1999,
+    "price": 290000,
+    "median_price": 304000.0,
+    "median_sample_size": 105,
+    "price_rating": "отличная цена",
+    "mileage_km": 475368,
+    "owners_display": "3",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/pVq4lQZxHP6z1_XDvUUfLz-xCp7k8sqXLg8FyD3kfBDQFZZZGOmjViAJd15cKyKIe1htRnsccr2YVXwN/gen272wb.jpg"
   }
 }
