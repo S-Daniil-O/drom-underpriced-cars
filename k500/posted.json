@@ -10703,5 +10703,20 @@
     "mileage_km": 131000,
     "owners_display": "1",
     "image_url": "https://s31.auto.drom.ru/photo/v2/k4wc4mZw6YPvxnbuNVUcdrzRwBTw4boz9xOVDmxvusv9_Z_yfsAVAoZk2M-yaix4Pny1YCTBN2sm6hYu/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/toyota/camry/238572360.html": {
+    "posted_at": "2026-11-30T21:20:01.749531+00:00",
+    "message_id": 762,
+    "deleted_at": null,
+    "brand": "Toyota",
+    "model": "Camry",
+    "year": 1992,
+    "price": 100000,
+    "median_price": 142024.99999999997,
+    "median_sample_size": 777,
+    "price_rating": null,
+    "mileage_km": 300000,
+    "owners_display": "3",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/FzlP_5ylASS_dQjCdtZhnUV2FN31YzmpTGZTVnkOeBH0OcfH_AZGdZeoIw1mnOU2yFtXY57ZdzoZ52gO/gen272wb.jpg"
   }
 }
