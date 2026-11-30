@@ -1,37 +1,5 @@
 [
 {
-"ad_id": "autoru_1160981944-693a5f63",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2105",
-"year": 2008,
-"price": 165000,
-"market_price": 89500,
-"url": "https://auto.ru/cars/used/sale/vaz/2105/1160981944-693a5f63/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18986119/b40028b17b817c8781056e0848d55564/1200x900n",
-"mileage_km": 90000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Калач",
-"seen_at": "2026-11-30T11:06:50.043270+00:00"
-},
-{
-"ad_id": "autoru_1160988955-62da8edb",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2112",
-"year": 2004,
-"price": 85000,
-"market_price": 91500,
-"url": "https://auto.ru/cars/used/sale/vaz/2112/1160988955-62da8edb/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/16149001/98804c64a85bb3f532088a2efce6a79a/1200x900n",
-"mileage_km": 241000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-30T11:06:50.043245+00:00"
-},
-{
 "ad_id": "autoru_1160990631-e7d08690",
 "source": "autoru",
 "brand": "Chevrolet",
@@ -45,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T11:06:50.043218+00:00"
+"seen_at": "2026-11-30T19:11:24.339771+00:00"
 },
 {
 "ad_id": "autoru_1160996058-8b363cd5",
@@ -61,22 +29,38 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T11:06:50.043162+00:00"
+"seen_at": "2026-11-30T19:11:24.339711+00:00"
 },
 {
-"ad_id": "autoru_1160979374-4c112c2f",
+"ad_id": "autoru_1161011325-29d1396c",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
-"model": "2121 (4x4)",
-"year": 1991,
-"price": 120000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2121/1160979374-4c112c2f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/15416179/2bfe213df5495784ba49dc34e3257491/1200x900n",
-"mileage_km": 160000,
+"model": "Kalina",
+"year": 2007,
+"price": 235000,
+"market_price": 96000,
+"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161011325-29d1396c/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19811519/134fa5c0818a002a6c3bf9c7cf882764/1200x900n",
+"mileage_km": 190000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T09:40:22.184369+00:00"
+"seen_at": "2026-11-30T19:11:05.170541+00:00"
+},
+{
+"ad_id": "autoru_1161012586-f190fa34",
+"source": "autoru",
+"brand": "Peugeot",
+"model": "308",
+"year": 2011,
+"price": 500000,
+"market_price": 392500,
+"url": "https://auto.ru/cars/used/sale/peugeot/308/1161012586-f190fa34/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/aabeae692d48155f55abcc05fc39f431/1200x900n",
+"mileage_km": 182000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Павловск",
+"seen_at": "2026-11-30T19:11:05.170498+00:00"
 }
 ]
