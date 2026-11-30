@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1160990631-e7d08690",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Aveo",
-"year": 2013,
-"price": 400000,
-"market_price": 389500,
-"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1160990631-e7d08690/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/9c3beff0be97258a4f49eba3cd54e861/1200x900n",
-"mileage_km": 300000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-11-30T21:26:37.393119+00:00"
-},
-{
 "ad_id": "autoru_1160996058-8b363cd5",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -29,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T21:26:37.393059+00:00"
+"seen_at": "2026-11-30T21:37:57.917828+00:00"
 },
 {
 "ad_id": "autoru_1161011325-29d1396c",
@@ -45,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T21:26:21.544593+00:00"
+"seen_at": "2026-11-30T21:37:36.928319+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -61,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-11-30T21:26:21.544572+00:00"
+"seen_at": "2026-11-30T21:37:36.928302+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -77,6 +61,38 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T21:26:21.544528+00:00"
+"seen_at": "2026-11-30T21:37:36.928279+00:00"
+},
+{
+"ad_id": "autoru_1161014862-68fd2692",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2106",
+"year": 1988,
+"price": 150000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2106/1161014862-68fd2692/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20263483/61241c4148b6e345b75291d83640e099/1200x900n",
+"mileage_km": 130000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-30T21:37:36.928241+00:00"
+},
+{
+"ad_id": "autoru_1160990631-e7d08690",
+"source": "autoru",
+"brand": "Chevrolet",
+"model": "Aveo",
+"year": 2013,
+"price": 400000,
+"market_price": 389500,
+"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1160990631-e7d08690/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/9c3beff0be97258a4f49eba3cd54e861/1200x900n",
+"mileage_km": 300000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-11-30T21:26:37.393119+00:00"
 }
 ]
