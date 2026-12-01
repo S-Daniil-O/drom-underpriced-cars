@@ -13,23 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:10:08.870530+00:00"
-},
-{
-"ad_id": "autoru_1161011325-29d1396c",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Kalina",
-"year": 2007,
-"price": 235000,
-"market_price": 96000,
-"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161011325-29d1396c/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19811519/134fa5c0818a002a6c3bf9c7cf882764/1200x900n",
-"mileage_km": 190000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-01T04:09:49.425716+00:00"
+"seen_at": "2026-12-01T04:21:27.961261+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -45,7 +29,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-01T04:09:49.425698+00:00"
+"seen_at": "2026-12-01T04:21:08.248893+00:00"
+},
+{
+"ad_id": "autoru_1161011325-29d1396c",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Kalina",
+"year": 2007,
+"price": 235000,
+"market_price": 96000,
+"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161011325-29d1396c/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19811519/134fa5c0818a002a6c3bf9c7cf882764/1200x900n",
+"mileage_km": 190000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-01T04:21:08.248865+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:09:49.425672+00:00"
+"seen_at": "2026-12-01T04:21:08.248848+00:00"
 },
 {
 "ad_id": "autoru_1161014862-68fd2692",
@@ -77,6 +77,6 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:09:49.425633+00:00"
+"seen_at": "2026-12-01T04:21:08.248808+00:00"
 }
 ]
