@@ -13,55 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T13:20:19.662932+00:00"
-},
-{
-"ad_id": "autoru_1161014764-7f18ba71",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2107",
-"year": 2008,
-"price": 160000,
-"market_price": 98000,
-"url": "https://auto.ru/cars/used/sale/vaz/2107/1161014764-7f18ba71/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21020305/f7eb9a3105cb13c4547aa5724e84b5c6/1200x900n",
-"mileage_km": 60000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-01T13:20:03.941751+00:00"
-},
-{
-"ad_id": "autoru_1161014776-1a822b2a",
-"source": "autoru",
-"brand": "Opel",
-"model": "Astra",
-"year": 2008,
-"price": 350000,
-"market_price": 290500,
-"url": "https://auto.ru/cars/used/sale/opel/astra/1161014776-1a822b2a/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17713999/75fb7938ed07aca02b28bd16b9abee03/1200x900n",
-"mileage_km": 396387,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-01T13:20:03.941743+00:00"
-},
-{
-"ad_id": "autoru_1161014862-68fd2692",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2106",
-"year": 1988,
-"price": 150000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2106/1161014862-68fd2692/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/4904733/df2575c475af8c7d1d8e076e381ba9d1/1200x900n",
-"mileage_km": 130000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-01T13:20:03.941730+00:00"
+"seen_at": "2026-12-01T13:31:29.278382+00:00"
 },
 {
 "ad_id": "autoru_1161012215-a74d80b1",
@@ -77,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T13:20:03.941710+00:00"
+"seen_at": "2026-12-01T13:31:15.577047+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -93,7 +45,55 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-01T13:20:03.941698+00:00"
+"seen_at": "2026-12-01T13:31:15.577032+00:00"
+},
+{
+"ad_id": "autoru_1161014764-7f18ba71",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2107",
+"year": 2008,
+"price": 160000,
+"market_price": 98000,
+"url": "https://auto.ru/cars/used/sale/vaz/2107/1161014764-7f18ba71/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21020305/f7eb9a3105cb13c4547aa5724e84b5c6/1200x900n",
+"mileage_km": 60000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-01T13:31:15.577005+00:00"
+},
+{
+"ad_id": "autoru_1161014776-1a822b2a",
+"source": "autoru",
+"brand": "Opel",
+"model": "Astra",
+"year": 2008,
+"price": 350000,
+"market_price": 290500,
+"url": "https://auto.ru/cars/used/sale/opel/astra/1161014776-1a822b2a/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17713999/75fb7938ed07aca02b28bd16b9abee03/1200x900n",
+"mileage_km": 396387,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-01T13:31:15.576993+00:00"
+},
+{
+"ad_id": "autoru_1161014862-68fd2692",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2106",
+"year": 1988,
+"price": 150000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2106/1161014862-68fd2692/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/4904733/df2575c475af8c7d1d8e076e381ba9d1/1200x900n",
+"mileage_km": 130000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-01T13:31:15.576976+00:00"
 },
 {
 "ad_id": "autoru_1161022963-12b232cd",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T13:20:03.941669+00:00"
+"seen_at": "2026-12-01T13:31:15.576942+00:00"
 },
 {
 "ad_id": "autoru_1161024791-23ca66ae",
@@ -125,7 +125,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T13:20:03.941634+00:00"
+"seen_at": "2026-12-01T13:31:15.576906+00:00"
 },
 {
 "ad_id": "autoru_1161023294-255d22a6",
