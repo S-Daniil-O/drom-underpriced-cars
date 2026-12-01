@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T19:41:24.150939+00:00"
+"seen_at": "2026-12-01T19:52:37.350972+00:00"
 },
 {
 "ad_id": "autoru_1161012215-a74d80b1",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T19:41:24.150915+00:00"
+"seen_at": "2026-12-01T19:52:37.350952+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -45,7 +45,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-01T19:41:24.150876+00:00"
+"seen_at": "2026-12-01T19:52:37.350890+00:00"
+},
+{
+"ad_id": "autoru_1161028338-9f7394e1",
+"source": "autoru",
+"brand": "Москвич",
+"model": "2140",
+"year": 1984,
+"price": 80000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/moscvich/2140/1161028338-9f7394e1/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/bc2d63e55c1f6253160a4715f9566c89/1200x900n",
+"mileage_km": 80000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Бороздиновский",
+"seen_at": "2026-12-01T19:52:22.088861+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -126,21 +142,5 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-01T19:41:06.929155+00:00"
-},
-{
-"ad_id": "autoru_1161028338-9f7394e1",
-"source": "autoru",
-"brand": "Москвич",
-"model": "2140",
-"year": 1984,
-"price": 80000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/moscvich/2140/1161028338-9f7394e1/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/bc2d63e55c1f6253160a4715f9566c89/1200x900n",
-"mileage_km": 80000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Бороздиновский",
-"seen_at": "2026-12-01T19:41:06.929114+00:00"
 }
 ]
