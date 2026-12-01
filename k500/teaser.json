@@ -3617,13 +3617,6 @@
     "vk_post_id": 379,
     "vk_deleted_at": "2026-12-01T12:12:33.148056+00:00"
   },
-  "https://auto.drom.ru/voronezh/lada/priora/363278305.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-11-28T13:34:18.149950+00:00"
-  },
   "https://auto.drom.ru/voronezh/ford/fusion/935454515.html": {
     "posted_at": null,
     "message_id": null,
@@ -3823,5 +3816,12 @@
     "deleted_at": null,
     "rejected": true,
     "checked_at": "2026-12-01T11:44:39.336924+00:00"
+  },
+  "https://auto.drom.ru/voronezh/lada/priora/363278305.html": {
+    "posted_at": null,
+    "message_id": null,
+    "deleted_at": null,
+    "rejected": true,
+    "checked_at": "2026-12-01T13:45:14.686231+00:00"
   }
 }

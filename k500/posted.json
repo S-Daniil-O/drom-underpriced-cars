@@ -10793,5 +10793,20 @@
     "mileage_km": 130000,
     "owners_display": "2",
     "image_url": "https://s31.auto.drom.ru/photo/v2/ka2f8M63uIs7H-SgLyuCqStbJEB86yoxSK6fiVH1gu_isY-02C2Ms7jnDVah8uz3dMeZ0lznIdj3Pmd0/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/audi/100/624108572.html": {
+    "posted_at": "2026-12-01T13:45:13.679485+00:00",
+    "message_id": 768,
+    "deleted_at": null,
+    "brand": "Audi",
+    "model": "100",
+    "year": 1992,
+    "price": 230000,
+    "median_price": 273124.99999999994,
+    "median_sample_size": 5,
+    "price_rating": "хорошая цена",
+    "mileage_km": 220000,
+    "owners_display": "3",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/Htn2wP8uv0kimnWknNym5FRFctXZ0hSBhkJZlTYD5hyo69xktqk6YRsAkWU1v3ZEOPhrYLCuWAgL5dXz/gen272wb.jpg"
   }
 }
