@@ -7899,10 +7899,26 @@
    "photos_done": true,
    "no_photos": true,
    "hit_target": true
+  },
+  "mets-248271-1": {
+   "n": 104,
+   "url": "https://m-ets.ru/248271-1",
+   "name": "Hyundai Solaris, 2014",
+   "vin": "Z94CT41CAFR338167",
+   "target": 216000,
+   "card": 2956,
+   "added": "2026-12-01T21:53",
+   "end": null,
+   "sent": {},
+   "btn": 4,
+   "head": 2957,
+   "msgs": [],
+   "topic": 2955,
+   "title": "Hyundai Solaris, 2014 · №104"
   }
  },
- "offset": 177674898,
- "seq": 103,
+ "offset": 177674899,
+ "seq": 104,
  "forum": -1004498088083,
  "owners": [
   1188456401
