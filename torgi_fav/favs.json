@@ -7797,10 +7797,26 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №100</b>\n<code>XUFTA69EJDN003141</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 4 (раньше выставлялась 3 раза, не состоялись: 3)\n   • 27.08.2026–01.10.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/9f8996e3-fdd4-4294-8669-61a6f27d4524\">230244-МЭТС-1</a>\n   • 02.10.2026–09.11.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/b8aa9bde-de15-4aff-8e0c-67f805719751\">237605-МЭТС-1</a>\n   • 11.11.2026–23.11.2026 публичное предложение, не состоялись · <a href=\"https://fedresurs.ru/biddings/146d1ff6-b39e-4d33-85d7-55d876ea58df\">245184-МЭТС-1</a>\n   • 27.11.2026–06.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/64596215-234d-4986-844d-818bb4414c87\">248747-МЭТС-1</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "photos_done": true,
    "hit_target": true
+  },
+  "cdt-399092": {
+   "n": 101,
+   "url": "https://torgi.cdtrf.ru/trades/399092",
+   "name": "https://torgi.cdtrf.ru/trades/399092",
+   "vin": null,
+   "target": null,
+   "card": 2921,
+   "added": "2026-12-01T12:58",
+   "end": null,
+   "sent": {},
+   "btn": 4,
+   "head": null,
+   "msgs": [],
+   "topic": 2920,
+   "title": "Лот №101"
   }
  },
- "offset": 177674865,
- "seq": 100,
+ "offset": 177674866,
+ "seq": 101,
  "forum": -1004498088083,
  "owners": [
   1188456401
