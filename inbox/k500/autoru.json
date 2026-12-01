@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:55:22.008650+00:00"
+"seen_at": "2026-12-01T05:06:37.172282+00:00"
 },
 {
 "ad_id": "autoru_1161011325-29d1396c",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:55:06.157994+00:00"
+"seen_at": "2026-12-01T05:06:20.051674+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-01T04:55:06.157976+00:00"
+"seen_at": "2026-12-01T05:06:20.051656+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -61,7 +61,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:55:06.157952+00:00"
+"seen_at": "2026-12-01T05:06:20.051634+00:00"
+},
+{
+"ad_id": "autoru_1161014776-1a822b2a",
+"source": "autoru",
+"brand": "Opel",
+"model": "Astra",
+"year": 2008,
+"price": 350000,
+"market_price": 290500,
+"url": "https://auto.ru/cars/used/sale/opel/astra/1161014776-1a822b2a/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17713999/75fb7938ed07aca02b28bd16b9abee03/1200x900n",
+"mileage_km": 396387,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-01T05:06:20.051620+00:00"
 },
 {
 "ad_id": "autoru_1161014862-68fd2692",
@@ -77,6 +93,6 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:55:06.157914+00:00"
+"seen_at": "2026-12-01T05:06:20.051580+00:00"
 }
 ]
