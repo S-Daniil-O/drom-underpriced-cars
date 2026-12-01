@@ -13,23 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:44:02.821795+00:00"
-},
-{
-"ad_id": "autoru_1161012586-f190fa34",
-"source": "autoru",
-"brand": "Peugeot",
-"model": "308",
-"year": 2011,
-"price": 500000,
-"market_price": 392500,
-"url": "https://auto.ru/cars/used/sale/peugeot/308/1161012586-f190fa34/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/aabeae692d48155f55abcc05fc39f431/1200x900n",
-"mileage_km": 182000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Павловск",
-"seen_at": "2026-12-01T04:43:49.141296+00:00"
+"seen_at": "2026-12-01T04:55:22.008650+00:00"
 },
 {
 "ad_id": "autoru_1161011325-29d1396c",
@@ -45,7 +29,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:43:49.141267+00:00"
+"seen_at": "2026-12-01T04:55:06.157994+00:00"
+},
+{
+"ad_id": "autoru_1161012586-f190fa34",
+"source": "autoru",
+"brand": "Peugeot",
+"model": "308",
+"year": 2011,
+"price": 500000,
+"market_price": 392500,
+"url": "https://auto.ru/cars/used/sale/peugeot/308/1161012586-f190fa34/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/aabeae692d48155f55abcc05fc39f431/1200x900n",
+"mileage_km": 182000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Павловск",
+"seen_at": "2026-12-01T04:55:06.157976+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -54,14 +54,14 @@
 "model": "2107",
 "year": 2008,
 "price": 160000,
-"market_price": 96500,
+"market_price": 98000,
 "url": "https://auto.ru/cars/used/sale/vaz/2107/1161014764-7f18ba71/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/21020305/f7eb9a3105cb13c4547aa5724e84b5c6/1200x900n",
 "mileage_km": 60000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:43:49.141249+00:00"
+"seen_at": "2026-12-01T04:55:06.157952+00:00"
 },
 {
 "ad_id": "autoru_1161014862-68fd2692",
@@ -77,6 +77,6 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:43:49.141211+00:00"
+"seen_at": "2026-12-01T04:55:06.157914+00:00"
 }
 ]
