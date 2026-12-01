@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T15:45:55.126032+00:00"
+"seen_at": "2026-12-01T15:57:15.017604+00:00"
 },
 {
 "ad_id": "autoru_1161012215-a74d80b1",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T15:45:55.126008+00:00"
+"seen_at": "2026-12-01T15:57:15.017582+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -45,23 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-01T15:45:55.125970+00:00"
-},
-{
-"ad_id": "autoru_1161014862-68fd2692",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Cruze (HR)",
-"year": 1988,
-"price": 150000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/chevrolet/cruze_hr/1161012925-3f3d3818/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/4904733/df2575c475af8c7d1d8e076e381ba9d1/1200x900n",
-"mileage_km": 130000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-01T15:45:39.860592+00:00"
+"seen_at": "2026-12-01T15:57:15.017545+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -77,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T15:45:39.860558+00:00"
+"seen_at": "2026-12-01T15:56:58.712590+00:00"
 },
 {
 "ad_id": "autoru_1161014776-1a822b2a",
@@ -93,23 +77,39 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T15:45:39.860550+00:00"
+"seen_at": "2026-12-01T15:56:58.712580+00:00"
+},
+{
+"ad_id": "autoru_1161014862-68fd2692",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2106",
+"year": 1988,
+"price": 150000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2106/1161014862-68fd2692/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/4904733/df2575c475af8c7d1d8e076e381ba9d1/1200x900n",
+"mileage_km": 130000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-01T15:56:58.712569+00:00"
 },
 {
 "ad_id": "autoru_1161022963-12b232cd",
 "source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2106",
+"brand": "ЗАЗ",
+"model": "Chance",
 "year": 2010,
 "price": 165000,
 "market_price": 112000,
-"url": "https://auto.ru/cars/used/sale/vaz/2106/1161014862-68fd2692/",
+"url": "https://auto.ru/cars/used/sale/zaz/chance/1161022963-12b232cd/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/20291570/c46345edd8741a73957ab6587e4615aa/1200x900n",
 "mileage_km": 145000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T15:45:39.860536+00:00"
+"seen_at": "2026-12-01T15:56:58.712546+00:00"
 },
 {
 "ad_id": "autoru_1161024791-23ca66ae",
@@ -125,7 +125,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T15:45:39.860522+00:00"
+"seen_at": "2026-12-01T15:56:58.712533+00:00"
 },
 {
 "ad_id": "autoru_1161028338-9f7394e1",
@@ -141,7 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Бороздиновский",
-"seen_at": "2026-12-01T15:45:39.860481+00:00"
+"seen_at": "2026-12-01T15:56:58.712492+00:00"
 },
 {
 "ad_id": "autoru_1161023294-255d22a6",
