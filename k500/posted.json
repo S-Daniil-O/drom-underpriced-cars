@@ -10377,7 +10377,7 @@
   "autoru_1160993405-1a7cc1d9": {
     "posted_at": "2026-11-28T18:05:22.700819+00:00",
     "message_id": 740,
-    "deleted_at": null,
+    "deleted_at": "2026-12-01T18:18:48.968504+00:00",
     "brand": "Lada (ВАЗ)",
     "model": "Granta",
     "year": 2015,
@@ -10823,5 +10823,20 @@
     "mileage_km": 1,
     "owners_display": "1",
     "image_url": "https://s31.auto.drom.ru/photo/v2/SlB6NUVDtLhHrhVrJBJwvxonjrEvIpt_G8-jHG6PgJUAm20rrca2QdlMWVjOxI9rhCn8hJYrK4TOoP6y/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/daewoo/gentra/797628744.html": {
+    "posted_at": "2026-12-01T18:21:08.971113+00:00",
+    "message_id": 770,
+    "deleted_at": null,
+    "brand": "Daewoo",
+    "model": "Gentra",
+    "year": 2013,
+    "price": 305000,
+    "median_price": 402499.99999999994,
+    "median_sample_size": 1555,
+    "price_rating": null,
+    "mileage_km": 179000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/vAznebGSn6xMlcojEBkOViuUFY0q9g0mgjKQIGT0F2pxOvc9bEz24TDLvfAHU53ydc-mX4JbnDSwI3A8/gen272wb.jpg"
   }
 }
