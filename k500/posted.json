@@ -10778,5 +10778,20 @@
     "mileage_km": 200000,
     "owners_display": "3",
     "image_url": "https://s12.auto.drom.ru/photo/v2/rGrFmTqa0WcgClMlvgiylZgfidoqCY5J4-bWFpVq84gXarqwZqUH6ZmLzFMx1g6QJzfcJcIPxW_bwjhM/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/chevrolet/aveo/841713441.html": {
+    "posted_at": "2026-12-01T09:01:21.235704+00:00",
+    "message_id": 767,
+    "deleted_at": null,
+    "brand": "Chevrolet",
+    "model": "Aveo",
+    "year": 2011,
+    "price": 390000,
+    "median_price": 517436.00000000006,
+    "median_sample_size": 327,
+    "price_rating": "отличная цена",
+    "mileage_km": 130000,
+    "owners_display": "2",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/ka2f8M63uIs7H-SgLyuCqStbJEB86yoxSK6fiVH1gu_isY-02C2Ms7jnDVah8uz3dMeZ0lznIdj3Pmd0/gen272wb.jpg"
   }
 }
