@@ -10748,5 +10748,20 @@
     "mileage_km": 185000,
     "owners_display": "2",
     "image_url": "https://s12.auto.drom.ru/photo/v2/2o3bSS1lhg6smX6FpM6QQ-0tbpLZ4a0wDBXp5_gp2GiYV3ghQNYQ2VHjK4yYf4s-lJtqOLEa_VuHVRVf/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/volkswagen/passat/361953564.html": {
+    "posted_at": "2026-12-01T05:15:28.990541+00:00",
+    "message_id": 765,
+    "deleted_at": null,
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "year": 1996,
+    "price": 250000,
+    "median_price": 300000.0,
+    "median_sample_size": 417,
+    "price_rating": "хорошая цена",
+    "mileage_km": 190000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/hbjbAr-jCU1edpZuHNV4Lmj51Zkl98d3o7nQ9v5_ZFkQc0WlbkUELGHxca9UNjVXQ5SJ5vfgVTvst5cs/gen272wb.jpg"
   }
 }
