@@ -7838,10 +7838,26 @@
    "topic": 2930,
    "title": "Skoda Octavia, 2018 · до 21.12 · №102",
    "tried": true
+  },
+  "cdt-398903": {
+   "n": 103,
+   "url": "https://torgi.cdtrf.ru/trades/398903",
+   "name": "Lada Xray, 2018",
+   "vin": "XTAGAB110J1088279",
+   "target": 418500,
+   "card": 2934,
+   "added": "2026-12-01T19:32",
+   "end": "2026-12-15T23:59",
+   "sent": {},
+   "btn": 4,
+   "head": 2935,
+   "msgs": [],
+   "topic": 2933,
+   "title": "Lada Xray, 2018 · до 15.12 · №103"
   }
  },
- "offset": 177674876,
- "seq": 102,
+ "offset": 177674877,
+ "seq": 103,
  "forum": -1004498088083,
  "owners": [
   1188456401
