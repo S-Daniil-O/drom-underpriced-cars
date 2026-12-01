@@ -13,23 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:21:27.961261+00:00"
-},
-{
-"ad_id": "autoru_1161012586-f190fa34",
-"source": "autoru",
-"brand": "Peugeot",
-"model": "308",
-"year": 2011,
-"price": 500000,
-"market_price": 392500,
-"url": "https://auto.ru/cars/used/sale/peugeot/308/1161012586-f190fa34/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/aabeae692d48155f55abcc05fc39f431/1200x900n",
-"mileage_km": 182000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Павловск",
-"seen_at": "2026-12-01T04:21:08.248893+00:00"
+"seen_at": "2026-12-01T04:32:54.610184+00:00"
 },
 {
 "ad_id": "autoru_1161011325-29d1396c",
@@ -45,7 +29,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:21:08.248865+00:00"
+"seen_at": "2026-12-01T04:32:33.689966+00:00"
+},
+{
+"ad_id": "autoru_1161012586-f190fa34",
+"source": "autoru",
+"brand": "Peugeot",
+"model": "308",
+"year": 2011,
+"price": 500000,
+"market_price": 392500,
+"url": "https://auto.ru/cars/used/sale/peugeot/308/1161012586-f190fa34/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/aabeae692d48155f55abcc05fc39f431/1200x900n",
+"mileage_km": 182000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Павловск",
+"seen_at": "2026-12-01T04:32:33.689947+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:21:08.248848+00:00"
+"seen_at": "2026-12-01T04:32:33.689920+00:00"
 },
 {
 "ad_id": "autoru_1161014862-68fd2692",
@@ -77,6 +77,6 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T04:21:08.248808+00:00"
+"seen_at": "2026-12-01T04:32:33.689880+00:00"
 }
 ]
