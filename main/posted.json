@@ -5433,5 +5433,20 @@
     "mileage_km": 245000,
     "owners_display": null,
     "image_url": "https://s31.auto.drom.ru/photo/v2/mihxzdjAYTss8Vf4SRoUG_oNAEEGqFevujJS92VYUDueRnedobfF_JWsH90xVd6Kf-UiaUTNL6-fSEmq/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/honda/fit_shuttle/196400450.html": {
+    "posted_at": "2026-12-01T21:16:17.121444+00:00",
+    "message_id": 393,
+    "deleted_at": null,
+    "brand": "Honda",
+    "model": "Fit Shuttle",
+    "year": 2012,
+    "price": 700000,
+    "median_price": 914485.5,
+    "median_sample_size": 2630,
+    "price_rating": "отличная цена",
+    "mileage_km": 169000,
+    "owners_display": "1",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/-lYFqYMuhkC2BuIPTgjMHdLQt5xm3LZfPexbK7BgKSrMySC6YLvKFUGH-fHEWYWSrObNIawi0zLAySz0/gen272wb.jpg"
   }
 }
