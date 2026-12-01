@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T22:29:11.547711+00:00"
+"seen_at": "2026-12-01T22:40:15.769450+00:00"
 },
 {
 "ad_id": "autoru_1160197631-b919b3e8",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T22:29:11.547701+00:00"
+"seen_at": "2026-12-01T22:40:15.769440+00:00"
 },
 {
 "ad_id": "autoru_1161010439-c1aee97c",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-01T22:29:11.547690+00:00"
+"seen_at": "2026-12-01T22:40:15.769429+00:00"
 },
 {
 "ad_id": "autoru_1161011310-c35a555f",
@@ -56,12 +56,12 @@
 "price": 637000,
 "market_price": 545000,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161011310-c35a555f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/18141476/AuO8YKpi7c4UtO64oBC6w-rcN0SmkUyXJeYd4X6vHTw5c39B5BJPmqARTuaPEUDgLn406fCJK-0S8bd3MRURnIhafXGWRP2GsSBMPT9K7n1a9WMk4SCY7krEtaFuq562SYayg3uspfZYbQXiZuYIuVmkitneRsRJDlEn58jjefwymWg/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/18141476/6lbjXBXLBMyflWgjrY9rXWcmRfijLaV-e87eOZ_nF988WbPbGLGbTP-GJuMtj4R8MAhWyDqWmS4Gi_rX3OsZXugFlaFcnSbY3xqMjrRQbSN_wcH0h3W0XGKCeCHO-jPz7lWkPOPd0-48yu1NuY6GqvRr6_hOfV03vC2il3CVK_OmlYA/1200x900n",
 "mileage_km": 98000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Калач",
-"seen_at": "2026-12-01T22:29:11.547677+00:00"
+"seen_at": "2026-12-01T22:40:15.769416+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -77,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-01T22:29:11.547662+00:00"
+"seen_at": "2026-12-01T22:40:15.769402+00:00"
 },
 {
 "ad_id": "autoru_1160683196-74963cf6",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-01T22:29:11.547636+00:00"
+"seen_at": "2026-12-01T22:40:15.769389+00:00"
 },
 {
 "ad_id": "autoru_1161014264-3ea098c7",
@@ -109,7 +109,55 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Давыдовка",
-"seen_at": "2026-12-01T22:29:11.547509+00:00"
+"seen_at": "2026-12-01T22:40:15.769335+00:00"
+},
+{
+"ad_id": "autoru_1161000355-f8058e82",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Passat",
+"year": 2008,
+"price": 1000000,
+"market_price": 581000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161000355-f8058e82/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20341802/4535e9f62ba275a2c249352584280932/1200x900n",
+"mileage_km": 128000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-01T22:40:01.941184+00:00"
+},
+{
+"ad_id": "autoru_1160847336-8715d84f",
+"source": "autoru",
+"brand": "Renault Samsung",
+"model": "XM3",
+"year": 2023,
+"price": 1458000,
+"market_price": 1851500,
+"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
+"mileage_km": 39000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-01T22:40:01.941147+00:00"
+},
+{
+"ad_id": "autoru_1160969955-15dc8858",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Tiguan",
+"year": 2014,
+"price": 1259000,
+"market_price": 1172000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/tiguan/1160969955-15dc8858/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/5227498/bf6abd5d2331b40b28cf67c07450eeff/1200x900n",
+"mileage_km": 226000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-01T22:40:01.941086+00:00"
 },
 {
 "ad_id": "autoru_1161018008-1d53e626",
@@ -238,53 +286,5 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-01T22:28:50.975404+00:00"
-},
-{
-"ad_id": "autoru_1160847336-8715d84f",
-"source": "autoru",
-"brand": "Renault Samsung",
-"model": "XM3",
-"year": 2023,
-"price": 1458000,
-"market_price": 1851500,
-"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
-"mileage_km": 39000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-01T22:28:50.975392+00:00"
-},
-{
-"ad_id": "autoru_1161000355-f8058e82",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Passat",
-"year": 2008,
-"price": 1000000,
-"market_price": 581000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161000355-f8058e82/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20341802/4535e9f62ba275a2c249352584280932/1200x900n",
-"mileage_km": 128000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-01T22:28:50.975343+00:00"
-},
-{
-"ad_id": "autoru_1160969955-15dc8858",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Tiguan",
-"year": 2014,
-"price": 1259000,
-"market_price": 1172000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/tiguan/1160969955-15dc8858/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/5227498/bf6abd5d2331b40b28cf67c07450eeff/1200x900n",
-"mileage_km": 226000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-01T22:28:50.975283+00:00"
 }
 ]
