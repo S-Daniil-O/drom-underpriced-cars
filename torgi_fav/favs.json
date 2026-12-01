@@ -7821,10 +7821,26 @@
    "topic": 2920,
    "title": "Лот №101",
    "tried": true
+  },
+  "tg-17935": {
+   "n": 102,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/17935",
+   "name": "Skoda Octavia, 2018",
+   "vin": "XW8AN2NE0KH007528",
+   "target": 846000,
+   "card": 2931,
+   "added": "2026-12-01T18:37",
+   "end": "2026-12-21T23:59",
+   "sent": {},
+   "btn": 4,
+   "head": 2932,
+   "msgs": [],
+   "topic": 2930,
+   "title": "Skoda Octavia, 2018 · до 21.12 · №102"
   }
  },
- "offset": 177674874,
- "seq": 101,
+ "offset": 177674875,
+ "seq": 102,
  "forum": -1004498088083,
  "owners": [
   1188456401
