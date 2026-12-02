@@ -10437,7 +10437,7 @@
   "https://auto.drom.ru/voronezh/lada/2115/942078762.html": {
     "posted_at": "2026-11-29T12:58:15.662009+00:00",
     "message_id": 744,
-    "deleted_at": null,
+    "deleted_at": "2026-12-02T13:05:42.556937+00:00",
     "brand": "Лада",
     "model": "2115 Самара",
     "year": 2008,
@@ -10853,5 +10853,35 @@
     "mileage_km": 200000,
     "owners_display": "3",
     "image_url": "https://s12.auto.drom.ru/photo/v2/MEudnqtJll2IOC57zkZdk8K4SyVj8PKp8J_aZQut2k3PViJzUHxPOVNuKVZ4NGlXtcXT1nw1SUhuzF08/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/priora/363278305.html": {
+    "posted_at": "2026-12-02T13:08:12.048694+00:00",
+    "message_id": 772,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "Приора",
+    "year": 2011,
+    "price": 220000,
+    "median_price": 295210.125,
+    "median_sample_size": 18,
+    "price_rating": null,
+    "mileage_km": 255000,
+    "owners_display": "4 и более",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/bXJW7HyBBCKHrvzsPQjKexXR_hNxbqEdyighNYTPus3qdHWuJ-nrZf5KlwRWxVcrWr-mN1k1aeL0hVlJ/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/audi/80/250032909.html": {
+    "posted_at": "2026-12-02T13:08:14.442839+00:00",
+    "message_id": 773,
+    "deleted_at": null,
+    "brand": "Audi",
+    "model": "80",
+    "year": 1987,
+    "price": 100000,
+    "median_price": 124875.0,
+    "median_sample_size": 1449,
+    "price_rating": "отличная цена",
+    "mileage_km": 350000,
+    "owners_display": "4 и более",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/OBeEzaqms339h1hrq7nZLLm6JRtbGPtoO3xMhTxTad5XqOfrQ5eJ-YOCUwadHy5QzAl9lzp1M8SnJD_h/gen272wb.jpg"
   }
 }
