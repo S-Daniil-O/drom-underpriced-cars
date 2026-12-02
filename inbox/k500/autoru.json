@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T09:47:16.955861+00:00"
+"seen_at": "2026-12-02T09:58:25.361657+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-02T09:47:16.955847+00:00"
+"seen_at": "2026-12-02T09:58:25.361643+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -45,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T09:47:16.955818+00:00"
+"seen_at": "2026-12-02T09:58:25.361613+00:00"
 },
 {
 "ad_id": "autoru_1161014776-1a822b2a",
@@ -61,71 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T09:47:16.955783+00:00"
-},
-{
-"ad_id": "autoru_1161022963-12b232cd",
-"source": "autoru",
-"brand": "ЗАЗ",
-"model": "Chance",
-"year": 2010,
-"price": 165000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/zaz/chance/1161022963-12b232cd/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20291570/c46345edd8741a73957ab6587e4615aa/1200x900n",
-"mileage_km": 145000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-02T09:47:00.144754+00:00"
-},
-{
-"ad_id": "autoru_1161023294-255d22a6",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2108",
-"year": 1998,
-"price": 195000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2108/1161023294-255d22a6/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20439065/ffc236cc84f5490a23c6ac08dba19f4e/1200x900n",
-"mileage_km": 130000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-02T09:47:00.144745+00:00"
-},
-{
-"ad_id": "autoru_1161024791-23ca66ae",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Priora",
-"year": 2010,
-"price": 320000,
-"market_price": 344000,
-"url": "https://auto.ru/cars/used/sale/vaz/2170/1161024791-23ca66ae/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20341802/d72697afb800acad07dc75a81536bdb2/1200x900n",
-"mileage_km": 23000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-02T09:47:00.144736+00:00"
-},
-{
-"ad_id": "autoru_1161028338-9f7394e1",
-"source": "autoru",
-"brand": "Москвич",
-"model": "2140",
-"year": 1984,
-"price": 80000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/moscvich/2140/1161028338-9f7394e1/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/bc2d63e55c1f6253160a4715f9566c89/1200x900n",
-"mileage_km": 80000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Бороздиновский",
-"seen_at": "2026-12-02T09:47:00.144715+00:00"
+"seen_at": "2026-12-02T09:58:25.361579+00:00"
 },
 {
 "ad_id": "autoru_1161014862-68fd2692",
@@ -141,7 +77,71 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T09:47:00.144701+00:00"
+"seen_at": "2026-12-02T09:58:12.233088+00:00"
+},
+{
+"ad_id": "autoru_1161022963-12b232cd",
+"source": "autoru",
+"brand": "ЗАЗ",
+"model": "Chance",
+"year": 2010,
+"price": 165000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/zaz/chance/1161022963-12b232cd/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20291570/c46345edd8741a73957ab6587e4615aa/1200x900n",
+"mileage_km": 145000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-02T09:58:12.233066+00:00"
+},
+{
+"ad_id": "autoru_1161023294-255d22a6",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2108",
+"year": 1998,
+"price": 195000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2108/1161023294-255d22a6/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20439065/ffc236cc84f5490a23c6ac08dba19f4e/1200x900n",
+"mileage_km": 130000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-02T09:58:12.233057+00:00"
+},
+{
+"ad_id": "autoru_1161024791-23ca66ae",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
+"year": 2010,
+"price": 320000,
+"market_price": 344000,
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161024791-23ca66ae/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20341802/d72697afb800acad07dc75a81536bdb2/1200x900n",
+"mileage_km": 23000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-02T09:58:12.233047+00:00"
+},
+{
+"ad_id": "autoru_1161028338-9f7394e1",
+"source": "autoru",
+"brand": "Москвич",
+"model": "2140",
+"year": 1984,
+"price": 80000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/moscvich/2140/1161028338-9f7394e1/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/bc2d63e55c1f6253160a4715f9566c89/1200x900n",
+"mileage_km": 80000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Бороздиновский",
+"seen_at": "2026-12-02T09:58:12.233028+00:00"
 },
 {
 "ad_id": "autoru_1161035899-358ace2d",
@@ -150,14 +150,14 @@
 "model": "Vento",
 "year": 1992,
 "price": 100000,
-"market_price": null,
+"market_price": 90500,
 "url": "https://auto.ru/cars/used/sale/volkswagen/vento/1161035899-358ace2d/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/17750173/d7c85a4d571199dda5193b0b8538a6a7/1200x900n",
 "mileage_km": 217000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Бобров",
-"seen_at": "2026-12-02T09:47:00.144666+00:00"
+"seen_at": "2026-12-02T09:58:12.233003+00:00"
 },
 {
 "ad_id": "autoru_1161036743-265f1aab",
@@ -173,7 +173,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новохоперск",
-"seen_at": "2026-12-02T09:47:00.144635+00:00"
+"seen_at": "2026-12-02T09:58:12.232968+00:00"
 },
 {
 "ad_id": "autoru_1161011325-29d1396c",
