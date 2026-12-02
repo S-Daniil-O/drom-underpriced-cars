@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T19:55:12.293253+00:00"
+"seen_at": "2026-12-02T20:06:25.615563+00:00"
 },
 {
 "ad_id": "autoru_1161012586-f190fa34",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-02T19:55:12.293240+00:00"
+"seen_at": "2026-12-02T20:06:25.615549+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -45,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T19:55:12.293217+00:00"
+"seen_at": "2026-12-02T20:06:25.615522+00:00"
 },
 {
 "ad_id": "autoru_1161014776-1a822b2a",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T19:55:12.293206+00:00"
+"seen_at": "2026-12-02T20:06:25.615510+00:00"
 },
 {
 "ad_id": "autoru_1161014862-68fd2692",
@@ -77,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T19:55:12.293189+00:00"
+"seen_at": "2026-12-02T20:06:25.615493+00:00"
 },
 {
 "ad_id": "autoru_1161022963-12b232cd",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T19:55:12.293158+00:00"
+"seen_at": "2026-12-02T20:06:25.615461+00:00"
 },
 {
 "ad_id": "autoru_1161023294-255d22a6",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T19:55:12.293145+00:00"
+"seen_at": "2026-12-02T20:06:25.615447+00:00"
 },
 {
 "ad_id": "autoru_1161024791-23ca66ae",
@@ -125,23 +125,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T19:55:12.293110+00:00"
-},
-{
-"ad_id": "autoru_1161041946-f1ac239e",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Priora",
-"year": 2012,
-"price": 380000,
-"market_price": 212500,
-"url": "https://auto.ru/cars/used/sale/vaz/2170/1161041946-f1ac239e/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18104669/a551b63c0935edae830320e2b246b103/1200x900n",
-"mileage_km": 179300,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Бутурлиновка",
-"seen_at": "2026-12-02T19:54:56.393351+00:00"
+"seen_at": "2026-12-02T20:06:25.615412+00:00"
 },
 {
 "ad_id": "autoru_1161028338-9f7394e1",
@@ -157,6 +141,22 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Бороздиновский",
-"seen_at": "2026-12-02T19:54:56.393311+00:00"
+"seen_at": "2026-12-02T20:06:12.005903+00:00"
+},
+{
+"ad_id": "autoru_1161041946-f1ac239e",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
+"year": 2012,
+"price": 380000,
+"market_price": 212500,
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161041946-f1ac239e/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18104669/a551b63c0935edae830320e2b246b103/1200x900n",
+"mileage_km": 179300,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Бутурлиновка",
+"seen_at": "2026-12-02T20:06:12.005849+00:00"
 }
 ]
