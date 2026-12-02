@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161014862-68fd2692",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2106",
-"year": 1988,
-"price": 150000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2106/1161014862-68fd2692/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/4904733/df2575c475af8c7d1d8e076e381ba9d1/1200x900n",
-"mileage_km": 130000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-02T22:32:47.502612+00:00"
-},
-{
 "ad_id": "autoru_1161012586-f190fa34",
 "source": "autoru",
 "brand": "Peugeot",
@@ -29,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-02T22:32:47.502583+00:00"
+"seen_at": "2026-12-02T22:43:55.607629+00:00"
 },
 {
 "ad_id": "autoru_1161014764-7f18ba71",
@@ -45,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T22:32:47.502557+00:00"
+"seen_at": "2026-12-02T22:43:55.607607+00:00"
 },
 {
 "ad_id": "autoru_1161014776-1a822b2a",
@@ -61,7 +45,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T22:32:47.502546+00:00"
+"seen_at": "2026-12-02T22:43:55.607596+00:00"
+},
+{
+"ad_id": "autoru_1161014862-68fd2692",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2106",
+"year": 1988,
+"price": 150000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2106/1161014862-68fd2692/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/4904733/df2575c475af8c7d1d8e076e381ba9d1/1200x900n",
+"mileage_km": 130000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-02T22:43:55.607582+00:00"
 },
 {
 "ad_id": "autoru_1161022963-12b232cd",
@@ -77,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T22:32:47.502530+00:00"
+"seen_at": "2026-12-02T22:43:55.607555+00:00"
 },
 {
 "ad_id": "autoru_1161023294-255d22a6",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T22:32:47.502518+00:00"
+"seen_at": "2026-12-02T22:43:55.607543+00:00"
 },
 {
 "ad_id": "autoru_1161024791-23ca66ae",
@@ -109,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-02T22:32:47.502504+00:00"
+"seen_at": "2026-12-02T22:43:55.607529+00:00"
 },
 {
 "ad_id": "autoru_1161028338-9f7394e1",
@@ -125,7 +125,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Бороздиновский",
-"seen_at": "2026-12-02T22:32:47.502450+00:00"
+"seen_at": "2026-12-02T22:43:55.607478+00:00"
 },
 {
 "ad_id": "autoru_1161041946-f1ac239e",
@@ -141,7 +141,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Бутурлиновка",
-"seen_at": "2026-12-02T22:32:30.706925+00:00"
+"seen_at": "2026-12-02T22:43:37.260399+00:00"
 },
 {
 "ad_id": "autoru_1161049154-bf776096",
