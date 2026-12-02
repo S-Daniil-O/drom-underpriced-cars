@@ -3,9 +3,11 @@
 1. берёт из ветки state список уже опубликованного (torgi/posted.json);
 2. запускает torgi_monitor.py --queue: сбор ЦДТ + МЭТС, рынок Drom, фильтры,
    посты с фото для ещё не опубликованных лотов;
-3. кладёт очереди в ветку inbox: inbox/torgi/ (все выгодные → @torgi_vrn_ss) и
+3. кладёт очереди в ветку inbox: inbox/torgi/ (все выгодные → «ТОРГИ» @torgi_vrn_ss) и
    inbox/torgi_hot/ (горящие → «Крайние предложения торги»); push запускает
    GitHub Actions torgi-post.yml, который публикует (Telegram из дома недоступен).
+   НИС, Сканлот и дорогие лоты собираются отдельными проходами, но публикуются в те же
+   два канала: их очереди сверяются с тем же списком опубликованного (torgi/posted.json).
 
 Запуск: python torgi_run.py [--dry-run]  (--dry-run: собрать, но не отправлять)
 """
@@ -24,13 +26,11 @@ QUEUE = os.path.join(WORK, "queue")
 QUEUE_HOT = os.path.join(WORK, "queue_hot")     # горящие лоты → канал «Крайние предложения торги»
 POSTED = os.path.join(WORK, "data", "posted_from_state.json")
 POSTED_HOT = os.path.join(WORK, "data", "posted_hot_from_state.json")
-QUEUE_NIS = os.path.join(WORK, "queue_nis")     # отдельный канал «ТОРГИ НИС» (nistp.ru)
-POSTED_NIS = os.path.join(WORK, "data", "posted_nis_from_state.json")
-QUEUE_LUX = os.path.join(WORK, "queue_lux")     # канал «дорогие лоты» (со всех площадок, вся Россия)
-POSTED_LUX = os.path.join(WORK, "data", "posted_lux_from_state.json")
+QUEUE_NIS = os.path.join(WORK, "queue_nis")     # НИС (nistp.ru) → канал «ТОРГИ»
+QUEUE_NIS_HOT = os.path.join(WORK, "queue_nis_hot")   # горящие НИС → «Крайние предложения торги»
+QUEUE_LUX = os.path.join(WORK, "queue_lux")     # дорогие лоты (со всех площадок, вся Россия) → канал «ТОРГИ»
 QUEUE_SCAN_HOT = os.path.join(WORK, "queue_scan_hot")   # крайние предложения со ScanLot → «Крайние предложения торги»
-QUEUE_SCAN = os.path.join(WORK, "queue_scan")   # отдельный канал «Торги Сканлот» (scanlot.ru)
-POSTED_SCAN = os.path.join(WORK, "data", "posted_scan_from_state.json")
+QUEUE_SCAN = os.path.join(WORK, "queue_scan")   # Сканлот (scanlot.ru) → канал «ТОРГИ»
 FAVS = os.path.join(WORK, "data", "favs_from_state.json")          # «Мои лоты»
 FAV_LOTS = os.path.join(WORK, "queue_fav", "lots.json")
 
@@ -49,7 +49,7 @@ def self_update():
     try:
         subprocess.run(["git", "-C", CODE_REPO, "pull", "-q", "--ff-only", "origin", "main"],
                        check=True, capture_output=True, text=True, timeout=120)
-        for name in ("torgi_monitor.py", "vin_check.py", "lux.py"):   # vin_check.py — проверка VIN для «Моих лотов», lux.py — «дорогие лоты»
+        for name in ("torgi_monitor.py", "vin_check.py", "lux.py", "etp_profit_ca.pem"):   # vin_check.py — проверка VIN для «Моих лотов», lux.py — «дорогие лоты»
             shutil.copy2(os.path.join(CODE_REPO, "torgi", name), os.path.join(WORK, name))
         new_run = os.path.join(CODE_REPO, "home", "torgi_run.py")
         me = os.path.join(HERE, "torgi_run.py")
@@ -92,16 +92,11 @@ def main():
     r = subprocess.run([sys.executable, "-u", os.path.join(WORK, "torgi_monitor.py"),
                         f"--queue={QUEUE}", f"--queue-hot={QUEUE_HOT}",
                         f"--active={os.path.join(QUEUE, 'active.json')}"], cwd=WORK, env=env)
-    # «ТОРГИ НИС»: тот же отбор, но только площадка НИС и свой канал
-    try:
-        nis_posted = git("show", "origin/state:torgi_nis/posted.json")
-    except subprocess.CalledProcessError:
-        nis_posted = "{}"
-    with open(POSTED_NIS, "w") as f:
-        f.write(nis_posted)
+    # НИС: свои правила отбора (от 2005 года, мягче порог), публикуется в «ТОРГИ» и «Крайние предложения»
     shutil.rmtree(QUEUE_NIS, ignore_errors=True)
+    shutil.rmtree(QUEUE_NIS_HOT, ignore_errors=True)
     subprocess.run([sys.executable, "-u", os.path.join(WORK, "torgi_monitor.py"), "--source=nis", f"--queue={QUEUE_NIS}",
-                    f"--active={os.path.join(QUEUE_NIS, 'active.json')}"], cwd=WORK, env=dict(env, TORGI_POSTED_FILE=POSTED_NIS))
+                    f"--queue-hot={QUEUE_NIS_HOT}", f"--active={os.path.join(QUEUE_NIS, 'active.json')}"], cwd=WORK, env=env)
     # «Мои лоты»: график и заявки по избранным — для уведомлений на GitHub
     subprocess.run([sys.executable, "-u", os.path.join(WORK, "torgi_monitor.py"), f"--fav-lots={FAVS},{FAV_LOTS}"],
                    cwd=WORK, env=env)
@@ -116,12 +111,13 @@ def main():
     fcntl.flock(lock, fcntl.LOCK_EX)  # autoru_collect.py и drom_sweep.py пишут в тот же клон
     git("fetch", "-q", "origin", "inbox")
     git("reset", "-q", "--hard", "origin/inbox")
-    for src, name in ((QUEUE, "torgi"), (QUEUE_HOT, "torgi_hot"), (os.path.dirname(FAV_LOTS), "torgi_fav"), (QUEUE_NIS, "torgi_nis")):
+    for src, name in ((QUEUE, "torgi"), (QUEUE_HOT, "torgi_hot"), (os.path.dirname(FAV_LOTS), "torgi_fav"), (QUEUE_NIS, "torgi_nis"),
+                      (QUEUE_NIS_HOT, "torgi_nis_hot")):
         dest = os.path.join(INBOX_REPO, "inbox", name)
         shutil.rmtree(dest, ignore_errors=True)
         if os.path.exists(src):
             shutil.copytree(src, dest)
-    git("add", "-A", *[p for p in ("inbox/torgi", "inbox/torgi_hot", "inbox/torgi_fav", "inbox/torgi_nis")
+    git("add", "-A", *[p for p in ("inbox/torgi", "inbox/torgi_hot", "inbox/torgi_fav", "inbox/torgi_nis", "inbox/torgi_nis_hot")
                          if os.path.exists(os.path.join(INBOX_REPO, p)) or git("ls-files", p).strip()])
     if git("status", "--porcelain").strip():
         git("commit", "-q", "-m", "inbox: torgi")
@@ -133,14 +129,8 @@ def main():
 
     # «Дорогие лоты» — после отправки основных каналов; сбой здесь ничего больше не задевает
     try:
-        try:
-            lux_posted = git("show", "origin/state:torgi_lux/posted.json")
-        except subprocess.CalledProcessError:
-            lux_posted = "{}"
-        with open(POSTED_LUX, "w") as f:
-            f.write(lux_posted)
         shutil.rmtree(QUEUE_LUX, ignore_errors=True)
-        subprocess.run([sys.executable, "-u", os.path.join(WORK, "lux.py"), "daily", QUEUE_LUX, POSTED_LUX,
+        subprocess.run([sys.executable, "-u", os.path.join(WORK, "lux.py"), "daily", QUEUE_LUX, POSTED,
                         os.path.join(QUEUE, "active.json"), os.path.join(QUEUE_NIS, "active.json")],
                        cwd=WORK, env=env, timeout=2 * 3600)
         if os.path.exists(os.path.join(QUEUE_LUX, "queue.json")):
@@ -162,18 +152,12 @@ def main():
 
     # «Торги Сканлот» — после отправки остальных каналов: сверка цен с Дромом для тысяч лотов
     # бывает долгой и не должна задерживать основной канал, «горящие» и НИС.
-    # «Торги Сканлот»: те же правила, что для НИС, только сайт scanlot.ru и свой канал
-    try:
-        scan_posted = git("show", "origin/state:torgi_scan/posted.json")
-    except subprocess.CalledProcessError:
-        scan_posted = "{}"
-    with open(POSTED_SCAN, "w") as f:
-        f.write(scan_posted)
+    # Сканлот: те же правила, что для НИС, публикуется в «ТОРГИ» и «Крайние предложения»
     shutil.rmtree(QUEUE_SCAN, ignore_errors=True)
     shutil.rmtree(QUEUE_SCAN_HOT, ignore_errors=True)
     subprocess.run([sys.executable, "-u", os.path.join(WORK, "torgi_monitor.py"), "--source=scan", f"--queue={QUEUE_SCAN}",
                     f"--queue-hot={QUEUE_SCAN_HOT}",
-                    f"--active={os.path.join(QUEUE_SCAN, 'active.json')}"], cwd=WORK, env=dict(env, TORGI_POSTED_FILE=POSTED_SCAN))
+                    f"--active={os.path.join(QUEUE_SCAN, 'active.json')}"], cwd=WORK, env=env)
     lock = open(os.path.join(HERE, "inbox.lock"), "w")
     fcntl.flock(lock, fcntl.LOCK_EX)
     git("fetch", "-q", "origin", "inbox")

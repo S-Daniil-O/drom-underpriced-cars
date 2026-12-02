@@ -155,6 +155,7 @@ NEAR_REGIONS = ["Воронежская", "Белгородская", "Липе�
 USE_CDT = True     # torgi.cdtrf.ru
 USE_METS = True    # m-ets.ru
 USE_TG = True      # bankrot.torggroup.org (ТоргГрупп)
+USE_PROFIT = True  # etp-profit.ru (Профит)
 # ======================================================================
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -506,6 +507,159 @@ def tg_detail(row, any_lot=False):
         "schedule": sched,
         "requests": int(req.group(1)) if req else None,
         "deposit_info": (field("Размер задатка, %") + "% от цены на интервале") if field("Размер задатка, %") else "",
+    }
+
+
+# ---------------------------------------------------------------- Профит (etp-profit.ru)
+PROFIT_BASE = "https://etp-profit.ru"
+PROFIT_STATUSES = {"2": "Объявлены", "3": "Приём заявок", "701": "Идут торги"}
+PROFIT_TYPES = ("301", "1101")   # открытые / закрытые торги посредством публичного предложения
+PROFIT_MAX_PAGES = 60
+_profit_ca = []
+
+
+def profit_verify():
+    """Сайт «Профита» не отдаёт промежуточный сертификат GlobalSign: добавляем его (etp_profit_ca.pem рядом
+    со скриптом) к стандартному набору. Проверка сертификата остаётся включённой."""
+    if not _profit_ca:
+        extra = Path(__file__).resolve().parent / "etp_profit_ca.pem"
+        try:
+            import certifi
+            bundle = DATA / "etp_profit_bundle.pem"
+            bundle.parent.mkdir(parents=True, exist_ok=True)
+            bundle.write_text(Path(certifi.where()).read_text() + "\n" + extra.read_text())
+            _profit_ca.append(str(bundle))
+        except (ImportError, OSError):
+            _profit_ca.append(True)
+    return _profit_ca[0]
+
+
+def tls_for(url):
+    """Проверка сертификата для скачивания файла: у «Профита» — с его промежуточным сертификатом."""
+    return profit_verify() if "etp-profit.ru" in (url or "") else True
+
+
+PROFIT_LOT = re.compile(r'href="(/[a-z]+/(\d+)/lots/(\d+))"\s+class="blue-text bold">\s*(.*?)\s*</a>', re.S)
+
+
+def profit_list():
+    """Публичные предложения ЭТП «Профит» (по ~15 на страницу, все виды имущества —
+    машины отбираем по названию, точнее — по карточке)."""
+    s = requests.Session()
+    s.headers.update({"User-Agent": UA})
+    s.verify = profit_verify()
+    rows, seen = [], set()
+    for kind in PROFIT_TYPES:
+        for st, st_name in PROFIT_STATUSES.items():
+            page, pages = 1, 1
+            while page <= min(pages, PROFIT_MAX_PAGES):
+                r = s.get(PROFIT_BASE + "/lots", params={"search": "true", "competition_type": kind,
+                                                         "status_id": st, "page": page}, timeout=60)
+                r.raise_for_status()
+                pages = max([pages] + [int(x) for x in re.findall(r"[?&;]page=(\d+)", r.text)])
+                for m in PROFIT_LOT.finditer(r.text):
+                    if m.group(3) in seen:
+                        continue
+                    seen.add(m.group(3))
+                    rows.append({"path": m.group(1), "trade": m.group(2), "lot_id": m.group(3),
+                                 "name": strip_html(m.group(4)), "status": st_name})
+                page += 1
+                time.sleep(1)
+    log(f"Профит: {len(rows)} лотов публичного предложения (все категории)")
+    return rows
+
+
+def profit_id(path):
+    """/otpp/23881/lots/42086 → profit-otpp-23881-42086 (по номеру всегда можно собрать ссылку)."""
+    m = re.search(r"/([a-z]+)/(\d+)/lots/(\d+)", path or "")
+    return f"profit-{m.group(1)}-{m.group(2)}-{m.group(3)}" if m else None
+
+
+def profit_path(lid):
+    """profit-otpp-23881-42086 → /otpp/23881/lots/42086."""
+    m = re.fullmatch(r"profit-([a-z]+)-(\d+)-(\d+)", lid or "")
+    return f"/{m.group(1)}/{m.group(2)}/lots/{m.group(3)}" if m else None
+
+
+_profit_courts = {}
+
+
+def profit_court(trade):
+    """«Арбитражный суд Воронежской области» со страницы торгов (один запрос на торги)."""
+    if not trade:
+        return ""
+    if trade not in _profit_courts:
+        court = ""
+        try:
+            r = requests.get(f"{PROFIT_BASE}/otpp/{trade}", headers={"User-Agent": UA}, timeout=60, verify=profit_verify())
+            m = re.search(r"Наименование арбитражного суда\s*</[^>]+>\s*(?:<[^>]+>\s*)*([^<]{5,120})", r.text)
+            court = html.unescape(m.group(1)).strip() if m else ""
+        except requests.RequestException:
+            pass
+        court = re.sub(r"\b(?:города|г\.)\s*Москвы\b", "г. Москва", court)
+        court = re.sub(r"\b(?:города|г\.)\s*Санкт-Петербурга\b", "Санкт-Петербург", court)
+        court = re.sub(r"^Арбитражный суд\s+", "", court)
+        _profit_courts[trade] = court + " (по суду)" if court else ""
+    return _profit_courts[trade]
+
+
+def profit_detail(row, any_lot=False):
+    """Карточка лота «Профита»: описание, график снижения (вкладка «Периоды»), фото."""
+    if not any_lot and not parse_car(row.get("name") or ""):
+        return None
+    if not row.get("path"):
+        return None
+    url = PROFIT_BASE + row["path"]
+    try:
+        r = requests.get(url, headers={"User-Agent": UA}, timeout=60, verify=profit_verify())
+        r.raise_for_status()
+    except requests.RequestException:
+        return None
+    s = r.text
+    body = re.sub(r"<script.*?</script>|<style.*?</style>", "", s, flags=re.S)
+    parts = [html.unescape(html.unescape(x)).strip() for x in re.split(r"<[^>]+>", body)]
+    parts = [re.sub(r"\s+", " ", x) for x in parts if x.strip()]
+
+    def field(name, n=1):
+        for i, x in enumerate(parts):
+            if x.startswith(name) and i + 1 < len(parts):
+                return " ".join(parts[i + 1:i + 1 + n])
+        return ""
+    title = field("Наименование лота") or row.get("name") or ""
+    kind = field("Тип имущества")
+    if not any_lot and kind and not re.search(r"автомоб|транспорт|легков", kind, re.I):
+        return None
+    sched = []
+    tbl = s[s.find('id="stepsTable"'):]
+    tbl = tbl[:tbl.find("</table>")]
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", tbl, re.S):
+        td = [strip_html(x) for x in re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)]
+        if len(td) >= 4 and _dt(td[1]) and _dt(td[2]):
+            sched.append([td[1][:16], td[2][:16], to_float(td[3]), to_float(td[4]) if len(td) > 4 else None])
+    sched = [x for x in sched if x[2]]
+    if not sched:
+        return None
+    prices = [x[2] for x in sched]
+    desc = field("Сведения об имуществе", 2)
+    # регион: адрес осмотра / местонахождения из описания, иначе — арбитражный суд со страницы торгов
+    addr = re.search(r"(?:по адресу|местонахожд\w*|находится)[:\s]+(.{5,150})", desc, re.I)
+    if addr:
+        addr = re.match(r".{5,90}?(?=\s+(?:с момента|по предвар|тел\w*|в рабоч|ежедневн)|[;(]|$)", addr.group(1))
+    trade = row.get("trade") or (re.search(r"/[a-z]+/(\d+)/lots/", row.get("path") or "") or [None, None])[1]
+    region = next((x for x in (addr.group(0).strip(" ,.") if addr else "", profit_court(trade)) if x and region_km({"region": x}) is not None), "")
+    pics = [urljoin(url, x) for x in re.findall(r'(?:src|href|data-src)="([^"]+\.(?:jpe?g|png|webp)[^"]*)"', s, re.I)
+            if "/images/" not in x and "icons" not in x and "logo" not in x]
+    pics = list(dict.fromkeys(pics))
+    return {
+        "source": "Профит", "id": profit_id(row["path"]), "url": url,
+        "title": title, "trade": trade,
+        "description": desc[:3000],
+        "start_price": to_float(field("Начальная цена продажи имущества")) or prices[0],
+        "current_price": (hot_info({"schedule": sched}) or {}).get("current_price") or prices[0],
+        "min_price": min(prices), "end_date": sched[-1][1][:10], "status": row.get("status", ""),
+        "region": region, "region_name": region,
+        "image": pics[0] if pics else None, "photos": pics, "files": [],
+        "schedule": sched, "requests": None, "deposit_info": "",
     }
 
 
@@ -1346,7 +1500,7 @@ CITY_STEMS = {"Воронежская": "воронеж", "Белгородск�
 
 
 PRICE_TAGS = [(100_000, "#до100тыс"), (300_000, "#до300тыс"), (500_000, "#до500тыс"), (1_000_000, "#до1млн")]
-SOURCE_TAGS = {"ЦДТ": "#ЦДТ", "МЭТС": "#МЭТС", "ТоргГрупп": "#ТоргГрупп", "НИС": "#НИС", "Сканлот": "#Сканлот"}
+SOURCE_TAGS = {"ЦДТ": "#ЦДТ", "МЭТС": "#МЭТС", "ТоргГрупп": "#ТоргГрупп", "НИС": "#НИС", "Сканлот": "#Сканлот", "Профит": "#Профит"}
 
 
 def _is_moscow_city(d):
@@ -1550,7 +1704,7 @@ def tg_send(d):
     photo = None
     if d.get("image") and image_url_ok(d["image"]):
         try:
-            img = requests.get(d["image"], headers={"User-Agent": UA}, timeout=60)
+            img = requests.get(d["image"], headers={"User-Agent": UA}, timeout=60, verify=tls_for(d["image"]))
             if img.ok and img.headers.get("content-type", "").startswith("image") and len(img.content) < 5_000_000:
                 photo = img.content
         except requests.RequestException as e:
@@ -1576,7 +1730,7 @@ def tg_send(d):
 
 
 # ---------------------------------------------------------------- фото лотов
-IMAGE_HOSTS = ("torgi.cdtrf.ru", "m-ets.ru", "bankrot.torggroup.org", "nistp.ru", "scanlot.ru")
+IMAGE_HOSTS = ("torgi.cdtrf.ru", "m-ets.ru", "bankrot.torggroup.org", "nistp.ru", "scanlot.ru", "etp-profit.ru")
 
 
 def image_url_ok(url):
@@ -1656,6 +1810,124 @@ def write_active(lots, path):
     log(f"Живые лоты для автоудаления: {len(lots)} ({', '.join(data['sources_ok'])}) → {path}")
 
 
+# ---------------------------------------------------------------- FRESH (freshauto.ru) — сравнение для «Моих лотов»
+FRESH_BASE = "https://freshauto.ru"
+FRESH_PAGES = 4          # страниц каталога по модели (по 30 машин)
+FRESH_EXAMPLES = 3       # сколько объявлений показать в сообщении
+_fresh_brands = {}
+
+
+def _norm(s):
+    return re.sub(r"[^a-z0-9а-я]", "", re.sub(r"\(.*?\)", "", (s or "").lower()))
+
+
+def fresh_offers(page_html):
+    """Машины из страницы каталога FRESH (данные лежат JSON-ом в странице)."""
+    out = []
+    starts = [m.start() for m in re.finditer(r'\{"id":\d+,"avito_video"', page_html)]
+    for i, a in enumerate(starts):
+        seg = page_html[a:starts[i + 1] if i + 1 < len(starts) else a + 20000]
+        get = lambda k: (re.search(r'"%s":("(?:[^"\\]|\\.)*"|-?\d+|null)' % k, seg) or [None, "null"])[1]
+        val = lambda k: (json.loads(get(k)) if get(k) else None)
+        try:
+            o = {k: val(k) for k in ("brand_name", "model_name", "year", "price", "mileage", "modification_name", "slug", "city")}
+        except ValueError:
+            continue
+        if o["price"] and o["year"] and o["slug"]:
+            out.append(o)
+    return out
+
+
+def fresh_brand(brand):
+    """Наш код марки (lada, mercedes-benz, land_rover) → адрес марки на FRESH (lada-vaz, mercedes-benz…)."""
+    if not _fresh_brands:
+        r = requests.get(FRESH_BASE + "/cars/used/", headers={"User-Agent": UA}, timeout=60)
+        r.raise_for_status()
+        _fresh_brands["-"] = "-"
+        for sub, name in re.findall(r'"subdomain":"([a-z0-9-]+)","brand_name":"([^"]+)"', r.text):
+            _fresh_brands.setdefault(_norm(name), sub)
+            _fresh_brands.setdefault(_norm(sub), sub)
+    return (_fresh_brands.get(_norm(brand.replace("_", " "))) or _fresh_brands.get(_norm(brand.split("_")[0]))
+            or brand.replace("_", "-"))
+
+
+def fresh_slug(name):
+    """«3 серии» → 3-serii, «E-Класс» → e-klass (так FRESH строит адрес модели)."""
+    s = name.lower().replace("ё", "е").translate(_TRANSLIT)
+    return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
+
+
+def fresh_model(sub, models):
+    """Модель лота → (название на FRESH, адрес каталога) по списку моделей со страницы марки."""
+    r = requests.get(f"{FRESH_BASE}/cars/used/{sub}/", headers={"User-Agent": UA}, timeout=60)
+    r.raise_for_status()
+    m = re.search(r'"models_by_brand":\[\{"brand_name":"[^"]+","models":(\[.*?\])', r.text)
+    names = [x["name"] for x in json.loads(m.group(1))] if m else []
+    for want in models[::-1] + models:
+        for cand in (want, want.replace("_", " "), want.split("_")[-1]):
+            w = _norm(cand)
+            if not w:
+                continue
+            exact = [n for n in names if _norm(n) == w]
+            # «3» → «3 серии», «e» → «E-Класс», «x5» → «X5» (но не «X5 M», если есть точное совпадение)
+            first = [n for n in names if _norm(re.split(r"[\s-]", n.lower().replace("ё", "е"))[0]) == w
+                     and not re.search(r"\b(amg|m|gran|coupe|cross)\b", n.lower())]
+            hit = (exact or first or [None])[0]
+            if hit:
+                return hit, f"{FRESH_BASE}/cars/used/{sub}/{fresh_slug(hit)}/"
+    return None, None
+
+
+def fresh_market(car, specs=None):
+    """Машины той же марки, модели и года у FRESH (дилер с пробегом, Москва): медиана, разброс, примеры.
+    {"n": 0, …} — таких машин сейчас нет; исключение requests — сайт не ответил."""
+    brand, models, year = car
+    specs = specs or {}
+    models = [m for m in (models if isinstance(models, (tuple, list)) else (models,)) if m]
+    sub = fresh_brand(brand)
+    model_name, url = fresh_model(sub, models) if models else (None, None)
+    offers = []
+    if url:
+        for page in range(1, FRESH_PAGES + 1):
+            r = requests.get(url, params={"page": page} if page > 1 else None, headers={"User-Agent": UA}, timeout=60)
+            if not r.ok:
+                break
+            part = [o for o in fresh_offers(r.text) if _norm(o["model_name"]) == _norm(model_name)]
+            new = [o for o in part if o["slug"] not in {x["slug"] for x in offers}]
+            if not new:
+                break
+            offers += new
+            if not re.search(r"[?&]page=%d\b" % (page + 1), r.text):
+                break
+            time.sleep(1)
+    name = (offers[0]["brand_name"] + " " + offers[0]["model_name"]) if offers else \
+        f"{brand.replace('_', ' ').title()} {(model_name or models[-1] if models else '').replace('_', ' ').title()}"
+    if not offers:
+        return {"n": 0, "url": url or f"{FRESH_BASE}/cars/used/{sub}/", "query": name + (f", {year}" if year else "")}
+    pick, span = offers, ""
+    if year:
+        pick = [o for o in offers if o["year"] == year]
+        span = str(year)
+        if len(pick) < 2:
+            pick = [o for o in offers if abs(o["year"] - year) <= 1]
+            span = f"{year - 1}–{year + 1}"
+    vol = specs.get("volume")
+    if vol and len(pick) > 2:
+        same = [o for o in pick if (m := re.match(r"(\d\.\d)", o.get("modification_name") or "")) and abs(float(m.group(1)) - vol) <= 0.1]
+        if len(same) >= 2:
+            pick, span = same, span + f", {vol:.1f} л"
+    if not pick:
+        return {"n": 0, "url": url, "query": name + (f", {year - 1}–{year + 1}" if year else ""), "total": len(offers)}
+    prices = sorted(o["price"] for o in pick)
+    med = statistics.median(prices)
+    ex = sorted(pick, key=lambda o: abs(o["price"] - med))[:FRESH_EXAMPLES]
+    return {"n": len(pick), "price": med, "min": prices[0], "max": prices[-1], "url": url,
+            "query": name + (f", {span}" if span else ""),
+            "examples": [{"title": f"{o['brand_name']} {o['model_name']} {o['year']}", "price": o["price"],
+                          "mileage": o.get("mileage"), "mod": o.get("modification_name"),
+                          "url": f"{FRESH_BASE}/cars/{o['slug']}/"} for o in sorted(ex, key=lambda o: o["price"])]}
+
+
 # ---------------------------------------------------------------- «Мои лоты»
 FAV_MAX_FILE = 40_000_000  # файл лота больше этого не скачиваем (бот может отправить до 50 МБ)
 FAV_MAX_PHOTOS = 20      # сколько фото лота загружать в «Мои лоты» (Telegram: по 10 в альбоме)
@@ -1684,6 +1956,8 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
         mets_start_price(d)
     elif lid.startswith("tg-"):
         d = tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
+    elif lid.startswith("profit-"):
+        d = profit_detail({"lot_id": lid.rsplit("-", 1)[-1], "path": profit_path(lid), "name": v.get("name", "")}, any_lot=True)
     if not d or not d.get("schedule"):
         return None
     text = (d.get("title") or "") + " " + (d.get("description") or "")
@@ -1720,6 +1994,14 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
         out["files_total"] = len(d.get("files") or [])
     if market:            # долго (паузы между запросами), поэтому только на iMac, не в боте
         out["market"] = lot_market(d)
+        car = parse_car(d.get("title") or "") or parse_car(text)
+        if car:
+            if not car[2]:
+                car = (car[0], car[1], vin_year)
+            try:
+                out["fresh"] = fresh_market(car, parse_specs(text))
+            except (requests.RequestException, ValueError) as e:
+                log(f"FRESH: {type(e).__name__}")
     if v.get("photos_done"):
         return out
     names = []
@@ -1727,7 +2009,7 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
         if not image_url_ok(url):
             continue
         try:
-            r = requests.get(url, headers={"User-Agent": UA}, timeout=60)
+            r = requests.get(url, headers={"User-Agent": UA}, timeout=60, verify=tls_for(url))
         except requests.RequestException:
             continue
         if r.ok and r.headers.get("content-type", "").startswith("image") and 5_000 < len(r.content) < 9_000_000:
@@ -1805,7 +2087,7 @@ def write_queue(deals, qdir, limit=0, posted_file=None, cap=None, stats=None):
         if d.get("image") and image_url_ok(d["image"]):
             for attempt in range(3):      # картинка иногда «зависает», а со второго раза отдаётся сразу
                 try:
-                    r = requests.get(d["image"], headers={"User-Agent": UA}, timeout=20)
+                    r = requests.get(d["image"], headers={"User-Agent": UA}, timeout=20, verify=tls_for(d["image"]))
                     if r.ok and image_url_ok(r.url) and r.headers.get("content-type", "").startswith("image") and len(r.content) < 5_000_000:
                         img = f"img/{re.sub(r'[^A-Za-z0-9_-]', '_', d['id'])}.jpg"
                         (qdir / img).write_bytes(r.content)
@@ -1911,6 +2193,12 @@ def main():
                 tg = [x for x in ex.map(tg_detail, rows) if x]
             log(f"ТоргГрупп: легковых с графиком снижения: {len(tg)}")
             lots += tg
+        if USE_PROFIT and not only_nis:
+            rows = with_retries("Профит", profit_list) or []
+            with ThreadPoolExecutor(4) as ex:
+                pf = [x for x in ex.map(profit_detail, rows) if x]
+            log(f"Профит: легковых с графиком снижения: {len(pf)}")
+            lots += pf
         # один лот — одна запись (списки площадок постраничные и могут повторять лоты)
         uniq = {}
         for lot in lots:
@@ -2031,12 +2319,14 @@ def main():
                     mets_start_price(d)
             hp = os.environ.get("TORGI_HOT_POSTED_FILE")
             hp = Path(hp) if hp else DATA / "torgi_hot_posted.json"
+            # в «Крайние предложения» — по правилам этого канала (мягкий порог НИС и Сканлота не действует)
+            def fits(d):
+                return (is_hot(d) and d["min_price"] < d["market"]["price"] * MAX_RATIO
+                        and (not d.get("year") or d["year"] >= MIN_YEAR))
+            if "--source=nis" in sys.argv:
+                deals = [d for d in deals if fits(d)]
             if "--source=scan" in sys.argv:
-                # в «Крайние предложения» — по правилам этого канала (мягкий порог «Торгов Сканлот» не действует),
-                # и каждый лот перед публикацией открываем заново: график в кэше до 3 дней старый
-                def fits(d):
-                    return (is_hot(d) and d["min_price"] < d["market"]["price"] * MAX_RATIO
-                            and (not d.get("year") or d["year"] >= MIN_YEAR))
+                # каждый лот перед публикацией открываем заново: график в кэше до 3 дней старый
                 done_hot = json.loads(hp.read_text()) if hp.exists() else {}
                 fresh = [d for d in all_deals if fits(d) and d["id"] not in done_hot]
                 deals = [d for d in scan_recheck(fresh, done_hot, len(fresh)) if fits(d)]

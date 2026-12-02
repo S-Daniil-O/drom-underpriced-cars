@@ -165,7 +165,16 @@ def from_scan():
     return out
 
 
-SOURCES = {"ЦДТ": from_cdt, "МЭТС": from_mets, "НИС": from_nis, "Сканлот": from_scan, "ТоргГрупп": from_tg}
+def from_profit():
+    snap = snapshot("main", "Профит")
+    if snap is not None:
+        return [x for x in snap if price_of(x) >= LUX_MIN]
+    rows = tm.profit_list()
+    return [x for x in (tm.profit_detail(r) for r in rows) if x and price_of(x) >= LUX_MIN]
+
+
+SOURCES = {"ЦДТ": from_cdt, "МЭТС": from_mets, "НИС": from_nis, "Сканлот": from_scan, "ТоргГрупп": from_tg,
+           "Профит": from_profit}
 
 
 def collect(out):
@@ -197,10 +206,11 @@ def car_of(lot):
 def etp_id(url):
     """Номер лота у нас по ссылке на площадку: https://m-ets.ru/247028-10 → mets-247028-10."""
     for pat, pre in ((r"m-ets\.ru/(\d+-\d+)", "mets-"), (r"cdtrf\.ru/trades/(\d+)", "cdt-"),
-                     (r"torggroup\.org/TradeLot/View/(\d+)", "tg-")):
+                     (r"torggroup\.org/TradeLot/View/(\d+)", "tg-"),
+                     (r"etp-profit\.ru/([a-z]+/\d+)/lots/(\d+)", "profit-")):
         m = re.search(pat, url or "")
         if m:
-            return pre + m.group(1)
+            return pre + "-".join(m.groups()).replace("/", "-")
     m = re.search(r"nistp\.ru/.*trade_nid=(\d+)#lot(\d+)", url or "")
     return f"nis-{m.group(1)}-{m.group(2)}" if m else None
 

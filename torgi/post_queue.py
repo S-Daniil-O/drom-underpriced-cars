@@ -235,7 +235,7 @@ def save_state(posted_file):
     log("не удалось сохранить posted.json в state (сохранится в конце)")
 
 
-SOURCES = {"cdt": "ЦДТ", "mets": "МЭТС", "tg": "ТоргГрупп", "nis": "НИС", "scan": "Сканлот"}
+SOURCES = {"cdt": "ЦДТ", "mets": "МЭТС", "tg": "ТоргГрупп", "nis": "НИС", "scan": "Сканлот", "profit": "Профит"}
 CLEANUP_MAX = 400   # не больше стольких постов за один запуск (остальное — в следующий)
 
 
@@ -347,7 +347,7 @@ def apply_edits(edits, posted, posted_file):
 # Площадки, где у каждого лота свой адрес. На остальных ссылка бывает общей на все машины торгов —
 # по ней повтор определять нельзя (пропустили бы другую машину).
 LOT_URL = re.compile(r"https://(?:m-ets\.ru/\d+-\d+|bankrot\.torggroup\.org/TradeLot/View/\d+|"
-                     r"torgi\.cdtrf\.ru/trades/\d+|scanlot\.ru/torgi/auto/[\w-]+/[\w-]+/\d+)/?")
+                     r"torgi\.cdtrf\.ru/trades/\d+|etp-profit\.ru/[a-z]+/\d+/lots/\d+|scanlot\.ru/torgi/auto/[\w-]+/[\w-]+/\d+)/?")
 
 
 def car_keys(text):

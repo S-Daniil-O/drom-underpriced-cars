@@ -18,9 +18,9 @@ from pathlib import Path
 import requests
 
 TOKEN = os.environ["TORGI_BOT_TOKEN"]
-CHANNELS = {"torgi": "основной канал и горящие", "torgi_nis": "ТОРГИ НИС", "torgi_scan": "Торги Сканлот",
-            "torgi_lux": "дорогие лоты"}
-KNOWN = {"ЦДТ", "МЭТС", "ТоргГрупп", "НИС", "Сканлот"}
+CHANNELS = {"torgi": "«ТОРГИ» и горящие", "torgi_nis": "НИС (в «ТОРГИ»)", "torgi_scan": "Сканлот (в «ТОРГИ»)",
+            "torgi_lux": "дорогие лоты (в «ТОРГИ»)"}
+KNOWN = {"ЦДТ", "МЭТС", "ТоргГрупп", "НИС", "Сканлот", "Профит"}
 
 
 def kind(s):

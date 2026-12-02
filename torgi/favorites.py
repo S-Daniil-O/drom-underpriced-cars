@@ -14,6 +14,7 @@
 
 Уведомления (ответом на карточку лота):
   📈 рыночная цена (Дром и Авто.ру), обновляется каждый день;
+  🆚 сравнение с FRESH (freshauto.ru): такие же машины у дилера, медиана и примеры, обновляется каждый день;
   📉 начался новый период — цена снизилась;  🎯 цена дошла до вашей;  🔔 появилась новая заявка (ЦДТ и ТоргГрупп — в течение 15 минут, МЭТС — раз в день);
   ⏰ за 24 часа до окончания приёма заявок;  🏁 приём заявок закончился (#завершено).
 К карточке лота приходят: 📊 график снижения цены (одно сообщение, обновляется) и все фото лота,
@@ -53,7 +54,7 @@ API = f"https://api.telegram.org/bot{TOKEN}"
 WARN_HOURS = 24          # предупреждение за столько часов до окончания приёма заявок
 CHECK_EVERY_MIN = 30     # как часто проверять сроки
 LOT_URL = re.compile(r"https?://(?:www\.)?(?:torgi\.cdtrf\.ru/trades/([0-9]+)|m-ets\.ru/([0-9]+-[0-9]+)|"
-                     r"bankrot\.torggroup\.org/TradeLot/View/([0-9]+))")
+                     r"bankrot\.torggroup\.org/TradeLot/View/([0-9]+)|etp-profit\.ru/([a-z]{2,8})/([0-9]+)/lots/([0-9]+))")
 
 
 FORUM = None   # id группы с темами (после /link): у каждого лота своя тема
@@ -226,6 +227,8 @@ def lot_id(url):
         return f"cdt-{int(m.group(1))}"
     if m.group(2):
         return "mets-" + "-".join(str(int(x)) for x in m.group(2).split("-"))
+    if m.group(4):
+        return f"profit-{m.group(4)}-{int(m.group(5))}-{int(m.group(6))}"
     return f"tg-{int(m.group(3))}"
 
 
@@ -494,6 +497,10 @@ def heal(st):
                 v["market_msg"] = None
                 v["market_text"] = None
                 st.dirty = True
+            if v.get("fresh_msg") and not msg_exists(FORUM, v["fresh_msg"]):
+                v["fresh_msg"] = None
+                v["fresh_text"] = None
+                st.dirty = True
             if v.get("vc_msg") and not msg_exists(FORUM, v["vc_msg"]):
                 v["vc_msg"] = None
                 v["vc_text"] = None
@@ -509,14 +516,14 @@ def heal(st):
             log(f"лот №{v['n']}: карточка не восстановлена: {c.get('description')}")
             continue
         # фото могли уцелеть: заново отправляем, только если от прежних сообщений лота ничего нет
-        for old in (v.get("sched_msg"), v.get("market_msg"), v.get("vc_msg")):   # график, рынок и проверка VIN заменятся новыми
+        for old in (v.get("sched_msg"), v.get("market_msg"), v.get("fresh_msg"), v.get("vc_msg")):   # график, рынок и проверка VIN заменятся новыми
             if old:
                 tg("deleteMessage", chat_id=FORUM, message_id=old)
-        alive = [m for m in (v.get("msgs") or []) if m not in (v.get("sched_msg"), v.get("market_msg"), v.get("vc_msg")) and msg_exists(FORUM, m)]
+        alive = [m for m in (v.get("msgs") or []) if m not in (v.get("sched_msg"), v.get("market_msg"), v.get("fresh_msg"), v.get("vc_msg")) and msg_exists(FORUM, m)]
         if not alive:
             v.update({"photos_done": False, "no_photos": False, "files_done": False})
         v.update({"card": mid, "head": None, "msgs": alive, "sched_msg": None, "sched_text": None,
-                  "market_msg": None, "market_text": None, "vc_msg": None, "vc_text": None})
+                  "market_msg": None, "market_text": None, "fresh_msg": None, "fresh_text": None, "vc_msg": None, "vc_text": None})
         fixed.append(v["n"])
         st.dirty = True
         time.sleep(3)
@@ -637,6 +644,8 @@ def canonical_url(lid):
         return f"https://torgi.cdtrf.ru/trades/{lid[4:]}"
     if lid.startswith("mets-"):
         return f"https://m-ets.ru/{lid[5:]}"
+    if lid.startswith("profit-"):
+        return tm.PROFIT_BASE + tm.profit_path(lid)
     return f"https://bankrot.torggroup.org/TradeLot/View/{lid[3:]}"
 
 
@@ -733,7 +742,7 @@ def handle(st, msg, allowed):
 
     lid = next((lot_id(u) for u in urls if lot_id(u)), None)
     if not lid:
-        tg("sendMessage", chat_id=chat, text="Не нашёл ссылку на лот (ЦДТ, МЭТС, ТоргГрупп). Перешлите пост из канала или пришлите ссылку.")
+        tg("sendMessage", chat_id=chat, text="Не нашёл ссылку на лот (ЦДТ, МЭТС, ТоргГрупп, Профит). Перешлите пост из канала или пришлите ссылку.")
         return
     url = canonical_url(lid)
     pm = re.search(r"цена\s*[:=]?\s*([\d\s]{4,})", text, re.I)
@@ -1230,6 +1239,60 @@ def direct_info(lid, v):
     return DIRECT[lid]
 
 
+def fresh_text(v, fr, sched, now):
+    """Сравнение лота с машинами FRESH (freshauto.ru): та же марка, модель и год."""
+    lines = [f"🆚 <b>Сравнение с FRESH — лот №{v['n']}</b>", ""]
+    q = html.escape(fr.get("query") or v.get("name") or "")
+    if not fr.get("n"):
+        lines.append(f"У FRESH сейчас нет {q}." + (f" Всего этой модели: {fr['total']}." if fr.get("total") else ""))
+        lines.append(f'<a href="{html.escape(fr["url"])}">Каталог FRESH</a>')
+        return "\n".join(lines)
+    lines.append(f"{q}: {fr['n']} шт., медиана ~{money(fr['price'])}"
+                 + (f" (от {money(fr['min'])} до {money(fr['max'])})" if fr["n"] > 1 else ""))
+    for e in fr.get("examples") or []:
+        km = f"{int(e['mileage']) // 1000} тыс. км" if e.get("mileage") else ""
+        extra = ", ".join(x for x in (km, html.escape(e.get("mod") or "")) if x)
+        lines.append(f'• <a href="{html.escape(e["url"])}">{money(e["price"])}</a> — {html.escape(e["title"])}' + (f", {extra}" if extra else ""))
+    if sched:
+        mn = min(r[2] for r in sched)
+        cur = next((r for r in sched if parse_dt(r[0]) <= now < parse_dt(r[1])), None)
+        lines.append("")
+        for label, price in (("Цена лота сейчас", cur[2] if cur else None), ("Минимальная по графику", mn)):
+            if price:
+                diff = fr["price"] - price
+                lines.append(f"{label} {money(price)}: " + (f"дешевле FRESH на {money(diff)} ({round(diff / fr['price'] * 100)}%)"
+                                                             if diff > 0 else f"дороже FRESH на {money(-diff)}"))
+    lines += ["", f'<a href="{html.escape(fr["url"])}">Все такие машины на FRESH</a>',
+              "FRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений."]
+    return "\n".join(lines)
+
+
+def update_fresh(st, v, fr, sched, now):
+    """Одно сообщение «Сравнение с FRESH» на лот: создаётся один раз, дальше обновляется."""
+    text = fresh_text(v, fr, sched, now)
+    if v.get("fresh_text") == text:
+        return
+    if v.get("fresh_msg"):
+        r = tg("editMessageText", chat_id=home(v), message_id=v["fresh_msg"], text=text, parse_mode="HTML",
+               disable_web_page_preview="true")
+        if not r.get("ok") and "not modified" not in r.get("description", ""):
+            log(f"FRESH лота №{v['n']}: {r.get('description')}")
+            if "not found" in r.get("description", ""):
+                v["fresh_msg"] = v["fresh_text"] = None     # сообщение удалили — создадим заново
+                st.dirty = True
+            return
+    else:
+        r = tg("sendMessage", text=text, parse_mode="HTML", disable_notification="true",
+               disable_web_page_preview="true", **place(v))
+        if not r.get("ok"):
+            log(f"FRESH лота №{v['n']}: {r.get('description')}")
+            return
+        v["fresh_msg"] = r["result"]["message_id"]
+        v.setdefault("msgs", []).append(v["fresh_msg"])
+    v["fresh_text"] = text
+    st.dirty = True
+
+
 def check(st, live, img_dir):
     now = now_msk()
     for lid, v in st.d["lots"].items():
@@ -1282,6 +1345,11 @@ def check(st, live, img_dir):
                     update_market(st, v, info["market"], sched, now)
                 except (TypeError, ValueError, KeyError, AttributeError) as e:
                     log(f"рынок лота №{v['n']}: неверные данные ({type(e).__name__})")
+            if info.get("fresh"):
+                try:
+                    update_fresh(st, v, info["fresh"], sched, now)
+                except (TypeError, ValueError, KeyError, AttributeError) as e:
+                    log(f"FRESH лота №{v['n']}: неверные данные ({type(e).__name__})")
         if v.get("vc_msg") and "не ответил" in (v.get("vc_text") or ""):
             drop_vincheck(st, v)       # пустое сообщение от прежней версии (проверка с GitHub) — убрать
         vc = info.get("vincheck")      # проверку делает только iMac: Федресурс не пускает серверы GitHub
