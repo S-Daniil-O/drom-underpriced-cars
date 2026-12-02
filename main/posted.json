@@ -5347,7 +5347,7 @@
   "https://auto.drom.ru/voronezh/lada/2121_4x4_niva/749833516.html": {
     "posted_at": "2026-11-29T21:31:25.654071+00:00",
     "message_id": 387,
-    "deleted_at": null,
+    "deleted_at": "2026-12-02T21:33:02.699124+00:00",
     "brand": "Лада",
     "model": "4x4 2121 Нива",
     "year": 2018,
@@ -5508,5 +5508,20 @@
     "mileage_km": 250000,
     "owners_display": "2",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/17668497/123c224fd8bdddaca1766d1f9381ea5a/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/lada/xray/780165512.html": {
+    "posted_at": "2026-12-02T21:35:42.425276+00:00",
+    "message_id": 398,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "Х-рей",
+    "year": 2018,
+    "price": 720000,
+    "median_price": 875500.0,
+    "median_sample_size": 1055,
+    "price_rating": "нормальная цена",
+    "mileage_km": 103000,
+    "owners_display": "1",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/nlVnUKcua9mkgkLmgigk3Pm3FK20EZSWcub278h9npOURk75t-eKuouRaeNJ-0S5c_hjchTRSvsiMqte/gen272wb.jpg"
   }
 }
