@@ -235,6 +235,51 @@ def save_state(posted_file):
     log("не удалось сохранить posted.json в state (сохранится в конце)")
 
 
+NAV_TEXT = """🧭 НАВИГАЦИЯ ПО КАНАЛУ — нажмите на хэштег, Telegram покажет все такие посты
+
+📍 Регион
+#Воронеж · #Черноземье · #Москва · #МосковскаяОбласть
+
+💰 Минимальная цена
+#до100тыс · #до300тыс · #до500тыс · #до1млн · #от1млн
+
+🔥 Выгода
+#суперцена — ниже рынка на 80% и больше
+
+🏛 Площадка
+#ЦДТ · #МЭТС · #ТоргГрупп · #Профит · #НИС · #Сканлот
+
+⛔ #завершено — торги прошли или лот снят
+
+Все лоты — публичное предложение (цена снижается по графику). Рынок — медиана похожих объявлений Дрома.
+Горящие лоты — в канале «Крайние предложения торги», дорогие авто — в канале «дорогие лоты»."""
+
+
+def navigation(state_file):
+    """Закреплённое сообщение с навигацией по хэштегам: создаётся один раз, дальше только правится текст."""
+    st = json.loads(state_file.read_text()) if state_file.exists() else {}
+    mid = st.get("message_id")
+    if mid and st.get("text") == NAV_TEXT:
+        log("навигация уже актуальна")
+        return
+    if mid:
+        r = requests.post(f"{API}/editMessageText", data={"chat_id": CHAT, "message_id": mid, "text": NAV_TEXT}, timeout=30).json()
+        if not r.get("ok") and "not modified" not in r.get("description", ""):
+            log(f"навигация не обновилась ({r.get('description')}) — отправлю заново")
+            mid = None
+    if not mid:
+        r = requests.post(f"{API}/sendMessage", data={"chat_id": CHAT, "text": NAV_TEXT, "disable_notification": "true"}, timeout=30).json()
+        if not r.get("ok"):
+            log(f"навигация не отправлена: {r.get('description')}")
+            return
+        mid = r["result"]["message_id"]
+        pin = requests.post(f"{API}/pinChatMessage", data={"chat_id": CHAT, "message_id": mid, "disable_notification": "true"}, timeout=30).json()
+        log("навигация закреплена" if pin.get("ok") else f"закрепить не удалось ({pin.get('description')}) — закрепите вручную")
+    state_file.parent.mkdir(parents=True, exist_ok=True)
+    state_file.write_text(json.dumps({"message_id": mid, "text": NAV_TEXT}, ensure_ascii=False))
+    log(f"навигация: сообщение {mid}")
+
+
 SOURCES = {"cdt": "ЦДТ", "mets": "МЭТС", "tg": "ТоргГрупп", "nis": "НИС", "scan": "Сканлот", "profit": "Профит"}
 CLEANUP_MAX = 400   # не больше стольких постов за один запуск (остальное — в следующий)
 
@@ -366,6 +411,10 @@ def same_car(a, b):
 
 
 def main():
+    if sys.argv[1] == "--nav":          # закреплённая навигация: python post_queue.py --nav <state/torgi/nav.json>
+        navigation(Path(sys.argv[2]))
+        save_state(Path(sys.argv[2]))
+        return
     if sys.argv[1] == "--cleanup":
         cleanup(Path(sys.argv[2]), Path(sys.argv[3]))
         save_state(Path(sys.argv[3]).with_name("cleaned.json"))

@@ -6,8 +6,8 @@
 3. кладёт очереди в ветку inbox: inbox/torgi/ (все выгодные → «ТОРГИ» @torgi_vrn_ss) и
    inbox/torgi_hot/ (горящие → «Крайние предложения торги»); push запускает
    GitHub Actions torgi-post.yml, который публикует (Telegram из дома недоступен).
-   НИС, Сканлот и дорогие лоты собираются отдельными проходами, но публикуются в те же
-   два канала: их очереди сверяются с тем же списком опубликованного (torgi/posted.json).
+   НИС и Сканлот собираются отдельными проходами, но публикуются в те же два канала: их очереди
+   сверяются с тем же списком опубликованного (torgi/posted.json). Дорогие лоты — свой канал.
 
 Запуск: python torgi_run.py [--dry-run]  (--dry-run: собрать, но не отправлять)
 """
@@ -28,7 +28,8 @@ POSTED = os.path.join(WORK, "data", "posted_from_state.json")
 POSTED_HOT = os.path.join(WORK, "data", "posted_hot_from_state.json")
 QUEUE_NIS = os.path.join(WORK, "queue_nis")     # НИС (nistp.ru) → канал «ТОРГИ»
 QUEUE_NIS_HOT = os.path.join(WORK, "queue_nis_hot")   # горящие НИС → «Крайние предложения торги»
-QUEUE_LUX = os.path.join(WORK, "queue_lux")     # дорогие лоты (со всех площадок, вся Россия) → канал «ТОРГИ»
+QUEUE_LUX = os.path.join(WORK, "queue_lux")     # канал «дорогие лоты» (со всех площадок, вся Россия)
+POSTED_LUX = os.path.join(WORK, "data", "posted_lux_from_state.json")
 QUEUE_SCAN_HOT = os.path.join(WORK, "queue_scan_hot")   # крайние предложения со ScanLot → «Крайние предложения торги»
 QUEUE_SCAN = os.path.join(WORK, "queue_scan")   # Сканлот (scanlot.ru) → канал «ТОРГИ»
 FAVS = os.path.join(WORK, "data", "favs_from_state.json")          # «Мои лоты»
@@ -129,8 +130,14 @@ def main():
 
     # «Дорогие лоты» — после отправки основных каналов; сбой здесь ничего больше не задевает
     try:
+        try:
+            lux_posted = git("show", "origin/state:torgi_lux/posted.json")
+        except subprocess.CalledProcessError:
+            lux_posted = "{}"
+        with open(POSTED_LUX, "w") as f:
+            f.write(lux_posted)
         shutil.rmtree(QUEUE_LUX, ignore_errors=True)
-        subprocess.run([sys.executable, "-u", os.path.join(WORK, "lux.py"), "daily", QUEUE_LUX, POSTED,
+        subprocess.run([sys.executable, "-u", os.path.join(WORK, "lux.py"), "daily", QUEUE_LUX, POSTED_LUX,
                         os.path.join(QUEUE, "active.json"), os.path.join(QUEUE_NIS, "active.json")],
                        cwd=WORK, env=env, timeout=2 * 3600)
         if os.path.exists(os.path.join(QUEUE_LUX, "queue.json")):

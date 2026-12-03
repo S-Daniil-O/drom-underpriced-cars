@@ -1022,6 +1022,9 @@ def apipoint_one(st, v):
     km = f.get("mileage") or (f["history"][-1][1] if f["history"] else None)
     if km and not isinstance(v.get("mileage"), int):
         v["mileage"] = km
+    if f.get("ip_numbers") or f.get("restrictions") is not None:
+        v["ip_numbers"] = f.get("ip_numbers") or []     # для кнопки «Ограничения и залог»
+        v["restr"] = f.get("restrictions")
     text = apipoint.text(v, f)
     pdf = None
     try:
@@ -1060,18 +1063,28 @@ def apipoint_one(st, v):
 
 
 def restrict_links_text(v):
-    """Бесплатная проверка на официальных сайтах: VIN нажатием копируется, ссылки ведут прямо на формы."""
-    vin = html.escape(v.get("vin") or "")
-    return (f"🔓 <b>Ограничения и залог — лот №{v['n']}</b>\n"
-            f"VIN (нажмите, чтобы скопировать): <code>{vin}</code>\n\n"
-            "1. <b>Ограничения на регистрацию и розыск</b> — "
-            "<a href=\"https://xn--90adear.xn--p1ai/check/auto\">гибдд.рф/check/auto</a>: вставить VIN, нажать "
-            "«Запросить проверку» в блоках «ограничения» и «розыск».\n"
-            "2. <b>Залог</b> — <a href=\"https://www.reestr-zalogov.ru/search/index\">reestr-zalogov.ru</a>: "
-            "«По информации о предмете залога» → «Транспортное средство» → VIN.\n"
-            "3. <b>Откуда запреты</b> (если есть) — <a href=\"https://fssp.gov.ru/iss/ip\">fssp.gov.ru</a>: "
-            "поиск по ФИО прежнего владельца.\n\n"
-            "Бесплатно, данные из первоисточников. На сайтах будет капча — её нужно пройти самому.")
+    """Бесплатная проверка на официальных сайтах: VIN и номера ИП копируются нажатием, ссылки — прямо на формы.
+    Ссылка гибдд.рф/check/auto больше не работает (переадресует на главную госавтоинспекция.рф) — её нет."""
+    e = html.escape
+    vin = e(v.get("vin") or "")
+    ips = v.get("ip_numbers") or []
+    lines = [f"🔓 <b>Ограничения и залог — лот №{v['n']}</b>",
+             f"VIN (нажмите, чтобы скопировать): <code>{vin}</code>", "",
+             "1. <b>Залог</b> — <a href=\"https://www.reestr-zalogov.ru/search/index\">reestr-zalogov.ru</a>: "
+             "вкладка «По информации о предмете залога» → «Транспортное средство» → вставить VIN → «Найти».", "",
+             "2. <b>Запреты на регистрацию (ФССП)</b> — <a href=\"https://fssp.gov.ru/iss/ip\">fssp.gov.ru</a>: "
+             "выбрать «Поиск по номеру ИП» и вставить номер исполнительного производства:"]
+    if ips:
+        lines += [f"   <code>{e(x)}</code>" for x in ips[:10]]
+        lines.append("   Номера взяты из отчёта по VIN (запреты ГИБДД). Если долг закрыт, производство окончено "
+                     "и запрет снимут; у банкротных лотов запреты снимает управляющий после торгов.")
+    elif v.get("restr") is False:
+        lines.append("   По отчёту VIN запретов на регистрацию нет — номеров ИП нет, проверять в ФССП нечего.")
+    else:
+        lines.append("   Номера ИП появятся после кнопки «🔎 Проверить по VIN» — они берутся из отчёта (запреты ГИБДД). "
+                     "Без них в ФССП можно искать по ФИО должника из карточки лота (вариант «Поиск физических лиц»).")
+    lines += ["", "Бесплатно, данные из первоисточников. На сайтах будет капча — её нужно пройти самому."]
+    return "\n".join(lines)
 
 
 def send_files(st, v, files, img_dir):

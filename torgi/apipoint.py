@@ -12,9 +12,17 @@ from datetime import datetime
 import requests
 
 URL = "https://apipoint.ru/api/call"
-SOURCES = "probeg,probeg2,eaisto,dtp,gibddhistory,zalog,offerbyvin,pic"
+SOURCES = "probeg,probeg2,eaisto,dtp,gibddhistory,zalog,offerbyvin,pic,gai"   # gai — ограничения ГИБДД (с номерами ИП)
 RESTRICT_SOURCES = "gai,zalog"   # официальная проверка ГИБДД: ограничения на регистрацию, розыск + залог заново
 VIN = re.compile(r"[A-HJ-NPR-Z0-9]{17}")
+# номер исполнительного производства ФССП: 123456/24/36001-ИП или старый 1234/13/01/36
+IP_NUMBER = re.compile(r"(?<![\d/])\d{1,8}/\d{2}/(?:\d{5}-(?:ИП|СД)|\d{2}/\d{2})(?![\d/])")
+
+
+def ip_numbers(raw):
+    """Все номера исполнительных производств из ответа ГИБДД (в основании запрета: «Документ: …-ИП от …»)."""
+    s = raw if isinstance(raw, str) else json.dumps(raw, ensure_ascii=False)
+    return list(dict.fromkeys(IP_NUMBER.findall(s.replace("\\/", "/"))))
 SITES = r"(?:[\w-]+\.)*(?:drom|auto|avito)\.ru/"
 PHOTO = re.compile(r"https://(?:apipoint\.ru/trk/|" + SITES + r")[\w./?=&%-]+")
 OFFER = re.compile(r"https://" + SITES + r"[\w./?=&%-]*")   # ссылки на объявления — только эти площадки
@@ -98,7 +106,8 @@ def _list(x, key=None):
 def facts(d):
     """Ответ apipoint → короткие факты для сообщения, карточки и PDF."""
     f = {"price": d.get("price"), "balance": d.get("balance"), "mileage": None, "history": [], "rollback": False,
-         "offers": [], "dtp": [], "dtp_known": False, "owners": [], "zalog": None, "photos": [], "vehicle": {}, "to": []}
+         "offers": [], "dtp": [], "dtp_known": False, "owners": [], "zalog": None, "photos": [], "vehicle": {}, "to": [],
+         "restrictions": None, "restriction_list": [], "wanted": None, "ip_numbers": []}
     hist = []
 
     def probeg():
@@ -177,8 +186,18 @@ def facts(d):
         src = _src(d, "pic")
         f["photos"] = [p for p in _list(src.get("imageList") or src.get("imagesList")) if isinstance(p, str) and PHOTO.fullmatch(p)][:10]
 
+    def gai():
+        if not (d.get("result") or {}).get("gai"):
+            return               # старый отчёт без блока ограничений
+        r = restriction_facts(d)
+        for k in ("restrictions", "restriction_list", "wanted"):
+            f[k] = r[k]
+        f["ip_numbers"] = ip_numbers(r["raw_gai"]) if r["raw_gai"] is not None else []
+        if f["ip_numbers"] and f["restrictions"] is None:
+            f["restrictions"] = True     # номер ИП в ответе — значит, запрет есть
+
     for name, fn in (("пробег", probeg), ("история пробега", probeg2), ("техосмотры", eaisto), ("объявления", offers),
-                     ("ДТП", dtp), ("ГИБДД", gibdd), ("залог", zalog), ("фото", pic)):
+                     ("ДТП", dtp), ("ГИБДД", gibdd), ("залог", zalog), ("фото", pic), ("ограничения", gai)):
         _part(name, fn, f)
     hist = sorted(set(hist))
     f["history"] = hist
@@ -221,6 +240,17 @@ def text(v, f):
         lines.append("🔒 <b>Есть запись о залоге</b> (у банкротных лотов залог снимается после торгов — уточните у организатора)")
     elif f["zalog"] is False:
         lines.append("✅ Залогов не найдено")
+    if f.get("restrictions") is True:
+        lines.append(f"🚫 <b>Запреты на регистрацию: {len(f['restriction_list']) or len(f['ip_numbers']) or 'есть'}</b>"
+                     " (у банкротных лотов их снимают по заявлению управляющего после торгов)")
+    elif f.get("restrictions") is False:
+        lines.append("✅ Запретов на регистрацию не найдено")
+    if f.get("ip_numbers"):
+        lines.append("Исполнительные производства (нажмите, чтобы скопировать, и вставьте на "
+                     "<a href=\"https://fssp.gov.ru/iss/ip\">fssp.gov.ru</a> → «Поиск по номеру ИП»):\n"
+                     + "\n".join(f"  <code>{e(x)}</code>" for x in f["ip_numbers"][:10]))
+    if f.get("wanted") is True:
+        lines.append("🚨 <b>Числится в розыске!</b>")
     if f["offers"]:
         lines.append(f"📰 Прошлые объявления ({len(f['offers'])}):")
         for o in f["offers"][:5]:
@@ -306,7 +336,7 @@ def restriction_text(v, f):
         lines.append("ℹ️ Залог: нет данных.")
     if None in (f["restrictions"], f["wanted"], f["zalog"]):
         lines += ["", "⚠️ Часть ответа не распознана — не считайте это разрешением на переоформление, "
-                      "проверьте на гибдд.рф/check/auto. Сырой ответ отправлен владельцу в личку."]
+                      "проверьте запреты на fssp.gov.ru (по номеру ИП), залог — на reestr-zalogov.ru. Сырой ответ отправлен владельцу в личку."]
     if f.get("bad"):
         lines.append(f"\n⚠️ Не разобрано: {e(', '.join(f['bad']))}")
     lines += ["", "Источник: apipoint.ru (ГИБДД + залог). Перед переоформлением всё равно сверьтесь в ГИБДД/у нотариуса."]

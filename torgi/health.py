@@ -19,7 +19,7 @@ import requests
 
 TOKEN = os.environ["TORGI_BOT_TOKEN"]
 CHANNELS = {"torgi": "«ТОРГИ» и горящие", "torgi_nis": "НИС (в «ТОРГИ»)", "torgi_scan": "Сканлот (в «ТОРГИ»)",
-            "torgi_lux": "дорогие лоты (в «ТОРГИ»)"}
+            "torgi_lux": "дорогие лоты"}
 KNOWN = {"ЦДТ", "МЭТС", "ТоргГрупп", "НИС", "Сканлот", "Профит"}
 
 
