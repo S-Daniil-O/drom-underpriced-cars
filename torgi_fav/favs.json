@@ -8105,10 +8105,26 @@
    "min_price": 216000.0,
    "requests": 0,
    "req_max": 0
+  },
+  "cdt-397643": {
+   "n": 105,
+   "url": "https://torgi.cdtrf.ru/trades/397643",
+   "name": "https://torgi.cdtrf.ru/trades/397643",
+   "vin": null,
+   "target": null,
+   "card": 3022,
+   "added": "2026-12-03T12:08",
+   "end": null,
+   "sent": {},
+   "btn": 4,
+   "head": null,
+   "msgs": [],
+   "topic": 3021,
+   "title": "Лот №105"
   }
  },
- "offset": 177674908,
- "seq": 104,
+ "offset": 177674909,
+ "seq": 105,
  "forum": -1004498088083,
  "owners": [
   1188456401
