@@ -1,5 +1,21 @@
 [
 {
+"ad_id": "autoru_1128792833-c45d9e86",
+"source": "autoru",
+"brand": "Ford",
+"model": "Fusion (North America)",
+"year": 2018,
+"price": 1215000,
+"market_price": 1337500,
+"url": "https://auto.ru/cars/used/sale/ford/fusion_na/1128792833-c45d9e86/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2103067/69b1dac1b90cc1aeef5bdf5a55a5e68a/1200x900n",
+"mileage_km": 114000,
+"owners_display": null,
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-03T21:59:35.390689+00:00"
+},
+{
 "ad_id": "autoru_1160767787-4494e16f",
 "source": "autoru",
 "brand": "Chevrolet",
@@ -13,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-11-30T23:47:48.079117+00:00"
+"seen_at": "2026-12-03T21:38:30.723228+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -29,6 +45,6 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-11-30T23:44:29.323247+00:00"
+"seen_at": "2026-12-03T21:34:42.662077+00:00"
 }
 ]
