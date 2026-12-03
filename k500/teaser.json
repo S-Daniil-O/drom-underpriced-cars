@@ -3697,11 +3697,11 @@
   "https://auto.drom.ru/voronezh/kia/spectra/155773999.html": {
     "posted_at": "2026-11-30T08:57:38.465761+00:00",
     "message_id": 518,
-    "deleted_at": null,
+    "deleted_at": "2026-12-03T09:05:01.314397+00:00",
     "rejected": false,
     "checked_at": "2026-11-30T08:57:38.465761+00:00",
     "vk_post_id": 388,
-    "vk_deleted_at": null
+    "vk_deleted_at": "2026-12-03T09:05:01.314397+00:00"
   },
   "_pitch_2026-11-30": {
     "posted_at": "2026-11-30T09:10:11.746102+00:00",
@@ -3841,5 +3841,10 @@
     "deleted_at": null,
     "rejected": true,
     "checked_at": "2026-12-03T07:17:48.198432+00:00"
+  },
+  "_pitch_2026-12-03": {
+    "posted_at": "2026-12-03T09:05:03.508764+00:00",
+    "message_id": 532,
+    "deleted_at": null
   }
 }
