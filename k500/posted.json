@@ -10928,5 +10928,20 @@
     "mileage_km": 200000,
     "owners_display": "2",
     "image_url": "https://s12.auto.drom.ru/photo/v2/VQpZd_bm4qr84tOGEwMEZOkHsuGfRrPgztVYwTvXEQF894uLVca63754CBKPn75zvCiFI3OBaZ94mZ4W/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/mitsubishi/lancer/276563003.html": {
+    "posted_at": "2026-12-03T07:22:12.890824+00:00",
+    "message_id": 777,
+    "deleted_at": null,
+    "brand": "Mitsubishi",
+    "model": "Lancer",
+    "year": 2007,
+    "price": 350000,
+    "median_price": 455399.99999999994,
+    "median_sample_size": 1500,
+    "price_rating": "отличная цена",
+    "mileage_km": 182000,
+    "owners_display": "4 и более",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/PGNazl3QlH3R8rQwIKtBl8rEnwD9QqUlTTRvjjtrKwlmX0Gp2WWp34GPnVQZgasogcIln8MvLpz-7J2w/gen272wb.jpg"
   }
 }
