@@ -10943,5 +10943,20 @@
     "mileage_km": 182000,
     "owners_display": "4 и более",
     "image_url": "https://s12.auto.drom.ru/photo/v2/PGNazl3QlH3R8rQwIKtBl8rEnwD9QqUlTTRvjjtrKwlmX0Gp2WWp34GPnVQZgasogcIln8MvLpz-7J2w/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/nissan/almera_classic/341112534.html": {
+    "posted_at": "2026-12-03T08:52:48.474455+00:00",
+    "message_id": 778,
+    "deleted_at": null,
+    "brand": "Nissan",
+    "model": "Almera Classic",
+    "year": 2007,
+    "price": 370000,
+    "median_price": 485000.0,
+    "median_sample_size": 1575,
+    "price_rating": "хорошая цена",
+    "mileage_km": 220000,
+    "owners_display": null,
+    "image_url": "https://s31.auto.drom.ru/photo/v2/wZzuQcSt9cSjf_jjnPlSTcjmgAQGw-TwH72_-bJFnkIT85LYZPgrxBU-1ugE20qbguwDGMjDvQ7kY60q/gen272wb.jpg"
   }
 }
