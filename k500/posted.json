@@ -10973,5 +10973,20 @@
     "mileage_km": 200000,
     "owners_display": "4 и более",
     "image_url": "https://s.auto.drom.ru/photo/v2/FhgXnSBczaO2cVbwUEz1VB_A5VGxDhLGDmCeHLMinlK1vOnSUD1DSf5JF2hJ33uMzVEgfHRRZ3iwZMgd/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/kia/spectra/714072141.html": {
+    "posted_at": "2026-12-03T15:17:39.658856+00:00",
+    "message_id": 780,
+    "deleted_at": null,
+    "brand": "Kia",
+    "model": "Spectra",
+    "year": 2008,
+    "price": 210000,
+    "median_price": 264012.175,
+    "median_sample_size": 6,
+    "price_rating": null,
+    "mileage_km": 216000,
+    "owners_display": "1",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/6VRbffPDUzcM9ycOMlcBiLVZFWF9CDh-q7dDbj3L8LT8NL0MKk-p1Gj1fL5KO813TtiOZ2yvSZ5G8phK/gen272wb.jpg"
   }
 }
