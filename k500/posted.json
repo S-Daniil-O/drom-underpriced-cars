@@ -10707,7 +10707,7 @@
   "https://auto.drom.ru/voronezh/toyota/camry/238572360.html": {
     "posted_at": "2026-11-30T21:20:01.749531+00:00",
     "message_id": 762,
-    "deleted_at": null,
+    "deleted_at": "2026-12-03T21:21:41.194815+00:00",
     "brand": "Toyota",
     "model": "Camry",
     "year": 1992,
@@ -10988,5 +10988,20 @@
     "mileage_km": 216000,
     "owners_display": "1",
     "image_url": "https://s12.auto.drom.ru/photo/v2/6VRbffPDUzcM9ycOMlcBiLVZFWF9CDh-q7dDbj3L8LT8NL0MKk-p1Gj1fL5KO813TtiOZ2yvSZ5G8phK/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/kia/avella/432456937.html": {
+    "posted_at": "2026-12-03T21:24:23.572022+00:00",
+    "message_id": 781,
+    "deleted_at": null,
+    "brand": "Kia",
+    "model": "Avella",
+    "year": 1997,
+    "price": 120000,
+    "median_price": 152800.49999999997,
+    "median_sample_size": 2220,
+    "price_rating": "нормальная цена",
+    "mileage_km": 25700,
+    "owners_display": "1",
+    "image_url": "https://s.auto.drom.ru/photo/v2/a9sTCXkVTVDWTo1cdvsGd8lRv-a6OZ0OYxbHQW63f2rBSXmBU5xg1BtVDfItIcsoZiDV9lMM9eNjSJEd/gen272wb.jpg"
   }
 }
