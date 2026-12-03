@@ -260,6 +260,24 @@ def _nuxt_lot(page):
     return None
 
 
+LOT_CLOSED = re.compile(r"заверш|продан|отмен|не\s*состоял|состоял|подведен|аннулир|итог|"
+                        r"при[её]м заявок (?:окончен|завершен)|договор", re.I)
+LOT_PAUSED = re.compile(r"обработк|приостан|рассмотр|определени\w* участник", re.I)
+
+
+def lot_state(status):
+    """Статус лота на площадке → "closed" (торги прошли: завершены, продано, отменены, не состоялись),
+    "paused" (приём заявок остановлен: обработка заявок, приостановлены) или None (идёт приём / не известно)."""
+    s = (status or "").strip()
+    if not s:
+        return None
+    if LOT_PAUSED.search(s):
+        return "paused"
+    if LOT_CLOSED.search(s):
+        return "closed"
+    return None
+
+
 def cdt_requests(obj):
     """Число заявок, как его показывает площадка: сумма по периодам (partRequestsPublic495).
     Общий счётчик allPartReqCount считает и отозванные/неподанные заявки (лот 397643: там 1, по периодам 0),
@@ -417,6 +435,10 @@ def mets_start_price(lot):
     m = re.search(r"Количество заявок:?\s*(\d+)", t)
     if m:
         lot["requests"] = int(m.group(1))
+    m = re.search(r"(Продано!|Торги завершены|Торги отменены|Торги приостановлены|Торги не состоялись|"
+                  r"Торги признаны несостоявшимися|Подведение итогов|Обработка заявок|Пр[иё]ём заявок завершен)", t)
+    if m:
+        lot["status"] = m.group(1).rstrip("!")
 
 
 # ---------------------------------------------------------------- ТоргГрупп
@@ -505,6 +527,8 @@ def tg_detail(row, any_lot=False):
         if m and re.search(r"Изображени|фото|photo", strip_html(tr), re.I):
             files.append({"url": TG_BASE + m.group(1), "name": html.unescape(m.group(2)).strip()})
     desc = field("Сведения об имуществе, его составе, характеристиках, описание")
+    m = re.search(r"Статус:\s*([А-ЯЁа-яё ]{3,40}?)\s+Категория", t)
+    status = m.group(1).strip() if m else row["status"]
     return {
         "source": "ТоргГрупп", "id": f"tg-{row['lot_id']}", "url": url,
         "title": re.split(r"\s+Дата и время", field("Наименование"))[0] if any_lot else row["name"],
@@ -512,7 +536,7 @@ def tg_detail(row, any_lot=False):
         "description": (desc + " " + field("Порядок ознакомления с имуществом"))[:3000],
         "start_price": to_float(field("Начальная цена продажи имущества, руб")) or prices[0],
         "current_price": cur or prices[0], "min_price": min(prices),
-        "end_date": sched[-1][1][:10], "status": row["status"],
+        "end_date": sched[-1][1][:10], "status": status,
         "region": field("Регион местонахождения имущества"),
         "region_name": field("Регион местонахождения имущества"),
         "image": f"{TG_BASE}/Picture/Show/{pics[0]}" if pics else None,
@@ -664,13 +688,15 @@ def profit_detail(row, any_lot=False):
     pics = [urljoin(url, x) for x in re.findall(r'(?:src|href|data-src)="([^"]+\.(?:jpe?g|png|webp)[^"]*)"', s, re.I)
             if "/images/" not in x and "icons" not in x and "logo" not in x]
     pics = list(dict.fromkeys(pics))
+    m = re.search(r'lot-status-text-\d+">([^<]+)<', s)
+    status = html.unescape(m.group(1)).strip() if m else row.get("status", "")
     return {
         "source": "Профит", "id": profit_id(row["path"]), "url": url,
         "title": title, "trade": trade,
         "description": desc[:3000],
         "start_price": to_float(field("Начальная цена продажи имущества")) or prices[0],
         "current_price": (hot_info({"schedule": sched}) or {}).get("current_price") or prices[0],
-        "min_price": min(prices), "end_date": sched[-1][1][:10], "status": row.get("status", ""),
+        "min_price": min(prices), "end_date": sched[-1][1][:10], "status": status,
         "region": region, "region_name": region,
         "image": pics[0] if pics else None, "photos": pics, "files": [],
         "schedule": sched, "requests": None, "deposit_info": "",
@@ -1972,6 +1998,8 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
         d = tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
     elif lid.startswith("profit-"):
         d = profit_detail({"lot_id": lid.rsplit("-", 1)[-1], "path": profit_path(lid), "name": v.get("name", "")}, any_lot=True)
+    if d and not d.get("schedule") and lot_state(d.get("status")):
+        return {"status": d["status"], "closed": lot_state(d["status"]), "requests": d.get("requests")}   # торги прошли
     if not d or not d.get("schedule"):
         return None
     text = (d.get("title") or "") + " " + (d.get("description") or "")
@@ -1983,6 +2011,7 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
         name += f", {vin_year}"
     out = {"schedule": [list(r[:4]) for r in d["schedule"]], "requests": d.get("requests"),
            "name": name, "vin": vin, "trade": d.get("trade"),
+           "status": d.get("status"), "closed": lot_state(d.get("status")),
            "mileage": d.get("mileage") or parse_specs(text).get("mileage")}
     if files and not v.get("files_done"):    # файлы лота (большие PDF) — только бот: ТоргГрупп открывается с GitHub
         got = []

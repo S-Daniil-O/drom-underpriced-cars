@@ -1214,6 +1214,37 @@ def note_requests(st, v, n, sched=None):
     log(f"лот №{v['n']}: заявок {old} → {n}")
 
 
+def lot_status(st, v, status, state, requests=None):
+    """Статус лота на площадке. closed — торги прошли: одно сообщение и лот закрыт (больше никаких уведомлений).
+    paused — приём заявок остановлен (обработка заявок): одно сообщение, о снижении цены не пишем.
+    Возвращает True, если по лоту сейчас не нужно слать уведомления о цене и заявках."""
+    sent = v.setdefault("sent", {})
+    def say(t):
+        r = tg("sendMessage", text=t, **place(v))
+        if r.get("ok"):
+            v.setdefault("msgs", []).append(r["result"]["message_id"])
+    if state == "closed":
+        req = "" if requests is None else "\n📭 Заявок не было" if requests == 0 else f"\n📨 Заявок: {requests}"
+        say(f"🏁 Лот №{v['n']}: торги завершены на площадке — статус «{status}». Уведомления по лоту остановлены."
+            f"{req}\n#завершено")
+        v["ended"] = True
+        v["closed_status"] = status
+        st.dirty = True
+        log(f"лот №{v['n']}: завершён на площадке ({status})")
+        update_topic(st, v)
+        return True
+    if state == "paused":
+        if sent.get("paused") != status:
+            say(f"⏸ Лот №{v['n']}: приём заявок остановлен — статус «{status}» (обычно рассматривают поданную заявку). "
+                "Сообщения о снижении цены не присылаю, пока приём не возобновится.")
+            sent["paused"] = status
+            st.dirty = True
+        return True
+    if sent.pop("paused", None):           # приём заявок возобновился
+        st.dirty = True
+    return False
+
+
 def poll_requests(st):
     """Заявки по лотам ЦДТ и ТоргГрупп — прямо с площадок (МЭТС закрыта для GitHub: раз в день с iMac)."""
     deadline = time.time() + 180          # не дольше 3 минут, чтобы бот не переставал отвечать
@@ -1226,7 +1257,10 @@ def poll_requests(st):
         try:
             d = (tm.cdt_detail({"tradeId": lid[4:], "priceBegin": None}) if lid.startswith("cdt-") else
                  tm.tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True))
-            if d and d.get("requests") is not None:
+            if d and tm.lot_state(d.get("status")):
+                lot_status(st, v, d["status"], tm.lot_state(d["status"]), d.get("requests"))
+            elif d and d.get("requests") is not None:
+                lot_status(st, v, d.get("status"), None)
                 note_requests(st, v, d["requests"], d.get("schedule"))
         except Exception as e:  # noqa: BLE001 — сбой площадки или одного лота не должен ронять бота
             log(f"заявки {lid}: {type(e).__name__}")
@@ -1327,6 +1361,11 @@ def check(st, live, img_dir):
         if info.get("name") and not has_name(v):
             v["name"] = info["name"]
             st.dirty = True
+        state = info.get("closed") or (tm.lot_state(info.get("status")) if info.get("status") else None)
+        if state == "closed":           # торги прошли раньше конца графика (продано, отменены) — закрыть и молчать
+            lot_status(st, v, info.get("status") or "завершены", "closed", info.get("requests"))
+            continue
+        quiet = lot_status(st, v, info.get("status"), state) if info.get("status") else bool(v.get("sent", {}).get("paused"))
         if info.get("vin") and not v.get("vin"):
             v["vin"] = info["vin"]
             st.dirty = True
@@ -1352,7 +1391,7 @@ def check(st, live, img_dir):
         if sched:
             v["end"] = max(parse_dt(r[1]) for r in sched).strftime("%Y-%m-%dT%H:%M")
             v["min_price"] = min(r[2] for r in sched)
-            if info.get("requests") is not None:
+            if info.get("requests") is not None and not quiet:
                 note_requests(st, v, info["requests"], sched)
             st.dirty = True
             update_schedule(st, v, sched, now, info.get("requests") if info.get("requests") is not None else v.get("requests"))
@@ -1391,18 +1430,18 @@ def check(st, live, img_dir):
         if cur:
             key = f"period:{cur[0]}"
             first = next(iter(sched))
-            if key not in sent and cur is not first:
+            if key not in sent and cur is not first and not quiet:
                 req = v.get("requests")
                 say(f"📉 Лот №{v['n']}: новый период — цена {money(cur[2])} до {cur[1]}"
                     + (f"\nМинимальная по графику: {money(v['min_price'])}" if v.get("min_price") else "")
                     + ("" if req is None else "\n📭 Заявок нет" if req == 0 else f"\n📨 Заявок: {req}"))
                 sent[key] = 1
                 st.dirty = True
-            if v.get("target") and cur[2] <= v["target"] and not v.get("hit_target"):
+            if v.get("target") and cur[2] <= v["target"] and not v.get("hit_target") and not quiet:
                 say(f"🎯 Лот №{v['n']}: цена {money(cur[2])} — дошла до вашей ({money(v['target'])}). Заявки до {cur[1]}.")
                 v["hit_target"] = True
                 st.dirty = True
-        if end and "warn" not in sent and timedelta(0) < end - now <= timedelta(hours=WARN_HOURS):
+        if end and "warn" not in sent and not quiet and timedelta(0) < end - now <= timedelta(hours=WARN_HOURS):
             say(f"⏰ Лот №{v['n']} {v.get('name', '')}: приём заявок заканчивается {end:%d.%m.%Y %H:%M} МСК — меньше чем через {WARN_HOURS} ч.\n{v['url']}")
             sent["warn"] = 1
             st.dirty = True
