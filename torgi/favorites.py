@@ -1173,7 +1173,10 @@ def note_requests(st, v, n, sched=None):
     if not isinstance(top, int):
         v["req_max"] = n
         return
-    if n <= top:                               # устаревшие данные с iMac не дают повторных уведомлений
+    if n < top:                                # заявку отозвали (или раньше счётчик был неверный): следующая
+        v["req_max"] = n                       # снова придёт уведомлением; повтор того же числа гасит sent["req:N"]
+        return
+    if n == top:
         return
     v["req_max"] = min(n, top + 50)           # за раз не дальше +50: ошибочный скачок не заглушит уведомления
     old = top

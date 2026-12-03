@@ -260,6 +260,20 @@ def _nuxt_lot(page):
     return None
 
 
+def cdt_requests(obj):
+    """Число заявок, как его показывает площадка: сумма по периодам (partRequestsPublic495).
+    Общий счётчик allPartReqCount считает и отозванные/неподанные заявки (лот 397643: там 1, по периодам 0),
+    поэтому он — только запасной вариант, если таблицы периодов нет. None — площадка не знает (-1)."""
+    per = obj.get("partRequestsPublic495")
+    if isinstance(per, list) and per:
+        try:
+            return sum(int(p.get("partRequestCount") or 0) for p in per)
+        except (TypeError, ValueError, AttributeError):
+            pass
+    n = obj.get("allPartReqCount")
+    return n if isinstance(n, int) and n >= 0 else None
+
+
 def cdt_detail(item):
     url = f"https://torgi.cdtrf.ru/trades/{item['tradeId']}"
     for attempt in range(3):
@@ -300,7 +314,7 @@ def cdt_detail(item):
         "schedule": [[x.get("startTime", "")[:16], x.get("endTime", "")[:16], to_float(x.get("price"))]
                      for x in lot.get("lotScheduleItems") or [] if to_float(x.get("price"))],
         "deposit_info": (obj.get("requestDepositInfo") or "")[:200],
-        "requests": obj.get("allPartReqCount"),   # число заявок по данным площадки
+        "requests": cdt_requests(obj),
     }
 
 
