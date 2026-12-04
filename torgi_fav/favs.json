@@ -8374,10 +8374,26 @@
    "topic": 3208,
    "title": "Лот №107",
    "tried": true
+  },
+  "tg-17683": {
+   "n": 108,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/17683",
+   "name": "Nissan Terrano, 2018",
+   "vin": "Z8NHSNHGD62042163",
+   "target": 500000,
+   "card": 3211,
+   "added": "2026-12-04T21:58",
+   "end": null,
+   "sent": {},
+   "btn": 4,
+   "head": 3212,
+   "msgs": [],
+   "topic": 3210,
+   "title": "Nissan Terrano, 2018 · №108"
   }
  },
- "offset": 177675041,
- "seq": 107,
+ "offset": 177675042,
+ "seq": 108,
  "forum": -1004498088083,
  "owners": [
   1188456401
