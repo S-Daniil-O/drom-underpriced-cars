@@ -6463,10 +6463,11 @@
     2648,
     2649,
     2963,
-    2974
+    2974,
+    3192
    ],
    "topic": 2572,
-   "title": "Mitsubishi Outlander, 2017 · мин 730 т.р. · до 14.01 · №85",
+   "title": "🏁 Mitsubishi Outlander, 2017 · мин 730 т.р. · до 14.01 · №85",
    "tried": true,
    "requests": 2,
    "req_max": 2,
@@ -6548,7 +6549,10 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №85</b>\n<code>Z8TXTGF2WHM022954</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 19.08.2026–19.08.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/81231fd2-f24a-413c-aa8d-f1dd431d4dda\">11407</a>\n   • 02.10.2026–14.01.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/737fb8f9-d2f5-4945-b7cb-ac1cb71bc559\">19126</a> ← этот лот\n   • 06.10.2026–06.10.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/b13a1d1a-e755-40ae-af34-f6a433c3879f\">15632</a>\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "photos_done": true,
    "no_photos": true,
-   "hit_target": true
+   "hit_target": true,
+   "ended": true,
+   "closed_status": "Завершен",
+   "closed": true
   },
   "cdt-383745": {
    "n": 86,
@@ -8370,7 +8374,7 @@
   "-1003489771210": "дорогие лоты"
  },
  "audit_day": "2026-12-04",
- "req_cursor": 46331,
+ "req_cursor": 46366,
  "ap_day": {
   "date": "2026-12-01",
   "n": 2
