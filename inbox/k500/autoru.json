@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1160718259-35a44d7d",
-"source": "autoru",
-"brand": "УАЗ",
-"model": "3151",
-"year": 1997,
-"price": 280000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
-"mileage_km": 38200,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Грибановский",
-"seen_at": "2026-12-04T22:59:48.922201+00:00"
-},
-{
 "ad_id": "autoru_1161075727-6acd3b3d",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -29,6 +13,22 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Ольховатка",
-"seen_at": "2026-12-04T22:59:48.922148+00:00"
+"seen_at": "2026-12-04T23:11:00.995743+00:00"
+},
+{
+"ad_id": "autoru_1160718259-35a44d7d",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2107",
+"year": 1997,
+"price": 280000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2107/1161080646-ede17ad8/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
+"mileage_km": 38200,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Грибановский",
+"seen_at": "2026-12-04T23:11:00.995699+00:00"
 }
 ]
