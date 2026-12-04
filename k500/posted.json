@@ -10797,7 +10797,7 @@
   "https://auto.drom.ru/voronezh/audi/100/624108572.html": {
     "posted_at": "2026-12-01T13:45:13.679485+00:00",
     "message_id": 768,
-    "deleted_at": null,
+    "deleted_at": "2026-12-04T13:48:51.861821+00:00",
     "brand": "Audi",
     "model": "100",
     "year": 1992,
@@ -11018,5 +11018,20 @@
     "mileage_km": 570000,
     "owners_display": "4 и более",
     "image_url": "https://s12.auto.drom.ru/photo/v2/Ps7nDGLyMS0w6krY2VhGuGZ2yTlrd0AcuJFEcL-Z8RJgNhMIKn_2avhQ5onr7zjnuveByOVbNQgj9MGD/gen272wb.jpg"
+  },
+  "autoru_1161075727-6acd3b3d": {
+    "posted_at": "2026-12-04T13:51:40.098641+00:00",
+    "message_id": 783,
+    "deleted_at": null,
+    "brand": "Lada (ВАЗ)",
+    "model": "2107",
+    "year": 2003,
+    "price": 90000,
+    "median_price": 149500.0,
+    "median_sample_size": 5,
+    "price_rating": null,
+    "mileage_km": 60000,
+    "owners_display": "2",
+    "image_url": "https://avatars.avto.ru/get-autoru-vos/2073834/3b53a378ba93f4be19d7852df0aec79f/1200x900n"
   }
 }
