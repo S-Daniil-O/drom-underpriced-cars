@@ -3740,13 +3740,6 @@
     "message_id": 525,
     "deleted_at": "2026-12-04T09:18:26.673339+00:00"
   },
-  "https://auto.drom.ru/voronezh/lada/priora/568375455.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-01T15:34:47.030812+00:00"
-  },
   "https://auto.drom.ru/voronezh/mazda/demio/349705783.html": {
     "posted_at": null,
     "message_id": null,
@@ -3869,5 +3862,12 @@
     "deleted_at": null,
     "rejected": true,
     "checked_at": "2026-12-04T14:21:58.975761+00:00"
+  },
+  "https://auto.drom.ru/voronezh/lada/priora/568375455.html": {
+    "posted_at": null,
+    "message_id": null,
+    "deleted_at": null,
+    "rejected": true,
+    "checked_at": "2026-12-04T15:52:16.070145+00:00"
   }
 }
