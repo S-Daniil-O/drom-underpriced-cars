@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161028338-9f7394e1",
-"source": "autoru",
-"brand": "Москвич",
-"model": "2140",
-"year": 1984,
-"price": 80000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/moscvich/2140/1161028338-9f7394e1/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/bc2d63e55c1f6253160a4715f9566c89/1200x900n",
-"mileage_km": 80000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Бороздиновский",
-"seen_at": "2026-12-04T15:19:28.097241+00:00"
-},
-{
 "ad_id": "autoru_1160718259-35a44d7d",
 "source": "autoru",
 "brand": "УАЗ",
@@ -29,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-04T15:19:11.145997+00:00"
+"seen_at": "2026-12-04T15:30:18.625492+00:00"
 },
 {
 "ad_id": "autoru_1161075727-6acd3b3d",
@@ -45,7 +29,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Ольховатка",
-"seen_at": "2026-12-04T15:19:11.145939+00:00"
+"seen_at": "2026-12-04T15:30:18.625428+00:00"
+},
+{
+"ad_id": "autoru_1161028338-9f7394e1",
+"source": "autoru",
+"brand": "Москвич",
+"model": "2140",
+"year": 1984,
+"price": 80000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/moscvich/2140/1161028338-9f7394e1/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/bc2d63e55c1f6253160a4715f9566c89/1200x900n",
+"mileage_km": 80000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Бороздиновский",
+"seen_at": "2026-12-04T15:19:28.097241+00:00"
 },
 {
 "ad_id": "autoru_1161072147-65d89c7f",
