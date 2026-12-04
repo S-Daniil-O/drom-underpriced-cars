@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-04T16:04:10.273050+00:00"
+"seen_at": "2026-12-04T16:15:28.483646+00:00"
 },
 {
 "ad_id": "autoru_1161075727-6acd3b3d",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Ольховатка",
-"seen_at": "2026-12-04T16:04:10.272988+00:00"
+"seen_at": "2026-12-04T16:15:28.483593+00:00"
 },
 {
 "ad_id": "autoru_1161028338-9f7394e1",
@@ -62,37 +62,5 @@
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
 "seen_at": "2026-12-04T11:23:08.340983+00:00"
-},
-{
-"ad_id": "autoru_1161023294-255d22a6",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2108",
-"year": 1998,
-"price": 195000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2108/1161023294-255d22a6/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20439065/ffc236cc84f5490a23c6ac08dba19f4e/1200x900n",
-"mileage_km": 130000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-04T10:04:50.473520+00:00"
-},
-{
-"ad_id": "autoru_1161024791-23ca66ae",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Priora",
-"year": 2010,
-"price": 320000,
-"market_price": 344000,
-"url": "https://auto.ru/cars/used/sale/vaz/2170/1161024791-23ca66ae/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20341802/d72697afb800acad07dc75a81536bdb2/1200x900n",
-"mileage_km": 23000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-04T10:04:50.473464+00:00"
 }
 ]
