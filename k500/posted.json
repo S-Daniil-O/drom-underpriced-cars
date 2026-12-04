@@ -11048,5 +11048,20 @@
     "mileage_km": 194000,
     "owners_display": "2",
     "image_url": "https://s31.auto.drom.ru/photo/v2/180QCXocZboD7qKuZruAWwHErYeiixmRDJQxW5TjbgBgXugqlHANkSuXagxy5_C8ATbzs8KVKxzVGXlN/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2109/761226469.html": {
+    "posted_at": "2026-12-04T17:15:18.375578+00:00",
+    "message_id": 785,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2109",
+    "year": 2003,
+    "price": 70000,
+    "median_price": 104500.0,
+    "median_sample_size": 2320,
+    "price_rating": "отличная цена",
+    "mileage_km": 300000,
+    "owners_display": "3",
+    "image_url": "https://s.auto.drom.ru/photo/v2/-UYplEQhpsHAKg5w2SKtgn5-YEvorpSqA6ioP3uXeINhEBYHLd-Ln-H0MT7cCuZSjVAVlDnuGn0boF6e/gen272wb.jpg"
   }
 }
