@@ -8392,7 +8392,9 @@
    "msgs": [],
    "topic": 3210,
    "title": "Nissan Terrano, 2018 · №108",
-   "tried": true
+   "tried": true,
+   "requests": 0,
+   "req_max": 0
   }
  },
  "offset": 177675043,
@@ -8412,7 +8414,7 @@
   "-1003489771210": "дорогие лоты"
  },
  "audit_day": "2026-12-04",
- "req_cursor": 47583,
+ "req_cursor": 47610,
  "ap_day": {
   "date": "2026-12-01",
   "n": 2
