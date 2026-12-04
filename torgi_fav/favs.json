@@ -8357,10 +8357,26 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №106</b>\n<code>XUFTA69EJEN029122</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза, не состоялись: 2)\n   • 23.07.2026–27.08.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/3eb09eb0-7055-4b58-9635-0bb490a07e21\">223031-МЭТС-1</a>\n   • 07.09.2026–12.10.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/b78c137e-0538-44b5-9499-e3e21eb9c17a\">232103-МЭТС-1</a>\n   • 24.11.2026–29.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/fba4c874-4a0a-4b42-9bcf-ee2b86124310\">242001-МЭТС-1</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "photos_done": true,
    "hit_target": true
+  },
+  "tg-22165": {
+   "n": 107,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/22165",
+   "name": "https://bankrot.torggroup.org/TradeLot/View/22165",
+   "vin": null,
+   "target": null,
+   "card": 3209,
+   "added": "2026-12-04T21:54",
+   "end": null,
+   "sent": {},
+   "btn": 4,
+   "head": null,
+   "msgs": [],
+   "topic": 3208,
+   "title": "Лот №107"
   }
  },
- "offset": 177675038,
- "seq": 106,
+ "offset": 177675040,
+ "seq": 107,
  "forum": -1004498088083,
  "owners": [
   1188456401
