@@ -4535,10 +4535,11 @@
     2586,
     2910,
     2994,
-    3070
+    3070,
+    3117
    ],
    "topic": 1909,
-   "title": "Lada Largus, 2015 · мин 0 т.р. · до 18.12 · №63",
+   "title": "🏁 Lada Largus, 2015 · мин 0 т.р. · до 18.12 · №63",
    "files_done": true,
    "sched": [
     [
@@ -4607,7 +4608,10 @@
    "market_msg": 2056,
    "market_text": "📈 <b>Рыночная цена — лот №63</b>\n\nДром: ~575 000 ₽ (медиана 40 объявл.)\nАвто.ру: ~587 500 ₽ (медиана 8 объявл.)\nОценка Авто.ру: ~398 000 ₽\n\n<b>Среднерыночная: ~581 250 ₽</b>\nМинимальная 1 ₽: ниже рынка на 100%\n\nРынок — объявления той же модели и года по всей России, состояние машины не учитывается.",
    "fresh_msg": 2994,
-   "fresh_text": "🆚 <b>Сравнение с FRESH — лот №63</b>\n\nLADA (ВАЗ) Largus, 2015: 3 шт., медиана ~710 000 ₽ (от 550 000 ₽ до 949 000 ₽)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1336822/\">550 000 ₽</a> — LADA (ВАЗ) Largus 2015, 330 тыс. км, 1.6 MT (105 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1361230/\">710 000 ₽</a> — LADA (ВАЗ) Largus 2015, 204 тыс. км, 1.6 MT (102 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1357220/\">949 000 ₽</a> — LADA (ВАЗ) Largus 2015, 151 тыс. км, Cross 1.6 MT (105 л.с.)\n\nМинимальная по графику 1 ₽: дешевле FRESH на 709 999 ₽ (100%)\n\n<a href=\"https://freshauto.ru/cars/used/lada-vaz/largus/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений."
+   "fresh_text": "🆚 <b>Сравнение с FRESH — лот №63</b>\n\nLADA (ВАЗ) Largus, 2015: 3 шт., медиана ~710 000 ₽ (от 550 000 ₽ до 949 000 ₽)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1336822/\">550 000 ₽</a> — LADA (ВАЗ) Largus 2015, 330 тыс. км, 1.6 MT (105 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1361230/\">710 000 ₽</a> — LADA (ВАЗ) Largus 2015, 204 тыс. км, 1.6 MT (102 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1357220/\">949 000 ₽</a> — LADA (ВАЗ) Largus 2015, 151 тыс. км, Cross 1.6 MT (105 л.с.)\n\nМинимальная по графику 1 ₽: дешевле FRESH на 709 999 ₽ (100%)\n\n<a href=\"https://freshauto.ru/cars/used/lada-vaz/largus/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
+   "ended": true,
+   "closed_status": "Торги завершены",
+   "closed": true
   },
   "tg-22669": {
    "n": 64,
@@ -8257,7 +8261,7 @@
   "-1003489771210": "дорогие лоты"
  },
  "audit_day": "2026-12-03",
- "req_cursor": 45829,
+ "req_cursor": 45851,
  "ap_day": {
   "date": "2026-12-01",
   "n": 2
