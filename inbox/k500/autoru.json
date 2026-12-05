@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161075727-6acd3b3d",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2107",
-"year": 2003,
-"price": 85000,
-"market_price": 75000,
-"url": "https://auto.ru/cars/used/sale/vaz/2107/1161075727-6acd3b3d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2073834/3b53a378ba93f4be19d7852df0aec79f/1200x900n",
-"mileage_km": 60000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Ольховатка",
-"seen_at": "2026-12-05T13:14:54.152674+00:00"
-},
-{
 "ad_id": "autoru_1160718259-35a44d7d",
 "source": "autoru",
 "brand": "УАЗ",
@@ -29,6 +13,22 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-05T13:03:34.282258+00:00"
+"seen_at": "2026-12-05T13:26:12.973728+00:00"
+},
+{
+"ad_id": "autoru_1161075727-6acd3b3d",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2107",
+"year": 2003,
+"price": 85000,
+"market_price": 75000,
+"url": "https://auto.ru/cars/used/sale/vaz/2107/1161075727-6acd3b3d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2073834/3b53a378ba93f4be19d7852df0aec79f/1200x900n",
+"mileage_km": 60000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Ольховатка",
+"seen_at": "2026-12-05T13:26:12.973670+00:00"
 }
 ]
