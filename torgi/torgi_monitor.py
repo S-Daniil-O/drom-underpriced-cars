@@ -1530,6 +1530,7 @@ def discount(d):
     return 1 - d["min_price"] / d["market"]["price"]
 
 
+BUY_MAX_RATIO = 0.6     # «ТОРГИ»: цена выкупа ниже рынка на 40% и больше — одинаково для всех площадок
 BUY_STEP_FROM_END = 3   # «ТОРГИ»: обычно выкупают на 3-й с конца ступени — до самой нижней цены не доходит
 
 
@@ -1543,9 +1544,14 @@ def buy_price(d):
 
 
 def buy_ok(d):
-    """Для «ТОРГИ»: ниже рынка по цене выкупа (порог как раньше для минимальной цены)."""
+    """Для «ТОРГИ»: цена выкупа ниже рынка на 40%+ (все площадки одинаково)."""
     bp = buy_price(d)
-    return bool(bp) and bp < d["market"]["price"] * (NIS_MAX_RATIO if d["source"] in SOFT_SOURCES else MAX_RATIO)
+    return bool(bp) and bp < d["market"]["price"] * BUY_MAX_RATIO
+
+
+def min_ok(d):
+    """Прежний отбор по минимальной цене — для «Крайних предложений»."""
+    return d["min_price"] < d["market"]["price"] * (NIS_MAX_RATIO if d["source"] in SOFT_SOURCES else MAX_RATIO)
 
 
 def _region_hits(d, names):
@@ -2389,7 +2395,8 @@ def main():
                 MARKET_CACHE_FILE.write_text(json.dumps(_market_cache, ensure_ascii=False))
             if not mk or not lot.get("min_price"):
                 continue
-            if lot["min_price"] < mk["price"] * (NIS_MAX_RATIO if lot["source"] in SOFT_SOURCES else MAX_RATIO):
+            # кандидаты и для «ТОРГИ» (цена выкупа), и для «Крайних предложений» (минимальная) — разберём ниже
+            if lot["min_price"] < mk["price"] * max(BUY_MAX_RATIO, NIS_MAX_RATIO if lot["source"] in SOFT_SOURCES else MAX_RATIO):
                 brand, models, year = car
                 model = models if isinstance(models, str) else models[-1]
                 lot["car_name"] = f"{brand.replace('_', ' ').title()} {model.replace('_', ' ').title()}" + (f", {year}" if year else "")
@@ -2412,7 +2419,7 @@ def main():
         deals.sort(key=lambda d: ("#Воронеж" not in tags(d), "#Черноземье" not in tags(d),
                                   d["min_price"] / d["market"]["price"]))
         DEALS_FILE.write_text(json.dumps(deals, ensure_ascii=False, indent=1))
-        log(f"Отобрано лотов (мин. цена ниже рынка >50%): {len(deals)} → {DEALS_FILE}")
+        log(f"Кандидатов (мин. цена заметно ниже рынка): {len(deals)} → {DEALS_FILE}")
         for d in deals:
             print(f"- {d['car_name']:35} мин {money(d['min_price']):>12}  рынок {money(d['market']['price']):>12}  "
                   f"-{round((1 - d['min_price'] / d['market']['price']) * 100)}%  {d['url']}")
@@ -2444,7 +2451,7 @@ def main():
         all_deals = deals          # горящие ищем среди всех: перепроверка ниже касается только очереди своего канала
         # «ТОРГИ» — по цене выкупа (3-я с конца ступень), «Крайние предложения» — как раньше, по минимальной
         main = [d for d in deals if buy_ok(d)]
-        log(f"«ТОРГИ»: ниже рынка по цене выкупа (3-я с конца) — {len(main)} из {len(deals)}")
+        log(f"«ТОРГИ»: цена выкупа (3-я с конца) ниже рынка на {round((1 - BUY_MAX_RATIO) * 100)}%+ — {len(main)} из {len(deals)}")
         if "--source=scan" in sys.argv:
             done = json.loads(POSTED_FILE.read_text()) if POSTED_FILE.exists() else {}
             main = [d for d in scan_recheck(main, done, (limit or MAIN_DAILY_LIMIT) * 2) if buy_ok(d)]
@@ -2452,6 +2459,7 @@ def main():
         write_queue(main, Path(queue_dir), limit or MAIN_DAILY_LIMIT)
         hot_dir = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--queue-hot=")), None)
         if hot_dir:
+            deals = [d for d in deals if min_ok(d)]     # «Крайние предложения» — по-старому, по минимальной цене
             for d in deals:   # график МЭТС есть только в карточке лота
                 if d["source"] == "МЭТС" and not d.get("schedule"):
                     mets_start_price(d)
@@ -2498,7 +2506,7 @@ def main():
         posted = json.loads(POSTED_FILE.read_text()) if POSTED_FILE.exists() else {}
         if isinstance(posted, list):  # старый формат — просто список id
             posted = {k: None for k in posted}
-        todo = [d for d in deals if d["id"] not in posted]
+        todo = [d for d in deals if d["id"] not in posted and buy_ok(d)]
         if limit:
             todo = todo[:limit]
         log(f"К публикации: {len(todo)} (пачками по {BATCH_SIZE}, пауза {BATCH_PAUSE_MIN} мин)")
