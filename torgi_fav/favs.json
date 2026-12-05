@@ -8802,7 +8802,7 @@
    "ap_ok": true
   }
  },
- "offset": 177675077,
+ "offset": 177675079,
  "seq": 109,
  "forum": -1004498088083,
  "owners": [
@@ -8850,7 +8850,21 @@
     "scan-29682",
     "cdt-400479"
    ]
+  },
+  {
+   "id": 2,
+   "uid": 1188456401,
+   "text": "BMW 3 - серии 2008-2022 дизель в районе 1 млн",
+   "q": {
+    "price_max": 1100000,
+    "year_min": 2008,
+    "year_max": 2022,
+    "fuel": "diesel",
+    "brand": "bmw"
+   },
+   "seen": []
   }
  ],
- "want_seq": 1
+ "want_seq": 2,
+ "wants_now": true
 }
