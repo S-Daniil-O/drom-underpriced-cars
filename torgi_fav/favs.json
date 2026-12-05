@@ -8800,10 +8800,26 @@
    "no_photos": true,
    "ap_done": "2026-12-05",
    "ap_ok": true
+  },
+  "cdt-397098": {
+   "n": 110,
+   "url": "https://torgi.cdtrf.ru/trades/397098",
+   "name": "https://torgi.cdtrf.ru/trades/397098",
+   "vin": null,
+   "target": null,
+   "card": 3275,
+   "added": "2026-12-05T22:39",
+   "end": null,
+   "sent": {},
+   "btn": 4,
+   "head": null,
+   "msgs": [],
+   "topic": 3274,
+   "title": "Лот №110"
   }
  },
- "offset": 177675079,
- "seq": 109,
+ "offset": 177675080,
+ "seq": 110,
  "forum": -1004498088083,
  "owners": [
   1188456401
