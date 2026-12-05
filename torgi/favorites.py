@@ -3,7 +3,8 @@
 Как пользоваться (в личке с ботом):
   • переслать пост из «ТОРГИ» / «Крайние предложения торги» или прислать ссылку на лот,
     можно с текстом «цена 350000» — лот добавится в «Мои лоты»;
-  • /цена <номер> <сумма> — задать свою цену (номер — из списка);
+  • своя цена: кнопка с ценой периода под графиком лота, или сумма сообщением в теме лота
+    («750000», «750 тыс», «1,2 млн»; «сбросить цену» — убрать), или /цена <номер> <сумма>;
   • /убрать <номер> или кнопка «🗑 Удалить лот» на карточке — удалить лот и всё по нему из канала;
   • /список — что отслеживается;
   • /check или /проверка — у каких лотов всё на месте и чего не хватает;
@@ -256,6 +257,51 @@ def kb_vin(n, again=False):
 
 
 
+def kb_sched(v, sched, now):
+    """Кнопки под графиком: нажать на период — его цена становится «вашей ценой»."""
+    rows = sorted((r for r in sched if parse_dt(r[1]) > now), key=lambda r: parse_dt(r[0]))[:40]
+    t = v.get("target")
+    btns = [((("✅ " if t and int(round(r[2])) == t else "🎯 ") + f"{money(r[2])} · с {parse_dt(r[0]):%d.%m}"),
+             f"tgt:{v['n']}:{int(round(r[2]))}") for r in rows]
+    lines = [btns[i:i + 2] for i in range(0, len(btns), 2)]
+    if t and lines:
+        lines.append([("✖️ Сбросить мою цену", f"tgt:{v['n']}:0")])
+    return kb(*lines) if lines else None
+
+
+def parse_money(text):
+    """«500000», «500 000 ₽», «цена 450 тыс», «1,2 млн», «моя цена: 800к» → рубли; иначе None."""
+    m = re.fullmatch(r"\s*(?:🎯\s*)?(?:моя\s+)?(?:цена\s*[:=-]?\s*)?(\d[\d\s.,]*?)\s*"
+                     r"(млн\w*|миллион\w*|тыс\w*|т\.?\s?р\.?|к|k)?\s*(?:₽|руб\w*\.?|р\.?)?\s*", text or "", re.I)
+    if not m:
+        return None
+    num, unit = m.group(1).replace(" ", "").replace("\xa0", ""), (m.group(2) or "").lower()
+    if unit:
+        try:
+            val = float(num.replace(",", "."))
+        except ValueError:
+            return None
+        val *= 1_000_000 if unit.startswith(("млн", "миллион")) else 1000
+    else:
+        val = float(re.sub(r"[.,]", "", num) or 0)
+    return int(round(val)) if 10_000 <= val <= 500_000_000 else None
+
+
+def set_target(st, v, target):
+    """Своя цена лота: сохранить и сразу перерисовать график с кнопками."""
+    v["target"] = target or None
+    v.pop("hit_target", None)
+    st.dirty = True
+    if v.get("sched"):
+        update_schedule(st, v, v["sched"], now_msk(), v.get("requests"))
+    if not target:
+        return "Ваша цена сброшена."
+    rows = sorted(v.get("sched") or [], key=lambda r: parse_dt(r[0]))
+    hit = next((r for r in rows if r[2] <= target), None)
+    return f"🎯 Ваша цена {money(target)}" + (f": по графику — с {parse_dt(hit[0]):%d.%m.%Y}" if hit
+                                              else ": по графику не достигается" if rows else "")
+
+
 def kb_confirm(n):
     return kb([("✅ Да, удалить всё", f"yes:{n}"), ("Отмена", f"no:{n}")])
 
@@ -319,7 +365,7 @@ def handle_button(st, q, allowed):
     if q.get("from", {}).get("id") not in allowed:
         tg("answerCallbackQuery", callback_query_id=q["id"], text="Только для администраторов канала", show_alert="true")
         return
-    m = re.fullmatch(r"(del|yes|no|vin|vinok|restrict):(\d+)", q.get("data") or "")
+    m = re.fullmatch(r"(del|yes|no|vin|vinok|restrict|tgt):(\d+)(?::(\d+))?", q.get("data") or "")
     msg = q.get("message") or {}
     origin = msg.get("chat", {}).get("id")
     if str(origin) not in (str(CHAT), str(FORUM)) or not msg.get("message_id"):
@@ -331,7 +377,11 @@ def handle_button(st, q, allowed):
         return
     n = int(m.group(2))
     v = st.d["lots"][key]
-    if m.group(1) == "vin":
+    if m.group(1) == "tgt":
+        res = set_target(st, v, int(m.group(3) or 0))
+        tg("answerCallbackQuery", callback_query_id=q["id"], text=res[:190], show_alert="true")
+        log(f"лот №{n}: своя цена {v.get('target')} (кнопка)")
+    elif m.group(1) == "vin":
         if not v.get("vin"):
             tg("answerCallbackQuery", callback_query_id=q["id"], show_alert="true",
                text="В лоте нет VIN — проверить нечего.")
@@ -686,6 +736,20 @@ def handle(st, msg, allowed):
                 tg("sendMessage", chat_id=chat, text="В этой группе не включены темы: настройки группы → «Темы».")
             else:
                 link_forum(st, chat, allowed)
+            return
+        thread = msg.get("message_thread_id")
+        v = next((x for x in st.d["lots"].values() if FORUM and str(chat) == str(FORUM) and thread
+                  and x.get("topic") == thread and not x.get("removed")), None)
+        text = (msg.get("text") or "").strip()
+        reset = re.fullmatch(r"(?:сбросить|убрать|без)\s+(?:мою\s+)?цен\w*", text, re.I)
+        price = parse_money(text)
+        if v and (price or reset):       # сумма, написанная в теме лота, — ваша цена
+            if user not in allowed:
+                tg("sendMessage", chat_id=chat, message_thread_id=thread, text="Цену может менять только владелец.")
+                return
+            log(f"лот №{v['n']}: своя цена {price} (сообщение в теме)")
+            tg("sendMessage", chat_id=chat, message_thread_id=thread, text=set_target(st, v, price),
+               reply_to_message_id=msg["message_id"], allow_sending_without_reply="true")
         return
     owner = user in allowed
     if not owner and not is_editor(st, msg.get("from", {})):
@@ -747,7 +811,7 @@ def handle(st, msg, allowed):
                  + (f", ваша цена {money(v['target'])}" if v.get("target") else "") for n, k, v in sorted(act)]
         tg("sendMessage", chat_id=chat, text="\n".join(lines))
         return
-    m = re.match(r"/(убрать|цена)\s+(\d+)(?:\s+([\d\s]+))?", text, re.I)
+    m = re.match(r"/(убрать|цена)\s+(\d+)(?:\s+(.+))?", text, re.I)
     if m and not owner:
         tg("sendMessage", chat_id=chat, text="Удалять лоты и менять цену может только владелец. Вы можете добавлять лоты.")
         return
@@ -760,14 +824,17 @@ def handle(st, msg, allowed):
             remove_lot(st, key)
             tg("sendMessage", chat_id=chat, text=f"№{m.group(2)} удалён из канала. Письма по нему исчезнут в течение 15 минут.")
         else:
-            lots[key]["target"] = int(re.sub(r"\D", "", m.group(3) or "0")) or None
-            lots[key].pop("hit_target", None)
-            tg("sendMessage", chat_id=chat, text=f"№{m.group(2)}: ваша цена {money(lots[key]['target'])}" if lots[key]["target"] else "Цена сброшена.")
+            res = set_target(st, lots[key], parse_money(m.group(3) or "") or int(re.sub(r"\D", "", m.group(3) or "0")) or None)
+            tg("sendMessage", chat_id=chat, text=f"№{m.group(2)}: {res}")
         st.dirty = True
         return
 
     lid = next((lot_id(u) for u in urls if lot_id(u)), None)
     if not lid:
+        if parse_money(text):
+            tg("sendMessage", chat_id=chat, text="Чтобы задать свою цену лоту: нажмите кнопку с ценой под графиком в теме лота, "
+               "или напишите сумму прямо в теме лота, или здесь: /цена <номер лота> <сумма>.")
+            return
         tg("sendMessage", chat_id=chat, text="Не нашёл ссылку на лот (ЦДТ, МЭТС, ТоргГрупп, Профит, НИС, Сканлот). "
            "Перешлите пост из канала или пришлите ссылку.")
         return
@@ -842,21 +909,24 @@ def schedule_text(v, sched, now, req):
 def update_schedule(st, v, sched, now, req):
     """Одно сообщение с графиком на лот: создаётся один раз, дальше обновляется."""
     text = schedule_text(v, sched, now, req)
-    if v.get("sched_text") == text:
+    markup = kb_sched(v, sched, now)
+    if v.get("sched_text") == text and v.get("sched_kb") == markup:
         return
+    extra = {"reply_markup": markup} if markup else {}
     if v.get("sched_msg"):
-        r = tg("editMessageText", chat_id=home(v), message_id=v["sched_msg"], text=text, parse_mode="HTML")
+        r = tg("editMessageText", chat_id=home(v), message_id=v["sched_msg"], text=text, parse_mode="HTML", **extra)
         if not r.get("ok") and "not modified" not in r.get("description", ""):
             log(f"график лота №{v['n']}: {r.get('description')}")
             return
     else:
-        r = tg("sendMessage", text=text, parse_mode="HTML", disable_notification="true", **place(v))
+        r = tg("sendMessage", text=text, parse_mode="HTML", disable_notification="true", **extra, **place(v))
         if not r.get("ok"):
             log(f"график лота №{v['n']}: {r.get('description')}")
             return
         v["sched_msg"] = r["result"]["message_id"]
         v.setdefault("msgs", []).append(v["sched_msg"])
     v["sched_text"] = text
+    v["sched_kb"] = markup
     st.dirty = True
 
 
