@@ -5643,5 +5643,35 @@
     "mileage_km": 138000,
     "owners_display": "2",
     "image_url": "https://s.auto.drom.ru/photo/v2/X0jQ4lQACMnfOS1Bp7ty1oxtOxmhGyuBEDKu8gkIWGWJef1qduZBshTLeCTQg2X1N-ErT6GCcvr7fQdg/gen272wb.jpg"
+  },
+  "autoru_1161083121-0f99806c": {
+    "posted_at": "2026-12-05T13:30:34.560104+00:00",
+    "message_id": 407,
+    "deleted_at": null,
+    "brand": "Lada (ВАЗ)",
+    "model": "Niva Travel",
+    "year": 2021,
+    "price": 870000,
+    "median_price": 1074412.5,
+    "median_sample_size": 5,
+    "price_rating": null,
+    "mileage_km": 67000,
+    "owners_display": "2",
+    "image_url": "https://avatars.avto.ru/get-autoru-vos/20033387/705cfb364c1f4fca1cb4652d5a36df0f/1200x900n"
+  },
+  "autoru_1161085560-99d02b37": {
+    "posted_at": "2026-12-05T13:30:38.628865+00:00",
+    "message_id": 408,
+    "deleted_at": null,
+    "brand": "Skoda",
+    "model": "Rapid",
+    "year": 2022,
+    "price": 1230000,
+    "median_price": 1509500,
+    "median_sample_size": null,
+    "price_rating": null,
+    "mileage_km": 86000,
+    "owners_display": "1",
+    "image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/5e393566a9f48568b4437f54c6a4d6a5/1200x900n"
   }
 }
