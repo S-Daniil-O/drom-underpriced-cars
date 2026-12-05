@@ -54,7 +54,11 @@ API = f"https://api.telegram.org/bot{TOKEN}"
 WARN_HOURS = 24          # предупреждение за столько часов до окончания приёма заявок
 CHECK_EVERY_MIN = 30     # как часто проверять сроки
 LOT_URL = re.compile(r"https?://(?:www\.)?(?:torgi\.cdtrf\.ru/trades/([0-9]+)|m-ets\.ru/([0-9]+-[0-9]+)|"
-                     r"bankrot\.torggroup\.org/TradeLot/View/([0-9]+)|etp-profit\.ru/([a-z]{2,8})/([0-9]+)/lots/([0-9]+))")
+                     r"bankrot\.torggroup\.org/TradeLot/View/([0-9]+)|etp-profit\.ru/([a-z]{2,8})/([0-9]+)/lots/([0-9]+)|"
+                     r"nistp\.ru/bankrot/trade_view\.php\?(?:[^#\s]*&)?trade_nid=([0-9]+)[^#\s]*(?:#lot([0-9]+))?|"
+                     r"scanlot\.ru/torgi/auto/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+/([0-9]+))")
+# номер лота в «Моих лотах» (кнопки «⭐ В мои лоты» из поиска)
+FAV_KEY = re.compile(r"cdt-\d{1,12}|mets-\d{1,12}-\d{1,12}|tg-\d{1,12}|profit-[a-z]{2,8}-\d{1,12}-\d{1,12}|nis-\d{1,12}-\d{1,6}|scan-\d{1,12}")
 
 
 FORUM = None   # id группы с темами (после /link): у каждого лота своя тема
@@ -229,6 +233,10 @@ def lot_id(url):
         return "mets-" + "-".join(str(int(x)) for x in m.group(2).split("-"))
     if m.group(4):
         return f"profit-{m.group(4)}-{int(m.group(5))}-{int(m.group(6))}"
+    if m.group(7):      # НИС: ссылка на торги, лот — якорь #lotN (без якоря — первый лот)
+        return f"nis-{int(m.group(7))}-{int(m.group(8) or 1)}"
+    if m.group(9):
+        return f"scan-{int(m.group(9))}"
     return f"tg-{int(m.group(3))}"
 
 
@@ -291,7 +299,7 @@ def remove_lot(st, key):
 
 def handle_button(st, q, allowed):
     log(f"кнопка: {str(q.get('data'))[:20]} (администратор: {q.get('from', {}).get('id') in allowed})")
-    wm = re.fullmatch(r"wadd:(cdt-\d{1,12}|mets-\d{1,12}-\d{1,12}|tg-\d{1,12})", q.get("data") or "")
+    wm = re.fullmatch(r"wadd:(" + FAV_KEY.pattern + ")", q.get("data") or "")
     if wm:
         who = q.get("from", {})
         if who.get("id") not in allowed and not is_editor(st, who):
@@ -638,6 +646,19 @@ def is_editor(st, who):
     return True
 
 
+def scan_to_etp(lid):
+    """Сканлот — агрегатор: если лот выставлен на площадке, которую мы читаем сами, ведём его по ней
+    (там заявки, статус и файлы); иначе — по странице Сканлота."""
+    if not lid.startswith("scan-"):
+        return lid
+    try:
+        r = requests.get(canonical_url(lid), headers={"User-Agent": tm.UA}, timeout=30)
+        etp = (re.search(r'<a href="(https://[^"]+)" class="btn btn-primary"', r.text) or [None, ""])[1] if r.ok else ""
+    except requests.RequestException:
+        etp = ""
+    return lot_id(html.unescape(etp)) or lid
+
+
 def canonical_url(lid):
     """Ссылка на лот собирается из его номера, а не берётся из присланного текста."""
     if lid.startswith("cdt-"):
@@ -646,6 +667,11 @@ def canonical_url(lid):
         return f"https://m-ets.ru/{lid[5:]}"
     if lid.startswith("profit-"):
         return tm.PROFIT_BASE + tm.profit_path(lid)
+    if lid.startswith("nis-"):
+        trade, lot = lid[4:].split("-")
+        return f"{tm.NIS_BASE}/trade_view.php?trade_nid={trade}#lot{lot}"
+    if lid.startswith("scan-"):     # сайт сам перенаправит на адрес с маркой и моделью
+        return f"{tm.SCAN_BASE}/torgi/auto/car/lot/{lid[5:]}/"
     return f"https://bankrot.torggroup.org/TradeLot/View/{lid[3:]}"
 
 
@@ -742,8 +768,10 @@ def handle(st, msg, allowed):
 
     lid = next((lot_id(u) for u in urls if lot_id(u)), None)
     if not lid:
-        tg("sendMessage", chat_id=chat, text="Не нашёл ссылку на лот (ЦДТ, МЭТС, ТоргГрупп, Профит). Перешлите пост из канала или пришлите ссылку.")
+        tg("sendMessage", chat_id=chat, text="Не нашёл ссылку на лот (ЦДТ, МЭТС, ТоргГрупп, Профит, НИС, Сканлот). "
+           "Перешлите пост из канала или пришлите ссылку.")
         return
+    lid = scan_to_etp(lid)
     url = canonical_url(lid)
     pm = re.search(r"цена\s*[:=]?\s*([\d\s]{4,})", text, re.I)
     target = int(re.sub(r"\D", "", pm.group(1))) if pm else None
@@ -963,7 +991,8 @@ def wants_round(st, inbox, allowed):
             notes = wants.match(w["q"], lot, now)
             if notes is None:
                 continue
-            fav = lid if REF.fullmatch(lid) and not lid.startswith(("tgtrade-", "vin-")) else lot_id(lot.get("etp_url"))
+            # лот Сканлота, выставленный на знакомой площадке, — сразу её номером (там заявки и статус)
+            fav = lot_id(lot.get("etp_url")) or (lid if FAV_KEY.fullmatch(lid) else None)
             markup = kb([("⭐ В мои лоты", f"wadd:{fav}")]) if fav and not (fav in st.d["lots"] and not st.d["lots"][fav].get("removed")) else None
             r = tg("sendMessage", chat_id=w["uid"], text=wants.found_text(w, lot, notes), parse_mode="HTML",
                    disable_web_page_preview="true", **({"reply_markup": markup} if markup else {}))
@@ -1246,17 +1275,21 @@ def lot_status(st, v, status, state, requests=None):
 
 
 def poll_requests(st):
-    """Заявки по лотам ЦДТ и ТоргГрупп — прямо с площадок (МЭТС закрыта для GitHub: раз в день с iMac)."""
+    """Заявки и статус лотов — прямо с площадок (МЭТС закрыта для GitHub: раз в день с iMac)."""
     deadline = time.time() + 180          # не дольше 3 минут, чтобы бот не переставал отвечать
     todo = [(k, v) for k, v in st.d["lots"].items()
-            if not v.get("ended") and not v.get("removed") and (k.startswith("cdt-") or k.startswith("tg-"))]
+            if not v.get("ended") and not v.get("removed") and not k.startswith("mets-")]
     start = st.d.get("req_cursor", 0) % max(len(todo), 1)
     for lid, v in todo[start:] + todo[:start]:          # по кругу: не успели — продолжим со следующего
         if time.time() > deadline:
             break
         try:
-            d = (tm.cdt_detail({"tradeId": lid[4:], "priceBegin": None}) if lid.startswith("cdt-") else
-                 tm.tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True))
+            if lid.startswith("cdt-"):
+                d = tm.cdt_detail({"tradeId": lid[4:], "priceBegin": None})
+            elif lid.startswith("tg-"):
+                d = tm.tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
+            else:       # Профит, НИС, Сканлот: статус (завершён/приостановлен) и заявки, если площадка их показывает
+                d = tm.fav_fetch(lid, {**v, "photos_done": True}, DIRECT_DIR, market=False)
             if d and tm.lot_state(d.get("status")):
                 lot_status(st, v, d["status"], tm.lot_state(d["status"]), d.get("requests"))
             elif d and d.get("requests") is not None:

@@ -424,8 +424,10 @@ def main():
         sys.exit("TORGI_BOT_TOKEN не задан (секрет репозитория)")
     me = requests.get(f"{API}/getMe", timeout=30).json()
     bot = me.get("result", {})
-    member = requests.get(f"{API}/getChatMember", params={"chat_id": CHAT, "user_id": bot.get("id")},
-                          timeout=30).json().get("result", {})
+    resp = requests.get(f"{API}/getChatMember", params={"chat_id": CHAT, "user_id": bot.get("id")}, timeout=30).json()
+    member = resp.get("result", {})
+    if not resp.get("ok"):   # «chat not found» — канал переименован/стал закрытым: нужен числовой id в TORGI_*_CHAT_ID
+        log(f"Telegram о канале {CHAT}: {resp.get('description')}")
     log(f"бот @{bot.get('username')}, в {CHAT}: {member.get('status')}, может постить: {member.get('can_post_messages')}")
     if member.get("status") != "administrator":
         sys.exit("бот не админ канала — публиковать нельзя")

@@ -1993,6 +1993,53 @@ def car_title(text):
     return f"{brand.replace('_', ' ').title()} {model.replace('_', ' ').replace('-', ' ').title()}" + (f", {car[2]}" if car[2] else "")
 
 
+def nis_fav_detail(lid):
+    """Лот НИС для «Моих лотов»: страница торгов → блок лота (график, статус, файлы с фото)."""
+    trade, lot = lid[4:].split("-")
+    page = _nis_trade_page(trade, 1)
+    if page is None:
+        return None
+    blocks, n = _nis_blocks(page), 2
+    pages = max([1] + [int(x) for x in re.findall(r"pagenum_send\((\d{1,3})\)", page)])
+    while lot not in blocks and n <= min(pages, 30):
+        more = _nis_trade_page(trade, n)
+        if more is None:
+            break
+        blocks.update(_nis_blocks(more))
+        n += 1
+    b = blocks.get(lot)
+    if not b:
+        return None
+    status = strip_html((re.search(r"<td class='label'>Статус торгов</td>\s*<td[^>]*>(.*?)</td>", b, re.S) or [None, ""])[1])
+    region = strip_html((re.search(r"<td class='label'>Регион</td><td>(.*?)</td>", page, re.S) or [None, ""])[1])
+    d = nis_detail({"trade": trade, "lot": lot, "code": "", "status": status}, b, region)
+    if not d:                   # график уже убран (торги закончились) — нужен хотя бы статус
+        return {"status": status}
+    head = page[:page.find("id='table_lot_")]
+    docs = nis_lot_docs(b, head, d["title"], len(blocks) == 1)
+    d["files"] = [x for x in docs if not x["url"].lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
+    d["photos"] = [x["url"] for x in docs if x["url"].lower().endswith((".jpg", ".jpeg", ".png", ".webp"))]
+    num = re.search(r"Идентификационный номер\s*(\d+-[А-ЯA-Z]{2,6})", strip_html(head))
+    d["trade"] = num.group(1) if num else trade
+    return d
+
+
+def scan_fav_detail(lid):
+    """Лот Сканлота для «Моих лотов». Адрес с любой маркой/моделью сайт перенаправляет на настоящий."""
+    path = f"/torgi/auto/car/lot/{lid[5:]}/"
+    d = scan_detail({"id": lid[5:], "path": path, "title": ""})
+    if d:
+        d["photos"] = [d["image"]] if d.get("image") else []
+        d["trade"] = d.get("code")
+        return d
+    try:                        # графика нет — торги, скорее всего, закончились: берём статус
+        r = requests.get(SCAN_BASE + path, headers={"User-Agent": UA}, timeout=60)
+    except requests.RequestException:
+        return None
+    m = re.search(r'<div class="trade-status[^"]*">(.*?)</div></div>', r.text, re.S) if r.ok else None
+    return {"status": strip_html(m.group(1))} if m else None
+
+
 def fav_fetch(lid, v, img_dir, market=True, files=False):
     """Всё по одному лоту: график, заявки, название, VIN, фото (если ещё не отправлены)."""
     d = None
@@ -2005,6 +2052,10 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
         d = tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
     elif lid.startswith("profit-"):
         d = profit_detail({"lot_id": lid.rsplit("-", 1)[-1], "path": profit_path(lid), "name": v.get("name", "")}, any_lot=True)
+    elif lid.startswith("nis-"):
+        d = nis_fav_detail(lid)
+    elif lid.startswith("scan-"):
+        d = scan_fav_detail(lid)
     if d and not d.get("schedule") and lot_state(d.get("status")):
         return {"status": d["status"], "closed": lot_state(d["status"]), "requests": d.get("requests")}   # торги прошли
     if not d or not d.get("schedule"):
