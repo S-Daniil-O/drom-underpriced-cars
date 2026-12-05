@@ -6,7 +6,7 @@
 
     python torgi/post_queue.py <папка очереди> <posted.json>
     python torgi/post_queue.py --cleanup <active.json> <posted.json>   # убрать неактуальные
-Переменные: TORGI_BOT_TOKEN, TORGI_CHAT_ID (по умолчанию @torgi_vrn_ss).
+Переменные: TORGI_BOT_TOKEN, TORGI_CHAT_ID (по умолчанию -1004451259528 — закрытый канал «ТОРГИ»).
 """
 import colorsys
 import io
@@ -27,7 +27,7 @@ BATCH_PAUSE_MIN = 15   # пауза между пачками, мин
 POST_PAUSE_SEC = 4     # пауза между постами, сек
 
 TOKEN = os.environ.get("TORGI_BOT_TOKEN", "")
-CHAT = os.environ.get("TORGI_CHAT_ID") or "@torgi_vrn_ss"
+CHAT = os.environ.get("TORGI_CHAT_ID") or "-1004451259528"
 API = f"https://api.telegram.org/bot{TOKEN}"
 
 

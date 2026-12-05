@@ -161,7 +161,7 @@ USE_PROFIT = True  # etp-profit.ru (Профит)
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/128.0 Safari/537.36")
 TG_TOKEN = os.environ.get("TORGI_BOT_TOKEN", "")
-TG_CHAT = os.environ.get("TORGI_CHAT_ID", "@torgi_vrn_ss")
+TG_CHAT = os.environ.get("TORGI_CHAT_ID", "-1004451259528")
 
 
 def log(msg):
