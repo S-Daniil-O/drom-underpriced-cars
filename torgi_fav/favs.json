@@ -1060,7 +1060,7 @@
    "topic": 339,
    "title": "Volkswagen Polo, 2017 · мин 322 т.р. · до 02.01 · №20",
    "min_price": 321750.0,
-   "requests": 0,
+   "requests": 1,
    "sched_msg": 647,
    "sched_text": "📊 <b>График снижения цены — лот №20</b>\nVolkswagen Polo, 2017\n\n<pre>✔️ 07.11–14.11     495 000 ₽\n✔️ 14.11–21.11     470 250 ₽\n✔️ 21.11–28.11     445 500 ₽\n▶️ 28.11–05.12     420 750 ₽\n   05.12–12.12     396 000 ₽\n   12.12–19.12     371 250 ₽\n   19.12–26.12     346 500 ₽\n   26.12–02.01     321 750 ₽</pre>\nСейчас: <b>420 750 ₽</b> до 05.12.2026 10:00\nМинимальная: <b>321 750 ₽</b>, приём заявок до 02.01.2027 10:00\n📭 Заявок нет",
    "photos_done": true,
@@ -1114,7 +1114,7 @@
    "files_done": true,
    "fresh_msg": 2989,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №20</b>\n\nVolkswagen Polo, 2017: 12 шт., медиана ~1 086 950 ₽ (от 859 000 ₽ до 1 270 000 ₽)\n• <a href=\"https://freshauto.ru/cars/volkswagen-polo-1358732/\">1 074 899 ₽</a> — Volkswagen Polo 2017, 170 тыс. км, 1.6 AT (110 л.с.)\n• <a href=\"https://freshauto.ru/cars/volkswagen-polo-1350813/\">1 099 000 ₽</a> — Volkswagen Polo 2017, 148 тыс. км, 1.6 AT (110 л.с.)\n• <a href=\"https://freshauto.ru/cars/volkswagen-polo-1360932/\">1 125 000 ₽</a> — Volkswagen Polo 2017, 88 тыс. км, 1.6 MT (110 л.с.)\n\nЦена лота сейчас 420 750 ₽: дешевле FRESH на 666 200 ₽ (61%)\nМинимальная по графику 321 750 ₽: дешевле FRESH на 765 200 ₽ (70%)\n\n<a href=\"https://freshauto.ru/cars/used/volkswagen/polo/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "req_max": 0
+   "req_max": 1
   },
   "cdt-388601": {
    "n": 21,
@@ -8419,7 +8419,7 @@
   "-1003489771210": "дорогие лоты"
  },
  "audit_day": "2026-12-04",
- "req_cursor": 48447,
+ "req_cursor": 48473,
  "ap_day": {
   "date": "2026-12-01",
   "n": 2
