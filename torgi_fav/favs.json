@@ -8287,7 +8287,9 @@
    "mileage": 413000,
    "ap_ok": true,
    "vc_msg": 2975,
-   "vc_text": "🔎 <b>Проверка по VIN — лот №102</b>\n<code>XW8AN2NE0KH007528</code>\n\n✅ Лизинг не найден\n🔨 Других торгов с этим VIN нет\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>"
+   "vc_text": "🔎 <b>Проверка по VIN — лот №102</b>\n<code>XW8AN2NE0KH007528</code>\n\n✅ Лизинг не найден\n🔨 Других торгов с этим VIN нет\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
+   "ended": true,
+   "removed": true
   },
   "cdt-398903": {
    "n": 103,
@@ -8798,7 +8800,7 @@
    "ap_ok": true
   }
  },
- "offset": 177675075,
+ "offset": 177675076,
  "seq": 109,
  "forum": -1004498088083,
  "owners": [
