@@ -10887,7 +10887,7 @@
   "https://auto.drom.ru/voronezh/lada/granta/265813156.html": {
     "posted_at": "2026-12-02T18:20:28.117094+00:00",
     "message_id": 774,
-    "deleted_at": null,
+    "deleted_at": "2026-12-05T18:22:49.993600+00:00",
     "brand": "Лада",
     "model": "Гранта",
     "year": 2012,
@@ -10902,7 +10902,7 @@
   "https://auto.drom.ru/voronezh/lada/kalina/183097432.html": {
     "posted_at": "2026-12-02T18:20:30.476570+00:00",
     "message_id": 775,
-    "deleted_at": null,
+    "deleted_at": "2026-12-05T18:22:51.388720+00:00",
     "brand": "Лада",
     "model": "Калина",
     "year": 2010,
@@ -11093,5 +11093,20 @@
     "mileage_km": 27226,
     "owners_display": "3",
     "image_url": "https://s.auto.drom.ru/photo/v2/xi0tidLPQ_wiKEg4-DCQUPVWn4NjU1lDnh4lRpCnzbDAv9Dp2lPhIE-Vp-kz_80H38M9X8y0ZRZXpbGu/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2107/328222431.html": {
+    "posted_at": "2026-12-05T18:26:11.112744+00:00",
+    "message_id": 788,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2107",
+    "year": 2001,
+    "price": 110000,
+    "median_price": 142474.13625,
+    "median_sample_size": 1511,
+    "price_rating": "нормальная цена",
+    "mileage_km": 92300,
+    "owners_display": "3",
+    "image_url": "https://s.auto.drom.ru/photo/v2/FX3Ly4GGp9SzkaB68xU7nEXmMC_rjcDA5IkjwsrBdTQ4Is9rtjoNoZHjtyequpxH0N2MP7kc9ac02r9P/gen272wb.jpg"
   }
 }
