@@ -1530,6 +1530,24 @@ def discount(d):
     return 1 - d["min_price"] / d["market"]["price"]
 
 
+BUY_STEP_FROM_END = 3   # «ТОРГИ»: обычно выкупают на 3-й с конца ступени — до самой нижней цены не доходит
+
+
+def buy_price(d):
+    """Цена, по которой лот реально выкупают: 3-я с конца ступень графика; в коротких торгах
+    (не больше 3 ступеней) и без графика — минимальная."""
+    levels = sorted({r[2] for r in d.get("schedule") or [] if len(r) > 2 and r[2]}, reverse=True)
+    if len(levels) <= BUY_STEP_FROM_END:
+        return d.get("min_price") or (levels[-1] if levels else None)
+    return levels[-BUY_STEP_FROM_END]
+
+
+def buy_ok(d):
+    """Для «ТОРГИ»: ниже рынка по цене выкупа (порог как раньше для минимальной цены)."""
+    bp = buy_price(d)
+    return bool(bp) and bp < d["market"]["price"] * (NIS_MAX_RATIO if d["source"] in SOFT_SOURCES else MAX_RATIO)
+
+
 def _region_hits(d, names):
     """Регион лота среди names: точно по названию региона площадки, иначе по адресу —
     только «<Имя> обл…» или «г <город>» (а не любое вхождение, вроде «ул Орловская»)."""
@@ -1559,7 +1577,7 @@ def _is_moscow_city(d):
 
 def tags(d, hot=False):
     """Хэштеги поста (по ним работает поиск из закреплённого сообщения):
-    регион, ценовой диапазон минимальной цены, площадка, суперцена;
+    регион, ценовой диапазон (в «ТОРГИ» — цены выкупа, в горящих — минимальной), площадка, суперцена;
     для горящих — #горящие, #беззаявок (заявок нет), #последнийшанс."""
     out = []
     if _region_hits(d, [HOME_REGION]):
@@ -1570,9 +1588,10 @@ def tags(d, hot=False):
         out.append("#Москва")
     elif _region_hits(d, ["Московская"]):
         out.append("#МосковскаяОбласть")
-    if discount(d) >= SUPER_DISCOUNT:
+    price = d["min_price"] if hot else (buy_price(d) or d["min_price"])   # «ТОРГИ» — по цене выкупа
+    if 1 - price / d["market"]["price"] >= SUPER_DISCOUNT:
         out.append("#суперцена")
-    out.append(next((t for lim, t in PRICE_TAGS if d["min_price"] <= lim), "#от1млн"))
+    out.append(next((t for lim, t in PRICE_TAGS if price <= lim), "#от1млн"))
     if d.get("source") in SOURCE_TAGS:
         out.append(SOURCE_TAGS[d["source"]])
     if hot:
@@ -1708,7 +1727,8 @@ def hot_caption(d):
 
 # ---------------------------------------------------------------- Telegram
 def caption(d):
-    disc = round((1 - d["min_price"] / d["market"]["price"]) * 100)
+    bp = buy_price(d) or d["min_price"]
+    disc = round((1 - bp / d["market"]["price"]) * 100)
     lines = [
         super_line(d),
         f"🔨 {d['car_name']}" + ("" if d.get("year") else " (год не указан — проверьте в лоте)"),
@@ -1719,9 +1739,10 @@ def caption(d):
         f"Начальная цена: {money(d['start_price'])}" if d.get("start_price") else None,
         f"Текущая цена: {money(d['current_price'])}" if d.get("current_price") else None,
         f"Минимальная (конечная) цена: {money(d['min_price'])}",
+        f"🎯 Ориентир выкупа (3-я цена с конца): {money(bp)}" if bp != d["min_price"] else None,
         f"Рыночная цена: ~{money(d['market']['price'])} (Drom, медиана {d['market']['n']} похожих"
         + (f": {d['market']['matched']})" if d["market"].get("matched") else ", только марка/модель/год)"),
-        f"🔥 Ниже рынка на {disc}%",
+        f"🔥 Ниже рынка на {disc}%" + (" по цене выкупа" if bp != d["min_price"] else ""),
         "",
         "📝 " + (d.get("description") or d["title"] if d["source"] == "МЭТС" else d["title"])[:350],
         "📷 На площадке нет фото — спросите у организатора торгов (контакты в карточке лота)"
@@ -2421,10 +2442,14 @@ def main():
     queue_dir = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--queue=")), None)
     if queue_dir:
         all_deals = deals          # горящие ищем среди всех: перепроверка ниже касается только очереди своего канала
+        # «ТОРГИ» — по цене выкупа (3-я с конца ступень), «Крайние предложения» — как раньше, по минимальной
+        main = [d for d in deals if buy_ok(d)]
+        log(f"«ТОРГИ»: ниже рынка по цене выкупа (3-я с конца) — {len(main)} из {len(deals)}")
         if "--source=scan" in sys.argv:
             done = json.loads(POSTED_FILE.read_text()) if POSTED_FILE.exists() else {}
-            deals = scan_recheck(deals, done, (limit or MAIN_DAILY_LIMIT) * 2)
-        write_queue(deals, Path(queue_dir), limit or MAIN_DAILY_LIMIT)
+            main = [d for d in scan_recheck(main, done, (limit or MAIN_DAILY_LIMIT) * 2) if buy_ok(d)]
+            deals = main           # дальше для Сканлота горящие всё равно берутся из all_deals
+        write_queue(main, Path(queue_dir), limit or MAIN_DAILY_LIMIT)
         hot_dir = next((a.split("=", 1)[1] for a in sys.argv if a.startswith("--queue-hot=")), None)
         if hot_dir:
             for d in deals:   # график МЭТС есть только в карточке лота
