@@ -278,6 +278,13 @@ def lot_state(status):
     return None
 
 
+def lot_over(lot):
+    """Последний период графика уже закончился (приём заявок по лоту завершён)."""
+    from datetime import datetime
+    end = lot_end(lot)
+    return bool(end) and datetime.fromisoformat(end) < datetime.now()
+
+
 def cdt_requests(obj):
     """Число заявок, как его показывает площадка: сумма по периодам (partRequestsPublic495).
     Общий счётчик allPartReqCount считает и отозванные/неподанные заявки (лот 397643: там 1, по периодам 0),
@@ -2249,6 +2256,14 @@ def main():
         if len(uniq) != len(lots):
             log(f"Убраны повторы лотов: {len(lots) - len(uniq)}")
         lots = list(uniq.values())
+        # только живые торги: статус площадки «завершены / продано / отменены / не состоялись» или график
+        # уже кончился — не публикуем, и в active.json их нет (уже вышедшие посты очистка пометит #завершено)
+        over = [lot for lot in lots if lot_state(lot.get("status")) == "closed" or lot_over(lot)]
+        if over:
+            log(f"Торги уже прошли (статус площадки или конец графика): {len(over)} — не публикуются; "
+                f"{collections.Counter(lot['source'] for lot in over)}")
+        over_ids = {lot["id"] for lot in over}
+        lots = [lot for lot in lots if lot["id"] not in over_ids]
         # снимок собранного — для «дорогих лотов» (lux.py), чтобы не опрашивать площадки второй раз
         if not only_scan:
             (DATA / f"last_lots_{'nis' if only_nis else 'main'}.json").write_text(json.dumps(lots, ensure_ascii=False))
@@ -2261,6 +2276,10 @@ def main():
         if active_path:
             write_active(lots, Path(active_path))
             write_status(Path(active_path).parent / "status.json")
+        paused = [lot for lot in lots if lot_state(lot.get("status")) == "paused"]
+        if paused:     # приём заявок остановлен (рассматривают заявку) — пост сейчас не нужен, но лот не снят
+            log(f"Приём заявок остановлен (обработка заявок / приостановлены): {len(paused)} — не публикуются")
+            lots = [lot for lot in lots if lot_state(lot.get("status")) != "paused"]
         lots = [lot for lot in lots if lot["km"] is not None and lot["km"] <= MAX_KM]
         if not lots:
             log("Ни одна площадка не ответила — сбор пропущен. Проверьте интернет/VPN "
