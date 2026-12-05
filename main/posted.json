@@ -5512,7 +5512,7 @@
   "https://auto.drom.ru/voronezh/lada/xray/780165512.html": {
     "posted_at": "2026-12-02T21:35:42.425276+00:00",
     "message_id": 398,
-    "deleted_at": null,
+    "deleted_at": "2026-12-05T21:37:37.031902+00:00",
     "brand": "Лада",
     "model": "Х-рей",
     "year": 2018,
@@ -5688,5 +5688,20 @@
     "mileage_km": 71200,
     "owners_display": "2",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/15268379/6c75a188c8e294e4ee2ad432da9b8a1f/1200x900n"
+  },
+  "autoru_1161063360-a4813fb2": {
+    "posted_at": "2026-12-05T21:40:20.689863+00:00",
+    "message_id": 410,
+    "deleted_at": null,
+    "brand": "Lada (ВАЗ)",
+    "model": "Granta",
+    "year": 2018,
+    "price": 509000,
+    "median_price": 607537.775,
+    "median_sample_size": 27,
+    "price_rating": null,
+    "mileage_km": 159700,
+    "owners_display": "1",
+    "image_url": "https://avatars.avto.ru/get-autoru-vos/22421969/399944b6e38825b4ca3f8d80648c968a/1200x900n"
   }
 }
