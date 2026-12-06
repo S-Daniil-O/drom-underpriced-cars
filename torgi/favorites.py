@@ -1024,7 +1024,8 @@ def update_vincheck(st, lid, v, res):
 
 
 AP_PER_DAY = 15        # предел платных проверок в сутки (~36 ₽ каждая) — защита от случайных нажатий
-AP_LOW_BALANCE = 60    # предупредить владельца, когда на счёте apipoint меньше
+AP_COST = 36           # ₽ за одну проверку лота (по VIN + по госномеру)
+AP_LOW_BALANCE = 3 * AP_COST  # предупредить владельца, когда на счёте apipoint меньше
 
 
 WANTS_PER_USER = 10
@@ -1098,6 +1099,7 @@ def apipoint_one(st, v):
             d = apipoint.history(v["vin"])
         except (requests.RequestException, ValueError) as e:
             log(f"apipoint история, лот №{v['n']}: {type(e).__name__}")
+    paid = d is None             # VIN-ответ платный (не из истории) — тогда запрос по госномеру входит в ту же проверку
     if d is None:
         cnt["n"] += 1            # учесть до запроса: при сбое деньги могли списаться
         st.dirty = True
@@ -1117,12 +1119,19 @@ def apipoint_one(st, v):
         log(f"apipoint лот №{v['n']}: неверный ответ ({type(e).__name__})")
         return "apipoint.ru прислал ответ, который не удалось разобрать. Повторное нажатие возьмёт его из истории бесплатно."
     # второй запрос — по госномеру (из текста лота или из техосмотров): такси, каршеринг, фото, объявления
-    plate = apipoint.norm_plate(v.get("plate")) or f.get("plate")
+    # номер из ответов по VIN (техосмотры, фото) надёжнее номера из текста объявления — берём его первым
+    plate = apipoint.norm_plate(f.get("plate")) or apipoint.norm_plate(v.get("plate"))
     if plate:
         f["plate"] = plate
         dp = None
         try:
-            dp = apipoint.history(None, apipoint.PLATE_SOURCES, plate=plate) or apipoint.call(None, apipoint.PLATE_SOURCES, plate=plate)
+            dp = apipoint.history(None, apipoint.PLATE_SOURCES, plate=plate)
+            if not dp and (paid or cnt["n"] < AP_PER_DAY):
+                if not paid:     # VIN взят из истории бесплатно — платный запрос по номеру считаем отдельно
+                    cnt["n"] += 1
+                    st.dirty = True
+                    st.save()
+                dp = apipoint.call(None, apipoint.PLATE_SOURCES, plate=plate)
         except (requests.RequestException, ValueError) as e:
             log(f"apipoint по госномеру, лот №{v['n']}: {str(e)[:120]}")
         if dp:
@@ -1177,7 +1186,7 @@ def apipoint_one(st, v):
         st.d["ap_low"] = day
         for uid in st.d.get("owners", []):
             tg("sendMessage", chat_id=uid, text=f"💳 На счёте apipoint.ru осталось {bal} ₽ — примерно на "
-                                                f"{bal // 12} проверок. Пополните, чтобы кнопка «Проверить по VIN» работала.")
+                                                f"{int(bal // AP_COST)} проверок. Пополните, чтобы кнопка «Проверить по VIN» работала.")
     st.save()
     return None
 

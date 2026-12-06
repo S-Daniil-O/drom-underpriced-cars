@@ -5,6 +5,7 @@
 """
 import io
 import os
+import re
 from datetime import datetime, timedelta
 from xml.sax.saxutils import escape
 
@@ -21,6 +22,17 @@ from reportlab.platypus import Image, KeepTogether, Paragraph, SimpleDocTemplate
 
 FONTS = [("/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf"),
          ("/System/Library/Fonts/Supplemental/Arial.ttf", "/System/Library/Fonts/Supplemental/Arial Bold.ttf")]
+_URL = re.compile(r"https://[^\s'\"<>]+")
+
+
+def _a(url, text):
+    """Ссылка в PDF только на обычный https-адрес; кавычки и разметка внутри href не пропускаются."""
+    url = str(url or "")
+    if not _URL.fullmatch(url):
+        return text
+    return f"<a href='{escape(url, {chr(39): '&#39;', chr(34): '&quot;'})}' color='#2563eb'>{text}</a>"
+
+
 GREEN, RED, GREY, INK = colors.HexColor("#1a9b4b"), colors.HexColor("#d83a2e"), colors.HexColor("#6b7280"), colors.HexColor("#111827")
 MAX_IMG = 3_000_000
 
@@ -162,7 +174,7 @@ def build(v, f, lot_url=None):
     name = v.get("name") if v.get("name") and not str(v["name"]).startswith("http") else (f"{model}, {year}" if model else "Автомобиль")
     out = [P(f"Отчёт об истории: {e(str(name))}", "h1"),
            P(f"Сформирован {datetime.now():%d.%m.%Y} по VIN: <b>{e(v.get('vin') or '')}</b> · лот №{v['n']}"
-             + (f" · <a href='{e(lot_url)}' color='#2563eb'>страница торгов</a>" if lot_url else ""), "sub")]
+             + (" · " + _a(lot_url, "страница торгов") if _URL.fullmatch(str(lot_url or "")) else ""), "sub")]
 
     owners = f.get("owner_periods") or [{"who": a, "from": _iso(b) or b, "to": _iso(c) if c else None, "region": "", "op": ""}
                                         for a, b, c in f.get("owners") or []]
@@ -264,7 +276,7 @@ def build(v, f, lot_url=None):
     if f.get("leasing"):
         out.append(status(f"Лизинг: записей на Федресурсе — {len(f['leasing'])}", "warn"))
         for x in f["leasing"][:4]:
-            link = f" · <a href='{e(x['link'])}' color='#2563eb'>сообщение</a>" if x.get("link") else ""
+            link = " · " + _a(x["link"], "сообщение") if _URL.fullmatch(str(x.get("link") or "")) else ""
             out.append(P(f"{e(_d(x['date']))} — {e(x['who'] or '?')}{link}"))
     else:
         out.append(status("Лизинг не обнаружен", "ok"))
@@ -358,7 +370,7 @@ def build(v, f, lot_url=None):
     for b in bids:
         st_ = "не состоялись" if b.get("failed") else str(b.get("status") or "").lower()
         head = f"{_d(_iso(b.get('start')))} – {_d(_iso(b.get('finish')))} · торги по банкротству, {str(b.get('type') or '').lower()}, {st_}"
-        link = f" · <a href='{e(b['url'])}' color='#2563eb'>{e(b.get('number') or 'Федресурс')}</a>" if b.get("url") else ""
+        link = " · " + _a(b["url"], e(b.get("number") or "Федресурс")) if _URL.fullmatch(str(b.get("url") or "")) else ""
         out.append(P("<b>" + e(head) + "</b>" + link + (f"<br/><font color='#6b7280'>{e(b.get('place') or '')}</font>" if b.get("place") else "")))
     for o in f["offers"][:8]:
         bits = [f"{o['date']:%d.%m.%Y}" if o["date"] else "", o["city"],
@@ -366,7 +378,7 @@ def build(v, f, lot_url=None):
                 o.get("volume") or "", f"{o['hp']} л.с." if o.get("hp") else "", "продано" if o.get("sold") else ""]
         head = ", ".join(e(b) for b in bits if b)
         if o["url"]:
-            head = f"<a href='{e(o['url'])}' color='#2563eb'>{head}</a>"
+            head = _a(o["url"], head)
         block = [P("<b>" + head + "</b>")]
         if o.get("descr"):
             block.append(NOTE(o["descr"]))
