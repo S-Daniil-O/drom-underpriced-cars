@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-06T20:23:03.676632+00:00"
+"seen_at": "2026-12-06T20:34:14.048350+00:00"
 },
 {
 "ad_id": "autoru_1161075727-6acd3b3d",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Ольховатка",
-"seen_at": "2026-12-06T20:23:03.676556+00:00"
+"seen_at": "2026-12-06T20:34:14.048288+00:00"
 },
 {
 "ad_id": "autoru_1161088880-adee6506",
@@ -45,7 +45,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-06T20:11:42.844400+00:00"
+"seen_at": "2026-12-06T20:34:01.040226+00:00"
+},
+{
+"ad_id": "autoru_1161096675-f50be2b4",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2110",
+"year": 2005,
+"price": 200000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2110/1161096675-f50be2b4/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20009446/b687bd9b72205c434587610ec56bbdf0/1200x900n",
+"mileage_km": 190000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-06T20:34:01.040159+00:00"
 },
 {
 "ad_id": "autoru_1161094669-e80e587b",
