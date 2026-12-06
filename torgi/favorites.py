@@ -247,13 +247,13 @@ def kb(*rows):
 
 
 def kb_main(n):
-    return kb([("🔎 Отчёт по VIN, PDF (~11 ₽)", f"vin:{n}")],
+    return kb([("🔎 Отчёт по VIN, PDF (~36 ₽)", f"vin:{n}")],
               [("🔓 Ограничения и залог — бесплатно на сайтах", f"restrict:{n}")],
               [("🗑 Удалить лот", f"del:{n}")])
 
 
 def kb_vin(n, again=False):
-    return kb([("✅ " + ("Да, проверить ещё раз" if again else "Да, проверить") + " (~11 ₽)", f"vinok:{n}"), ("Отмена", f"no:{n}")])
+    return kb([("✅ " + ("Да, проверить ещё раз" if again else "Да, проверить") + " (~36 ₽)", f"vinok:{n}"), ("Отмена", f"no:{n}")])
 
 
 
@@ -390,7 +390,7 @@ def handle_button(st, q, allowed):
         if not r.get("ok"):
             log(f"кнопка VIN лота №{n}: подтверждение не показалось ({r.get('description')})")
         tg("answerCallbackQuery", callback_query_id=q["id"], show_alert="true",
-           text=("Лот уже проверялся. " if v.get("ap_ok") else "") + "Нажмите под карточкой «✅ Да, проверить», чтобы запустить проверку (~11 ₽).")
+           text=("Лот уже проверялся. " if v.get("ap_ok") else "") + "Нажмите под карточкой «✅ Да, проверить», чтобы запустить проверку (~36 ₽).")
     elif m.group(1) == "vinok":
         tg("editMessageReplyMarkup", chat_id=origin, message_id=msg.get("message_id"), reply_markup=kb_main(n))
         tg("answerCallbackQuery", callback_query_id=q["id"], text=f"Проверяю лот №{n} по VIN, это до 3 минут…")
@@ -422,11 +422,11 @@ def handle_button(st, q, allowed):
 def add_buttons(st):
     """Кнопки на карточках лотов — добавить недостающие и обновить до последнего набора."""
     for v in st.d["lots"].values():
-        if v.get("removed") or v.get("btn") == 4 or (v.get("btn") and v.get("ended")):
+        if v.get("removed") or v.get("btn") == 5 or (v.get("btn") and v.get("ended")):
             continue
         first = not v.get("btn")
         r = tg("editMessageReplyMarkup", chat_id=home(v), message_id=v["card"], reply_markup=kb_main(v["n"]))
-        v["btn"] = 4           # 4 — кнопка «Ограничения и залог» со ссылками на бесплатные сайты
+        v["btn"] = 5           # 5 — цена отчёта по VIN ~36 ₽ (было ~11 ₽); 4 — «Ограничения и залог»
         st.dirty = True
         # у карточек из пересланных постов следом идёт строка «МОЙ ЛОТ»
         if first and (v.get("vin") or v.get("forwarded") or not str(v.get("name", "")).startswith("http")):
@@ -1023,7 +1023,7 @@ def update_vincheck(st, lid, v, res):
     st.dirty = True
 
 
-AP_PER_DAY = 15        # предел платных проверок в сутки (~11 ₽ каждая) — защита от случайных нажатий
+AP_PER_DAY = 15        # предел платных проверок в сутки (~36 ₽ каждая) — защита от случайных нажатий
 AP_LOW_BALANCE = 60    # предупредить владельца, когда на счёте apipoint меньше
 
 
