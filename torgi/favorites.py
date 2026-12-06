@@ -1116,6 +1116,27 @@ def apipoint_one(st, v):
     except (TypeError, ValueError, KeyError, AttributeError) as e:
         log(f"apipoint лот №{v['n']}: неверный ответ ({type(e).__name__})")
         return "apipoint.ru прислал ответ, который не удалось разобрать. Повторное нажатие возьмёт его из истории бесплатно."
+    # второй запрос — по госномеру (из текста лота или из техосмотров): такси, каршеринг, фото, объявления
+    plate = apipoint.norm_plate(v.get("plate")) or f.get("plate")
+    if plate:
+        f["plate"] = plate
+        dp = None
+        try:
+            dp = apipoint.history(None, apipoint.PLATE_SOURCES, plate=plate) or apipoint.call(None, apipoint.PLATE_SOURCES, plate=plate)
+        except (requests.RequestException, ValueError) as e:
+            log(f"apipoint по госномеру, лот №{v['n']}: {str(e)[:120]}")
+        if dp:
+            try:
+                apipoint.plate_facts(dp, f)
+            except (TypeError, ValueError, KeyError, AttributeError) as e:
+                log(f"apipoint по госномеру, лот №{v['n']}: не разобран ({type(e).__name__})")
+    f["bids"] = v.get("vc_bids") or []
+    if not f.get("leasing") and v.get("vc_lease"):
+        # лизинг из бесплатной проверки Федресурса (iMac); прекращённые договоры отмечаем
+        f["leasing"] = [{"date": apipoint._isodate(x.get("date")),
+                         "who": (x.get("who") or "?") + (" — договор прекращён" if str(x.get("type") or "").startswith("Stop") else ""),
+                         "link": x.get("link") if str(x.get("link") or "").startswith("https://fedresurs.ru/") else None}
+                        for x in v["vc_lease"]]
     if f.get("bad"):
         log(f"apipoint лот №{v['n']}: не разобраны части: {', '.join(f['bad'])}")
     km = f.get("mileage") or (f["history"][-1][1] if f["history"] else None)
@@ -1472,6 +1493,9 @@ def check(st, live, img_dir):
         if info.get("vin") and not v.get("vin"):
             v["vin"] = info["vin"]
             st.dirty = True
+        if info.get("plate") and v.get("plate") != info["plate"]:
+            v["plate"] = info["plate"]        # госномер из текста лота — для отчёта по VIN
+            st.dirty = True
         if info.get("mileage") and v.get("mileage") != info["mileage"]:
             v["mileage"] = info["mileage"]
             st.dirty = True
@@ -1512,6 +1536,17 @@ def check(st, live, img_dir):
             drop_vincheck(st, v)       # пустое сообщение от прежней версии (проверка с GitHub) — убрать
         vc = info.get("vincheck")      # проверку делает только iMac: Федресурс не пускает серверы GitHub
         if vc and vin_check.useful(vc):
+            # прошлые торги и лизинг (Федресурс, с iMac) — для PDF-отчёта
+            bids = [{k: i.get(k) for k in ("start", "finish", "number", "type", "status", "failed", "place", "url")}
+                    for i in (vc.get("biddings") or {}).get("items") or []][-10:]
+            if bids != v.get("vc_bids"):
+                v["vc_bids"] = bids
+                st.dirty = True
+            lease = [{"date": i.get("date"), "who": i.get("lessor"), "link": i.get("url"), "type": i.get("type")}
+                     for i in (vc.get("leasing") or {}).get("items") or []][-10:]
+            if lease != v.get("vc_lease"):
+                v["vc_lease"] = lease          # лизинг для PDF — бесплатно, вместо платного источника fedresurs
+                st.dirty = True
             try:
                 update_vincheck(st, lid, v, vc)
             except (TypeError, ValueError, KeyError, AttributeError, IndexError) as e:

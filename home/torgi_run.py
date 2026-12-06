@@ -50,7 +50,7 @@ def self_update():
     try:
         subprocess.run(["git", "-C", CODE_REPO, "pull", "-q", "--ff-only", "origin", "main"],
                        check=True, capture_output=True, text=True, timeout=120)
-        for name in ("torgi_monitor.py", "vin_check.py", "lux.py", "etp_profit_ca.pem"):   # vin_check.py — проверка VIN для «Моих лотов», lux.py — «дорогие лоты»
+        for name in ("torgi_monitor.py", "vin_check.py", "lux.py", "etp_profit_ca.pem", "apipoint.py"):   # vin_check.py — проверка VIN для «Моих лотов», lux.py — «дорогие лоты»
             shutil.copy2(os.path.join(CODE_REPO, "torgi", name), os.path.join(WORK, name))
         new_run = os.path.join(CODE_REPO, "home", "torgi_run.py")
         me = os.path.join(HERE, "torgi_run.py")

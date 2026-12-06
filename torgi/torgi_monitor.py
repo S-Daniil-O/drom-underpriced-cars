@@ -2067,6 +2067,15 @@ def scan_fav_detail(lid):
     return {"status": strip_html(m.group(1))} if m else None
 
 
+def _lot_plate(text):
+    """Госномер из текста лота — для платного отчёта (такси, каршеринг, фото по номеру)."""
+    try:
+        import apipoint
+        return apipoint.plate_from_text(text)
+    except ImportError:
+        return ""
+
+
 def fav_fetch(lid, v, img_dir, market=True, files=False):
     """Всё по одному лоту: график, заявки, название, VIN, фото (если ещё не отправлены)."""
     d = None
@@ -2097,6 +2106,7 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
     out = {"schedule": [list(r[:4]) for r in d["schedule"]], "requests": d.get("requests"),
            "name": name, "vin": vin, "trade": d.get("trade"),
            "status": d.get("status"), "closed": lot_state(d.get("status")),
+           "plate": _lot_plate(text),
            "mileage": d.get("mileage") or parse_specs(text).get("mileage")}
     if files and not v.get("files_done"):    # файлы лота (большие PDF) — только бот: ТоргГрупп открывается с GitHub
         got = []

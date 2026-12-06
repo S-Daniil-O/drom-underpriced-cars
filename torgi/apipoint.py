@@ -12,7 +12,29 @@ from datetime import datetime
 import requests
 
 URL = "https://apipoint.ru/api/call"
-SOURCES = "probeg,probeg2,eaisto,dtp,gibddhistory,zalog,offerbyvin,pic,gai"   # gai — ограничения ГИБДД (с номерами ИП)
+# Отчёт «как у Дрома»: всё по VIN одним запросом (25,70 ₽), потом по госномеру (9,90 ₽).
+# api — владельцы с регионами, ПТС, номер двигателя, ограничения и ДТП (формат описан, в отличие от gai);
+# vindecode — расшифровка; elpts — электронный ПТС. Лизинг — бесплатно с iMac (vin_check, Федресурс).
+# Убраны по решению владельца (12.2026): gost, fedresurs, notary, customs, utilization — их разбор оставлен,
+# вернуть источник = дописать его сюда.
+SOURCES = "probeg,probeg2,eaisto,dtp,gibddhistory,zalog,offerbyvin,pic,api,vindecode,elpts"
+PLATE_SOURCES = "taxi,carshering,nomerogram,offerbygosnum"     # по госномеру: такси, каршеринг, фото, объявления
+PLATE = re.compile(r"[АВЕКМНОРСТУХ]\d{3}[АВЕКМНОРСТУХ]{2}\d{2,3}")
+_LAT = str.maketrans("ABEKMHOPCTYX", "АВЕКМНОРСТУХ")
+PLATE_IN_TEXT = re.compile(
+    r"(?:г\.?\s*р\.?\s*з|грз|г/н|гос\.?\s*(?:рег\.?\s*)?(?:номер|знак|№)|рег(?:истрационный)?\.?\s*(?:номер|знак))"
+    r"[^А-ЯA-Z0-9]{0,20}([АВЕКМНОРСТУХABEKMHOPCTYX]\s?\d{3}\s?[АВЕКМНОРСТУХABEKMHOPCTYX]{2}\s?\d{2,3})", re.I)
+
+
+def norm_plate(s):
+    m = PLATE.search(re.sub(r"[\s\-]", "", str(s or "").upper()).translate(_LAT))
+    return m.group(0) if m and not m.group(0)[1:4] == "000" else ""
+
+
+def plate_from_text(text):
+    """Госномер из текста лота («ГРЗ», «гос номер», «рег. знак», «г/н»…)."""
+    m = PLATE_IN_TEXT.search(text or "")
+    return norm_plate(m.group(1)) if m else ""
 RESTRICT_SOURCES = "gai,zalog"   # официальная проверка ГИБДД: ограничения на регистрацию, розыск + залог заново
 VIN = re.compile(r"[A-HJ-NPR-Z0-9]{17}")
 # номер исполнительного производства ФССП: 123456/24/36001-ИП или старый 1234/13/01/36
@@ -26,17 +48,26 @@ def ip_numbers(raw):
 SITES = r"(?:[\w-]+\.)*(?:drom|auto|avito)\.ru/"
 PHOTO = re.compile(r"https://(?:apipoint\.ru/trk/|" + SITES + r")[\w./?=&%-]+")
 OFFER = re.compile(r"https://" + SITES + r"[\w./?=&%-]*")   # ссылки на объявления — только эти площадки
+NOMEROGRAM = re.compile(r"https://(?:[\w-]+\.)*nomerogram\.ru/[\w./?=&%-]+")
 
 
 def token():
     return os.environ.get("APIPOINT_TOKEN", "").strip()
 
 
-def call(vin, sources=SOURCES):
-    """Один запрос по заданным источникам. None — сбой (повторить позже), dict — ответ (деньги списаны)."""
-    if not token() or not VIN.fullmatch(vin or ""):
-        return None
-    r = requests.post(URL, json={"sources": sources, "vin": vin}, timeout=240,
+def call(vin, sources=SOURCES, plate=None):
+    """Один запрос по заданным источникам. None — сбой (повторить позже), dict — ответ (деньги списаны).
+    С plate — запрос по госномеру (у источников разные имена параметра, передаём все)."""
+    if plate:
+        if not token() or not PLATE.fullmatch(plate):
+            return None
+        body = {"sources": sources, "gosnumber": plate, "gosNumber": plate, "regNum": plate,
+                "number": plate, "method": "checknumber"}
+    else:
+        if not token() or not VIN.fullmatch(vin or ""):
+            return None
+        body = {"sources": sources, "vin": vin}
+    r = requests.post(URL, json=body, timeout=240,
                       headers={"Authorization": f"Bearer {token()}", "Accept": "application/json"})
     if r.status_code != 200:
         raise requests.RequestException(f"apipoint: HTTP {r.status_code}")
@@ -71,9 +102,9 @@ def _date(x):
     return None
 
 
-def history(vin, sources=SOURCES):
-    """Уже оплаченный ответ по этому VIN и набору источников из истории apipoint (бесплатно) или None."""
-    if not token() or not VIN.fullmatch(vin or ""):
+def history(vin, sources=SOURCES, plate=None):
+    """Уже оплаченный ответ по этому VIN (или госномеру) и набору источников из истории apipoint (бесплатно) или None."""
+    if not token() or not (PLATE.fullmatch(plate or "") if plate else VIN.fullmatch(vin or "")):
         return None
     r = requests.post("https://apipoint.ru/api/history", json={"limit": "50"}, timeout=60,
                       headers={"Authorization": f"Bearer {token()}", "Accept": "application/json"})
@@ -83,7 +114,8 @@ def history(vin, sources=SOURCES):
     for c in r.json().get("calls") or []:
         o = c.get("options") or {}
         resp = c.get("response")
-        if o.get("vin") == vin and need <= set(str(o.get("sources", "")).split(",")) and isinstance(resp, dict):
+        same = o.get("gosnumber") == plate if plate else o.get("vin") == vin
+        if same and need <= set(str(o.get("sources", "")).split(",")) and isinstance(resp, dict):
             return {"result": resp, "price": "0"}
     return None
 
@@ -107,7 +139,10 @@ def facts(d):
     """Ответ apipoint → короткие факты для сообщения, карточки и PDF."""
     f = {"price": d.get("price"), "balance": d.get("balance"), "mileage": None, "history": [], "rollback": False,
          "offers": [], "dtp": [], "dtp_known": False, "owners": [], "zalog": None, "photos": [], "vehicle": {}, "to": [],
-         "restrictions": None, "restriction_list": [], "wanted": None, "ip_numbers": []}
+         "restrictions": None, "restriction_list": [], "wanted": None, "ip_numbers": [],
+         "plate": "", "pts": {}, "owner_periods": [], "pledges": [], "leasing": [], "decode": {}, "recalls": [],
+         "recalls_known": False, "utilization": None, "customs": [], "customs_known": False, "elpts": None,
+         "to_cards": [], "taxi": None, "carsharing": None, "plate_photos": []}
     hist = []
 
     def probeg():
@@ -129,6 +164,9 @@ def facts(d):
             dt = _date(r.get("date") or r.get("datestring"))
             if dt:
                 f["to"].append(dt)
+                f["to_cards"].append({"date": dt, "until": _date(r.get("dateexpire")), "num": str(r.get("num") or "")[:30],
+                                      "km": _num(r.get("probeg"))})
+                f["plate"] = f["plate"] or norm_plate(r.get("gosnumber"))
                 km = _num(r.get("probeg"))
                 if km:
                     hist.append((dt, km, "техосмотр"))
@@ -184,6 +222,7 @@ def facts(d):
 
     def pic():
         src = _src(d, "pic")
+        f["plate"] = f["plate"] or norm_plate(src.get("gosnomer"))
         f["photos"] = [p for p in _list(src.get("imageList") or src.get("imagesList")) if isinstance(p, str) and PHOTO.fullmatch(p)][:10]
 
     def gai():
@@ -199,6 +238,10 @@ def facts(d):
     for name, fn in (("пробег", probeg), ("история пробега", probeg2), ("техосмотры", eaisto), ("объявления", offers),
                      ("ДТП", dtp), ("ГИБДД", gibdd), ("залог", zalog), ("фото", pic), ("ограничения", gai)):
         _part(name, fn, f)
+    for name, fn in (("ГИБДД (api)", _api), ("реестр залогов", _notary), ("лизинг", _fedresurs), ("расшифровка", _vindecode),
+                     ("отзывные", _gost), ("утильсбор", _utilization), ("таможня", _customs), ("ЭПТС", _elpts)):
+        _part(name, lambda fn=fn: fn(d, f, hist), f)
+    f["to_cards"].sort(key=lambda c: c["date"])
     hist = sorted(set(hist))
     f["history"] = hist
     # скрутка: позже по дате пробег меньше, чем был раньше (с запасом 3 000 км на ошибки ввода)
@@ -209,13 +252,174 @@ def facts(d):
     return f
 
 
+# ---------------------------------------------------------------- расширенные источники
+def _api(d, f, hist):
+    """api: владельцы с регионами, ПТС и номер двигателя, ограничения и розыск (формат описан в документации)."""
+    vi = ((_src(d, "api").get("result") or {}).get("vininfo")) or {}
+    rh = vi.get("reghistory") or {}
+    if not rh and not vi:
+        return
+    for key, label in (("pts", "ПТС"), ("engineNumber", "Номер двигателя"), ("bodyNumber", "Номер кузова"),
+                       ("markaModel", "Марка, модель"), ("year", "Год выпуска"), ("color", "Цвет"),
+                       ("engineVolume", "Объём двигателя, см³"), ("enginePower", "Мощность, л.с."),
+                       ("engineType", "Двигатель"), ("gearType", "Привод"), ("transmission", "Коробка"), ("type", "Тип ТС")):
+        x = rh.get(key)
+        if isinstance(x, (str, int, float)) and str(x).strip() and str(x).strip() not in ("0", "-"):
+            f["pts"][label] = str(x).strip()[:60]
+    per = rh.get("ownerShipPeriod")
+    per = per.get("ownershipPeriod") if isinstance(per, dict) else per
+    kinds = {"natural": "Физическое лицо", "legal": "Юридическое лицо"}
+    f["owner_periods"] = [{"who": kinds.get(str(p.get("ownerType") or p.get("simplePersonType") or "").lower(),
+                                            str(p.get("ownerType") or p.get("simplePersonType") or ""))[:30],
+                           "from": _date(p.get("from")) or _isodate(p.get("from")), "to": _date(p.get("to")) or _isodate(p.get("to")),
+                           "region": str(p.get("region") or "")[:60], "op": str(p.get("lastOperation") or "")[:60]}
+                          for p in _list(per) if isinstance(p, dict)]
+    rs = vi.get("restrict") or {}
+    if isinstance(rs.get("hasRestrict"), bool):
+        recs = [r for r in _list(rs.get("records")) if isinstance(r, dict)]
+        f["restrictions"] = rs["hasRestrict"] or bool(recs)
+        f["restriction_list"] = recs or f["restriction_list"]
+    dt = vi.get("dtp") or {}
+    if isinstance(dt.get("hasDtp"), bool) and not f["dtp_known"]:
+        f["dtp_known"] = True
+        f["dtp"] = [{"type": str(a.get("type") or a.get("AccidentType") or "")[:60],
+                     "date": str(a.get("date") or a.get("AccidentDateTime") or "")[:16],
+                     "region": str(a.get("region") or a.get("RegionName") or "")[:40]} for a in _list(dt.get("accident")) if isinstance(a, dict)]
+    for key in ("wanted", "isWanted", "hasWanted"):
+        w = vi.get(key) if not isinstance(vi.get(key), dict) else vi[key].get("hasWanted")
+        if isinstance(w, bool):
+            f["wanted"] = w
+
+
+def _isodate(x):
+    m = re.search(r"(\d{4})-(\d\d)-(\d\d)", str(x or ""))
+    return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3))) if m else None
+
+
+def _notary(d, f, hist):
+    """Реестр уведомлений о залоге: кто залогодержатель и с какой даты; «исключение» — залог снят."""
+    src = _src(d, "notary")
+    rez = [z for z in _list(src.get("rez")) if isinstance(z, dict)]
+    if not src:
+        return
+    for z in rez:
+        h = [x for x in _list(z.get("history")) if isinstance(x, dict)]
+        removed = any("исключ" in str(x.get("typeTitle") or "").lower() or str(x.get("type")) == "3" for x in h)
+        f["pledges"].append({"date": _date(z.get("regDate")) or _isodate(z.get("regDate")),
+                             "pledgee": "; ".join(str(p.get("name") or "") for p in _list(z.get("pledgees")) if isinstance(p, dict))[:120],
+                             "removed": removed})
+    active = [p for p in f["pledges"] if not p["removed"]]
+    if f["zalog"] is None and str(src.get("status", "")).lower() in ("ok", "success", "200", "1", "true"):
+        f["zalog"] = bool(active)
+    elif f["zalog"] is None and rez:
+        f["zalog"] = bool(active)
+
+
+def _fedresurs(d, f, hist):
+    rez = _src(d, "fedresurs").get("rez") or {}
+    for x in _list(rez.get("data")):
+        if isinstance(x, dict):
+            les = "; ".join(str((p.get("organization") or {}).get("name") or (p.get("privatePerson") or {}).get("name") or "")
+                            for p in _list(x.get("pledgees")) if isinstance(p, dict))
+            f["leasing"].append({"date": _date(x.get("regDate")) or _isodate(x.get("regDate")), "who": les[:120],
+                                 "link": x["link"] if isinstance(x.get("link"), str) and x["link"].startswith("https://fedresurs.ru/") else None})
+
+
+def _vindecode(d, f, hist):
+    dec = _src(d, "vindecode").get("decode") or {}
+    rep = next((r for r in _list(dec.get("reports")) if isinstance(r, dict)), {})
+    data = rep.get("data") if isinstance(rep.get("data"), dict) else rep
+    for key, label in (("brand", "Марка"), ("model", "Модель"), ("modelID", "Код модели"), ("produceDate", "Дата выпуска"),
+                       ("modelYear", "Модельный год"), ("market", "Произведено для рынка"), ("body", "Кузов"),
+                       ("trim", "Комплектация"), ("gear", "Привод"), ("fuelType", "Топливо"), ("engineVolume", "Объём"),
+                       ("enginePower", "Мощность"), ("assemblyCountry", "Страна сборки"), ("assemblyCity", "Город сборки")):
+        x = data.get(key)
+        if isinstance(x, (str, int, float)) and str(x).strip() and str(x).strip().lower() not in ("null", "none", "0"):
+            f["decode"][label] = str(x).strip()[:60]
+
+
+def _gost(d, f, hist):
+    g = (d.get("result") or {}).get("gost")
+    if not isinstance(g, dict) or g.get("error"):
+        return
+    f["recalls_known"] = True
+    items = g.get("result") if isinstance(g.get("result"), list) else ([g] if g.get("reasons") or g.get("date") else [])
+    f["recalls"] = [{"date": str(x.get("date") or "")[:20], "reasons": str(x.get("reasons") or "")[:300],
+                     "what": str(x.get("recommendation") or "")[:200], "by": str(x.get("organizator") or "")[:80]}
+                    for x in items if isinstance(x, dict) and (x.get("reasons") or x.get("date"))]
+
+
+def _utilization(d, f, hist):
+    u = (d.get("result") or {}).get("utilization")
+    if not isinstance(u, dict) or u.get("error_code") not in (None, 0, "0", ""):
+        return
+    rows = [x for x in _list(u.get("result")) if isinstance(x, dict)]
+    f["utilization"] = [{"date": str(x.get("Tpodate") or "")[:20], "paid": str(x.get("Payment") or ""),
+                         "who": str((x.get("Organization") or {}).get("ShortName") or (x.get("Organization") or {}).get("Name") or "")[:80]}
+                        for x in rows]
+
+
+def _customs(d, f, hist):
+    c = (d.get("result") or {}).get("customs")
+    if not isinstance(c, dict) or c.get("error"):
+        return
+    f["customs_known"] = True
+    f["customs"] = [{"date": str(x.get("ReleaseDate") or "")[:20], "country": str(x.get("Country") or x.get("CountryShort") or "")[:40]}
+                    for x in _list(c.get("result")) if isinstance(x, dict)]
+
+
+def _elpts(d, f, hist):
+    e = (d.get("result") or {}).get("elpts")
+    if not isinstance(e, dict) or e.get("error"):
+        return
+    rez = e.get("rez") if isinstance(e.get("rez"), dict) else {}
+    found = e.get("found") if isinstance(e.get("found"), bool) else bool(rez)
+    f["elpts"] = {"found": found, "status": str(rez.get("statuspts") or "")[:60], "type": str(rez.get("type") or "")[:60]}
+
+
+def plate_facts(d, f):
+    """Ответ по госномеру (PLATE_SOURCES) → такси, каршеринг, фото Номерограма, объявления по номеру."""
+    res = d.get("result") or {}
+    tx = res.get("taxi")
+    if isinstance(tx, (str, dict, list)) and not (isinstance(tx, dict) and tx.get("error")):
+        s = tx if isinstance(tx, str) else json.dumps(tx, ensure_ascii=False)
+        nums = re.findall(r'"(?:number|permitNumber)"\s*:\s*"([^"]{2,40})"', s)
+        orgs = re.findall(r'"(?:urname|perevoz)"\s*:\s*"([^"]{2,120})"', s)
+        stat = re.findall(r'"status"\s*:\s*"([^"]{2,40})"', s)
+        f["taxi"] = {"found": bool(nums), "numbers": list(dict.fromkeys(nums))[:3], "orgs": list(dict.fromkeys(orgs))[:2],
+                     "status": list(dict.fromkeys(stat))[:2]}
+    cs = res.get("carshering")
+    if isinstance(cs, dict) and not cs.get("error"):
+        r = cs.get("result") if isinstance(cs.get("result"), dict) else {}
+        if isinstance(r.get("use_in_carsharing"), bool):
+            f["carsharing"] = {"used": r["use_in_carsharing"], "company": str(r.get("company") or "")[:60]}
+    nm = res.get("nomerogram")
+    if isinstance(nm, dict):
+        for x in _list(nm.get("rez")):
+            if isinstance(x, dict):
+                for u in _list(x.get("img_big")) + _list(x.get("img")):
+                    if isinstance(u, str) and NOMEROGRAM.fullmatch(u) and u not in f["plate_photos"]:
+                        f["plate_photos"].append(u)
+    f["plate_photos"] = f["plate_photos"][:9]
+    seen = {o.get("url") for o in f["offers"]}
+    tmp = {"result": {"offerbyvin": res.get("offerbygosnum")}} if isinstance(res.get("offerbygosnum"), dict) else None
+    if tmp:
+        g = facts(tmp)
+        for o in g["offers"]:
+            if o["url"] not in seen or not o["url"]:
+                f["offers"].append(o)
+        f["offers"].sort(key=lambda o: o["date"] or datetime.min, reverse=True)
+    return f
+
+
 def _km(x):
     return f"{x:,} км".replace(",", " ")
 
 
 def text(v, f):
     e = html.escape
-    lines = [f"🔎 <b>Проверка по VIN — лот №{v['n']}</b>", f"<code>{e(v.get('vin') or '')}</code>", ""]
+    lines = [f"🔎 <b>Проверка по VIN — лот №{v['n']}</b>", f"<code>{e(v.get('vin') or '')}</code>"
+             + (f" · госномер {e(f['plate'])}" if f.get("plate") else ""), ""]
     last = f["history"][-1] if f["history"] else None
     km = f.get("mileage") or (last[1] if last else None)
     if km:
@@ -240,6 +444,19 @@ def text(v, f):
         lines.append("🔒 <b>Есть запись о залоге</b> (у банкротных лотов залог снимается после торгов — уточните у организатора)")
     elif f["zalog"] is False:
         lines.append("✅ Залогов не найдено")
+    for z in [x for x in f.get("pledges") or [] if not x["removed"]][:2]:
+        lines.append(f"   залогодержатель: {e(z['pledgee'] or '?')}" + (f" с {z['date']:%d.%m.%Y}" if z["date"] else ""))
+    if f.get("leasing"):
+        lines.append(f"📄 <b>Лизинг: {len(f['leasing'])}</b> — " + e("; ".join(x["who"] or "?" for x in f["leasing"][:2])))
+    if (f.get("taxi") or {}).get("found"):
+        lines.append("🚕 <b>Работал в такси</b>: " + e(", ".join(f["taxi"]["numbers"])))
+    if (f.get("carsharing") or {}).get("used"):
+        lines.append("🚗 <b>Был в каршеринге</b>" + (f": {e(f['carsharing']['company'])}" if f["carsharing"]["company"] else ""))
+    if f.get("recalls"):
+        lines.append(f"🛠 Отзывные кампании: {len(f['recalls'])}")
+    if f.get("bids"):
+        failed = sum(1 for b in f["bids"] if b.get("failed"))
+        lines.append(f"🔨 Торги по банкротству: {len(f['bids'])}" + (f", не состоялись: {failed}" if failed else ""))
     if f.get("restrictions") is True:
         lines.append(f"🚫 <b>Запреты на регистрацию: {len(f['restriction_list']) or len(f['ip_numbers']) or 'есть'}</b>"
                      " (у банкротных лотов их снимают по заявлению управляющего после торгов)")
