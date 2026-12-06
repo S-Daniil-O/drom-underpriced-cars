@@ -518,7 +518,7 @@ def create_lot(st, lid, name=None, vin=None, target=None, end=None, copy_from=No
         return None
     st.d["lots"][lid] = {"n": n, "url": url, "name": name, "vin": vin, "target": target, "card": card,
                          "added": now_msk().strftime("%Y-%m-%dT%H:%M"), "end": end, "sent": {},
-                         "btn": 4, "head": head_id, "msgs": [],
+                         "btn": 5, "head": head_id, "msgs": [],
                          "topic": draft.get("topic"), "title": draft.get("title")}
     st.dirty = True
     return n
