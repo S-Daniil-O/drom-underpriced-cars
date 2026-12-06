@@ -475,7 +475,20 @@
    "files_done": true,
    "fresh_msg": 2987,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №12</b>\n\nУ FRESH сейчас нет Uaz Patriot, 2015.\n<a href=\"https://freshauto.ru/cars/used/uaz/\">Каталог FRESH</a>",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 345 000 ₽ · с 03.12\", \"callback_data\": \"tgt:12:345000\"}, {\"text\": \"🎯 287 500 ₽ · с 10.12\", \"callback_data\": \"tgt:12:287500\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 345 000 ₽ · с 03.12\", \"callback_data\": \"tgt:12:345000\"}, {\"text\": \"🎯 287 500 ₽ · с 10.12\", \"callback_data\": \"tgt:12:287500\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-11-05",
+     "finish": "2026-12-17",
+     "number": "391227",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/d07ae683-8840-4f16-9458-2b3186d0d46d"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-14191": {
    "n": 13,
@@ -724,7 +737,20 @@
      160000.0,
      16000.0
     ]
-   ]
+   ],
+   "vc_bids": [
+    {
+     "start": "2026-09-29",
+     "finish": "2027-01-11",
+     "number": "18095",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/bcf10e69-5790-411c-8e09-9e1d18997f44"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-387880": {
    "n": 17,
@@ -804,7 +830,40 @@
      168000.0
     ]
    ],
-   "files_done": true
+   "files_done": true,
+   "vc_bids": [
+    {
+     "start": "2026-07-27",
+     "finish": "2026-09-02",
+     "number": "364574",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/35e31b83-5846-44df-9340-ae315c14a780"
+    },
+    {
+     "start": "2026-09-09",
+     "finish": "2026-10-19",
+     "number": "376451",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/80613f9b-9313-4924-918e-0a8b921141c5"
+    },
+    {
+     "start": "2026-10-22",
+     "finish": "2026-12-24",
+     "number": "387880",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/72de3571-1f55-4090-90e0-5cddc0a69dce"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-390500": {
    "n": 18,
@@ -931,7 +990,40 @@
    "files_done": true,
    "fresh_msg": 2988,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №18</b>\n\nChevrolet Niva, 2012: 2 шт., медиана ~463 000 ₽ (от 417 000 ₽ до 509 000 ₽)\n• <a href=\"https://freshauto.ru/cars/chevrolet-niva-1294116/\">417 000 ₽</a> — Chevrolet Niva 2012, 115 тыс. км, 1.7 MT (80 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/chevrolet-niva-1332921/\">509 000 ₽</a> — Chevrolet Niva 2012, 181 тыс. км, 1.7 MT (80 л.с.) 4WD\n\nЦена лота сейчас 251 933 ₽: дешевле FRESH на 211 067 ₽ (46%)\nМинимальная по графику 83 978 ₽: дешевле FRESH на 379 022 ₽ (82%)\n\n<a href=\"https://freshauto.ru/cars/used/chevrolet/niva/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 251 933 ₽ · с 04.12\", \"callback_data\": \"tgt:18:251933\"}, {\"text\": \"🎯 235 137 ₽ · с 11.12\", \"callback_data\": \"tgt:18:235137\"}], [{\"text\": \"🎯 218 342 ₽ · с 18.12\", \"callback_data\": \"tgt:18:218342\"}, {\"text\": \"🎯 201 546 ₽ · с 25.12\", \"callback_data\": \"tgt:18:201546\"}], [{\"text\": \"🎯 184 751 ₽ · с 01.01\", \"callback_data\": \"tgt:18:184751\"}, {\"text\": \"🎯 167 955 ₽ · с 08.01\", \"callback_data\": \"tgt:18:167955\"}], [{\"text\": \"🎯 151 160 ₽ · с 15.01\", \"callback_data\": \"tgt:18:151160\"}, {\"text\": \"🎯 134 364 ₽ · с 22.01\", \"callback_data\": \"tgt:18:134364\"}], [{\"text\": \"🎯 117 569 ₽ · с 29.01\", \"callback_data\": \"tgt:18:117569\"}, {\"text\": \"🎯 100 773 ₽ · с 05.02\", \"callback_data\": \"tgt:18:100773\"}], [{\"text\": \"🎯 83 978 ₽ · с 12.02\", \"callback_data\": \"tgt:18:83978\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 251 933 ₽ · с 04.12\", \"callback_data\": \"tgt:18:251933\"}, {\"text\": \"🎯 235 137 ₽ · с 11.12\", \"callback_data\": \"tgt:18:235137\"}], [{\"text\": \"🎯 218 342 ₽ · с 18.12\", \"callback_data\": \"tgt:18:218342\"}, {\"text\": \"🎯 201 546 ₽ · с 25.12\", \"callback_data\": \"tgt:18:201546\"}], [{\"text\": \"🎯 184 751 ₽ · с 01.01\", \"callback_data\": \"tgt:18:184751\"}, {\"text\": \"🎯 167 955 ₽ · с 08.01\", \"callback_data\": \"tgt:18:167955\"}], [{\"text\": \"🎯 151 160 ₽ · с 15.01\", \"callback_data\": \"tgt:18:151160\"}, {\"text\": \"🎯 134 364 ₽ · с 22.01\", \"callback_data\": \"tgt:18:134364\"}], [{\"text\": \"🎯 117 569 ₽ · с 29.01\", \"callback_data\": \"tgt:18:117569\"}, {\"text\": \"🎯 100 773 ₽ · с 05.02\", \"callback_data\": \"tgt:18:100773\"}], [{\"text\": \"🎯 83 978 ₽ · с 12.02\", \"callback_data\": \"tgt:18:83978\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-07-27",
+     "finish": "2026-08-28",
+     "number": "364642",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/7a6a9ef1-217c-4a53-a505-b44cd7d33b85"
+    },
+    {
+     "start": "2026-09-02",
+     "finish": "2026-10-06",
+     "number": "374749",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/1b6438ce-288c-4bbe-a53d-ad513025b7d4"
+    },
+    {
+     "start": "2026-10-30",
+     "finish": "2027-02-19",
+     "number": "390500",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/f787488f-cc3a-459e-9cab-aa2d6c1b2a49"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-390619": {
    "n": 19,
@@ -1119,7 +1211,9 @@
    "fresh_msg": 2989,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №20</b>\n\nVolkswagen Polo, 2017: 10 шт., медиана ~1 112 000 ₽ (от 859 000 ₽ до 1 270 000 ₽)\n• <a href=\"https://freshauto.ru/cars/volkswagen-polo-1350813/\">1 099 000 ₽</a> — Volkswagen Polo 2017, 148 тыс. км, 1.6 AT (110 л.с.)\n• <a href=\"https://freshauto.ru/cars/volkswagen-polo-1360932/\">1 125 000 ₽</a> — Volkswagen Polo 2017, 88 тыс. км, 1.6 MT (110 л.с.)\n• <a href=\"https://freshauto.ru/cars/volkswagen-polo-1292859/\">1 139 000 ₽</a> — Volkswagen Polo 2017, 142 тыс. км, 1.6 AT (110 л.с.)\n\nЦена лота сейчас 396 000 ₽: дешевле FRESH на 716 000 ₽ (64%)\nМинимальная по графику 321 750 ₽: дешевле FRESH на 790 250 ₽ (71%)\n\n<a href=\"https://freshauto.ru/cars/used/volkswagen/polo/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
    "req_max": 1,
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 396 000 ₽ · с 05.12\", \"callback_data\": \"tgt:20:396000\"}, {\"text\": \"🎯 371 250 ₽ · с 12.12\", \"callback_data\": \"tgt:20:371250\"}], [{\"text\": \"🎯 346 500 ₽ · с 19.12\", \"callback_data\": \"tgt:20:346500\"}, {\"text\": \"🎯 321 750 ₽ · с 26.12\", \"callback_data\": \"tgt:20:321750\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 396 000 ₽ · с 05.12\", \"callback_data\": \"tgt:20:396000\"}, {\"text\": \"🎯 371 250 ₽ · с 12.12\", \"callback_data\": \"tgt:20:371250\"}], [{\"text\": \"🎯 346 500 ₽ · с 19.12\", \"callback_data\": \"tgt:20:346500\"}, {\"text\": \"🎯 321 750 ₽ · с 26.12\", \"callback_data\": \"tgt:20:321750\"}]]}",
+   "vc_bids": [],
+   "vc_lease": []
   },
   "cdt-388601": {
    "n": 21,
@@ -1619,7 +1713,40 @@
    ],
    "fresh_msg": 3219,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №31</b>\n\nNissan Almera, 2013: 2 шт., медиана ~639 000 ₽ (от 579 000 ₽ до 699 000 ₽)\n• <a href=\"https://freshauto.ru/cars/nissan-almera-1369607/\">579 000 ₽</a> — Nissan Almera 2013, 201 тыс. км, 1.6 MT (102 л.с.)\n• <a href=\"https://freshauto.ru/cars/nissan-almera-1366537/\">699 000 ₽</a> — Nissan Almera 2013, 165 тыс. км, 1.6 AT (102 л.с.)\n\nЦена лота сейчас 272 800 ₽: дешевле FRESH на 366 200 ₽ (57%)\nМинимальная по графику 220 000 ₽: дешевле FRESH на 419 000 ₽ (66%)\n\n<a href=\"https://freshauto.ru/cars/used/nissan/almera/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 272 800 ₽ · с 04.12\", \"callback_data\": \"tgt:31:272800\"}, {\"text\": \"🎯 255 200 ₽ · с 14.12\", \"callback_data\": \"tgt:31:255200\"}], [{\"text\": \"🎯 237 600 ₽ · с 22.12\", \"callback_data\": \"tgt:31:237600\"}, {\"text\": \"🎯 220 000 ₽ · с 30.12\", \"callback_data\": \"tgt:31:220000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:31:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 272 800 ₽ · с 04.12\", \"callback_data\": \"tgt:31:272800\"}, {\"text\": \"🎯 255 200 ₽ · с 14.12\", \"callback_data\": \"tgt:31:255200\"}], [{\"text\": \"🎯 237 600 ₽ · с 22.12\", \"callback_data\": \"tgt:31:237600\"}, {\"text\": \"🎯 220 000 ₽ · с 30.12\", \"callback_data\": \"tgt:31:220000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:31:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-08-31",
+     "finish": "2026-08-31",
+     "number": "12874",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/ea3f63f5-e90f-438a-8e30-a2eecdb2a994"
+    },
+    {
+     "start": "2026-10-06",
+     "finish": "2027-01-18",
+     "number": "19422",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/59027e78-1733-4a02-88bb-82f6989093e5"
+    },
+    {
+     "start": "2026-10-06",
+     "finish": "2026-10-06",
+     "number": "16101",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/4b02c1cf-596b-4113-97d4-00efd1740220"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-22382": {
    "n": 32,
@@ -1735,7 +1862,40 @@
    ],
    "fresh_msg": 3125,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №32</b>\n\nPeugeot Traveller, 2021: 2 шт., медиана ~4 138 000 ₽ (от 3 996 000 ₽ до 4 280 000 ₽)\n• <a href=\"https://freshauto.ru/cars/peugeot-traveller-726197/\">3 996 000 ₽</a> — Peugeot Traveller 2021, 25 тыс. км, 2.0d AT (150 л.с.)\n• <a href=\"https://freshauto.ru/cars/peugeot-traveller-439693/\">4 280 000 ₽</a> — Peugeot Traveller 2021, 83 тыс. км, 2.0d AT (150 л.с.)\n\nЦена лота сейчас 1 516 500 ₽: дешевле FRESH на 2 621 500 ₽ (63%)\nМинимальная по графику 540 000 ₽: дешевле FRESH на 3 598 000 ₽ (87%)\n\n<a href=\"https://freshauto.ru/cars/used/peugeot/traveller/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 516 500 ₽ · с 03.12\", \"callback_data\": \"tgt:32:1516500\"}, {\"text\": \"🎯 1 377 000 ₽ · с 11.12\", \"callback_data\": \"tgt:32:1377000\"}], [{\"text\": \"🎯 1 237 500 ₽ · с 21.12\", \"callback_data\": \"tgt:32:1237500\"}, {\"text\": \"🎯 1 098 000 ₽ · с 29.12\", \"callback_data\": \"tgt:32:1098000\"}], [{\"text\": \"🎯 958 500 ₽ · с 15.01\", \"callback_data\": \"tgt:32:958500\"}, {\"text\": \"🎯 819 000 ₽ · с 25.01\", \"callback_data\": \"tgt:32:819000\"}], [{\"text\": \"🎯 679 500 ₽ · с 02.02\", \"callback_data\": \"tgt:32:679500\"}, {\"text\": \"🎯 540 000 ₽ · с 10.02\", \"callback_data\": \"tgt:32:540000\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 516 500 ₽ · с 03.12\", \"callback_data\": \"tgt:32:1516500\"}, {\"text\": \"🎯 1 377 000 ₽ · с 11.12\", \"callback_data\": \"tgt:32:1377000\"}], [{\"text\": \"🎯 1 237 500 ₽ · с 21.12\", \"callback_data\": \"tgt:32:1237500\"}, {\"text\": \"🎯 1 098 000 ₽ · с 29.12\", \"callback_data\": \"tgt:32:1098000\"}], [{\"text\": \"🎯 958 500 ₽ · с 15.01\", \"callback_data\": \"tgt:32:958500\"}, {\"text\": \"🎯 819 000 ₽ · с 25.01\", \"callback_data\": \"tgt:32:819000\"}], [{\"text\": \"🎯 679 500 ₽ · с 02.02\", \"callback_data\": \"tgt:32:679500\"}, {\"text\": \"🎯 540 000 ₽ · с 10.02\", \"callback_data\": \"tgt:32:540000\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-03",
+     "finish": "2026-09-03",
+     "number": "13309",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/9984a34a-76af-4e54-bbbe-4a4875976e3e"
+    },
+    {
+     "start": "2026-10-09",
+     "finish": "2026-10-09",
+     "number": "16591",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/e3e622c2-fb58-43ec-b32f-f8be8196e905"
+    },
+    {
+     "start": "2026-11-09",
+     "finish": "2027-02-18",
+     "number": "22347",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/0c580bd0-9bcc-4bce-98db-a5cdd9b4b9f9"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-21952": {
    "n": 33,
@@ -2017,7 +2177,40 @@
      320000.0,
      32000.0
     ]
-   ]
+   ],
+   "vc_bids": [
+    {
+     "start": "2026-09-09",
+     "finish": "2026-09-09",
+     "number": "13699",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/8be35e9a-5ed8-495b-ad23-9fb2175583de"
+    },
+    {
+     "start": "2026-10-16",
+     "finish": "2026-10-16",
+     "number": "17139",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/8ce3809c-a2b7-43e9-abea-fdae1f4b2bc3"
+    },
+    {
+     "start": "2026-11-03",
+     "finish": "2027-03-04",
+     "number": "20921",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/eb81ba53-8c65-47ce-8e6f-bd2b3a90ede7"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-22401": {
    "n": 36,
@@ -2371,7 +2564,40 @@
    ],
    "fresh_msg": 3220,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №38</b>\n\nChevrolet Niva, 2012: 2 шт., медиана ~463 000 ₽ (от 417 000 ₽ до 509 000 ₽)\n• <a href=\"https://freshauto.ru/cars/chevrolet-niva-1294116/\">417 000 ₽</a> — Chevrolet Niva 2012, 115 тыс. км, 1.7 MT (80 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/chevrolet-niva-1332921/\">509 000 ₽</a> — Chevrolet Niva 2012, 181 тыс. км, 1.7 MT (80 л.с.) 4WD\n\nЦена лота сейчас 261 000 ₽: дешевле FRESH на 202 000 ₽ (44%)\nМинимальная по графику 180 000 ₽: дешевле FRESH на 283 000 ₽ (61%)\n\n<a href=\"https://freshauto.ru/cars/used/chevrolet/niva/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 261 000 ₽ · с 30.11\", \"callback_data\": \"tgt:38:261000\"}, {\"text\": \"🎯 247 500 ₽ · с 07.12\", \"callback_data\": \"tgt:38:247500\"}], [{\"text\": \"🎯 234 000 ₽ · с 14.12\", \"callback_data\": \"tgt:38:234000\"}, {\"text\": \"🎯 220 500 ₽ · с 21.12\", \"callback_data\": \"tgt:38:220500\"}], [{\"text\": \"🎯 207 000 ₽ · с 28.12\", \"callback_data\": \"tgt:38:207000\"}, {\"text\": \"🎯 193 500 ₽ · с 13.01\", \"callback_data\": \"tgt:38:193500\"}], [{\"text\": \"🎯 180 000 ₽ · с 20.01\", \"callback_data\": \"tgt:38:180000\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 261 000 ₽ · с 30.11\", \"callback_data\": \"tgt:38:261000\"}, {\"text\": \"🎯 247 500 ₽ · с 07.12\", \"callback_data\": \"tgt:38:247500\"}], [{\"text\": \"🎯 234 000 ₽ · с 14.12\", \"callback_data\": \"tgt:38:234000\"}, {\"text\": \"🎯 220 500 ₽ · с 21.12\", \"callback_data\": \"tgt:38:220500\"}], [{\"text\": \"🎯 207 000 ₽ · с 28.12\", \"callback_data\": \"tgt:38:207000\"}, {\"text\": \"🎯 193 500 ₽ · с 13.01\", \"callback_data\": \"tgt:38:193500\"}], [{\"text\": \"🎯 180 000 ₽ · с 20.01\", \"callback_data\": \"tgt:38:180000\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-08-31",
+     "finish": "2026-08-31",
+     "number": "12453",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/7ef8403b-5d86-4072-865a-60b4c5aea1f0"
+    },
+    {
+     "start": "2026-10-13",
+     "finish": "2026-10-13",
+     "number": "16275",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/c5cdf2e5-15a3-41d2-a4a2-a047791d07a5"
+    },
+    {
+     "start": "2026-10-30",
+     "finish": "2027-01-27",
+     "number": "21500",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/67ab731c-5774-4881-9297-558cd7fbea5b"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-22196": {
    "n": 39,
@@ -2850,7 +3076,40 @@
      320000.0,
      32000.0
     ]
-   ]
+   ],
+   "vc_bids": [
+    {
+     "start": "2026-08-11",
+     "finish": "2026-08-11",
+     "number": "11163",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/40eb7b5b-b073-4a1b-b0b5-1544d9e9ed19"
+    },
+    {
+     "start": "2026-09-21",
+     "finish": "2026-09-21",
+     "number": "14265",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/e0c8cd99-24a7-4864-ba5c-48ba200e2b54"
+    },
+    {
+     "start": "2026-09-24",
+     "finish": "2026-12-29",
+     "number": "18417",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/dfcbe47c-711b-4f10-86a1-98c702d5c539"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-21548": {
    "n": 43,
@@ -2961,7 +3220,40 @@
      50000.0
     ]
    ],
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 740 000 ₽ · с 02.12\", \"callback_data\": \"tgt:43:740000\"}, {\"text\": \"🎯 700 000 ₽ · с 10.12\", \"callback_data\": \"tgt:43:700000\"}], [{\"text\": \"🎯 660 000 ₽ · с 18.12\", \"callback_data\": \"tgt:43:660000\"}, {\"text\": \"🎯 620 000 ₽ · с 28.12\", \"callback_data\": \"tgt:43:620000\"}], [{\"text\": \"🎯 580 000 ₽ · с 14.01\", \"callback_data\": \"tgt:43:580000\"}, {\"text\": \"✅ 540 000 ₽ · с 22.01\", \"callback_data\": \"tgt:43:540000\"}], [{\"text\": \"🎯 500 000 ₽ · с 01.02\", \"callback_data\": \"tgt:43:500000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:43:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 740 000 ₽ · с 02.12\", \"callback_data\": \"tgt:43:740000\"}, {\"text\": \"🎯 700 000 ₽ · с 10.12\", \"callback_data\": \"tgt:43:700000\"}], [{\"text\": \"🎯 660 000 ₽ · с 18.12\", \"callback_data\": \"tgt:43:660000\"}, {\"text\": \"🎯 620 000 ₽ · с 28.12\", \"callback_data\": \"tgt:43:620000\"}], [{\"text\": \"🎯 580 000 ₽ · с 14.01\", \"callback_data\": \"tgt:43:580000\"}, {\"text\": \"✅ 540 000 ₽ · с 22.01\", \"callback_data\": \"tgt:43:540000\"}], [{\"text\": \"🎯 500 000 ₽ · с 01.02\", \"callback_data\": \"tgt:43:500000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:43:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-14",
+     "finish": "2026-09-14",
+     "number": "13234",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/6164cf67-126a-4419-85ec-a5e2d9d4abc0"
+    },
+    {
+     "start": "2026-10-20",
+     "finish": "2026-10-20",
+     "number": "17368",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/02f4a444-7a7c-45dc-9418-dce25a2769e7"
+    },
+    {
+     "start": "2026-10-28",
+     "finish": "2027-02-10",
+     "number": "21494",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/b5a3eddc-c98e-45ec-9626-ba3aca31f878"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-22348": {
    "n": 44,
@@ -3078,7 +3370,40 @@
      79000.0
     ]
    ],
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 232 400 ₽ · с 03.12\", \"callback_data\": \"tgt:44:1232400\"}, {\"text\": \"🎯 1 169 200 ₽ · с 11.12\", \"callback_data\": \"tgt:44:1169200\"}], [{\"text\": \"🎯 1 106 000 ₽ · с 21.12\", \"callback_data\": \"tgt:44:1106000\"}, {\"text\": \"✅ 1 042 800 ₽ · с 29.12\", \"callback_data\": \"tgt:44:1042800\"}], [{\"text\": \"🎯 979 600 ₽ · с 15.01\", \"callback_data\": \"tgt:44:979600\"}, {\"text\": \"🎯 916 400 ₽ · с 25.01\", \"callback_data\": \"tgt:44:916400\"}], [{\"text\": \"🎯 853 200 ₽ · с 02.02\", \"callback_data\": \"tgt:44:853200\"}, {\"text\": \"🎯 790 000 ₽ · с 10.02\", \"callback_data\": \"tgt:44:790000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:44:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 232 400 ₽ · с 03.12\", \"callback_data\": \"tgt:44:1232400\"}, {\"text\": \"🎯 1 169 200 ₽ · с 11.12\", \"callback_data\": \"tgt:44:1169200\"}], [{\"text\": \"🎯 1 106 000 ₽ · с 21.12\", \"callback_data\": \"tgt:44:1106000\"}, {\"text\": \"✅ 1 042 800 ₽ · с 29.12\", \"callback_data\": \"tgt:44:1042800\"}], [{\"text\": \"🎯 979 600 ₽ · с 15.01\", \"callback_data\": \"tgt:44:979600\"}, {\"text\": \"🎯 916 400 ₽ · с 25.01\", \"callback_data\": \"tgt:44:916400\"}], [{\"text\": \"🎯 853 200 ₽ · с 02.02\", \"callback_data\": \"tgt:44:853200\"}, {\"text\": \"🎯 790 000 ₽ · с 10.02\", \"callback_data\": \"tgt:44:790000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:44:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-30",
+     "finish": "2026-09-30",
+     "number": "15504",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/276ed1ec-1615-4b3b-a328-dcfe07077b1a"
+    },
+    {
+     "start": "2026-11-09",
+     "finish": "2027-02-18",
+     "number": "22313",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/39cc6038-3a00-4736-a5b7-e7ad1987e902"
+    },
+    {
+     "start": "2026-11-09",
+     "finish": "2026-11-09",
+     "number": "18921",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/0b439208-a7a7-4dcf-992b-f18dbb5492a5"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-392068": {
    "n": 45,
@@ -3250,7 +3575,40 @@
    ],
    "fresh_msg": 2990,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №46</b>\n\nFord Kuga, 2013: 10 шт., медиана ~1 094 950 ₽ (от 970 000 ₽ до 1 250 000 ₽)\n• <a href=\"https://freshauto.ru/cars/ford-kuga-1368637/\">1 090 000 ₽</a> — Ford Kuga 2013, 164 тыс. км, 1.6 AT (150 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/ford-kuga-1345788/\">1 090 000 ₽</a> — Ford Kuga 2013, 179 тыс. км, 1.6 AT (150 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/ford-kuga-1366971/\">1 099 900 ₽</a> — Ford Kuga 2013, 147 тыс. км, 1.6 AT (150 л.с.) 4WD\n\nЦена лота сейчас 758 100 ₽: дешевле FRESH на 336 850 ₽ (31%)\nМинимальная по графику 490 000 ₽: дешевле FRESH на 604 950 ₽ (55%)\n\n<a href=\"https://freshauto.ru/cars/used/ford/kuga/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 758 100 ₽ · с 01.12\", \"callback_data\": \"tgt:46:758100\"}, {\"text\": \"🎯 719 800 ₽ · с 08.12\", \"callback_data\": \"tgt:46:719800\"}], [{\"text\": \"🎯 681 500 ₽ · с 15.12\", \"callback_data\": \"tgt:46:681500\"}, {\"text\": \"🎯 643 200 ₽ · с 22.12\", \"callback_data\": \"tgt:46:643200\"}], [{\"text\": \"✅ 604 900 ₽ · с 29.12\", \"callback_data\": \"tgt:46:604900\"}, {\"text\": \"🎯 566 600 ₽ · с 14.01\", \"callback_data\": \"tgt:46:566600\"}], [{\"text\": \"🎯 528 300 ₽ · с 21.01\", \"callback_data\": \"tgt:46:528300\"}, {\"text\": \"🎯 490 000 ₽ · с 28.01\", \"callback_data\": \"tgt:46:490000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:46:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 758 100 ₽ · с 01.12\", \"callback_data\": \"tgt:46:758100\"}, {\"text\": \"🎯 719 800 ₽ · с 08.12\", \"callback_data\": \"tgt:46:719800\"}], [{\"text\": \"🎯 681 500 ₽ · с 15.12\", \"callback_data\": \"tgt:46:681500\"}, {\"text\": \"🎯 643 200 ₽ · с 22.12\", \"callback_data\": \"tgt:46:643200\"}], [{\"text\": \"✅ 604 900 ₽ · с 29.12\", \"callback_data\": \"tgt:46:604900\"}, {\"text\": \"🎯 566 600 ₽ · с 14.01\", \"callback_data\": \"tgt:46:566600\"}], [{\"text\": \"🎯 528 300 ₽ · с 21.01\", \"callback_data\": \"tgt:46:528300\"}, {\"text\": \"🎯 490 000 ₽ · с 28.01\", \"callback_data\": \"tgt:46:490000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:46:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-16",
+     "finish": "2026-09-16",
+     "number": "14166",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/854e576a-13c6-432c-b04f-1cd1395f926e"
+    },
+    {
+     "start": "2026-10-29",
+     "finish": "2026-10-29",
+     "number": "18042",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/47c68f0f-0cc8-48de-a612-65e775817273"
+    },
+    {
+     "start": "2026-11-10",
+     "finish": "2027-02-04",
+     "number": "22402",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/c8bc6bad-a39d-440c-9646-7c64341eb253"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-391277": {
    "n": 47,
@@ -3435,7 +3793,70 @@
    "fresh_msg": 2991,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №48</b>\n\nУ FRESH сейчас нет Land Rover Rendzh, 2008.\n<a href=\"https://freshauto.ru/cars/used/land-rover/\">Каталог FRESH</a>",
    "req_max": 1,
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 271 440 ₽ · с 03.12\", \"callback_data\": \"tgt:48:271440\"}, {\"text\": \"🎯 135 720 ₽ · с 10.12\", \"callback_data\": \"tgt:48:135720\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 271 440 ₽ · с 03.12\", \"callback_data\": \"tgt:48:271440\"}, {\"text\": \"🎯 135 720 ₽ · с 10.12\", \"callback_data\": \"tgt:48:135720\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-08-18",
+     "finish": "2026-09-22",
+     "number": "370914",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/c9a52098-5cfc-4116-864e-d78f33d15914"
+    },
+    {
+     "start": "2026-08-18",
+     "finish": "2026-09-22",
+     "number": "370915",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/3fb64440-0b80-466d-b26f-1a2f6a5f45f6"
+    },
+    {
+     "start": "2026-09-24",
+     "finish": "2026-10-29",
+     "number": "380590",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/d1b12131-f723-486d-8abc-da3e459ce334"
+    },
+    {
+     "start": "2026-09-24",
+     "finish": "2026-10-29",
+     "number": "380592",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/c3a3ee0b-7139-4cff-8a1b-57f315b24a55"
+    },
+    {
+     "start": "2026-11-05",
+     "finish": "2026-12-17",
+     "number": "391583",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/9267696b-7c4e-4901-8aff-a603f552037a"
+    },
+    {
+     "start": "2026-11-05",
+     "finish": "2026-12-17",
+     "number": "391588",
+     "type": "Публичное предложение",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/e0cc7a2a-faed-4c06-ac32-d587d70ea1dc"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-391953": {
    "n": 49,
@@ -4547,7 +4968,40 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №62</b>\n<code>XTA219010H0484369</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 02.09.2026–06.10.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/be9ef697-72a1-47e6-9f8d-75e604dce415\">375033</a>\n   • 06.10.2026–12.11.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/ea4300ff-da92-4235-9d25-bc8afd0fb4b2\">383974</a>\n   • 15.11.2026–09.02.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/2e687213-5d23-4ced-b94c-09383af8665b\">394669</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "fresh_msg": 2993,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №62</b>\n\nLADA (ВАЗ) Granta, 2017: 2 шт., медиана ~572 000 ₽ (от 549 000 ₽ до 595 000 ₽)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-granta-1361046/\">549 000 ₽</a> — LADA (ВАЗ) Granta 2017, 124 тыс. км, 1.6 AMT (106 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-granta-1364040/\">595 000 ₽</a> — LADA (ВАЗ) Granta 2017, 221 тыс. км, 1.6 MT (106 л.с.)\n\nЦена лота сейчас 379 153 ₽: дешевле FRESH на 192 847 ₽ (34%)\nМинимальная по графику 23 697 ₽: дешевле FRESH на 548 303 ₽ (96%)\n\n<a href=\"https://freshauto.ru/cars/used/lada-vaz/granta/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 379 153 ₽ · с 30.11\", \"callback_data\": \"tgt:62:379153\"}, {\"text\": \"🎯 331 759 ₽ · с 08.12\", \"callback_data\": \"tgt:62:331759\"}], [{\"text\": \"🎯 284 365 ₽ · с 16.12\", \"callback_data\": \"tgt:62:284365\"}, {\"text\": \"🎯 236 971 ₽ · с 24.12\", \"callback_data\": \"tgt:62:236971\"}], [{\"text\": \"🎯 189 577 ₽ · с 01.01\", \"callback_data\": \"tgt:62:189577\"}, {\"text\": \"🎯 142 183 ₽ · с 09.01\", \"callback_data\": \"tgt:62:142183\"}], [{\"text\": \"🎯 94 788 ₽ · с 17.01\", \"callback_data\": \"tgt:62:94788\"}, {\"text\": \"🎯 47 394 ₽ · с 25.01\", \"callback_data\": \"tgt:62:47394\"}], [{\"text\": \"🎯 23 697 ₽ · с 02.02\", \"callback_data\": \"tgt:62:23697\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:62:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 379 153 ₽ · с 30.11\", \"callback_data\": \"tgt:62:379153\"}, {\"text\": \"🎯 331 759 ₽ · с 08.12\", \"callback_data\": \"tgt:62:331759\"}], [{\"text\": \"🎯 284 365 ₽ · с 16.12\", \"callback_data\": \"tgt:62:284365\"}, {\"text\": \"🎯 236 971 ₽ · с 24.12\", \"callback_data\": \"tgt:62:236971\"}], [{\"text\": \"🎯 189 577 ₽ · с 01.01\", \"callback_data\": \"tgt:62:189577\"}, {\"text\": \"🎯 142 183 ₽ · с 09.01\", \"callback_data\": \"tgt:62:142183\"}], [{\"text\": \"🎯 94 788 ₽ · с 17.01\", \"callback_data\": \"tgt:62:94788\"}, {\"text\": \"🎯 47 394 ₽ · с 25.01\", \"callback_data\": \"tgt:62:47394\"}], [{\"text\": \"🎯 23 697 ₽ · с 02.02\", \"callback_data\": \"tgt:62:23697\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:62:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-02",
+     "finish": "2026-10-06",
+     "number": "375033",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/be9ef697-72a1-47e6-9f8d-75e604dce415"
+    },
+    {
+     "start": "2026-10-06",
+     "finish": "2026-11-12",
+     "number": "383974",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/ea4300ff-da92-4235-9d25-bc8afd0fb4b2"
+    },
+    {
+     "start": "2026-11-15",
+     "finish": "2027-02-09",
+     "number": "394669",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/2e687213-5d23-4ced-b94c-09383af8665b"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-394567": {
    "n": 63,
@@ -5070,7 +5524,40 @@
    "hit_target": true,
    "fresh_msg": 2996,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №67</b>\n\nSkoda Yeti, 2013: 3 шт., медиана ~910 000 ₽ (от 817 400 ₽ до 970 000 ₽)\n• <a href=\"https://freshauto.ru/cars/skoda-yeti-1342686/\">817 400 ₽</a> — Skoda Yeti 2013, 228 тыс. км, 1.8 AMT (152 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/skoda-yeti-1356556/\">910 000 ₽</a> — Skoda Yeti 2013, 255 тыс. км, 1.8 AMT (152 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/skoda-yeti-1299602/\">970 000 ₽</a> — Skoda Yeti 2013, 134 тыс. км, 1.8 AMT (152 л.с.) 4WD\n\nЦена лота сейчас 654 075 ₽: дешевле FRESH на 255 925 ₽ (28%)\nМинимальная по графику 481 950 ₽: дешевле FRESH на 428 050 ₽ (47%)\n\n<a href=\"https://freshauto.ru/cars/used/skoda/yeti/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 654 075 ₽ · с 30.11\", \"callback_data\": \"tgt:67:654075\"}, {\"text\": \"🎯 619 650 ₽ · с 07.12\", \"callback_data\": \"tgt:67:619650\"}], [{\"text\": \"🎯 585 225 ₽ · с 14.12\", \"callback_data\": \"tgt:67:585225\"}, {\"text\": \"🎯 550 800 ₽ · с 21.12\", \"callback_data\": \"tgt:67:550800\"}], [{\"text\": \"🎯 516 375 ₽ · с 28.12\", \"callback_data\": \"tgt:67:516375\"}, {\"text\": \"🎯 481 950 ₽ · с 04.01\", \"callback_data\": \"tgt:67:481950\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:67:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 654 075 ₽ · с 30.11\", \"callback_data\": \"tgt:67:654075\"}, {\"text\": \"🎯 619 650 ₽ · с 07.12\", \"callback_data\": \"tgt:67:619650\"}], [{\"text\": \"🎯 585 225 ₽ · с 14.12\", \"callback_data\": \"tgt:67:585225\"}, {\"text\": \"🎯 550 800 ₽ · с 21.12\", \"callback_data\": \"tgt:67:550800\"}], [{\"text\": \"🎯 516 375 ₽ · с 28.12\", \"callback_data\": \"tgt:67:516375\"}, {\"text\": \"🎯 481 950 ₽ · с 04.01\", \"callback_data\": \"tgt:67:481950\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:67:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-11",
+     "finish": "2026-10-15",
+     "number": "233424-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/02e634a9-52d7-4fc6-b0a2-ca1cbf34321b"
+    },
+    {
+     "start": "2026-10-16",
+     "finish": "2026-11-20",
+     "number": "240491-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/b4ccff9e-3144-48f4-b3e2-6c66ea76bcb8"
+    },
+    {
+     "start": "2026-11-23",
+     "finish": "2027-01-11",
+     "number": "247682-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/fe2ef084-d343-4efb-9c7c-14dd3da00965"
+    }
+   ],
+   "vc_lease": []
   },
   "mets-245987-1": {
    "n": 68,
@@ -5157,7 +5644,40 @@
    "hit_target": true,
    "fresh_msg": 2997,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №68</b>\n\nLADA (ВАЗ) Granta, 2025: 19 шт., медиана ~1 040 000 ₽ (от 745 000 ₽ до 1 305 000 ₽)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-granta-1368966/\">1 040 000 ₽</a> — LADA (ВАЗ) Granta 2025, 39 тыс. км, 1.6 MT (90 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-granta-1357144/\">1 050 000 ₽</a> — LADA (ВАЗ) Granta 2025, 8 тыс. км, 1.6 MT (106 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-granta-1369252/\">1 079 000 ₽</a> — LADA (ВАЗ) Granta 2025, 7 тыс. км, Cross 1.6 MT (106 л.с.)\n\nЦена лота сейчас 612 000 ₽: дешевле FRESH на 428 000 ₽ (41%)\nМинимальная по графику 510 000 ₽: дешевле FRESH на 530 000 ₽ (51%)\n\n<a href=\"https://freshauto.ru/cars/used/lada-vaz/granta/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 612 000 ₽ · с 30.11\", \"callback_data\": \"tgt:68:612000\"}, {\"text\": \"🎯 535 500 ₽ · с 07.12\", \"callback_data\": \"tgt:68:535500\"}], [{\"text\": \"🎯 510 000 ₽ · с 14.12\", \"callback_data\": \"tgt:68:510000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:68:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 612 000 ₽ · с 30.11\", \"callback_data\": \"tgt:68:612000\"}, {\"text\": \"🎯 535 500 ₽ · с 07.12\", \"callback_data\": \"tgt:68:535500\"}], [{\"text\": \"🎯 510 000 ₽ · с 14.12\", \"callback_data\": \"tgt:68:510000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:68:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-07-27",
+     "finish": "2026-08-31",
+     "number": "222705-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/65c6f456-f115-4ea3-b91d-fea3fbc27735"
+    },
+    {
+     "start": "2026-09-04",
+     "finish": "2026-10-09",
+     "number": "231313-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/9b63b2d4-b17e-4376-b8bc-b260d0f04834"
+    },
+    {
+     "start": "2026-11-16",
+     "finish": "2026-12-21",
+     "number": "245987-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/e8b9a327-4f73-4a85-bc02-254603340f04"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-396879": {
    "n": 69,
@@ -5262,7 +5782,40 @@
    "ap_ok": true,
    "fresh_msg": 2998,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №69</b>\n\nMercedes-Benz GLA, 2019–2021: 4 шт., медиана ~2 729 432 ₽ (от 1 845 100 ₽ до 3 419 900 ₽)\n• <a href=\"https://freshauto.ru/cars/mercedes-benz-gla-1312416/\">2 169 900 ₽</a> — Mercedes-Benz GLA 2019, 47 тыс. км, 180 1.6 AMT (122 л.с.)\n• <a href=\"https://freshauto.ru/cars/mercedes-benz-gla-1348347/\">3 288 963 ₽</a> — Mercedes-Benz GLA 2021, 67 тыс. км, 200 1.3 AMT (163 л.с.)\n• <a href=\"https://freshauto.ru/cars/mercedes-benz-gla-1365406/\">3 419 900 ₽</a> — Mercedes-Benz GLA 2020, 96 тыс. км, 250 2.0 AMT (224 л.с.) 4WD\n\nЦена лота сейчас 2 294 820 ₽: дешевле FRESH на 434 612 ₽ (16%)\nМинимальная по графику 1 207 800 ₽: дешевле FRESH на 1 521 632 ₽ (56%)\n\n<a href=\"https://freshauto.ru/cars/used/mercedes-benz/gla/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 2 294 820 ₽ · с 02.12\", \"callback_data\": \"tgt:69:2294820\"}, {\"text\": \"🎯 2 174 040 ₽ · с 09.12\", \"callback_data\": \"tgt:69:2174040\"}], [{\"text\": \"🎯 2 053 260 ₽ · с 16.12\", \"callback_data\": \"tgt:69:2053260\"}, {\"text\": \"🎯 1 932 480 ₽ · с 23.12\", \"callback_data\": \"tgt:69:1932480\"}], [{\"text\": \"🎯 1 811 700 ₽ · с 30.12\", \"callback_data\": \"tgt:69:1811700\"}, {\"text\": \"🎯 1 690 920 ₽ · с 15.01\", \"callback_data\": \"tgt:69:1690920\"}], [{\"text\": \"🎯 1 570 140 ₽ · с 22.01\", \"callback_data\": \"tgt:69:1570140\"}, {\"text\": \"🎯 1 449 360 ₽ · с 29.01\", \"callback_data\": \"tgt:69:1449360\"}], [{\"text\": \"🎯 1 328 580 ₽ · с 05.02\", \"callback_data\": \"tgt:69:1328580\"}, {\"text\": \"🎯 1 207 800 ₽ · с 12.02\", \"callback_data\": \"tgt:69:1207800\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:69:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 2 294 820 ₽ · с 02.12\", \"callback_data\": \"tgt:69:2294820\"}, {\"text\": \"🎯 2 174 040 ₽ · с 09.12\", \"callback_data\": \"tgt:69:2174040\"}], [{\"text\": \"🎯 2 053 260 ₽ · с 16.12\", \"callback_data\": \"tgt:69:2053260\"}, {\"text\": \"🎯 1 932 480 ₽ · с 23.12\", \"callback_data\": \"tgt:69:1932480\"}], [{\"text\": \"🎯 1 811 700 ₽ · с 30.12\", \"callback_data\": \"tgt:69:1811700\"}, {\"text\": \"🎯 1 690 920 ₽ · с 15.01\", \"callback_data\": \"tgt:69:1690920\"}], [{\"text\": \"🎯 1 570 140 ₽ · с 22.01\", \"callback_data\": \"tgt:69:1570140\"}, {\"text\": \"🎯 1 449 360 ₽ · с 29.01\", \"callback_data\": \"tgt:69:1449360\"}], [{\"text\": \"🎯 1 328 580 ₽ · с 05.02\", \"callback_data\": \"tgt:69:1328580\"}, {\"text\": \"🎯 1 207 800 ₽ · с 12.02\", \"callback_data\": \"tgt:69:1207800\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:69:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-07",
+     "finish": "2026-10-12",
+     "number": "375555",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/f28498c6-865a-4d5a-b955-014c4e8f51f2"
+    },
+    {
+     "start": "2026-10-14",
+     "finish": "2026-11-19",
+     "number": "385596",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/4c78c676-eb23-4d54-aeb9-b3e74fea7eff"
+    },
+    {
+     "start": "2026-11-25",
+     "finish": "2027-02-18",
+     "number": "396879",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/b26725db-6460-4794-a690-7de50eb28357"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-16201": {
    "n": 70,
@@ -5678,7 +6231,40 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №73</b>\n<code>XWEFB416ALC000415</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 10.08.2026–11.09.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/ebd1a049-190f-4431-9d75-cbe6701e5a68\">368369</a>\n   • 15.09.2026–19.10.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/607bb21a-2569-4027-a900-84371fbf9fe5\">378323</a>\n   • 15.11.2026–09.02.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/4f3f5e25-49a9-4c33-af05-cfc4c3476a1e\">394560</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "fresh_msg": 3000,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №73</b>\n\nKia Cerato, 2020: 10 шт., медиана ~1 888 000 ₽ (от 1 199 000 ₽ до 2 150 000 ₽)\n• <a href=\"https://freshauto.ru/cars/kia-cerato-1356378/\">1 865 000 ₽</a> — Kia Cerato 2020, 99 тыс. км, 2.0 AT (150 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-cerato-1271436/\">1 877 000 ₽</a> — Kia Cerato 2020, 65 тыс. км, 2.0 AT (150 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-cerato-1352739/\">1 899 000 ₽</a> — Kia Cerato 2020, 90 тыс. км, 2.0 AT (150 л.с.)\n\nЦена лота сейчас 1 086 300 ₽: дешевле FRESH на 801 700 ₽ (42%)\nМинимальная по графику 639 000 ₽: дешевле FRESH на 1 249 000 ₽ (66%)\n\n<a href=\"https://freshauto.ru/cars/used/kia/cerato/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 086 300 ₽ · с 06.12\", \"callback_data\": \"tgt:73:1086300\"}, {\"text\": \"🎯 1 022 400 ₽ · с 13.12\", \"callback_data\": \"tgt:73:1022400\"}], [{\"text\": \"🎯 958 500 ₽ · с 20.12\", \"callback_data\": \"tgt:73:958500\"}, {\"text\": \"🎯 894 600 ₽ · с 27.12\", \"callback_data\": \"tgt:73:894600\"}], [{\"text\": \"🎯 830 700 ₽ · с 13.01\", \"callback_data\": \"tgt:73:830700\"}, {\"text\": \"🎯 766 800 ₽ · с 20.01\", \"callback_data\": \"tgt:73:766800\"}], [{\"text\": \"🎯 702 900 ₽ · с 27.01\", \"callback_data\": \"tgt:73:702900\"}, {\"text\": \"🎯 639 000 ₽ · с 03.02\", \"callback_data\": \"tgt:73:639000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:73:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 086 300 ₽ · с 06.12\", \"callback_data\": \"tgt:73:1086300\"}, {\"text\": \"🎯 1 022 400 ₽ · с 13.12\", \"callback_data\": \"tgt:73:1022400\"}], [{\"text\": \"🎯 958 500 ₽ · с 20.12\", \"callback_data\": \"tgt:73:958500\"}, {\"text\": \"🎯 894 600 ₽ · с 27.12\", \"callback_data\": \"tgt:73:894600\"}], [{\"text\": \"🎯 830 700 ₽ · с 13.01\", \"callback_data\": \"tgt:73:830700\"}, {\"text\": \"🎯 766 800 ₽ · с 20.01\", \"callback_data\": \"tgt:73:766800\"}], [{\"text\": \"🎯 702 900 ₽ · с 27.01\", \"callback_data\": \"tgt:73:702900\"}, {\"text\": \"🎯 639 000 ₽ · с 03.02\", \"callback_data\": \"tgt:73:639000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:73:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-08-10",
+     "finish": "2026-09-11",
+     "number": "368369",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/ebd1a049-190f-4431-9d75-cbe6701e5a68"
+    },
+    {
+     "start": "2026-09-15",
+     "finish": "2026-10-19",
+     "number": "378323",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/607bb21a-2569-4027-a900-84371fbf9fe5"
+    },
+    {
+     "start": "2026-11-15",
+     "finish": "2027-02-09",
+     "number": "394560",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/4f3f5e25-49a9-4c33-af05-cfc4c3476a1e"
+    }
+   ],
+   "vc_lease": []
   },
   "mets-246354-1": {
    "n": 74,
@@ -5800,7 +6386,40 @@
    "min_price": 128250.0,
    "requests": 0,
    "req_max": 0,
-   "hit_target": true
+   "hit_target": true,
+   "vc_bids": [
+    {
+     "start": "2026-08-19",
+     "finish": "2026-09-23",
+     "number": "227414-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/edc6e518-48f4-4209-99a7-4bc43c4a6762"
+    },
+    {
+     "start": "2026-09-29",
+     "finish": "2026-11-03",
+     "number": "236024-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/0b501fa3-b9b7-4507-a28b-4238fbe17afe"
+    },
+    {
+     "start": "2026-11-17",
+     "finish": "2027-03-09",
+     "number": "246354-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/02df691e-6270-47bc-a274-92b90c788f03"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-22706": {
    "n": 75,
@@ -5899,7 +6518,60 @@
    "min_price": 500000.0,
    "photos_done": true,
    "no_photos": true,
-   "hit_target": true
+   "hit_target": true,
+   "vc_bids": [
+    {
+     "start": "2025-11-07",
+     "finish": "2025-12-11",
+     "number": "309030",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/483ead0a-7686-47f5-8ca7-c7d2f02fde25"
+    },
+    {
+     "start": "2025-12-17",
+     "finish": "2026-01-30",
+     "number": "317001",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/f6ffbe21-4865-42ee-b29b-3efc372f3ee0"
+    },
+    {
+     "start": "2026-02-13",
+     "finish": "2026-05-05",
+     "number": "326938",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/007a195e-ab8e-496d-a7e8-ffd2e7492cb0"
+    },
+    {
+     "start": "2026-08-03",
+     "finish": "2026-10-19",
+     "number": "13376",
+     "type": "Публичное предложение",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/ae4e0ef0-a71f-4ccf-b134-35386c9700e5"
+    },
+    {
+     "start": "2026-11-12",
+     "finish": "2027-02-24",
+     "number": "22681",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/1d8c7dc9-07ec-4e12-83d6-68b7b0b52055"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-393081": {
    "n": 76,
@@ -5978,7 +6650,20 @@
    "ap_ok": true,
    "fresh_msg": 3001,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №76</b>\n\nKia Rio, 2019: 17 шт., медиана ~1 520 000 ₽ (от 899 900 ₽ до 1 770 000 ₽)\n• <a href=\"https://freshauto.ru/cars/kia-rio-1365676/\">1 475 000 ₽</a> — Kia Rio 2019, 156 тыс. км, X-Line 1.6 AT (123 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-rio-1362254/\">1 498 000 ₽</a> — Kia Rio 2019, 89 тыс. км, 1.6 AT (123 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-rio-1362805/\">1 520 000 ₽</a> — Kia Rio 2019, 128 тыс. км, 1.6 AT (123 л.с.)\n\nЦена лота сейчас 583 200 ₽: дешевле FRESH на 936 800 ₽ (62%)\nМинимальная по графику 480 000 ₽: дешевле FRESH на 1 040 000 ₽ (68%)\n\n<a href=\"https://freshauto.ru/cars/used/kia/rio/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 583 200 ₽ · с 01.12\", \"callback_data\": \"tgt:76:583200\"}, {\"text\": \"🎯 524 880 ₽ · с 08.12\", \"callback_data\": \"tgt:76:524880\"}], [{\"text\": \"🎯 480 000 ₽ · с 15.12\", \"callback_data\": \"tgt:76:480000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:76:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 583 200 ₽ · с 01.12\", \"callback_data\": \"tgt:76:583200\"}, {\"text\": \"🎯 524 880 ₽ · с 08.12\", \"callback_data\": \"tgt:76:524880\"}], [{\"text\": \"🎯 480 000 ₽ · с 15.12\", \"callback_data\": \"tgt:76:480000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:76:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-11-10",
+     "finish": "2026-12-22",
+     "number": "393081",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/2358fadd-511d-4094-ba57-07e2fc9bf14f"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-383980": {
    "n": 77,
@@ -6152,7 +6837,20 @@
    "ap_ok": true,
    "fresh_msg": 3002,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №78</b>\n\nKia Cerato, 2017, 1.6 л: 3 шт., медиана ~1 320 000 ₽ (от 1 189 000 ₽ до 1 549 000 ₽)\n• <a href=\"https://freshauto.ru/cars/kia-cerato-1340144/\">1 189 000 ₽</a> — Kia Cerato 2017, 111 тыс. км, 1.6 MT (130 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-cerato-1359794/\">1 320 000 ₽</a> — Kia Cerato 2017, 178 тыс. км, 1.6 AT (130 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-cerato-1369761/\">1 549 000 ₽</a> — Kia Cerato 2017, 161 тыс. км, 1.6 AT (130 л.с.)\n\nЦена лота сейчас 600 000 ₽: дешевле FRESH на 720 000 ₽ (55%)\nМинимальная по графику 600 000 ₽: дешевле FRESH на 720 000 ₽ (55%)\n\n<a href=\"https://freshauto.ru/cars/used/kia/cerato/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 600 000 ₽ · с 30.11\", \"callback_data\": \"tgt:78:600000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:78:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 600 000 ₽ · с 30.11\", \"callback_data\": \"tgt:78:600000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:78:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-11-02",
+     "finish": "2026-12-07",
+     "number": "390687",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/6671732f-e69b-4042-8cf2-b70e41e279a1"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-21767": {
    "n": 79,
@@ -6263,7 +6961,40 @@
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №79</b>\n\nOMODA S5, 2023: 8 шт., медиана ~1 424 000 ₽ (от 1 115 000 ₽ до 1 709 000 ₽)\n• <a href=\"https://freshauto.ru/cars/omoda-s5-1372572/\">1 399 000 ₽</a> — OMODA S5 2023, 37 тыс. км, 1.5 CVT (113 л.с.)\n• <a href=\"https://freshauto.ru/cars/omoda-s5-1348660/\">1 449 000 ₽</a> — OMODA S5 2023, 42 тыс. км, 1.5 CVT (147 л.с.)\n• <a href=\"https://freshauto.ru/cars/omoda-s5-1329030/\">1 475 000 ₽</a> — OMODA S5 2023, 44 тыс. км, 1.5 CVT (113 л.с.)\n\nЦена лота сейчас 858 400 ₽: дешевле FRESH на 565 600 ₽ (40%)\nМинимальная по графику 580 000 ₽: дешевле FRESH на 844 000 ₽ (59%)\n\n<a href=\"https://freshauto.ru/cars/used/omoda/s5/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
    "photos_done": true,
    "hit_target": true,
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 858 400 ₽ · с 04.12\", \"callback_data\": \"tgt:79:858400\"}, {\"text\": \"🎯 812 000 ₽ · с 14.12\", \"callback_data\": \"tgt:79:812000\"}], [{\"text\": \"🎯 765 600 ₽ · с 22.12\", \"callback_data\": \"tgt:79:765600\"}, {\"text\": \"🎯 719 200 ₽ · с 30.12\", \"callback_data\": \"tgt:79:719200\"}], [{\"text\": \"🎯 672 800 ₽ · с 18.01\", \"callback_data\": \"tgt:79:672800\"}, {\"text\": \"🎯 626 400 ₽ · с 26.01\", \"callback_data\": \"tgt:79:626400\"}], [{\"text\": \"🎯 580 000 ₽ · с 03.02\", \"callback_data\": \"tgt:79:580000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:79:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 858 400 ₽ · с 04.12\", \"callback_data\": \"tgt:79:858400\"}, {\"text\": \"🎯 812 000 ₽ · с 14.12\", \"callback_data\": \"tgt:79:812000\"}], [{\"text\": \"🎯 765 600 ₽ · с 22.12\", \"callback_data\": \"tgt:79:765600\"}, {\"text\": \"🎯 719 200 ₽ · с 30.12\", \"callback_data\": \"tgt:79:719200\"}], [{\"text\": \"🎯 672 800 ₽ · с 18.01\", \"callback_data\": \"tgt:79:672800\"}, {\"text\": \"🎯 626 400 ₽ · с 26.01\", \"callback_data\": \"tgt:79:626400\"}], [{\"text\": \"🎯 580 000 ₽ · с 03.02\", \"callback_data\": \"tgt:79:580000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:79:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-21",
+     "finish": "2026-09-21",
+     "number": "14162",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/a4488e06-a132-4666-96ae-3bd6987b2da5"
+    },
+    {
+     "start": "2026-10-28",
+     "finish": "2026-10-28",
+     "number": "17667",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/d6da9f82-d223-4190-8f6f-4035fac484f6"
+    },
+    {
+     "start": "2026-10-30",
+     "finish": "2027-02-11",
+     "number": "21711",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/c9231a7f-f63b-430c-abbe-e8f6731fcfc9"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-19625": {
    "n": 80,
@@ -6374,7 +7105,40 @@
    "fresh_msg": 3229,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №80</b>\n\nGeely Atlas, 2018: 3 шт., медиана ~1 399 000 ₽ (от 1 299 000 ₽ до 1 404 000 ₽)\n• <a href=\"https://freshauto.ru/cars/geely-atlas-1335003/\">1 299 000 ₽</a> — Geely Atlas 2018, 72 тыс. км, 1.8 AT (184 л.с.)\n• <a href=\"https://freshauto.ru/cars/geely-atlas-1248372/\">1 399 000 ₽</a> — Geely Atlas 2018, 134 тыс. км, 2.4 AT (149 л.с.)\n• <a href=\"https://freshauto.ru/cars/geely-atlas-1371139/\">1 404 000 ₽</a> — Geely Atlas 2018, 126 тыс. км, 2.4 AT (149 л.с.) 4WD\n\nЦена лота сейчас 788 400 ₽: дешевле FRESH на 610 600 ₽ (44%)\nМинимальная по графику 600 000 ₽: дешевле FRESH на 799 000 ₽ (57%)\n\n<a href=\"https://freshauto.ru/cars/used/geely/atlas/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
    "photos_done": true,
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 788 400 ₽ · с 27.11\", \"callback_data\": \"tgt:80:788400\"}, {\"text\": \"🎯 741 300 ₽ · с 07.12\", \"callback_data\": \"tgt:80:741300\"}], [{\"text\": \"🎯 694 200 ₽ · с 15.12\", \"callback_data\": \"tgt:80:694200\"}, {\"text\": \"🎯 647 100 ₽ · с 23.12\", \"callback_data\": \"tgt:80:647100\"}], [{\"text\": \"🎯 600 000 ₽ · с 11.01\", \"callback_data\": \"tgt:80:600000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:80:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 788 400 ₽ · с 27.11\", \"callback_data\": \"tgt:80:788400\"}, {\"text\": \"🎯 741 300 ₽ · с 07.12\", \"callback_data\": \"tgt:80:741300\"}], [{\"text\": \"🎯 694 200 ₽ · с 15.12\", \"callback_data\": \"tgt:80:694200\"}, {\"text\": \"🎯 647 100 ₽ · с 23.12\", \"callback_data\": \"tgt:80:647100\"}], [{\"text\": \"🎯 600 000 ₽ · с 11.01\", \"callback_data\": \"tgt:80:600000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:80:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-08-12",
+     "finish": "2026-08-12",
+     "number": "10916",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/a9939e03-2d6d-4bd9-bfe8-bd705f61ba15"
+    },
+    {
+     "start": "2026-09-23",
+     "finish": "2026-09-23",
+     "number": "14635",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/46a0c09c-74c1-40ed-b1f5-c54ff6c8ec6b"
+    },
+    {
+     "start": "2026-10-07",
+     "finish": "2027-01-19",
+     "number": "19568",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/d59c906c-179d-41bf-9b18-7f323fb59e52"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-392863": {
    "n": 81,
@@ -6444,7 +7208,50 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №81</b>\n<code>Z94C241ABJR074314</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 4 (раньше выставлялась 3 раза)\n   • 26.05.2026–30.06.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/1bb5a5d9-6aad-47bf-9f87-97edd4c34a95\">347850</a>\n   • 02.07.2026–05.08.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/e4a975d0-7a85-4525-a5c7-8f89e9ceed05\">358342</a>\n   • 21.08.2026–08.10.2026 публичное предложение, завершенные · <a href=\"https://fedresurs.ru/biddings/edd5f08a-eb7f-4cc5-a710-8cfd46824b57\">371657</a>\n   • 10.11.2026–14.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/26251ded-ba00-46c9-a46e-945b0bf42ab1\">392863</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "fresh_msg": 3003,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №81</b>\n\nKia Rio, 2018: 18 шт., медиана ~1 384 500 ₽ (от 1 094 000 ₽ до 1 575 000 ₽)\n• <a href=\"https://freshauto.ru/cars/kia-rio-1367057/\">1 370 000 ₽</a> — Kia Rio 2018, 189 тыс. км, 1.6 AT (123 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-rio-1372399/\">1 399 000 ₽</a> — Kia Rio 2018, 49 тыс. км, X-Line 1.4 MT (100 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-rio-1370177/\">1 399 965 ₽</a> — Kia Rio 2018, 81 тыс. км, 1.6 AT (123 л.с.)\n\nЦена лота сейчас 498 465 ₽: дешевле FRESH на 886 035 ₽ (64%)\nМинимальная по графику 453 150 ₽: дешевле FRESH на 931 350 ₽ (67%)\n\n<a href=\"https://freshauto.ru/cars/used/kia/rio/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 498 465 ₽ · с 01.12\", \"callback_data\": \"tgt:81:498465\"}, {\"text\": \"🎯 453 150 ₽ · с 08.12\", \"callback_data\": \"tgt:81:453150\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:81:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 498 465 ₽ · с 01.12\", \"callback_data\": \"tgt:81:498465\"}, {\"text\": \"🎯 453 150 ₽ · с 08.12\", \"callback_data\": \"tgt:81:453150\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:81:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-05-26",
+     "finish": "2026-06-30",
+     "number": "347850",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/1bb5a5d9-6aad-47bf-9f87-97edd4c34a95"
+    },
+    {
+     "start": "2026-07-02",
+     "finish": "2026-08-05",
+     "number": "358342",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/e4a975d0-7a85-4525-a5c7-8f89e9ceed05"
+    },
+    {
+     "start": "2026-08-21",
+     "finish": "2026-10-08",
+     "number": "371657",
+     "type": "Публичное предложение",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/edd5f08a-eb7f-4cc5-a710-8cfd46824b57"
+    },
+    {
+     "start": "2026-11-10",
+     "finish": "2026-12-14",
+     "number": "392863",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/26251ded-ba00-46c9-a46e-945b0bf42ab1"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-18934": {
    "n": 82,
@@ -6630,7 +7437,40 @@
    "vc_msg": 2643,
    "vc_text": "🔎 <b>Проверка по VIN — лот №83</b>\n<code>XTAGFL110R0784922</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 20.07.2026–24.08.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/9654398c-eb72-43b5-aa2e-01c258774635\">361863</a>\n   • 31.08.2026–05.10.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/8a71a2cc-122c-472b-92fb-2eafb1e15e97\">373205</a>\n   • 28.10.2026–16.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/3a77ed39-cc46-4fff-838a-05b4a01feda1\">385050</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "ap_done": "2026-12-01",
-   "ap_ok": true
+   "ap_ok": true,
+   "vc_bids": [
+    {
+     "start": "2026-07-20",
+     "finish": "2026-08-24",
+     "number": "361863",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/9654398c-eb72-43b5-aa2e-01c258774635"
+    },
+    {
+     "start": "2026-08-31",
+     "finish": "2026-10-05",
+     "number": "373205",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/8a71a2cc-122c-472b-92fb-2eafb1e15e97"
+    },
+    {
+     "start": "2026-10-28",
+     "finish": "2026-12-16",
+     "number": "385050",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/3a77ed39-cc46-4fff-838a-05b4a01feda1"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-20092": {
    "n": 84,
@@ -6867,7 +7707,40 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №86</b>\n<code>XTARS045LL1261483</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 14.07.2026–18.08.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/4e9980b6-d315-4126-a39a-a73a9714bdcd\">361784</a>\n   • 25.08.2026–28.09.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/53f85ebe-ec69-4847-bf08-424552fc7bf3\">372497</a>\n   • 16.10.2026–24.01.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/5ecdfce9-b3aa-472f-965c-a65fa135408c\">383745</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "fresh_msg": 3004,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №86</b>\n\nLADA (ВАЗ) Largus, 2019: 9 шт., медиана ~849 000 ₽ (от 649 000 ₽ до 1 050 000 ₽)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1348620/\">849 000 ₽</a> — LADA (ВАЗ) Largus 2019, 134 тыс. км, 1.6 MT (106 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1293314/\">882 000 ₽</a> — LADA (ВАЗ) Largus 2019, 213 тыс. км, 1.6 MT (106 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1352903/\">929 000 ₽</a> — LADA (ВАЗ) Largus 2019, 97 тыс. км, 1.6 MT (106 л.с.)\n\nЦена лота сейчас 315 000 ₽: дешевле FRESH на 534 000 ₽ (63%)\nМинимальная по графику 63 000 ₽: дешевле FRESH на 786 000 ₽ (93%)\n\n<a href=\"https://freshauto.ru/cars/used/lada-vaz/largus/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 315 000 ₽ · с 05.12\", \"callback_data\": \"tgt:86:315000\"}, {\"text\": \"🎯 252 000 ₽ · с 15.12\", \"callback_data\": \"tgt:86:252000\"}], [{\"text\": \"🎯 189 000 ₽ · с 25.12\", \"callback_data\": \"tgt:86:189000\"}, {\"text\": \"🎯 126 000 ₽ · с 04.01\", \"callback_data\": \"tgt:86:126000\"}], [{\"text\": \"🎯 63 000 ₽ · с 14.01\", \"callback_data\": \"tgt:86:63000\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 315 000 ₽ · с 05.12\", \"callback_data\": \"tgt:86:315000\"}, {\"text\": \"🎯 252 000 ₽ · с 15.12\", \"callback_data\": \"tgt:86:252000\"}], [{\"text\": \"🎯 189 000 ₽ · с 25.12\", \"callback_data\": \"tgt:86:189000\"}, {\"text\": \"🎯 126 000 ₽ · с 04.01\", \"callback_data\": \"tgt:86:126000\"}], [{\"text\": \"🎯 63 000 ₽ · с 14.01\", \"callback_data\": \"tgt:86:63000\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-07-14",
+     "finish": "2026-08-18",
+     "number": "361784",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/4e9980b6-d315-4126-a39a-a73a9714bdcd"
+    },
+    {
+     "start": "2026-08-25",
+     "finish": "2026-09-28",
+     "number": "372497",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/53f85ebe-ec69-4847-bf08-424552fc7bf3"
+    },
+    {
+     "start": "2026-10-16",
+     "finish": "2027-01-24",
+     "number": "383745",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/5ecdfce9-b3aa-472f-965c-a65fa135408c"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-397655": {
    "n": 87,
@@ -6974,7 +7847,30 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №87</b>\n<code>W1V44781513832907</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 2 (раньше выставлялась 2 раза)\n   • 07.09.2026–09.10.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/3026bb88-8782-4d0d-8f02-92f26f13a8af\">376194</a>\n   • 15.10.2026–20.11.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/5027edb9-0e94-4c84-9acc-673978d9c193\">386165</a>\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "fresh_msg": 3005,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №87</b>\n\nMercedes-Benz V-Класс, 2021: 2 шт., медиана ~6 949 778 ₽ (от 5 700 000 ₽ до 8 199 555 ₽)\n• <a href=\"https://freshauto.ru/cars/mercedes-benz-v-klass-1373697/\">5 700 000 ₽</a> — Mercedes-Benz V-Класс 2021, 86 тыс. км, 250 d длинный 2.1d AT (190 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/mercedes-benz-v-klass-1352045/\">8 199 555 ₽</a> — Mercedes-Benz V-Класс 2021, 46 тыс. км, 300 d длинный 2.0d AT (237 л.с.) 4WD\n\nЦена лота сейчас 7 341 840 ₽: дороже FRESH на 392 062 ₽\nМинимальная по графику 4 078 800 ₽: дешевле FRESH на 2 870 978 ₽ (41%)\n\n<a href=\"https://freshauto.ru/cars/used/mercedes-benz/v-klass/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 7 341 840 ₽ · с 05.12\", \"callback_data\": \"tgt:87:7341840\"}, {\"text\": \"🎯 6 933 960 ₽ · с 10.12\", \"callback_data\": \"tgt:87:6933960\"}], [{\"text\": \"🎯 6 526 080 ₽ · с 15.12\", \"callback_data\": \"tgt:87:6526080\"}, {\"text\": \"🎯 6 118 200 ₽ · с 20.12\", \"callback_data\": \"tgt:87:6118200\"}], [{\"text\": \"🎯 5 710 320 ₽ · с 25.12\", \"callback_data\": \"tgt:87:5710320\"}, {\"text\": \"🎯 5 302 440 ₽ · с 30.12\", \"callback_data\": \"tgt:87:5302440\"}], [{\"text\": \"🎯 4 894 560 ₽ · с 04.01\", \"callback_data\": \"tgt:87:4894560\"}, {\"text\": \"🎯 4 486 680 ₽ · с 09.01\", \"callback_data\": \"tgt:87:4486680\"}], [{\"text\": \"🎯 4 078 800 ₽ · с 14.01\", \"callback_data\": \"tgt:87:4078800\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:87:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 7 341 840 ₽ · с 05.12\", \"callback_data\": \"tgt:87:7341840\"}, {\"text\": \"🎯 6 933 960 ₽ · с 10.12\", \"callback_data\": \"tgt:87:6933960\"}], [{\"text\": \"🎯 6 526 080 ₽ · с 15.12\", \"callback_data\": \"tgt:87:6526080\"}, {\"text\": \"🎯 6 118 200 ₽ · с 20.12\", \"callback_data\": \"tgt:87:6118200\"}], [{\"text\": \"🎯 5 710 320 ₽ · с 25.12\", \"callback_data\": \"tgt:87:5710320\"}, {\"text\": \"🎯 5 302 440 ₽ · с 30.12\", \"callback_data\": \"tgt:87:5302440\"}], [{\"text\": \"🎯 4 894 560 ₽ · с 04.01\", \"callback_data\": \"tgt:87:4894560\"}, {\"text\": \"🎯 4 486 680 ₽ · с 09.01\", \"callback_data\": \"tgt:87:4486680\"}], [{\"text\": \"🎯 4 078 800 ₽ · с 14.01\", \"callback_data\": \"tgt:87:4078800\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:87:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-07",
+     "finish": "2026-10-09",
+     "number": "376194",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/3026bb88-8782-4d0d-8f02-92f26f13a8af"
+    },
+    {
+     "start": "2026-10-15",
+     "finish": "2026-11-20",
+     "number": "386165",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/5027edb9-0e94-4c84-9acc-673978d9c193"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-397261": {
    "n": 88,
@@ -7164,7 +8060,40 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №89</b>\n<code>XTARS0Y5LD0766509</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 31.08.2026–05.10.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/b480518f-a400-4da7-9e9c-653afd36e680\">373978</a>\n   • 15.10.2026–20.11.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/7c76cab2-148a-4f70-85ee-c199a42f406c\">385995</a>\n   • 30.11.2026–25.02.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/924a2a02-a2ce-48c9-923d-14514e2eb33f\">398223</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "fresh_msg": 3007,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №89</b>\n\nLADA (ВАЗ) Largus, 2013: 6 шт., медиана ~644 500 ₽ (от 549 900 ₽ до 699 000 ₽)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1357685/\">640 000 ₽</a> — LADA (ВАЗ) Largus 2013, 317 тыс. км, 1.6 MT (105 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1355590/\">649 000 ₽</a> — LADA (ВАЗ) Largus 2013, 185 тыс. км, 1.6 MT (84 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1298082/\">649 000 ₽</a> — LADA (ВАЗ) Largus 2013, 168 тыс. км, 1.6 MT (105 л.с.)\n\nЦена лота сейчас 389 700 ₽: дешевле FRESH на 254 800 ₽ (40%)\nМинимальная по графику 194 850 ₽: дешевле FRESH на 449 650 ₽ (70%)\n\n<a href=\"https://freshauto.ru/cars/used/lada-vaz/largus/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 389 700 ₽ · с 30.11\", \"callback_data\": \"tgt:89:389700\"}, {\"text\": \"🎯 370 215 ₽ · с 07.12\", \"callback_data\": \"tgt:89:370215\"}], [{\"text\": \"🎯 350 730 ₽ · с 14.12\", \"callback_data\": \"tgt:89:350730\"}, {\"text\": \"🎯 331 245 ₽ · с 21.12\", \"callback_data\": \"tgt:89:331245\"}], [{\"text\": \"🎯 311 760 ₽ · с 28.12\", \"callback_data\": \"tgt:89:311760\"}, {\"text\": \"🎯 292 275 ₽ · с 13.01\", \"callback_data\": \"tgt:89:292275\"}], [{\"text\": \"🎯 272 790 ₽ · с 20.01\", \"callback_data\": \"tgt:89:272790\"}, {\"text\": \"🎯 253 305 ₽ · с 27.01\", \"callback_data\": \"tgt:89:253305\"}], [{\"text\": \"🎯 233 820 ₽ · с 03.02\", \"callback_data\": \"tgt:89:233820\"}, {\"text\": \"🎯 214 335 ₽ · с 10.02\", \"callback_data\": \"tgt:89:214335\"}], [{\"text\": \"🎯 194 850 ₽ · с 17.02\", \"callback_data\": \"tgt:89:194850\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:89:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 389 700 ₽ · с 30.11\", \"callback_data\": \"tgt:89:389700\"}, {\"text\": \"🎯 370 215 ₽ · с 07.12\", \"callback_data\": \"tgt:89:370215\"}], [{\"text\": \"🎯 350 730 ₽ · с 14.12\", \"callback_data\": \"tgt:89:350730\"}, {\"text\": \"🎯 331 245 ₽ · с 21.12\", \"callback_data\": \"tgt:89:331245\"}], [{\"text\": \"🎯 311 760 ₽ · с 28.12\", \"callback_data\": \"tgt:89:311760\"}, {\"text\": \"🎯 292 275 ₽ · с 13.01\", \"callback_data\": \"tgt:89:292275\"}], [{\"text\": \"🎯 272 790 ₽ · с 20.01\", \"callback_data\": \"tgt:89:272790\"}, {\"text\": \"🎯 253 305 ₽ · с 27.01\", \"callback_data\": \"tgt:89:253305\"}], [{\"text\": \"🎯 233 820 ₽ · с 03.02\", \"callback_data\": \"tgt:89:233820\"}, {\"text\": \"🎯 214 335 ₽ · с 10.02\", \"callback_data\": \"tgt:89:214335\"}], [{\"text\": \"🎯 194 850 ₽ · с 17.02\", \"callback_data\": \"tgt:89:194850\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:89:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-08-31",
+     "finish": "2026-10-05",
+     "number": "373978",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/b480518f-a400-4da7-9e9c-653afd36e680"
+    },
+    {
+     "start": "2026-10-15",
+     "finish": "2026-11-20",
+     "number": "385995",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/7c76cab2-148a-4f70-85ee-c199a42f406c"
+    },
+    {
+     "start": "2026-11-30",
+     "finish": "2027-02-25",
+     "number": "398223",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/924a2a02-a2ce-48c9-923d-14514e2eb33f"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-397462": {
    "n": 90,
@@ -7252,7 +8181,50 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №90</b>\n<code>X7LASREA759221727</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 4 (раньше выставлялась 3 раза)\n   • 23.03.2026–24.04.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/550ac550-2320-470b-bf31-1bcfe8c89a98\">334664</a>\n   • 29.04.2026–04.06.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/878581db-7f20-432b-a0a6-cba4430f8e19\">343170</a>\n   • 19.08.2026–03.11.2026 публичное предложение, завершенные · <a href=\"https://fedresurs.ru/biddings/5e2b04cd-fb83-4a36-9e9f-10ee20edbe37\">370971</a>\n   • 26.11.2026–02.03.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/1ebf49ce-0465-489f-a405-121f3bafe7af\">397462</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "fresh_msg": 3008,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №90</b>\n\nRenault Kaptur, 2017: 11 шт., медиана ~1 289 000 ₽ (от 1 078 000 ₽ до 1 665 000 ₽)\n• <a href=\"https://freshauto.ru/cars/renault-kaptur-1352053/\">1 260 000 ₽</a> — Renault Kaptur 2017, 80 тыс. км, 1.6 CVT (114 л.с.)\n• <a href=\"https://freshauto.ru/cars/renault-kaptur-1347098/\">1 269 000 ₽</a> — Renault Kaptur 2017, 140 тыс. км, 1.6 CVT (114 л.с.)\n• <a href=\"https://freshauto.ru/cars/renault-captur-1357033/\">1 289 000 ₽</a> — Renault Kaptur 2017, 139 тыс. км, 2.0 AT (143 л.с.) 4WD\n\nЦена лота сейчас 769 500 ₽: дешевле FRESH на 519 500 ₽ (40%)\nМинимальная по графику 486 000 ₽: дешевле FRESH на 803 000 ₽ (62%)\n\n<a href=\"https://freshauto.ru/cars/used/renault/kaptur/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 769 500 ₽ · с 06.12\", \"callback_data\": \"tgt:90:769500\"}, {\"text\": \"🎯 729 000 ₽ · с 16.12\", \"callback_data\": \"tgt:90:729000\"}], [{\"text\": \"🎯 688 500 ₽ · с 26.12\", \"callback_data\": \"tgt:90:688500\"}, {\"text\": \"🎯 648 000 ₽ · с 12.01\", \"callback_data\": \"tgt:90:648000\"}], [{\"text\": \"🎯 607 500 ₽ · с 22.01\", \"callback_data\": \"tgt:90:607500\"}, {\"text\": \"🎯 567 000 ₽ · с 01.02\", \"callback_data\": \"tgt:90:567000\"}], [{\"text\": \"🎯 526 500 ₽ · с 11.02\", \"callback_data\": \"tgt:90:526500\"}, {\"text\": \"🎯 486 000 ₽ · с 21.02\", \"callback_data\": \"tgt:90:486000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:90:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 769 500 ₽ · с 06.12\", \"callback_data\": \"tgt:90:769500\"}, {\"text\": \"🎯 729 000 ₽ · с 16.12\", \"callback_data\": \"tgt:90:729000\"}], [{\"text\": \"🎯 688 500 ₽ · с 26.12\", \"callback_data\": \"tgt:90:688500\"}, {\"text\": \"🎯 648 000 ₽ · с 12.01\", \"callback_data\": \"tgt:90:648000\"}], [{\"text\": \"🎯 607 500 ₽ · с 22.01\", \"callback_data\": \"tgt:90:607500\"}, {\"text\": \"🎯 567 000 ₽ · с 01.02\", \"callback_data\": \"tgt:90:567000\"}], [{\"text\": \"🎯 526 500 ₽ · с 11.02\", \"callback_data\": \"tgt:90:526500\"}, {\"text\": \"🎯 486 000 ₽ · с 21.02\", \"callback_data\": \"tgt:90:486000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:90:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-03-23",
+     "finish": "2026-04-24",
+     "number": "334664",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/550ac550-2320-470b-bf31-1bcfe8c89a98"
+    },
+    {
+     "start": "2026-04-29",
+     "finish": "2026-06-04",
+     "number": "343170",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/878581db-7f20-432b-a0a6-cba4430f8e19"
+    },
+    {
+     "start": "2026-08-19",
+     "finish": "2026-11-03",
+     "number": "370971",
+     "type": "Публичное предложение",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/5e2b04cd-fb83-4a36-9e9f-10ee20edbe37"
+    },
+    {
+     "start": "2026-11-26",
+     "finish": "2027-03-02",
+     "number": "397462",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/1ebf49ce-0465-489f-a405-121f3bafe7af"
+    }
+   ],
+   "vc_lease": []
   },
   "mets-248902-3": {
    "n": 91,
@@ -7320,7 +8292,40 @@
    "no_photos": true,
    "fresh_msg": 3009,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №91</b>\n\nRenault Duster, 2021: 13 шт., медиана ~1 549 000 ₽ (от 1 360 000 ₽ до 2 390 000 ₽)\n• <a href=\"https://freshauto.ru/cars/renault-duster-1297621/\">1 495 000 ₽</a> — Renault Duster 2021, 96 тыс. км, 1.3 CVT (150 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/renault-duster-1346742/\">1 498 000 ₽</a> — Renault Duster 2021, 104 тыс. км, 1.3 CVT (150 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/renault-duster-1369227/\">1 549 000 ₽</a> — Renault Duster 2021, 49 тыс. км, 1.3 CVT (150 л.с.) 4WD\n\nМинимальная по графику 614 316 ₽: дешевле FRESH на 934 684 ₽ (60%)\n\n<a href=\"https://freshauto.ru/cars/used/renault/duster/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 023 861 ₽ · с 08.12\", \"callback_data\": \"tgt:91:1023861\"}, {\"text\": \"🎯 921 475 ₽ · с 15.12\", \"callback_data\": \"tgt:91:921475\"}], [{\"text\": \"🎯 819 089 ₽ · с 22.12\", \"callback_data\": \"tgt:91:819089\"}, {\"text\": \"🎯 716 702 ₽ · с 29.12\", \"callback_data\": \"tgt:91:716702\"}], [{\"text\": \"🎯 614 316 ₽ · с 14.01\", \"callback_data\": \"tgt:91:614316\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:91:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 023 861 ₽ · с 08.12\", \"callback_data\": \"tgt:91:1023861\"}, {\"text\": \"🎯 921 475 ₽ · с 15.12\", \"callback_data\": \"tgt:91:921475\"}], [{\"text\": \"🎯 819 089 ₽ · с 22.12\", \"callback_data\": \"tgt:91:819089\"}, {\"text\": \"🎯 716 702 ₽ · с 29.12\", \"callback_data\": \"tgt:91:716702\"}], [{\"text\": \"🎯 614 316 ₽ · с 14.01\", \"callback_data\": \"tgt:91:614316\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:91:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-01",
+     "finish": "2026-10-06",
+     "number": "230221-МЭТС-3",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/45783634-8e1e-4aef-b362-b08c4e371ef2"
+    },
+    {
+     "start": "2026-10-19",
+     "finish": "2026-11-24",
+     "number": "239544-МЭТС-3",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/0c377f58-c7e4-468f-91d6-b6f13c439e7f"
+    },
+    {
+     "start": "2026-12-08",
+     "finish": "2027-03-29",
+     "number": "248902-МЭТС-3",
+     "type": "Публичное предложение",
+     "status": "Объявлены торги",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/e35d4de7-1285-4848-b65d-1227a4a6a9aa"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-396765": {
    "n": 92,
@@ -7415,7 +8420,40 @@
    "hit_target": true,
    "fresh_msg": 3010,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №92</b>\n\nУ FRESH сейчас нет Ford EcoSport, 2013–2015. Всего этой модели: 7.\n<a href=\"https://freshauto.ru/cars/used/ford/ecosport/\">Каталог FRESH</a>",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 572 400 ₽ · с 01.12\", \"callback_data\": \"tgt:92:572400\"}, {\"text\": \"🎯 543 780 ₽ · с 08.12\", \"callback_data\": \"tgt:92:543780\"}], [{\"text\": \"🎯 515 160 ₽ · с 15.12\", \"callback_data\": \"tgt:92:515160\"}, {\"text\": \"🎯 486 540 ₽ · с 22.12\", \"callback_data\": \"tgt:92:486540\"}], [{\"text\": \"🎯 457 920 ₽ · с 29.12\", \"callback_data\": \"tgt:92:457920\"}, {\"text\": \"🎯 429 300 ₽ · с 05.01\", \"callback_data\": \"tgt:92:429300\"}], [{\"text\": \"🎯 400 680 ₽ · с 12.01\", \"callback_data\": \"tgt:92:400680\"}, {\"text\": \"🎯 372 060 ₽ · с 19.01\", \"callback_data\": \"tgt:92:372060\"}], [{\"text\": \"🎯 343 440 ₽ · с 26.01\", \"callback_data\": \"tgt:92:343440\"}, {\"text\": \"🎯 314 820 ₽ · с 02.02\", \"callback_data\": \"tgt:92:314820\"}], [{\"text\": \"🎯 286 200 ₽ · с 09.02\", \"callback_data\": \"tgt:92:286200\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:92:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 572 400 ₽ · с 01.12\", \"callback_data\": \"tgt:92:572400\"}, {\"text\": \"🎯 543 780 ₽ · с 08.12\", \"callback_data\": \"tgt:92:543780\"}], [{\"text\": \"🎯 515 160 ₽ · с 15.12\", \"callback_data\": \"tgt:92:515160\"}, {\"text\": \"🎯 486 540 ₽ · с 22.12\", \"callback_data\": \"tgt:92:486540\"}], [{\"text\": \"🎯 457 920 ₽ · с 29.12\", \"callback_data\": \"tgt:92:457920\"}, {\"text\": \"🎯 429 300 ₽ · с 05.01\", \"callback_data\": \"tgt:92:429300\"}], [{\"text\": \"🎯 400 680 ₽ · с 12.01\", \"callback_data\": \"tgt:92:400680\"}, {\"text\": \"🎯 372 060 ₽ · с 19.01\", \"callback_data\": \"tgt:92:372060\"}], [{\"text\": \"🎯 343 440 ₽ · с 26.01\", \"callback_data\": \"tgt:92:343440\"}, {\"text\": \"🎯 314 820 ₽ · с 02.02\", \"callback_data\": \"tgt:92:314820\"}], [{\"text\": \"🎯 286 200 ₽ · с 09.02\", \"callback_data\": \"tgt:92:286200\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:92:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-08-25",
+     "finish": "2026-09-29",
+     "number": "371427",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/7e294a6e-a273-44b4-adde-994c63bcfb10"
+    },
+    {
+     "start": "2026-10-08",
+     "finish": "2026-11-13",
+     "number": "383269",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/de6bcb94-2edb-4033-ab7b-6f00ef14dd3f"
+    },
+    {
+     "start": "2026-12-01",
+     "finish": "2027-02-16",
+     "number": "396765",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/cd414564-6dcf-4116-852e-33223896bbe9"
+    }
+   ],
+   "vc_lease": []
   },
   "mets-248578-1": {
    "n": 93,
@@ -7472,7 +8510,50 @@
    "min_price": 158400.0,
    "requests": 0,
    "req_max": 0,
-   "hit_target": true
+   "hit_target": true,
+   "vc_bids": [
+    {
+     "start": "2026-07-20",
+     "finish": "2026-08-24",
+     "number": "220759-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/6a089762-06c3-4551-b839-096b0063aa8e"
+    },
+    {
+     "start": "2026-09-07",
+     "finish": "2026-10-12",
+     "number": "232221-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/1a98e1c3-e176-4229-9fbe-7eb9b92dadb4"
+    },
+    {
+     "start": "2026-11-02",
+     "finish": "2026-11-17",
+     "number": "242764-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/36a17180-acf4-4ee8-85db-3db3eb35345c"
+    },
+    {
+     "start": "2026-11-30",
+     "finish": "2026-12-15",
+     "number": "248578-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/eb3e665c-2c97-4acd-aece-f6891756ad0b"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-397101": {
    "n": 94,
@@ -7542,7 +8623,9 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №94</b>\n<code>XWEFC416BKC001563</code>\n\n✅ Лизинг не найден\n🔨 Других торгов с этим VIN нет\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "fresh_msg": 3011,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №94</b>\n\nKia Cerato, 2019: 15 шт., медиана ~1 729 900 ₽ (от 1 049 000 ₽ до 2 049 000 ₽)\n• <a href=\"https://freshauto.ru/cars/kia-cerato-1363929/\">1 729 900 ₽</a> — Kia Cerato 2019, 157 тыс. км, 2.0 AT (150 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-cerato-1370278/\">1 733 000 ₽</a> — Kia Cerato 2019, 113 тыс. км, 1.6 AT (128 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-cerato-1343833/\">1 750 000 ₽</a> — Kia Cerato 2019, 135 тыс. км, 2.0 AT (150 л.с.)\n\nЦена лота сейчас 420 000 ₽: дешевле FRESH на 1 309 900 ₽ (76%)\nМинимальная по графику 350 000 ₽: дешевле FRESH на 1 379 900 ₽ (80%)\n\n<a href=\"https://freshauto.ru/cars/used/kia/cerato/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 420 000 ₽ · с 05.12\", \"callback_data\": \"tgt:94:420000\"}, {\"text\": \"🎯 385 000 ₽ · с 10.12\", \"callback_data\": \"tgt:94:385000\"}], [{\"text\": \"🎯 350 000 ₽ · с 15.12\", \"callback_data\": \"tgt:94:350000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:94:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 420 000 ₽ · с 05.12\", \"callback_data\": \"tgt:94:420000\"}, {\"text\": \"🎯 385 000 ₽ · с 10.12\", \"callback_data\": \"tgt:94:385000\"}], [{\"text\": \"🎯 350 000 ₽ · с 15.12\", \"callback_data\": \"tgt:94:350000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:94:0\"}]]}",
+   "vc_bids": [],
+   "vc_lease": []
   },
   "mets-249067-8": {
    "n": 95,
@@ -7676,7 +8759,40 @@
    "no_photos": true,
    "fresh_msg": 3012,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №95</b>\n\nLADA (ВАЗ) Largus, 2018: 8 шт., медиана ~798 500 ₽ (от 595 000 ₽ до 1 039 000 ₽)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1360488/\">790 999 ₽</a> — LADA (ВАЗ) Largus 2018, 113 тыс. км, 1.6 MT (106 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1360999/\">798 000 ₽</a> — LADA (ВАЗ) Largus 2018, 125 тыс. км, 1.6 MT (87 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1348509/\">799 000 ₽</a> — LADA (ВАЗ) Largus 2018, 98 тыс. км, Cross 1.6 MT (106 л.с.)\n\nМинимальная по графику 119 475 ₽: дешевле FRESH на 679 025 ₽ (85%)\n\n<a href=\"https://freshauto.ru/cars/used/lada-vaz/largus/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 477 900 ₽ · с 07.12\", \"callback_data\": \"tgt:95:477900\"}, {\"text\": \"🎯 454 005 ₽ · с 17.12\", \"callback_data\": \"tgt:95:454005\"}], [{\"text\": \"🎯 430 110 ₽ · с 27.12\", \"callback_data\": \"tgt:95:430110\"}, {\"text\": \"🎯 406 215 ₽ · с 06.01\", \"callback_data\": \"tgt:95:406215\"}], [{\"text\": \"🎯 382 320 ₽ · с 16.01\", \"callback_data\": \"tgt:95:382320\"}, {\"text\": \"🎯 358 425 ₽ · с 26.01\", \"callback_data\": \"tgt:95:358425\"}], [{\"text\": \"🎯 334 530 ₽ · с 05.02\", \"callback_data\": \"tgt:95:334530\"}, {\"text\": \"🎯 310 635 ₽ · с 15.02\", \"callback_data\": \"tgt:95:310635\"}], [{\"text\": \"🎯 286 740 ₽ · с 25.02\", \"callback_data\": \"tgt:95:286740\"}, {\"text\": \"🎯 262 845 ₽ · с 07.03\", \"callback_data\": \"tgt:95:262845\"}], [{\"text\": \"🎯 238 950 ₽ · с 17.03\", \"callback_data\": \"tgt:95:238950\"}, {\"text\": \"🎯 215 055 ₽ · с 27.03\", \"callback_data\": \"tgt:95:215055\"}], [{\"text\": \"🎯 191 160 ₽ · с 06.04\", \"callback_data\": \"tgt:95:191160\"}, {\"text\": \"🎯 167 265 ₽ · с 16.04\", \"callback_data\": \"tgt:95:167265\"}], [{\"text\": \"🎯 143 370 ₽ · с 26.04\", \"callback_data\": \"tgt:95:143370\"}, {\"text\": \"🎯 119 475 ₽ · с 06.05\", \"callback_data\": \"tgt:95:119475\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:95:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 477 900 ₽ · с 07.12\", \"callback_data\": \"tgt:95:477900\"}, {\"text\": \"🎯 454 005 ₽ · с 17.12\", \"callback_data\": \"tgt:95:454005\"}], [{\"text\": \"🎯 430 110 ₽ · с 27.12\", \"callback_data\": \"tgt:95:430110\"}, {\"text\": \"🎯 406 215 ₽ · с 06.01\", \"callback_data\": \"tgt:95:406215\"}], [{\"text\": \"🎯 382 320 ₽ · с 16.01\", \"callback_data\": \"tgt:95:382320\"}, {\"text\": \"🎯 358 425 ₽ · с 26.01\", \"callback_data\": \"tgt:95:358425\"}], [{\"text\": \"🎯 334 530 ₽ · с 05.02\", \"callback_data\": \"tgt:95:334530\"}, {\"text\": \"🎯 310 635 ₽ · с 15.02\", \"callback_data\": \"tgt:95:310635\"}], [{\"text\": \"🎯 286 740 ₽ · с 25.02\", \"callback_data\": \"tgt:95:286740\"}, {\"text\": \"🎯 262 845 ₽ · с 07.03\", \"callback_data\": \"tgt:95:262845\"}], [{\"text\": \"🎯 238 950 ₽ · с 17.03\", \"callback_data\": \"tgt:95:238950\"}, {\"text\": \"🎯 215 055 ₽ · с 27.03\", \"callback_data\": \"tgt:95:215055\"}], [{\"text\": \"🎯 191 160 ₽ · с 06.04\", \"callback_data\": \"tgt:95:191160\"}, {\"text\": \"🎯 167 265 ₽ · с 16.04\", \"callback_data\": \"tgt:95:167265\"}], [{\"text\": \"🎯 143 370 ₽ · с 26.04\", \"callback_data\": \"tgt:95:143370\"}, {\"text\": \"🎯 119 475 ₽ · с 06.05\", \"callback_data\": \"tgt:95:119475\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:95:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-07-27",
+     "finish": "2026-09-03",
+     "number": "223792-МЭТС-10",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/f670b270-9727-4954-989e-1c02997c31be"
+    },
+    {
+     "start": "2026-09-15",
+     "finish": "2026-10-22",
+     "number": "233659-МЭТС-8",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/45dfba01-880e-4f7c-8d1e-c5ff5ed502c0"
+    },
+    {
+     "start": "2026-12-07",
+     "finish": "2027-05-15",
+     "number": "249067-МЭТС-8",
+     "type": "Публичное предложение",
+     "status": "Объявлены торги",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/f795fb79-5762-4ef7-b24d-5dec3430264b"
+    }
+   ],
+   "vc_lease": []
   },
   "mets-249067-1": {
    "n": 96,
@@ -7780,7 +8896,9 @@
    "no_photos": true,
    "fresh_msg": 3013,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №96</b>\n\nToyota RAV4, 2021: 8 шт., медиана ~3 524 500 ₽ (от 2 419 000 ₽ до 4 400 000 ₽)\n• <a href=\"https://freshauto.ru/cars/toyota-rav4-1362677/\">3 399 000 ₽</a> — Toyota RAV4 2021, 55 тыс. км, 2.0 CVT (149 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/toyota-rav4-1337431/\">3 650 000 ₽</a> — Toyota RAV4 2021, 185 тыс. км, 2.5 AT (199 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/toyota-rav4-1366461/\">3 789 000 ₽</a> — Toyota RAV4 2021, 12 тыс. км, 2.0 CVT (149 л.с.) 4WD\n\nМинимальная по графику 1 299 467 ₽: дешевле FRESH на 2 225 033 ₽ (63%)\n\n<a href=\"https://freshauto.ru/cars/used/toyota/rav4/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 2 598 934 ₽ · с 07.12\", \"callback_data\": \"tgt:96:2598934\"}, {\"text\": \"🎯 2 468 988 ₽ · с 10.12\", \"callback_data\": \"tgt:96:2468988\"}], [{\"text\": \"🎯 2 339 041 ₽ · с 13.12\", \"callback_data\": \"tgt:96:2339041\"}, {\"text\": \"🎯 2 209 094 ₽ · с 16.12\", \"callback_data\": \"tgt:96:2209094\"}], [{\"text\": \"🎯 2 079 148 ₽ · с 19.12\", \"callback_data\": \"tgt:96:2079148\"}, {\"text\": \"🎯 1 949 201 ₽ · с 22.12\", \"callback_data\": \"tgt:96:1949201\"}], [{\"text\": \"🎯 1 819 254 ₽ · с 25.12\", \"callback_data\": \"tgt:96:1819254\"}, {\"text\": \"🎯 1 689 307 ₽ · с 28.12\", \"callback_data\": \"tgt:96:1689307\"}], [{\"text\": \"🎯 1 559 361 ₽ · с 31.12\", \"callback_data\": \"tgt:96:1559361\"}, {\"text\": \"🎯 1 429 414 ₽ · с 03.01\", \"callback_data\": \"tgt:96:1429414\"}], [{\"text\": \"🎯 1 299 467 ₽ · с 06.01\", \"callback_data\": \"tgt:96:1299467\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 2 598 934 ₽ · с 07.12\", \"callback_data\": \"tgt:96:2598934\"}, {\"text\": \"🎯 2 468 988 ₽ · с 10.12\", \"callback_data\": \"tgt:96:2468988\"}], [{\"text\": \"🎯 2 339 041 ₽ · с 13.12\", \"callback_data\": \"tgt:96:2339041\"}, {\"text\": \"🎯 2 209 094 ₽ · с 16.12\", \"callback_data\": \"tgt:96:2209094\"}], [{\"text\": \"🎯 2 079 148 ₽ · с 19.12\", \"callback_data\": \"tgt:96:2079148\"}, {\"text\": \"🎯 1 949 201 ₽ · с 22.12\", \"callback_data\": \"tgt:96:1949201\"}], [{\"text\": \"🎯 1 819 254 ₽ · с 25.12\", \"callback_data\": \"tgt:96:1819254\"}, {\"text\": \"🎯 1 689 307 ₽ · с 28.12\", \"callback_data\": \"tgt:96:1689307\"}], [{\"text\": \"🎯 1 559 361 ₽ · с 31.12\", \"callback_data\": \"tgt:96:1559361\"}, {\"text\": \"🎯 1 429 414 ₽ · с 03.01\", \"callback_data\": \"tgt:96:1429414\"}], [{\"text\": \"🎯 1 299 467 ₽ · с 06.01\", \"callback_data\": \"tgt:96:1299467\"}]]}",
+   "vc_bids": [],
+   "vc_lease": []
   },
   "mets-249067-3": {
    "n": 97,
@@ -7914,7 +9032,40 @@
    "no_photos": true,
    "fresh_msg": 3014,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №97</b>\n\nLADA (ВАЗ) Largus, 2018: 8 шт., медиана ~798 500 ₽ (от 595 000 ₽ до 1 039 000 ₽)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1360488/\">790 999 ₽</a> — LADA (ВАЗ) Largus 2018, 113 тыс. км, 1.6 MT (106 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1360999/\">798 000 ₽</a> — LADA (ВАЗ) Largus 2018, 125 тыс. км, 1.6 MT (87 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-largus-1348509/\">799 000 ₽</a> — LADA (ВАЗ) Largus 2018, 98 тыс. км, Cross 1.6 MT (106 л.с.)\n\nМинимальная по графику 119 475 ₽: дешевле FRESH на 679 025 ₽ (85%)\n\n<a href=\"https://freshauto.ru/cars/used/lada-vaz/largus/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 477 900 ₽ · с 07.12\", \"callback_data\": \"tgt:97:477900\"}, {\"text\": \"🎯 454 005 ₽ · с 17.12\", \"callback_data\": \"tgt:97:454005\"}], [{\"text\": \"🎯 430 110 ₽ · с 27.12\", \"callback_data\": \"tgt:97:430110\"}, {\"text\": \"🎯 406 215 ₽ · с 06.01\", \"callback_data\": \"tgt:97:406215\"}], [{\"text\": \"🎯 382 320 ₽ · с 16.01\", \"callback_data\": \"tgt:97:382320\"}, {\"text\": \"🎯 358 425 ₽ · с 26.01\", \"callback_data\": \"tgt:97:358425\"}], [{\"text\": \"🎯 334 530 ₽ · с 05.02\", \"callback_data\": \"tgt:97:334530\"}, {\"text\": \"🎯 310 635 ₽ · с 15.02\", \"callback_data\": \"tgt:97:310635\"}], [{\"text\": \"🎯 286 740 ₽ · с 25.02\", \"callback_data\": \"tgt:97:286740\"}, {\"text\": \"🎯 262 845 ₽ · с 07.03\", \"callback_data\": \"tgt:97:262845\"}], [{\"text\": \"🎯 238 950 ₽ · с 17.03\", \"callback_data\": \"tgt:97:238950\"}, {\"text\": \"🎯 215 055 ₽ · с 27.03\", \"callback_data\": \"tgt:97:215055\"}], [{\"text\": \"🎯 191 160 ₽ · с 06.04\", \"callback_data\": \"tgt:97:191160\"}, {\"text\": \"🎯 167 265 ₽ · с 16.04\", \"callback_data\": \"tgt:97:167265\"}], [{\"text\": \"🎯 143 370 ₽ · с 26.04\", \"callback_data\": \"tgt:97:143370\"}, {\"text\": \"🎯 119 475 ₽ · с 06.05\", \"callback_data\": \"tgt:97:119475\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 477 900 ₽ · с 07.12\", \"callback_data\": \"tgt:97:477900\"}, {\"text\": \"🎯 454 005 ₽ · с 17.12\", \"callback_data\": \"tgt:97:454005\"}], [{\"text\": \"🎯 430 110 ₽ · с 27.12\", \"callback_data\": \"tgt:97:430110\"}, {\"text\": \"🎯 406 215 ₽ · с 06.01\", \"callback_data\": \"tgt:97:406215\"}], [{\"text\": \"🎯 382 320 ₽ · с 16.01\", \"callback_data\": \"tgt:97:382320\"}, {\"text\": \"🎯 358 425 ₽ · с 26.01\", \"callback_data\": \"tgt:97:358425\"}], [{\"text\": \"🎯 334 530 ₽ · с 05.02\", \"callback_data\": \"tgt:97:334530\"}, {\"text\": \"🎯 310 635 ₽ · с 15.02\", \"callback_data\": \"tgt:97:310635\"}], [{\"text\": \"🎯 286 740 ₽ · с 25.02\", \"callback_data\": \"tgt:97:286740\"}, {\"text\": \"🎯 262 845 ₽ · с 07.03\", \"callback_data\": \"tgt:97:262845\"}], [{\"text\": \"🎯 238 950 ₽ · с 17.03\", \"callback_data\": \"tgt:97:238950\"}, {\"text\": \"🎯 215 055 ₽ · с 27.03\", \"callback_data\": \"tgt:97:215055\"}], [{\"text\": \"🎯 191 160 ₽ · с 06.04\", \"callback_data\": \"tgt:97:191160\"}, {\"text\": \"🎯 167 265 ₽ · с 16.04\", \"callback_data\": \"tgt:97:167265\"}], [{\"text\": \"🎯 143 370 ₽ · с 26.04\", \"callback_data\": \"tgt:97:143370\"}, {\"text\": \"🎯 119 475 ₽ · с 06.05\", \"callback_data\": \"tgt:97:119475\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-07-27",
+     "finish": "2026-09-03",
+     "number": "223792-МЭТС-5",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/a3c7670f-20a9-41d2-a455-4a8fdaaa0ecb"
+    },
+    {
+     "start": "2026-09-15",
+     "finish": "2026-10-22",
+     "number": "233659-МЭТС-3",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/735e3e77-066e-466a-ad5c-94255c583aa2"
+    },
+    {
+     "start": "2026-12-07",
+     "finish": "2027-05-15",
+     "number": "249067-МЭТС-3",
+     "type": "Публичное предложение",
+     "status": "Объявлены торги",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/4e5aa7d3-f54c-49c0-8dd4-e4188be0c509"
+    }
+   ],
+   "vc_lease": []
   },
   "mets-249107-1": {
    "n": 98,
@@ -8084,7 +9235,40 @@
    "hit_target": true,
    "fresh_msg": 3015,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №98</b>\n\nKia Optima, 2017: 16 шт., медиана ~1 715 000 ₽ (от 1 050 000 ₽ до 1 990 000 ₽)\n• <a href=\"https://freshauto.ru/cars/kia-optima-1365949/\">1 670 000 ₽</a> — Kia Optima 2017, 189 тыс. км, 2.4 AT (188 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-optima-1361939/\">1 680 999 ₽</a> — Kia Optima 2017, 143 тыс. км, 2.0 AT (150 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-optima-1368647/\">1 749 000 ₽</a> — Kia Optima 2017, 135 тыс. км, 2.0 AT (150 л.с.)\n\nЦена лота сейчас 1 357 996 ₽: дешевле FRESH на 357 003 ₽ (21%)\nМинимальная по графику 142 947 ₽: дешевле FRESH на 1 572 052 ₽ (92%)\n\n<a href=\"https://freshauto.ru/cars/used/kia/optima/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 357 996 ₽ · с 05.12\", \"callback_data\": \"tgt:98:1357996\"}, {\"text\": \"🎯 1 286 523 ₽ · с 12.12\", \"callback_data\": \"tgt:98:1286523\"}], [{\"text\": \"🎯 1 215 050 ₽ · с 19.12\", \"callback_data\": \"tgt:98:1215050\"}, {\"text\": \"🎯 1 143 576 ₽ · с 26.12\", \"callback_data\": \"tgt:98:1143576\"}], [{\"text\": \"🎯 1 072 102 ₽ · с 02.01\", \"callback_data\": \"tgt:98:1072102\"}, {\"text\": \"🎯 1 000 629 ₽ · с 09.01\", \"callback_data\": \"tgt:98:1000629\"}], [{\"text\": \"🎯 929 156 ₽ · с 16.01\", \"callback_data\": \"tgt:98:929156\"}, {\"text\": \"🎯 857 682 ₽ · с 23.01\", \"callback_data\": \"tgt:98:857682\"}], [{\"text\": \"🎯 786 208 ₽ · с 30.01\", \"callback_data\": \"tgt:98:786208\"}, {\"text\": \"🎯 714 735 ₽ · с 06.02\", \"callback_data\": \"tgt:98:714735\"}], [{\"text\": \"🎯 643 262 ₽ · с 13.02\", \"callback_data\": \"tgt:98:643262\"}, {\"text\": \"🎯 571 788 ₽ · с 20.02\", \"callback_data\": \"tgt:98:571788\"}], [{\"text\": \"🎯 500 314 ₽ · с 27.02\", \"callback_data\": \"tgt:98:500314\"}, {\"text\": \"🎯 428 841 ₽ · с 06.03\", \"callback_data\": \"tgt:98:428841\"}], [{\"text\": \"🎯 357 368 ₽ · с 13.03\", \"callback_data\": \"tgt:98:357368\"}, {\"text\": \"🎯 285 894 ₽ · с 20.03\", \"callback_data\": \"tgt:98:285894\"}], [{\"text\": \"🎯 214 420 ₽ · с 27.03\", \"callback_data\": \"tgt:98:214420\"}, {\"text\": \"🎯 142 947 ₽ · с 03.04\", \"callback_data\": \"tgt:98:142947\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:98:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 1 357 996 ₽ · с 05.12\", \"callback_data\": \"tgt:98:1357996\"}, {\"text\": \"🎯 1 286 523 ₽ · с 12.12\", \"callback_data\": \"tgt:98:1286523\"}], [{\"text\": \"🎯 1 215 050 ₽ · с 19.12\", \"callback_data\": \"tgt:98:1215050\"}, {\"text\": \"🎯 1 143 576 ₽ · с 26.12\", \"callback_data\": \"tgt:98:1143576\"}], [{\"text\": \"🎯 1 072 102 ₽ · с 02.01\", \"callback_data\": \"tgt:98:1072102\"}, {\"text\": \"🎯 1 000 629 ₽ · с 09.01\", \"callback_data\": \"tgt:98:1000629\"}], [{\"text\": \"🎯 929 156 ₽ · с 16.01\", \"callback_data\": \"tgt:98:929156\"}, {\"text\": \"🎯 857 682 ₽ · с 23.01\", \"callback_data\": \"tgt:98:857682\"}], [{\"text\": \"🎯 786 208 ₽ · с 30.01\", \"callback_data\": \"tgt:98:786208\"}, {\"text\": \"🎯 714 735 ₽ · с 06.02\", \"callback_data\": \"tgt:98:714735\"}], [{\"text\": \"🎯 643 262 ₽ · с 13.02\", \"callback_data\": \"tgt:98:643262\"}, {\"text\": \"🎯 571 788 ₽ · с 20.02\", \"callback_data\": \"tgt:98:571788\"}], [{\"text\": \"🎯 500 314 ₽ · с 27.02\", \"callback_data\": \"tgt:98:500314\"}, {\"text\": \"🎯 428 841 ₽ · с 06.03\", \"callback_data\": \"tgt:98:428841\"}], [{\"text\": \"🎯 357 368 ₽ · с 13.03\", \"callback_data\": \"tgt:98:357368\"}, {\"text\": \"🎯 285 894 ₽ · с 20.03\", \"callback_data\": \"tgt:98:285894\"}], [{\"text\": \"🎯 214 420 ₽ · с 27.03\", \"callback_data\": \"tgt:98:214420\"}, {\"text\": \"🎯 142 947 ₽ · с 03.04\", \"callback_data\": \"tgt:98:142947\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:98:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-07-24",
+     "finish": "2026-08-31",
+     "number": "223034-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/10d53ecb-62ba-4b3f-92a3-418cad869cb4"
+    },
+    {
+     "start": "2026-09-02",
+     "finish": "2026-10-08",
+     "number": "231345-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/5a3ca634-0042-4934-9dc5-63a45ea2b367"
+    },
+    {
+     "start": "2026-11-28",
+     "finish": "2027-04-10",
+     "number": "249107-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/369090ed-4280-42f6-ab7e-0c9c8127de13"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-397726": {
    "n": 99,
@@ -8177,7 +9361,40 @@
    "hit_target": true,
    "fresh_msg": 3016,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №99</b>\n\nVolkswagen Passat, 2012: 6 шт., медиана ~1 035 000 ₽ (от 849 000 ₽ до 1 160 000 ₽)\n• <a href=\"https://freshauto.ru/cars/volkswagen-passat-1365259/\">1 010 000 ₽</a> — Volkswagen Passat 2012, 247 тыс. км, 1.8 AMT (152 л.с.)\n• <a href=\"https://freshauto.ru/cars/volkswagen-passat-1336808/\">1 060 000 ₽</a> — Volkswagen Passat 2012, 183 тыс. км, 1.8 AMT (152 л.с.)\n• <a href=\"https://freshauto.ru/cars/volkswagen-passat-1333181/\">1 113 000 ₽</a> — Volkswagen Passat 2012, 164 тыс. км, 1.8 AMT (152 л.с.)\n\nЦена лота сейчас 577 548 ₽: дешевле FRESH на 457 452 ₽ (44%)\nМинимальная по графику 57 755 ₽: дешевле FRESH на 977 245 ₽ (94%)\n\n<a href=\"https://freshauto.ru/cars/used/volkswagen/passat/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 577 548 ₽ · с 03.12\", \"callback_data\": \"tgt:99:577548\"}, {\"text\": \"🎯 519 793 ₽ · с 10.12\", \"callback_data\": \"tgt:99:519793\"}], [{\"text\": \"🎯 462 038 ₽ · с 17.12\", \"callback_data\": \"tgt:99:462038\"}, {\"text\": \"🎯 404 284 ₽ · с 24.12\", \"callback_data\": \"tgt:99:404284\"}], [{\"text\": \"🎯 346 529 ₽ · с 31.12\", \"callback_data\": \"tgt:99:346529\"}, {\"text\": \"🎯 288 774 ₽ · с 07.01\", \"callback_data\": \"tgt:99:288774\"}], [{\"text\": \"🎯 231 019 ₽ · с 14.01\", \"callback_data\": \"tgt:99:231019\"}, {\"text\": \"🎯 173 264 ₽ · с 21.01\", \"callback_data\": \"tgt:99:173264\"}], [{\"text\": \"🎯 115 510 ₽ · с 28.01\", \"callback_data\": \"tgt:99:115510\"}, {\"text\": \"🎯 57 755 ₽ · с 04.02\", \"callback_data\": \"tgt:99:57755\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:99:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 577 548 ₽ · с 03.12\", \"callback_data\": \"tgt:99:577548\"}, {\"text\": \"🎯 519 793 ₽ · с 10.12\", \"callback_data\": \"tgt:99:519793\"}], [{\"text\": \"🎯 462 038 ₽ · с 17.12\", \"callback_data\": \"tgt:99:462038\"}, {\"text\": \"🎯 404 284 ₽ · с 24.12\", \"callback_data\": \"tgt:99:404284\"}], [{\"text\": \"🎯 346 529 ₽ · с 31.12\", \"callback_data\": \"tgt:99:346529\"}, {\"text\": \"🎯 288 774 ₽ · с 07.01\", \"callback_data\": \"tgt:99:288774\"}], [{\"text\": \"🎯 231 019 ₽ · с 14.01\", \"callback_data\": \"tgt:99:231019\"}, {\"text\": \"🎯 173 264 ₽ · с 21.01\", \"callback_data\": \"tgt:99:173264\"}], [{\"text\": \"🎯 115 510 ₽ · с 28.01\", \"callback_data\": \"tgt:99:115510\"}, {\"text\": \"🎯 57 755 ₽ · с 04.02\", \"callback_data\": \"tgt:99:57755\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:99:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-07",
+     "finish": "2026-10-09",
+     "number": "375625",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/39ce96a3-9655-4e13-903d-4400581e1a3c"
+    },
+    {
+     "start": "2026-10-14",
+     "finish": "2026-11-19",
+     "number": "385292",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/9bbb62da-403e-49bf-987d-4d598e8128a9"
+    },
+    {
+     "start": "2026-12-03",
+     "finish": "2027-02-11",
+     "number": "397726",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/a43f3d59-d235-47a0-b78c-0e48ac91350b"
+    }
+   ],
+   "vc_lease": []
   },
   "mets-248747-1": {
    "n": 100,
@@ -8368,7 +9585,50 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №103</b>\n<code>XTAGAB110J1088279</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 4 (раньше выставлялась 3 раза)\n   • 22.06.2026–24.07.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/3d3a7418-ffce-4483-835e-941d86c4806b\">355217</a>\n   • 04.08.2026–07.09.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/36ad3a5d-2078-4803-b124-a47ebc6a123c\">366746</a>\n   • 13.10.2026–27.10.2026 публичное предложение, завершенные · <a href=\"https://fedresurs.ru/biddings/45a96306-6dcb-4712-b815-1d0904fa212a\">385455</a>\n   • 01.12.2026–15.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/f97f0b0f-1134-4a76-9154-886e56e59314\">398903</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "fresh_msg": 3019,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №103</b>\n\nLADA (ВАЗ) XRAY, 2018: 8 шт., медиана ~752 450 ₽ (от 719 000 ₽ до 1 159 000 ₽)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-xray-1215347/\">730 000 ₽</a> — LADA (ВАЗ) XRAY 2018, 147 тыс. км, 1.6 MT (106 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-xray-1363040/\">739 900 ₽</a> — LADA (ВАЗ) XRAY 2018, 131 тыс. км, 1.6 MT (106 л.с.)\n• <a href=\"https://freshauto.ru/cars/lada-vaz-xray-1331255/\">765 000 ₽</a> — LADA (ВАЗ) XRAY 2018, 63 тыс. км, 1.6 MT (106 л.с.)\n\nМинимальная по графику 306 900 ₽: дешевле FRESH на 445 550 ₽ (59%)\n\n<a href=\"https://freshauto.ru/cars/used/lada-vaz/xray/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 362 700 ₽ · с 07.12\", \"callback_data\": \"tgt:103:362700\"}, {\"text\": \"🎯 334 800 ₽ · с 10.12\", \"callback_data\": \"tgt:103:334800\"}], [{\"text\": \"🎯 306 900 ₽ · с 13.12\", \"callback_data\": \"tgt:103:306900\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:103:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 362 700 ₽ · с 07.12\", \"callback_data\": \"tgt:103:362700\"}, {\"text\": \"🎯 334 800 ₽ · с 10.12\", \"callback_data\": \"tgt:103:334800\"}], [{\"text\": \"🎯 306 900 ₽ · с 13.12\", \"callback_data\": \"tgt:103:306900\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:103:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-06-22",
+     "finish": "2026-07-24",
+     "number": "355217",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/3d3a7418-ffce-4483-835e-941d86c4806b"
+    },
+    {
+     "start": "2026-08-04",
+     "finish": "2026-09-07",
+     "number": "366746",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/36ad3a5d-2078-4803-b124-a47ebc6a123c"
+    },
+    {
+     "start": "2026-10-13",
+     "finish": "2026-10-27",
+     "number": "385455",
+     "type": "Публичное предложение",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/45a96306-6dcb-4712-b815-1d0904fa212a"
+    },
+    {
+     "start": "2026-12-01",
+     "finish": "2026-12-15",
+     "number": "398903",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/f97f0b0f-1134-4a76-9154-886e56e59314"
+    }
+   ],
+   "vc_lease": []
   },
   "mets-248271-1": {
    "n": 104,
@@ -8424,7 +9684,50 @@
    ],
    "min_price": 216000.0,
    "requests": 0,
-   "req_max": 0
+   "req_max": 0,
+   "vc_bids": [
+    {
+     "start": "2026-08-17",
+     "finish": "2026-09-22",
+     "number": "227895-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/e3892204-ca2a-41ca-afd2-219e8f7793fc"
+    },
+    {
+     "start": "2026-09-28",
+     "finish": "2026-11-03",
+     "number": "236030-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/1ccd205f-0bc8-4696-acc4-d7452e4c028f"
+    },
+    {
+     "start": "2026-11-07",
+     "finish": "2026-11-22",
+     "number": "244651-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/295810c2-9626-4f0b-817e-ddacf9a8ac86"
+    },
+    {
+     "start": "2026-11-25",
+     "finish": "2026-12-10",
+     "number": "248271-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/e4b40264-a3aa-494b-8f9b-3904271e060a"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-397643": {
    "n": 105,
@@ -8517,7 +9820,40 @@
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №105</b>\n\nGeely Atlas, 2018: 3 шт., медиана ~1 399 000 ₽ (от 1 299 000 ₽ до 1 404 000 ₽)\n• <a href=\"https://freshauto.ru/cars/geely-atlas-1335003/\">1 299 000 ₽</a> — Geely Atlas 2018, 72 тыс. км, 1.8 AT (184 л.с.)\n• <a href=\"https://freshauto.ru/cars/geely-atlas-1248372/\">1 399 000 ₽</a> — Geely Atlas 2018, 134 тыс. км, 2.4 AT (149 л.с.)\n• <a href=\"https://freshauto.ru/cars/geely-atlas-1371139/\">1 404 000 ₽</a> — Geely Atlas 2018, 126 тыс. км, 2.4 AT (149 л.с.) 4WD\n\nЦена лота сейчас 976 500 ₽: дешевле FRESH на 422 500 ₽ (30%)\nМинимальная по графику 139 500 ₽: дешевле FRESH на 1 259 500 ₽ (90%)\n\n<a href=\"https://freshauto.ru/cars/used/geely/atlas/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
    "vc_msg": 3131,
    "vc_text": "🔎 <b>Проверка по VIN — лот №105</b>\n<code>Y4K8752S3JB301431</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 03.09.2026–08.10.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/06f1022b-eaa4-4aa5-868a-b0a67cf99d39\">375422</a>\n   • 13.10.2026–18.11.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/e1d86b5c-77a2-4ba4-b04a-35248900ae4f\">385533</a>\n   • 26.11.2026–25.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/1c551243-7d87-46c5-b447-985084e0411e\">397643</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 976 500 ₽ · с 05.12\", \"callback_data\": \"tgt:105:976500\"}, {\"text\": \"🎯 837 000 ₽ · с 08.12\", \"callback_data\": \"tgt:105:837000\"}], [{\"text\": \"🎯 697 500 ₽ · с 11.12\", \"callback_data\": \"tgt:105:697500\"}, {\"text\": \"🎯 558 000 ₽ · с 14.12\", \"callback_data\": \"tgt:105:558000\"}], [{\"text\": \"🎯 418 500 ₽ · с 17.12\", \"callback_data\": \"tgt:105:418500\"}, {\"text\": \"🎯 279 000 ₽ · с 20.12\", \"callback_data\": \"tgt:105:279000\"}], [{\"text\": \"🎯 139 500 ₽ · с 23.12\", \"callback_data\": \"tgt:105:139500\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 976 500 ₽ · с 05.12\", \"callback_data\": \"tgt:105:976500\"}, {\"text\": \"🎯 837 000 ₽ · с 08.12\", \"callback_data\": \"tgt:105:837000\"}], [{\"text\": \"🎯 697 500 ₽ · с 11.12\", \"callback_data\": \"tgt:105:697500\"}, {\"text\": \"🎯 558 000 ₽ · с 14.12\", \"callback_data\": \"tgt:105:558000\"}], [{\"text\": \"🎯 418 500 ₽ · с 17.12\", \"callback_data\": \"tgt:105:418500\"}, {\"text\": \"🎯 279 000 ₽ · с 20.12\", \"callback_data\": \"tgt:105:279000\"}], [{\"text\": \"🎯 139 500 ₽ · с 23.12\", \"callback_data\": \"tgt:105:139500\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-09-03",
+     "finish": "2026-10-08",
+     "number": "375422",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/06f1022b-eaa4-4aa5-868a-b0a67cf99d39"
+    },
+    {
+     "start": "2026-10-13",
+     "finish": "2026-11-18",
+     "number": "385533",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/e1d86b5c-77a2-4ba4-b04a-35248900ae4f"
+    },
+    {
+     "start": "2026-11-26",
+     "finish": "2026-12-25",
+     "number": "397643",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/1c551243-7d87-46c5-b447-985084e0411e"
+    }
+   ],
+   "vc_lease": []
   },
   "mets-242001-1": {
    "n": 106,
@@ -8609,7 +9945,40 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №106</b>\n<code>XUFTA69EJEN029122</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза, не состоялись: 2)\n   • 23.07.2026–27.08.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/3eb09eb0-7055-4b58-9635-0bb490a07e21\">223031-МЭТС-1</a>\n   • 07.09.2026–12.10.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/b78c137e-0538-44b5-9499-e3e21eb9c17a\">232103-МЭТС-1</a>\n   • 24.11.2026–29.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/fba4c874-4a0a-4b42-9bcf-ee2b86124310\">242001-МЭТС-1</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "photos_done": true,
    "hit_target": true,
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 320 000 ₽ · с 01.12\", \"callback_data\": \"tgt:106:320000\"}, {\"text\": \"🎯 280 000 ₽ · с 08.12\", \"callback_data\": \"tgt:106:280000\"}], [{\"text\": \"🎯 240 000 ₽ · с 15.12\", \"callback_data\": \"tgt:106:240000\"}, {\"text\": \"🎯 200 000 ₽ · с 22.12\", \"callback_data\": \"tgt:106:200000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:106:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 320 000 ₽ · с 01.12\", \"callback_data\": \"tgt:106:320000\"}, {\"text\": \"🎯 280 000 ₽ · с 08.12\", \"callback_data\": \"tgt:106:280000\"}], [{\"text\": \"🎯 240 000 ₽ · с 15.12\", \"callback_data\": \"tgt:106:240000\"}, {\"text\": \"🎯 200 000 ₽ · с 22.12\", \"callback_data\": \"tgt:106:200000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:106:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-07-23",
+     "finish": "2026-08-27",
+     "number": "223031-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/3eb09eb0-7055-4b58-9635-0bb490a07e21"
+    },
+    {
+     "start": "2026-09-07",
+     "finish": "2026-10-12",
+     "number": "232103-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/b78c137e-0538-44b5-9499-e3e21eb9c17a"
+    },
+    {
+     "start": "2026-11-24",
+     "finish": "2026-12-29",
+     "number": "242001-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/fba4c874-4a0a-4b42-9bcf-ee2b86124310"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-22165": {
    "n": 107,
@@ -8732,7 +10101,40 @@
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №108</b>\n\nNissan Terrano, 2018: 5 шт., медиана ~1 360 000 ₽ (от 1 099 000 ₽ до 1 760 000 ₽)\n• <a href=\"https://freshauto.ru/cars/nissan-terrano-1362153/\">1 260 000 ₽</a> — Nissan Terrano 2018, 135 тыс. км, 1.6 MT (114 л.с.)\n• <a href=\"https://freshauto.ru/cars/nissan-terrano-1368071/\">1 360 000 ₽</a> — Nissan Terrano 2018, 62 тыс. км, 1.6 MT (114 л.с.)\n• <a href=\"https://freshauto.ru/cars/nissan-terrano-1372497/\">1 470 000 ₽</a> — Nissan Terrano 2018, 91 тыс. км, 2.0 AT (143 л.с.) 4WD\n\nЦена лота сейчас 553 500 ₽: дешевле FRESH на 806 500 ₽ (59%)\nМинимальная по графику 500 000 ₽: дешевле FRESH на 860 000 ₽ (63%)\n\n<a href=\"https://freshauto.ru/cars/used/nissan/terrano/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
    "vc_msg": 3242,
    "vc_text": "🔎 <b>Проверка по VIN — лот №108</b>\n<code>Z8NHSNHGD62042163</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 22.07.2026–22.07.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/e5d56bf9-bc58-476d-bdef-e9acff348254\">9687</a>\n   • 02.09.2026–02.09.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/4453aea4-ec07-4f05-b3f3-c696d5939963\">13136</a>\n   • 16.09.2026–18.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/19eb285f-fea3-41b9-9a03-a575d4d608a8\">17601</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 553 500 ₽ · с 02.12\", \"callback_data\": \"tgt:108:553500\"}, {\"text\": \"✅ 500 000 ₽ · с 10.12\", \"callback_data\": \"tgt:108:500000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:108:0\"}]]}"
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 553 500 ₽ · с 02.12\", \"callback_data\": \"tgt:108:553500\"}, {\"text\": \"✅ 500 000 ₽ · с 10.12\", \"callback_data\": \"tgt:108:500000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:108:0\"}]]}",
+   "vc_bids": [
+    {
+     "start": "2026-07-22",
+     "finish": "2026-07-22",
+     "number": "9687",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/e5d56bf9-bc58-476d-bdef-e9acff348254"
+    },
+    {
+     "start": "2026-09-02",
+     "finish": "2026-09-02",
+     "number": "13136",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/4453aea4-ec07-4f05-b3f3-c696d5939963"
+    },
+    {
+     "start": "2026-09-16",
+     "finish": "2026-12-18",
+     "number": "17601",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/19eb285f-fea3-41b9-9a03-a575d4d608a8"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-394744": {
    "n": 109,
@@ -8816,7 +10218,40 @@
    "fresh_msg": 3284,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №109</b>\n\nУ FRESH сейчас нет Bmw 530D, 2018.\n<a href=\"https://freshauto.ru/cars/used/bmw/\">Каталог FRESH</a>",
    "vc_msg": 3285,
-   "vc_text": "🔎 <b>Проверка по VIN — лот №109</b>\n<code>X4XJD194X0WE84900</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 25.05.2026–30.06.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/ab248c28-8460-4d7f-9c1e-a6c3bb2e290b\">349175</a>\n   • 01.09.2026–07.10.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/a3923470-55ee-45d6-bc33-096c80b96221\">372855</a>\n   • 16.11.2026–26.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/5e274836-7cd4-4a0f-a23f-2bc0f9932eaf\">394744</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>"
+   "vc_text": "🔎 <b>Проверка по VIN — лот №109</b>\n<code>X4XJD194X0WE84900</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 25.05.2026–30.06.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/ab248c28-8460-4d7f-9c1e-a6c3bb2e290b\">349175</a>\n   • 01.09.2026–07.10.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/a3923470-55ee-45d6-bc33-096c80b96221\">372855</a>\n   • 16.11.2026–26.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/5e274836-7cd4-4a0f-a23f-2bc0f9932eaf\">394744</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
+   "vc_bids": [
+    {
+     "start": "2026-05-25",
+     "finish": "2026-06-30",
+     "number": "349175",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/ab248c28-8460-4d7f-9c1e-a6c3bb2e290b"
+    },
+    {
+     "start": "2026-09-01",
+     "finish": "2026-10-07",
+     "number": "372855",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/a3923470-55ee-45d6-bc33-096c80b96221"
+    },
+    {
+     "start": "2026-11-16",
+     "finish": "2026-12-26",
+     "number": "394744",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Центр дистанционных торгов",
+     "url": "https://fedresurs.ru/biddings/5e274836-7cd4-4a0f-a23f-2bc0f9932eaf"
+    }
+   ],
+   "vc_lease": []
   },
   "cdt-397098": {
    "n": 110,
@@ -8970,7 +10405,60 @@
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №111</b>\n\nBMW 5 серии, 2016: 5 шт., медиана ~2 269 000 ₽ (от 1 939 000 ₽ до 2 799 000 ₽)\n• <a href=\"https://freshauto.ru/cars/bmw-5-serii-1348736/\">1 939 000 ₽</a> — BMW 5 серии 2016, 220 тыс. км, 520d 2.0d AT (190 л.с.)\n• <a href=\"https://freshauto.ru/cars/bmw-5-serii-1316066/\">2 210 000 ₽</a> — BMW 5 серии 2016, 187 тыс. км, 520i 2.0 AT (184 л.с.)\n• <a href=\"https://freshauto.ru/cars/bmw-5-serii-1363732/\">2 269 000 ₽</a> — BMW 5 серии 2016, 129 тыс. км, 528i xDrive 2.0 AT (245 л.с.) 4WD\n\nЦена лота сейчас 1 550 000 ₽: дешевле FRESH на 719 000 ₽ (32%)\nМинимальная по графику 700 000 ₽: дешевле FRESH на 1 569 000 ₽ (69%)\n\n<a href=\"https://freshauto.ru/cars/used/bmw/5-serii/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
    "vc_msg": 3289,
    "vc_text": "🔎 <b>Проверка по VIN — лот №111</b>\n<code>X4X5E59420D950432</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 5 (раньше выставлялась 4 раза, не состоялись: 4)\n   • 05.03.2026–10.04.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/31a7661f-8b87-4473-982b-cf70ff4540aa\">196998-МЭТС-1</a>\n   • 17.04.2026–26.05.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/5d2e47ba-1f27-4797-8531-ca9745ae7435\">203742-МЭТС-1</a>\n   • 05.06.2026–30.06.2026 публичное предложение, не состоялись · <a href=\"https://fedresurs.ru/biddings/84ce722c-2a9b-466b-90f6-b928c8cff1e7\">212429-МЭТС-1</a>\n   • 11.09.2026–06.10.2026 публичное предложение, не состоялись · <a href=\"https://fedresurs.ru/biddings/59caa671-1493-4be2-9cf0-2404f906f4ee\">232161-МЭТС-1</a>\n   • 05.12.2026–04.01.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/bba4761f-df6b-4466-9f0f-069906f019f7\">250381-МЭТС-1</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
-   "photos_done": true
+   "photos_done": true,
+   "vc_bids": [
+    {
+     "start": "2026-03-05",
+     "finish": "2026-04-10",
+     "number": "196998-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/31a7661f-8b87-4473-982b-cf70ff4540aa"
+    },
+    {
+     "start": "2026-04-17",
+     "finish": "2026-05-26",
+     "number": "203742-МЭТС-1",
+     "type": "Открытый аукцион",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/5d2e47ba-1f27-4797-8531-ca9745ae7435"
+    },
+    {
+     "start": "2026-06-05",
+     "finish": "2026-06-30",
+     "number": "212429-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/84ce722c-2a9b-466b-90f6-b928c8cff1e7"
+    },
+    {
+     "start": "2026-09-11",
+     "finish": "2026-10-06",
+     "number": "232161-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Завершенные",
+     "failed": true,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/59caa671-1493-4be2-9cf0-2404f906f4ee"
+    },
+    {
+     "start": "2026-12-05",
+     "finish": "2027-01-04",
+     "number": "250381-МЭТС-1",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "Межрегиональная Электронная Торговая Система",
+     "url": "https://fedresurs.ru/biddings/bba4761f-df6b-4466-9f0f-069906f019f7"
+    }
+   ],
+   "vc_lease": []
   },
   "tg-23938": {
    "n": 112,
