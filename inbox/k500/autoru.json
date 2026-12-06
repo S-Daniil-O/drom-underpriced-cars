@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-06T15:08:50.473832+00:00"
+"seen_at": "2026-12-06T15:20:05.854780+00:00"
 },
 {
 "ad_id": "autoru_1161075727-6acd3b3d",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Ольховатка",
-"seen_at": "2026-12-06T15:08:50.473792+00:00"
+"seen_at": "2026-12-06T15:20:05.854720+00:00"
 },
 {
 "ad_id": "autoru_1161088880-adee6506",
@@ -45,6 +45,22 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-06T15:08:36.768011+00:00"
+"seen_at": "2026-12-06T15:19:45.670085+00:00"
+},
+{
+"ad_id": "autoru_1161094669-e80e587b",
+"source": "autoru",
+"brand": "Kia",
+"model": "Spectra",
+"year": 2007,
+"price": 315000,
+"market_price": 175500,
+"url": "https://auto.ru/cars/used/sale/kia/spectra/1161094669-e80e587b/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20656151/a7eac455d4ea0f8be42c919ebe90073b/1200x900n",
+"mileage_km": 302000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-06T15:19:45.670030+00:00"
 }
 ]
