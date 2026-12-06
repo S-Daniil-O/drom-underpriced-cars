@@ -8971,10 +8971,26 @@
    "vc_msg": 3289,
    "vc_text": "🔎 <b>Проверка по VIN — лот №111</b>\n<code>X4X5E59420D950432</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 5 (раньше выставлялась 4 раза, не состоялись: 4)\n   • 05.03.2026–10.04.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/31a7661f-8b87-4473-982b-cf70ff4540aa\">196998-МЭТС-1</a>\n   • 17.04.2026–26.05.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/5d2e47ba-1f27-4797-8531-ca9745ae7435\">203742-МЭТС-1</a>\n   • 05.06.2026–30.06.2026 публичное предложение, не состоялись · <a href=\"https://fedresurs.ru/biddings/84ce722c-2a9b-466b-90f6-b928c8cff1e7\">212429-МЭТС-1</a>\n   • 11.09.2026–06.10.2026 публичное предложение, не состоялись · <a href=\"https://fedresurs.ru/biddings/59caa671-1493-4be2-9cf0-2404f906f4ee\">232161-МЭТС-1</a>\n   • 05.12.2026–04.01.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/bba4761f-df6b-4466-9f0f-069906f019f7\">250381-МЭТС-1</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "photos_done": true
+  },
+  "tg-23938": {
+   "n": 112,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/23938",
+   "name": "Kia Sportage, 2011",
+   "vin": "XWEPC811BB0003475",
+   "target": 642600,
+   "card": 3356,
+   "added": "2026-12-06T18:48",
+   "end": "2026-12-16T23:59",
+   "sent": {},
+   "btn": 4,
+   "head": 3357,
+   "msgs": [],
+   "topic": 3355,
+   "title": "Kia Sportage, 2011 · до 16.12 · №112"
   }
  },
- "offset": 177675146,
- "seq": 111,
+ "offset": 177675147,
+ "seq": 112,
  "forum": -1004498088083,
  "owners": [
   1188456401
