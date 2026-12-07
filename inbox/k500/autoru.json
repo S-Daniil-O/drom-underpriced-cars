@@ -1,5 +1,21 @@
 [
 {
+"ad_id": "autoru_1161088880-adee6506",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Kalina",
+"year": 2005,
+"price": 230000,
+"market_price": 129500,
+"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161088880-adee6506/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/22099016/3d22f6698113c356aceff057634dcdb8/1200x900n",
+"mileage_km": 120000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-07T06:50:19.144761+00:00"
+},
+{
 "ad_id": "autoru_1160718259-35a44d7d",
 "source": "autoru",
 "brand": "УАЗ",
@@ -30,21 +46,5 @@
 "seller_type": "PRIVATE",
 "city": "Ольховатка",
 "seen_at": "2026-12-07T06:39:13.253617+00:00"
-},
-{
-"ad_id": "autoru_1161088880-adee6506",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Kalina",
-"year": 2005,
-"price": 230000,
-"market_price": 129500,
-"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161088880-adee6506/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/22099016/3d22f6698113c356aceff057634dcdb8/1200x900n",
-"mileage_km": 120000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-07T06:38:59.344137+00:00"
 }
 ]
