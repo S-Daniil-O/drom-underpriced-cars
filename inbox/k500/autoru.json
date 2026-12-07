@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161075727-6acd3b3d",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2107",
-"year": 2003,
-"price": 85000,
-"market_price": 75000,
-"url": "https://auto.ru/cars/used/sale/vaz/2107/1161075727-6acd3b3d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2073834/3b53a378ba93f4be19d7852df0aec79f/1200x900n",
-"mileage_km": 60000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Ольховатка",
-"seen_at": "2026-12-07T18:27:59.049040+00:00"
-},
-{
 "ad_id": "autoru_1161088880-adee6506",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -29,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-07T18:27:59.048958+00:00"
+"seen_at": "2026-12-07T18:39:07.069462+00:00"
 },
 {
 "ad_id": "autoru_1161098926-bbee8d45",
@@ -45,7 +29,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-07T18:27:43.242700+00:00"
+"seen_at": "2026-12-07T18:38:49.330856+00:00"
+},
+{
+"ad_id": "autoru_1161113984-920084dc",
+"source": "autoru",
+"brand": "Opel",
+"model": "Omega",
+"year": 1990,
+"price": 200000,
+"market_price": 29500,
+"url": "https://auto.ru/cars/used/sale/opel/omega/1161113984-920084dc/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20694092/a0c4e8e34f80e2b4d1f0a0885ba86110/1200x900n",
+"mileage_km": 444000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-07T18:38:49.330769+00:00"
 },
 {
 "ad_id": "autoru_1134190951-1ba3caea",
@@ -61,7 +61,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-07T18:27:43.242614+00:00"
+"seen_at": "2026-12-07T18:38:49.330695+00:00"
+},
+{
+"ad_id": "autoru_1161075727-6acd3b3d",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2107",
+"year": 2003,
+"price": 85000,
+"market_price": 75000,
+"url": "https://auto.ru/cars/used/sale/vaz/2107/1161075727-6acd3b3d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2073834/3b53a378ba93f4be19d7852df0aec79f/1200x900n",
+"mileage_km": 60000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Ольховатка",
+"seen_at": "2026-12-07T18:27:59.049040+00:00"
 },
 {
 "ad_id": "autoru_1161112530-dd000539",
