@@ -1154,10 +1154,11 @@
     2587,
     2989,
     3214,
-    3216
+    3216,
+    3443
    ],
    "topic": 339,
-   "title": "Volkswagen Polo, 2017 · мин 322 т.р. · до 02.01 · №20",
+   "title": "🏁 Volkswagen Polo, 2017 · мин 322 т.р. · до 02.01 · №20",
    "min_price": 321750.0,
    "requests": 1,
    "sched_msg": 647,
@@ -1216,7 +1217,10 @@
    "req_max": 1,
    "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 396 000 ₽ · с 05.12\", \"callback_data\": \"tgt:20:396000\"}, {\"text\": \"🎯 371 250 ₽ · с 12.12\", \"callback_data\": \"tgt:20:371250\"}], [{\"text\": \"🎯 346 500 ₽ · с 19.12\", \"callback_data\": \"tgt:20:346500\"}, {\"text\": \"🎯 321 750 ₽ · с 26.12\", \"callback_data\": \"tgt:20:321750\"}]]}",
    "vc_bids": [],
-   "vc_lease": []
+   "vc_lease": [],
+   "ended": true,
+   "closed_status": "Торги завершены",
+   "closed": true
   },
   "cdt-388601": {
    "n": 21,
@@ -10571,7 +10575,7 @@
   "-1004451259528": "торги"
  },
  "audit_day": "2026-12-07",
- "req_cursor": 54035,
+ "req_cursor": 54057,
  "ap_day": {
   "date": "2026-12-05",
   "n": 1
