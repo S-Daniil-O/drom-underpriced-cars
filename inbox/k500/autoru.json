@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Ольховатка",
-"seen_at": "2026-12-07T16:01:32.692724+00:00"
+"seen_at": "2026-12-07T16:12:59.303389+00:00"
 },
 {
 "ad_id": "autoru_1161088880-adee6506",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-07T16:01:32.692643+00:00"
+"seen_at": "2026-12-07T16:12:59.303302+00:00"
 },
 {
 "ad_id": "autoru_1161098926-bbee8d45",
@@ -45,6 +45,22 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-07T16:01:12.778296+00:00"
+"seen_at": "2026-12-07T16:12:38.749930+00:00"
+},
+{
+"ad_id": "autoru_1161112530-dd000539",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Vesta",
+"year": 2023,
+"price": 400000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/vesta/1161112530-dd000539/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20272960/849c2031bc5d085af8920d0c1eedded6/1200x900n",
+"mileage_km": 88948,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Латная",
+"seen_at": "2026-12-07T16:12:38.749879+00:00"
 }
 ]
