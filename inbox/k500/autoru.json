@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Ольховатка",
-"seen_at": "2026-12-07T17:09:21.260690+00:00"
+"seen_at": "2026-12-07T17:20:35.783218+00:00"
 },
 {
 "ad_id": "autoru_1161088880-adee6506",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-07T17:09:21.260628+00:00"
+"seen_at": "2026-12-07T17:20:35.783141+00:00"
 },
 {
 "ad_id": "autoru_1161098926-bbee8d45",
@@ -45,7 +45,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-07T17:09:01.482368+00:00"
+"seen_at": "2026-12-07T17:20:16.986306+00:00"
+},
+{
+"ad_id": "autoru_1134190951-1ba3caea",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2107",
+"year": 2009,
+"price": 230000,
+"market_price": 67500,
+"url": "https://auto.ru/cars/used/sale/vaz/2107/1134190951-1ba3caea/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2127639/fcf96b146bbcc8821064b2803735fc41/1200x900n",
+"mileage_km": 63000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-07T17:20:16.986242+00:00"
 },
 {
 "ad_id": "autoru_1161112530-dd000539",
@@ -62,21 +78,5 @@
 "seller_type": "PRIVATE",
 "city": "Латная",
 "seen_at": "2026-12-07T16:35:07.863763+00:00"
-},
-{
-"ad_id": "autoru_1134190951-1ba3caea",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2107",
-"year": 2009,
-"price": 230000,
-"market_price": 67500,
-"url": "https://auto.ru/cars/used/sale/vaz/2107/1134190951-1ba3caea/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2127639/fcf96b146bbcc8821064b2803735fc41/1200x900n",
-"mileage_km": 63000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-07T16:35:07.863727+00:00"
 }
 ]
