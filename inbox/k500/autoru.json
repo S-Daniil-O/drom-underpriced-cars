@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161088880-adee6506",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Kalina",
-"year": 2005,
-"price": 230000,
-"market_price": 129500,
-"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161088880-adee6506/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/22099016/3d22f6698113c356aceff057634dcdb8/1200x900n",
-"mileage_km": 120000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-08T17:07:25.285513+00:00"
-},
-{
 "ad_id": "autoru_1161098926-bbee8d45",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -29,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-08T17:07:25.285440+00:00"
+"seen_at": "2026-12-08T17:18:40.319390+00:00"
 },
 {
 "ad_id": "autoru_1161113943-ee14dd9d",
@@ -45,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-08T17:07:04.394443+00:00"
+"seen_at": "2026-12-08T17:18:26.928146+00:00"
 },
 {
 "ad_id": "autoru_1161113984-920084dc",
@@ -61,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-08T17:07:04.394434+00:00"
+"seen_at": "2026-12-08T17:18:26.928135+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -77,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-08T17:07:04.394421+00:00"
+"seen_at": "2026-12-08T17:18:26.928105+00:00"
 },
 {
 "ad_id": "autoru_1161118415-f2859f8e",
@@ -93,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-08T17:07:04.394404+00:00"
+"seen_at": "2026-12-08T17:18:26.928076+00:00"
 },
 {
 "ad_id": "autoru_1161138512-3e75a90d",
@@ -109,7 +93,39 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-08T17:07:04.394375+00:00"
+"seen_at": "2026-12-08T17:18:26.928025+00:00"
+},
+{
+"ad_id": "autoru_1161143571-b09a917e",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Largus",
+"year": 2018,
+"price": 500000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/largus/1161143571-b09a917e/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17645331/080a107a3cf147429bc9a9cd366f39c0/1200x900n",
+"mileage_km": 291200,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-08T17:18:26.927965+00:00"
+},
+{
+"ad_id": "autoru_1161088880-adee6506",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Kalina",
+"year": 2005,
+"price": 230000,
+"market_price": 129500,
+"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161088880-adee6506/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/22099016/3d22f6698113c356aceff057634dcdb8/1200x900n",
+"mileage_km": 120000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-08T17:07:25.285513+00:00"
 },
 {
 "ad_id": "autoru_1134190951-1ba3caea",
