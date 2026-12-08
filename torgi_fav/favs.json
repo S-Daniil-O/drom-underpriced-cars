@@ -7205,10 +7205,11 @@
     2913,
     3003,
     3460,
-    3479
+    3479,
+    3493
    ],
    "topic": 2549,
-   "title": "Kia Rio, 2018 · мин 453 т.р. · до 14.12 · №81",
+   "title": "🏁 Kia Rio, 2018 · мин 453 т.р. · до 14.12 · №81",
    "files_done": true,
    "sched": [
     [
@@ -7294,7 +7295,10 @@
      "url": "https://fedresurs.ru/biddings/26251ded-ba00-46c9-a46e-945b0bf42ab1"
     }
    ],
-   "vc_lease": []
+   "vc_lease": [],
+   "ended": true,
+   "closed_status": "Торги завершены",
+   "closed": true
   },
   "tg-18934": {
    "n": 82,
@@ -10781,7 +10785,7 @@
   "-1004451259528": "торги"
  },
  "audit_day": "2026-12-08",
- "req_cursor": 56412,
+ "req_cursor": 56445,
  "ap_day": {
   "date": "2026-12-08",
   "n": 3
