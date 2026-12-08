@@ -10567,10 +10567,26 @@
    "vc_lease": [],
    "vc_msg": 3425,
    "vc_text": "🔎 <b>Проверка по VIN — лот №112</b>\n<code>XWEPC811BB0003475</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 3 раза)\n   • 28.08.2026–28.08.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/fa7e0439-9b23-4e74-999a-8307cc956bfc\">12224</a>\n   • 06.10.2026–06.10.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/8b42a424-b7e2-436e-bcad-2de7942f2a52\">15696</a>\n   • 26.11.2026–16.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/d7ab6d13-bff1-4f5a-a0e2-43d9ea626946\">23944</a>\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>"
+  },
+  "cdt-387335": {
+   "n": 113,
+   "url": "https://torgi.cdtrf.ru/trades/387335",
+   "name": "Lada Largus, 2018",
+   "vin": "XTAKS045LJ1064595",
+   "target": 337536,
+   "card": 3462,
+   "added": "2026-12-08T08:36",
+   "end": null,
+   "sent": {},
+   "btn": 5,
+   "head": 3463,
+   "msgs": [],
+   "topic": 3461,
+   "title": "Lada Largus, 2018 · №113"
   }
  },
- "offset": 177675236,
- "seq": 112,
+ "offset": 177675237,
+ "seq": 113,
  "forum": -1004498088083,
  "owners": [
   1188456401
