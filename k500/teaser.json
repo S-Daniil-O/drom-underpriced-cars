@@ -3823,13 +3823,6 @@
     "vk_post_id": 398,
     "vk_deleted_at": null
   },
-  "https://auto.drom.ru/voronezh/toyota/vista/397813061.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-05T14:25:34.363417+00:00"
-  },
   "https://auto.drom.ru/voronezh/lada/2107/328222431.html": {
     "posted_at": "2026-12-05T18:26:17.597487+00:00",
     "message_id": 541,
@@ -3972,5 +3965,12 @@
     "posted_at": "2026-12-08T09:10:13.908647+00:00",
     "message_id": 554,
     "deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/lada/2104/347136163.html": {
+    "posted_at": null,
+    "message_id": null,
+    "deleted_at": null,
+    "rejected": true,
+    "checked_at": "2026-12-08T14:29:48.300458+00:00"
   }
 }
