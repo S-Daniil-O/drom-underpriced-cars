@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-08T08:19:30.175997+00:00"
+"seen_at": "2026-12-08T08:30:35.228237+00:00"
 },
 {
 "ad_id": "autoru_1161098926-bbee8d45",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-08T08:19:11.742990+00:00"
+"seen_at": "2026-12-08T08:30:20.635144+00:00"
 },
 {
 "ad_id": "autoru_1161113943-ee14dd9d",
@@ -45,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-08T08:19:11.742962+00:00"
+"seen_at": "2026-12-08T08:30:20.635116+00:00"
 },
 {
 "ad_id": "autoru_1161113984-920084dc",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-08T08:19:11.742953+00:00"
+"seen_at": "2026-12-08T08:30:20.635107+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -77,7 +77,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-08T08:19:11.742938+00:00"
+"seen_at": "2026-12-08T08:30:20.635090+00:00"
+},
+{
+"ad_id": "autoru_1161118415-f2859f8e",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2110",
+"year": 2005,
+"price": 110000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2110/1161118415-f2859f8e/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/4121081/585785b1e4a430935ab414234a0802bc/1200x900n",
+"mileage_km": 226000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-08T08:30:20.635072+00:00"
 },
 {
 "ad_id": "autoru_1134190951-1ba3caea",
@@ -93,6 +109,6 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-08T08:19:11.742898+00:00"
+"seen_at": "2026-12-08T08:30:20.635036+00:00"
 }
 ]
