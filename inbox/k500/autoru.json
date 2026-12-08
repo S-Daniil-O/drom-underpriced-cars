@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-08T02:42:31.695169+00:00"
+"seen_at": "2026-12-08T02:53:41.503276+00:00"
 },
 {
 "ad_id": "autoru_1161098926-bbee8d45",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-08T02:42:10.756047+00:00"
+"seen_at": "2026-12-08T02:53:25.628718+00:00"
 },
 {
 "ad_id": "autoru_1161113943-ee14dd9d",
@@ -45,7 +45,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-08T02:42:10.756013+00:00"
+"seen_at": "2026-12-08T02:53:25.628686+00:00"
+},
+{
+"ad_id": "autoru_1161113984-920084dc",
+"source": "autoru",
+"brand": "Opel",
+"model": "Omega",
+"year": 1990,
+"price": 200000,
+"market_price": 38000,
+"url": "https://auto.ru/cars/used/sale/opel/omega/1161113984-920084dc/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20694092/a0c4e8e34f80e2b4d1f0a0885ba86110/1200x900n",
+"mileage_km": 444000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-08T02:53:25.628675+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -61,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-08T02:42:10.755974+00:00"
+"seen_at": "2026-12-08T02:53:25.628657+00:00"
 },
 {
 "ad_id": "autoru_1134190951-1ba3caea",
@@ -77,6 +93,6 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-08T01:34:50.202102+00:00"
+"seen_at": "2026-12-08T02:53:25.628620+00:00"
 }
 ]
