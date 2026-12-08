@@ -10699,10 +10699,26 @@
    "photos_done": true,
    "no_photos": true,
    "hit_target": true
+  },
+  "cdt-392137": {
+   "n": 114,
+   "url": "https://torgi.cdtrf.ru/trades/392137",
+   "name": "Subaru Forester, 2011",
+   "vin": "JF1SHJLS5BG228645",
+   "target": 565926,
+   "card": 3488,
+   "added": "2026-12-08T12:59",
+   "end": null,
+   "sent": {},
+   "btn": 5,
+   "head": 3489,
+   "msgs": [],
+   "topic": 3487,
+   "title": "Subaru Forester, 2011 · №114"
   }
  },
- "offset": 177675259,
- "seq": 113,
+ "offset": 177675260,
+ "seq": 114,
  "forum": -1004498088083,
  "owners": [
   1188456401
