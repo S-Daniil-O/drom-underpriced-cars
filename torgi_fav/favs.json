@@ -3760,7 +3760,7 @@
    "title": "Land Rover Rendzh, 2008 · мин 136 т.р. · до 17.12 · №48",
    "files_done": true,
    "min_price": 135720.0,
-   "requests": 1,
+   "requests": 0,
    "sched_msg": 1265,
    "sched_text": "📊 <b>График снижения цены — лот №48</b>\nLand Rover Rendzh, 2008\n\n<pre>✔️ 05.11–12.11   1 357 200 ₽\n✔️ 12.11–19.11   1 085 760 ₽\n✔️ 19.11–26.11     814 320 ₽\n✔️ 26.11–03.12     542 880 ₽\n▶️ 03.12–10.12     271 440 ₽\n   10.12–17.12     135 720 ₽</pre>\n🛣 Пробег: 133 126 км\nСейчас: <b>271 440 ₽</b> до 10.12.2026 10:00\nМинимальная: <b>135 720 ₽</b>, приём заявок до 17.12.2026 10:00\n📨 Заявок: 1",
    "photos_done": true,
@@ -3804,7 +3804,7 @@
    "ap_ok": true,
    "fresh_msg": 2991,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №48</b>\n\nУ FRESH сейчас нет Land Rover Rendzh, 2008.\n<a href=\"https://freshauto.ru/cars/used/land-rover/\">Каталог FRESH</a>",
-   "req_max": 1,
+   "req_max": 0,
    "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 271 440 ₽ · с 03.12\", \"callback_data\": \"tgt:48:271440\"}, {\"text\": \"🎯 135 720 ₽ · с 10.12\", \"callback_data\": \"tgt:48:135720\"}]]}",
    "vc_bids": [
     {
@@ -6632,10 +6632,11 @@
     2916,
     3001,
     3484,
-    3485
+    3485,
+    3547
    ],
    "topic": 2405,
-   "title": "Kia Rio, 2019 · мин 480 т.р. · до 22.12 · №76",
+   "title": "🏁 Kia Rio, 2019 · мин 480 т.р. · до 22.12 · №76",
    "files_done": true,
    "sched": [
     [
@@ -6699,7 +6700,10 @@
      "url": "https://fedresurs.ru/biddings/2358fadd-511d-4094-ba57-07e2fc9bf14f"
     }
    ],
-   "vc_lease": []
+   "vc_lease": [],
+   "ended": true,
+   "closed_status": "Торги завершены",
+   "closed": true
   },
   "cdt-383980": {
    "n": 77,
@@ -10794,7 +10798,7 @@
   "-1004451259528": "торги"
  },
  "audit_day": "2026-12-08",
- "req_cursor": 58356,
+ "req_cursor": 58388,
  "ap_day": {
   "date": "2026-12-08",
   "n": 4
