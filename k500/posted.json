@@ -11348,5 +11348,20 @@
     "mileage_km": 292855,
     "owners_display": "3",
     "image_url": "https://s12.auto.drom.ru/photo/v2/1ubP447txArkKbZ-vKWsaaUwn4oXJqbhAeD3N5PFLhO_JFaHLURGlbZGDRgafkxrM0MBEVq4P9PSWCLR/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/mazda/mazda3/704728357.html": {
+    "posted_at": "2026-12-09T20:22:49.647478+00:00",
+    "message_id": 805,
+    "deleted_at": null,
+    "brand": "Mazda",
+    "model": "Mazda3",
+    "year": 2008,
+    "price": 390000,
+    "median_price": 474637.50000000006,
+    "median_sample_size": 5,
+    "price_rating": null,
+    "mileage_km": 241000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/D7BzFy1VoNs0i0_Q1btT64HBse2oGiklhJkKyeZAjWFEZcfsH-8ipMCsi3067HFPYS9p1x05ig2AQHFY/gen272wb.jpg"
   }
 }
