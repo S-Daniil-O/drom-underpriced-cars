@@ -5988,5 +5988,20 @@
     "mileage_km": 135000,
     "owners_display": "1",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/17709910/86a52cc27ed64763119e952c5163b33d/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/ford/focus/819449097.html": {
+    "posted_at": "2026-12-09T19:23:52.858116+00:00",
+    "message_id": 430,
+    "deleted_at": null,
+    "brand": "Ford",
+    "model": "Focus",
+    "year": 2008,
+    "price": 500000,
+    "median_price": 593253.9305,
+    "median_sample_size": 4599,
+    "price_rating": "нормальная цена",
+    "mileage_km": 255831,
+    "owners_display": "2",
+    "image_url": "https://s.auto.drom.ru/photo/v2/f-u1FTb0BqM4he5zLDIPbdy_ttquIMW_ZhROihnanoZgZNOC1NDZwLo0MMHMrjCx5yDZsAnEdAAJzH6v/gen272wb.jpg"
   }
 }
