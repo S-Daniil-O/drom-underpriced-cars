@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-09T22:21:27.933880+00:00"
+"seen_at": "2026-12-09T22:32:34.338656+00:00"
 },
 {
 "ad_id": "autoru_1161113984-920084dc",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:21:27.933868+00:00"
+"seen_at": "2026-12-09T22:32:34.338644+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:21:27.933846+00:00"
+"seen_at": "2026-12-09T22:32:34.338626+00:00"
 },
 {
 "ad_id": "autoru_1161118415-f2859f8e",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T22:21:27.933823+00:00"
+"seen_at": "2026-12-09T22:32:34.338606+00:00"
 },
 {
 "ad_id": "autoru_1161138512-3e75a90d",
@@ -77,7 +77,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:21:27.933757+00:00"
+"seen_at": "2026-12-09T22:32:34.338545+00:00"
+},
+{
+"ad_id": "autoru_1134190951-1ba3caea",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2107",
+"year": 2009,
+"price": 230000,
+"market_price": 67500,
+"url": "https://auto.ru/cars/used/sale/vaz/2107/1134190951-1ba3caea/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2127639/fcf96b146bbcc8821064b2803735fc41/1200x900n",
+"mileage_km": 63000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T22:32:19.502308+00:00"
 },
 {
 "ad_id": "autoru_1161149004-1b2badae",
@@ -158,22 +174,6 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-09T22:21:10.630894+00:00"
-},
-{
-"ad_id": "autoru_1134190951-1ba3caea",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2107",
-"year": 2009,
-"price": 230000,
-"market_price": 67500,
-"url": "https://auto.ru/cars/used/sale/vaz/2107/1134190951-1ba3caea/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2127639/fcf96b146bbcc8821064b2803735fc41/1200x900n",
-"mileage_km": 63000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T22:21:10.630851+00:00"
 },
 {
 "ad_id": "autoru_1161158057-2f1a99f2",
