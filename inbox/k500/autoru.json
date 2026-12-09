@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-09T21:25:16.513410+00:00"
+"seen_at": "2026-12-09T21:36:29.922541+00:00"
 },
 {
 "ad_id": "autoru_1161113984-920084dc",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T21:25:16.513397+00:00"
+"seen_at": "2026-12-09T21:36:29.922530+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T21:25:16.513375+00:00"
+"seen_at": "2026-12-09T21:36:29.922512+00:00"
 },
 {
 "ad_id": "autoru_1161118415-f2859f8e",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T21:25:16.513353+00:00"
+"seen_at": "2026-12-09T21:36:29.922494+00:00"
 },
 {
 "ad_id": "autoru_1161138512-3e75a90d",
@@ -77,23 +77,39 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T21:25:16.513286+00:00"
+"seen_at": "2026-12-09T21:36:29.922432+00:00"
+},
+{
+"ad_id": "autoru_1161149004-1b2badae",
+"source": "autoru",
+"brand": "Hyundai",
+"model": "Elantra",
+"year": 2005,
+"price": 350000,
+"market_price": 227000,
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/6R6UDSRIgQ0OMlw2T49Wt1jsifeX3k-hsgf0qLqRyBNj_MnyIXQrOMQt5Eym2nKPx-MZ4FmZyQQqWFU5BVAt8wJtL4_hQykyw7usryfH-RfJveeLMKxCKJCmNIWnURvtclFTztS2LZ8LC_PxWPL6XbXnR2p9LpZytHoothd0UDEv6A/1200x900n",
+"mileage_km": 306000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Новая Усмань",
+"seen_at": "2026-12-09T21:36:09.947140+00:00"
 },
 {
 "ad_id": "autoru_1161152368-c945f5c5",
 "source": "autoru",
-"brand": "Opel",
-"model": "Vectra",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
 "year": 2016,
 "price": 440000,
 "market_price": 340000,
-"url": "https://auto.ru/cars/used/sale/opel/vectra/1161147163-4fe2a657/",
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161152368-c945f5c5/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/2023783/b2b5e5c46f9b495fc770e56ef7ea54c1/1200x900n",
 "mileage_km": 208000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T21:25:01.408055+00:00"
+"seen_at": "2026-12-09T21:36:09.947129+00:00"
 },
 {
 "ad_id": "autoru_1161153217-124e01d4",
@@ -109,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Верхняя Плавица",
-"seen_at": "2026-12-09T21:25:01.408042+00:00"
+"seen_at": "2026-12-09T21:36:09.947115+00:00"
 },
 {
 "ad_id": "autoru_1161158473-3eb04d4d",
@@ -125,23 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T21:25:01.408019+00:00"
-},
-{
-"ad_id": "autoru_1161149004-1b2badae",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
-"year": 2005,
-"price": 350000,
-"market_price": 227000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/gry6POlWscE5qr3jXIjY5ZNAces5QbZc55GYOPUi6g88j449093CwLMjbkNTtM01fuI-kNS0T2Qc8ZbrfQnvV2-LfKFDT1xHPiu2b21tgUCui0fJ6WzBSUBwLkIkjMwavwJYG9pM6MgFcs4JUvPXezQXchPi5Esr_-cq6Edia6miZ1A/1200x900n",
-"mileage_km": 306000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Новая Усмань",
-"seen_at": "2026-12-09T21:25:01.407996+00:00"
+"seen_at": "2026-12-09T21:36:09.947089+00:00"
 },
 {
 "ad_id": "autoru_1134190951-1ba3caea",
@@ -157,7 +157,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T21:25:01.407950+00:00"
+"seen_at": "2026-12-09T21:36:09.947047+00:00"
 },
 {
 "ad_id": "autoru_1161158057-2f1a99f2",
@@ -206,21 +206,5 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-09T15:47:30.245394+00:00"
-},
-{
-"ad_id": "autoru_1161098926-bbee8d45",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "21099",
-"year": 2002,
-"price": 160000,
-"market_price": 79500,
-"url": "https://auto.ru/cars/used/sale/vaz/21099/1161098926-bbee8d45/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18139133/2c528860ff0b734b757dab17752e409c/1200x900n",
-"mileage_km": 150000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-09T15:36:27.994151+00:00"
 }
 ]
