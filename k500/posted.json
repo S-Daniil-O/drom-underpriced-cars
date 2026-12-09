@@ -11288,5 +11288,20 @@
     "mileage_km": 77000,
     "owners_display": null,
     "image_url": "https://s31.auto.drom.ru/photo/v2/sxkM3YFwz0XFLsEm6TrCz3UmuZFi88UIFJ6mooqoq_pnDw7XsPhhm0vDySkpqyOUTLgjl92Qok-c3uYn/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/ford/c-max/262040485.html": {
+    "posted_at": "2026-12-09T11:53:15.473914+00:00",
+    "message_id": 801,
+    "deleted_at": null,
+    "brand": "Ford",
+    "model": "C-MAX",
+    "year": 2008,
+    "price": 500000,
+    "median_price": 533633.75,
+    "median_sample_size": 5,
+    "price_rating": "отличная цена",
+    "mileage_km": 232655,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/zPLhCN51Hi2VD1uiE_7P724qjMdbAaV6xtwFf0WNFLkQ_YemDmIBskzmOuG-gscT7SdkixgV0n5TzFiW/gen272wb.jpg"
   }
 }
