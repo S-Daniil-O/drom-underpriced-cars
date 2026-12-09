@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T11:52:29.000861+00:00"
+"seen_at": "2026-12-09T12:03:44.486860+00:00"
 },
 {
 "ad_id": "autoru_1161113943-ee14dd9d",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-09T11:52:29.000805+00:00"
+"seen_at": "2026-12-09T12:03:44.486828+00:00"
 },
 {
 "ad_id": "autoru_1161113984-920084dc",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T11:52:29.000790+00:00"
+"seen_at": "2026-12-09T12:03:44.486815+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T11:52:29.000765+00:00"
+"seen_at": "2026-12-09T12:03:44.486795+00:00"
 },
 {
 "ad_id": "autoru_1161118415-f2859f8e",
@@ -77,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T11:52:29.000700+00:00"
+"seen_at": "2026-12-09T12:03:44.486755+00:00"
 },
 {
 "ad_id": "autoru_1161138512-3e75a90d",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T11:52:15.735682+00:00"
+"seen_at": "2026-12-09T12:03:26.857549+00:00"
 },
 {
 "ad_id": "autoru_1161149004-1b2badae",
@@ -104,12 +104,12 @@
 "price": 350000,
 "market_price": 200000,
 "url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/dhc1QCTBpnYtQ9rtFHTDJfaH2T9wNm_eWO4ZDhgDC-o6dsi0-uMLOhfGr2j5tRnHn194VhelYo1QpM6lsagPjl6pGALb15ZyZtJBwtXvcj6XsWfFWbJ4PNcvx0jFjEpqzfznMitZl36GGMtodB4DEd95XqNH3VYM6Nr-PeNLhWlM8DU/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/OPZV0eqjumJeOWJLsy-KrWb9zIkitdU0L8IhXoB90bVp0dvBQnhpFpuNa3c-HqrLBNW_ABoz1TO1hODojHLkd8gRz-X-aFqMgnF77OhIMoyW98o-yT6HTQJ8tmfw6xMSjJTnnbWpbeIMc_ALZ4wR9cmBakI0ff3dFoYiKJUhOcVzshQ/1200x900n",
 "mileage_km": 306000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новая Усмань",
-"seen_at": "2026-12-09T11:52:15.735647+00:00"
+"seen_at": "2026-12-09T12:03:26.857513+00:00"
 },
 {
 "ad_id": "autoru_1161152368-c945f5c5",
@@ -125,7 +125,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T11:52:15.735636+00:00"
+"seen_at": "2026-12-09T12:03:26.857499+00:00"
+},
+{
+"ad_id": "autoru_1134190951-1ba3caea",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2107",
+"year": 2009,
+"price": 230000,
+"market_price": 67500,
+"url": "https://auto.ru/cars/used/sale/vaz/2107/1134190951-1ba3caea/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2127639/fcf96b146bbcc8821064b2803735fc41/1200x900n",
+"mileage_km": 63000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T12:03:26.857457+00:00"
 },
 {
 "ad_id": "autoru_1160927394-89958079",
@@ -142,22 +158,6 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-09T11:52:15.735615+00:00"
-},
-{
-"ad_id": "autoru_1134190951-1ba3caea",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2107",
-"year": 2009,
-"price": 230000,
-"market_price": 67500,
-"url": "https://auto.ru/cars/used/sale/vaz/2107/1134190951-1ba3caea/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2127639/fcf96b146bbcc8821064b2803735fc41/1200x900n",
-"mileage_km": 63000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T11:52:15.735583+00:00"
 },
 {
 "ad_id": "autoru_1161153217-124e01d4",
