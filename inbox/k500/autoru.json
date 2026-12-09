@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-09T22:10:08.148611+00:00"
+"seen_at": "2026-12-09T22:21:27.933880+00:00"
 },
 {
 "ad_id": "autoru_1161113984-920084dc",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:10:08.148599+00:00"
+"seen_at": "2026-12-09T22:21:27.933868+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:10:08.148580+00:00"
+"seen_at": "2026-12-09T22:21:27.933846+00:00"
 },
 {
 "ad_id": "autoru_1161118415-f2859f8e",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T22:10:08.148559+00:00"
+"seen_at": "2026-12-09T22:21:27.933823+00:00"
 },
 {
 "ad_id": "autoru_1161138512-3e75a90d",
@@ -77,23 +77,39 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:10:08.148494+00:00"
+"seen_at": "2026-12-09T22:21:27.933757+00:00"
+},
+{
+"ad_id": "autoru_1161149004-1b2badae",
+"source": "autoru",
+"brand": "Hyundai",
+"model": "Elantra",
+"year": 2005,
+"price": 350000,
+"market_price": 227000,
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/nfSnWt3eWRZyGYpwe42Q4AuZW-guraPgLEk0DNVA4NqfaMQlXZ02EElp17-Q3p3dgex2tccU-7D0WCPN-d4CW7mOwTSAUBAeXGYmzdJ2rUX844WDANEOI7BdZtzi1F1AJof6CM0usX_NydLLWoee3O7PjxailRV9F4usRe35myt31YA/1200x900n",
+"mileage_km": 306000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Новая Усмань",
+"seen_at": "2026-12-09T22:21:10.630954+00:00"
 },
 {
 "ad_id": "autoru_1161152368-c945f5c5",
 "source": "autoru",
-"brand": "Opel",
-"model": "Vectra",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
 "year": 2016,
 "price": 440000,
 "market_price": 340000,
-"url": "https://auto.ru/cars/used/sale/opel/vectra/1161147163-4fe2a657/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21009869/2beb91a4c44d7ecd56632b5bfe4be953/1200x900n",
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161152368-c945f5c5/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2023783/b2b5e5c46f9b495fc770e56ef7ea54c1/1200x900n",
 "mileage_km": 208000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:09:50.736621+00:00"
+"seen_at": "2026-12-09T22:21:10.630942+00:00"
 },
 {
 "ad_id": "autoru_1161153217-124e01d4",
@@ -109,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Верхняя Плавица",
-"seen_at": "2026-12-09T22:09:50.736609+00:00"
+"seen_at": "2026-12-09T22:21:10.630929+00:00"
 },
 {
 "ad_id": "autoru_1161154672-307a7a93",
@@ -125,7 +141,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Бутурлиновка",
-"seen_at": "2026-12-09T22:09:50.736597+00:00"
+"seen_at": "2026-12-09T22:21:10.630914+00:00"
 },
 {
 "ad_id": "autoru_1161158473-3eb04d4d",
@@ -141,23 +157,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:09:50.736580+00:00"
-},
-{
-"ad_id": "autoru_1161149004-1b2badae",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
-"year": 2005,
-"price": 350000,
-"market_price": 227000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/CbIsoeQRST5cvl2e4VFuZPnYOzI-JF4EGv1Y6x95hTC8J5aLPVsOf12SFl8MVqF-naxXk_Tjfs9VMt-rGnHBF-pWpmtnD8cIOtK0NvwKDD76jP4nxYVHfQWmr8UqEFT5aUyKvKtzPB5jkT0TQz8iiATnQANeSbtNCVQbjIqscorqJ78/1200x900n",
-"mileage_km": 306000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Новая Усмань",
-"seen_at": "2026-12-09T22:09:50.736560+00:00"
+"seen_at": "2026-12-09T22:21:10.630894+00:00"
 },
 {
 "ad_id": "autoru_1134190951-1ba3caea",
@@ -173,7 +173,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:09:50.736517+00:00"
+"seen_at": "2026-12-09T22:21:10.630851+00:00"
 },
 {
 "ad_id": "autoru_1161158057-2f1a99f2",
