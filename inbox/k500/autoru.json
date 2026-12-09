@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T09:25:48.779754+00:00"
+"seen_at": "2026-12-09T09:37:07.807657+00:00"
 },
 {
 "ad_id": "autoru_1161113943-ee14dd9d",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-09T09:25:48.779717+00:00"
+"seen_at": "2026-12-09T09:37:07.807617+00:00"
 },
 {
 "ad_id": "autoru_1161113984-920084dc",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:25:48.779706+00:00"
+"seen_at": "2026-12-09T09:37:07.807603+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:25:48.779686+00:00"
+"seen_at": "2026-12-09T09:37:07.807579+00:00"
 },
 {
 "ad_id": "autoru_1161118415-f2859f8e",
@@ -77,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T09:25:48.779646+00:00"
+"seen_at": "2026-12-09T09:37:07.807535+00:00"
 },
 {
 "ad_id": "autoru_1161138512-3e75a90d",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:25:31.254129+00:00"
+"seen_at": "2026-12-09T09:36:49.750577+00:00"
 },
 {
 "ad_id": "autoru_1161149004-1b2badae",
@@ -104,12 +104,28 @@
 "price": 350000,
 "market_price": 200000,
 "url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/_b2tJkirSAQL8jVzHnAdsq_ejwFuprhYxDnY0nLv3e4sezCowZ913jGp1-ou6YP8DutZCZJkvpu35Uej6f1HPpAouonN2GoaGUO7JifFpzo_gL3o8pBYc31OOmNCfpl70Lu4_ow3tSwwMzoAmrRO7f0RmMkM2TS3H3Z_q0o733_mnHY/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/paLko55VW30pdcKtq5u352QXNljy0-4zCLKOrpnjeRpg6qGMUzFjpCNuZZv5wDf9fOIvhzKB5I4iTQ0Gl9XyaCkbAv1G2OzesO9ZI-2ZNnCd9l8qjm37cS_J4fFEhJKTU2g9m6aQTq5YLRZEzdQPS2k3Mbk6X23Ec43VkBLnXn93Hbw/1200x900n",
 "mileage_km": 306000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новая Усмань",
-"seen_at": "2026-12-09T09:25:31.254098+00:00"
+"seen_at": "2026-12-09T09:36:49.750540+00:00"
+},
+{
+"ad_id": "autoru_1160927394-89958079",
+"source": "autoru",
+"brand": "Geely",
+"model": "MK",
+"year": 2011,
+"price": 80000,
+"market_price": 81500,
+"url": "https://auto.ru/cars/used/sale/geely/mk/1160927394-89958079/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2004298/60c76bd1c3a33dd2dbc6d1f2b2242f2f/1200x900n",
+"mileage_km": 215000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T09:36:49.750524+00:00"
 },
 {
 "ad_id": "autoru_1134190951-1ba3caea",
@@ -125,6 +141,6 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:25:31.254057+00:00"
+"seen_at": "2026-12-09T09:36:49.750493+00:00"
 }
 ]
