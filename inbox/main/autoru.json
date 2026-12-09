@@ -1,53 +1,5 @@
 [
 {
-"ad_id": "autoru_1161102238-1d1d0d46",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Niva Legend",
-"year": 2023,
-"price": 850000,
-"market_price": 699500,
-"url": "https://auto.ru/cars/used/sale/vaz/niva_legend/1161102238-1d1d0d46/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20680164/035a2bf0d1bc6c9ed84db337c29198a1/1200x900n",
-"mileage_km": 23000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700981+00:00"
-},
-{
-"ad_id": "autoru_1161103088-e58538ac",
-"source": "autoru",
-"brand": "Renault",
-"model": "Megane",
-"year": 2014,
-"price": 780000,
-"market_price": 624000,
-"url": "https://auto.ru/cars/used/sale/renault/megane/1161103088-e58538ac/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19799999/c97f761e5ab604115e1d04456ead3698/1200x900n",
-"mileage_km": 196175,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700970+00:00"
-},
-{
-"ad_id": "autoru_1161103650-2c9846c9",
-"source": "autoru",
-"brand": "Honda",
-"model": "Accord",
-"year": 2004,
-"price": 750000,
-"market_price": 505000,
-"url": "https://auto.ru/cars/used/sale/honda/accord/1161103650-2c9846c9/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2169110/33bab217e9c514f3ced9795bd78d9d1e/1200x900n",
-"mileage_km": 300000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700958+00:00"
-},
-{
 "ad_id": "autoru_1160197631-b919b3e8",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -61,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700945+00:00"
+"seen_at": "2026-12-09T10:10:12.074101+00:00"
 },
 {
 "ad_id": "autoru_1160590322-36e317de",
@@ -77,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700917+00:00"
+"seen_at": "2026-12-09T10:10:12.074066+00:00"
 },
 {
 "ad_id": "autoru_1161119290-3aae5653",
@@ -93,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700899+00:00"
+"seen_at": "2026-12-09T10:10:12.074044+00:00"
 },
 {
 "ad_id": "autoru_1161120448-fd84c17b",
@@ -109,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700889+00:00"
+"seen_at": "2026-12-09T10:10:12.074030+00:00"
 },
 {
 "ad_id": "autoru_1134284208-74a39e8b",
@@ -120,12 +72,60 @@
 "price": 765000,
 "market_price": 581000,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1134284208-74a39e8b/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19831563/-46UWd1p6tXW7WxMUwOrxnRe5DcFJbVHAl5Ha0RH-SAwjVrI2DIsjpS2Fhjbk8t_tIFvpFlw1ff5RxyCtMEWhuoRF5TomAGi7-u3-62Rad9IgcFfm7vhHR3ZCsAVOHcrELbl34lm7WstbxxieuGGW3yXPIF6FNbKiXyLC50eu6Fx1X8/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19831563/9ltfTOugAitKfy2CtkaqUrj34p9a-aDv5BtP6w-jyBZbswJ9kTngFRCMI6UP8WOK2iv3ukJdgnfc2E1294SgoYDISUO_HVD3-t29PRyV5IdVBEzz1P2SDAoDUEUVN6FBMe4sIqiGIyk5I-_k7Nl3rCjrLXMzb0bhr75fHO7ZZJMGvFc/1200x900n",
 "mileage_km": 9400,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700878+00:00"
+"seen_at": "2026-12-09T10:10:12.074016+00:00"
+},
+{
+"ad_id": "autoru_1161102238-1d1d0d46",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Niva Legend",
+"year": 2023,
+"price": 850000,
+"market_price": 699500,
+"url": "https://auto.ru/cars/used/sale/vaz/niva_legend/1161102238-1d1d0d46/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20680164/035a2bf0d1bc6c9ed84db337c29198a1/1200x900n",
+"mileage_km": 23000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T10:10:12.073985+00:00"
+},
+{
+"ad_id": "autoru_1161103088-e58538ac",
+"source": "autoru",
+"brand": "Renault",
+"model": "Megane",
+"year": 2014,
+"price": 780000,
+"market_price": 624000,
+"url": "https://auto.ru/cars/used/sale/renault/megane/1161103088-e58538ac/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19799999/c97f761e5ab604115e1d04456ead3698/1200x900n",
+"mileage_km": 196175,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T10:10:12.073971+00:00"
+},
+{
+"ad_id": "autoru_1161103650-2c9846c9",
+"source": "autoru",
+"brand": "Honda",
+"model": "Accord",
+"year": 2004,
+"price": 750000,
+"market_price": 505000,
+"url": "https://auto.ru/cars/used/sale/honda/accord/1161103650-2c9846c9/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2169110/33bab217e9c514f3ced9795bd78d9d1e/1200x900n",
+"mileage_km": 300000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T10:10:12.073953+00:00"
 },
 {
 "ad_id": "autoru_1161122175-95b85a5c",
@@ -141,7 +141,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-09T09:58:59.700863+00:00"
+"seen_at": "2026-12-09T10:10:12.073934+00:00"
 },
 {
 "ad_id": "autoru_1161123838-fa92b4b1",
@@ -157,7 +157,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700848+00:00"
+"seen_at": "2026-12-09T10:10:12.073916+00:00"
 },
 {
 "ad_id": "autoru_1160969955-15dc8858",
@@ -173,7 +173,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:59.700808+00:00"
+"seen_at": "2026-12-09T10:10:12.073874+00:00"
+},
+{
+"ad_id": "autoru_1160966402-c55d6b0c",
+"source": "autoru",
+"brand": "Toyota",
+"model": "Land Cruiser Prado",
+"year": 1999,
+"price": 1150000,
+"market_price": 853000,
+"url": "https://auto.ru/cars/used/sale/toyota/land_cruiser_prado/1160966402-c55d6b0c/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2078760/iRuH38-njUQE8BaC42cCVHwG5wqgUQyA5qK81BiCQHbHsQrr8uhtDhbF3nJWYfkUo6HSIjzRqQCA7_m3odANryQdYf1KpdXVTRnPmXwh7XXkMWYwcUcdYykX5YS5WRp7FZKRzu-ojinLxyKgqI73f1vjr0wMRHrxN36oJgLBDEaUHGg/1200x900n",
+"mileage_km": 368000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Новоподклетное",
+"seen_at": "2026-12-09T10:09:56.168363+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -189,7 +205,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349802+00:00"
+"seen_at": "2026-12-09T10:09:56.168349+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -205,7 +221,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349792+00:00"
+"seen_at": "2026-12-09T10:09:56.168333+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -221,7 +237,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349782+00:00"
+"seen_at": "2026-12-09T10:09:56.168323+00:00"
 },
 {
 "ad_id": "autoru_1161059852-046f26f1",
@@ -237,7 +253,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-09T09:58:40.349773+00:00"
+"seen_at": "2026-12-09T10:09:56.168315+00:00"
 },
 {
 "ad_id": "autoru_1161125896-962a70a1",
@@ -253,71 +269,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349761+00:00"
-},
-{
-"ad_id": "autoru_1161062252-8b0f56d7",
-"source": "autoru",
-"brand": "Skoda",
-"model": "Octavia",
-"year": 2023,
-"price": 1357000,
-"market_price": 1538000,
-"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161130265-a215d06c/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
-"mileage_km": 5000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349748+00:00"
-},
-{
-"ad_id": "autoru_1133808956-27bd53d1",
-"source": "autoru",
-"brand": "Opel",
-"model": "Astra",
-"year": 2020,
-"price": 1270000,
-"market_price": 1097500,
-"url": "https://auto.ru/cars/used/sale/opel/astra/1133808956-27bd53d1/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21020531/55ea5ab2468a43aab1324cc99d60573c/1200x900n",
-"mileage_km": 97500,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349725+00:00"
-},
-{
-"ad_id": "autoru_1160749524-ba7f469f",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
-"year": 2004,
-"price": 550000,
-"market_price": 247000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160749524-ba7f469f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2155444/33a49ae9a98d702e0c8c9660eb231305/1200x900n",
-"mileage_km": 141800,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349704+00:00"
-},
-{
-"ad_id": "autoru_1161150192-a7cf2de0",
-"source": "autoru",
-"brand": "Renault",
-"model": "Duster",
-"year": 2013,
-"price": 1199000,
-"market_price": 862000,
-"url": "https://auto.ru/cars/used/sale/renault/duster/1161150192-a7cf2de0/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19792100/51f6ce1c45c8436f042b6a09549b88dd/1200x900n",
-"mileage_km": 105000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349693+00:00"
+"seen_at": "2026-12-09T10:09:56.168303+00:00"
 },
 {
 "ad_id": "autoru_1161142655-f3650a49",
@@ -333,7 +285,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349674+00:00"
+"seen_at": "2026-12-09T10:09:56.168284+00:00"
 },
 {
 "ad_id": "autoru_1161143491-0326a0a7",
@@ -349,7 +301,87 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349659+00:00"
+"seen_at": "2026-12-09T10:09:56.168272+00:00"
+},
+{
+"ad_id": "autoru_1161062252-8b0f56d7",
+"source": "autoru",
+"brand": "Nissan",
+"model": "Kicks",
+"year": 2023,
+"price": 1357000,
+"market_price": 1538000,
+"url": "https://auto.ru/cars/used/sale/nissan/kicks/1161062252-8b0f56d7/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
+"mileage_km": 5000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T10:09:56.168261+00:00"
+},
+{
+"ad_id": "autoru_1161000355-f8058e82",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Passat",
+"year": 2008,
+"price": 1000000,
+"market_price": 581000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161000355-f8058e82/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20341802/4535e9f62ba275a2c249352584280932/1200x900n",
+"mileage_km": 128000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T10:09:56.168250+00:00"
+},
+{
+"ad_id": "autoru_1133808956-27bd53d1",
+"source": "autoru",
+"brand": "Opel",
+"model": "Astra",
+"year": 2020,
+"price": 1270000,
+"market_price": 1097500,
+"url": "https://auto.ru/cars/used/sale/opel/astra/1133808956-27bd53d1/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21020531/55ea5ab2468a43aab1324cc99d60573c/1200x900n",
+"mileage_km": 97500,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T10:09:56.168234+00:00"
+},
+{
+"ad_id": "autoru_1160749524-ba7f469f",
+"source": "autoru",
+"brand": "Hyundai",
+"model": "Elantra",
+"year": 2004,
+"price": 550000,
+"market_price": 247000,
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160749524-ba7f469f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2155444/33a49ae9a98d702e0c8c9660eb231305/1200x900n",
+"mileage_km": 141800,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T10:09:56.168219+00:00"
+},
+{
+"ad_id": "autoru_1161150192-a7cf2de0",
+"source": "autoru",
+"brand": "Renault",
+"model": "Duster",
+"year": 2013,
+"price": 1199000,
+"market_price": 862000,
+"url": "https://auto.ru/cars/used/sale/renault/duster/1161150192-a7cf2de0/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19792100/51f6ce1c45c8436f042b6a09549b88dd/1200x900n",
+"mileage_km": 105000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T10:09:56.168207+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -365,7 +397,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349642+00:00"
+"seen_at": "2026-12-09T10:09:56.168184+00:00"
+},
+{
+"ad_id": "autoru_1160764187-f770feda",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Vesta",
+"year": 2024,
+"price": 1400000,
+"market_price": 1178500,
+"url": "https://auto.ru/cars/used/sale/vaz/vesta/1160764187-f770feda/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/16467568/33c8913e9bfaac4113ca8142f7ecafe5/1200x900n",
+"mileage_km": 33770,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-09T10:09:56.168124+00:00"
 },
 {
 "ad_id": "autoru_1161151713-bf2e2be9",
@@ -382,38 +430,6 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-09T09:58:40.349626+00:00"
-},
-{
-"ad_id": "autoru_1160966402-c55d6b0c",
-"source": "autoru",
-"brand": "Toyota",
-"model": "Land Cruiser Prado",
-"year": 1999,
-"price": 1150000,
-"market_price": 853000,
-"url": "https://auto.ru/cars/used/sale/toyota/land_cruiser_prado/1160966402-c55d6b0c/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2078760/D7kQEVfkkTxNX0WkutKFZCLVg-BuiB2RQUuISOm3hpTJjF-nj68Q9aFUZxBmzohOCem6mn3i4ls-K5dZrVaM_CgeULpjeHuA5umtfEvDvLaSi54LuukDhmF67bP-4dI22aRwlOvbV_t7YdvvDN8EsEN3B2KmKKCCvadsXHpQSaxAPco/1200x900n",
-"mileage_km": 368000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Новоподклетное",
-"seen_at": "2026-12-09T09:58:40.349605+00:00"
-},
-{
-"ad_id": "autoru_1161000355-f8058e82",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Passat",
-"year": 2008,
-"price": 1000000,
-"market_price": 581000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161000355-f8058e82/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20341802/4535e9f62ba275a2c249352584280932/1200x900n",
-"mileage_km": 128000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T09:58:40.349546+00:00"
 },
 {
 "ad_id": "autoru_1161097801-b696543a",
@@ -446,22 +462,6 @@
 "seller_type": "PRIVATE",
 "city": "Лиски",
 "seen_at": "2026-12-09T09:36:11.218035+00:00"
-},
-{
-"ad_id": "autoru_1160764187-f770feda",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Vesta",
-"year": 2024,
-"price": 1400000,
-"market_price": 1178500,
-"url": "https://auto.ru/cars/used/sale/vaz/vesta/1160764187-f770feda/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/16467568/33c8913e9bfaac4113ca8142f7ecafe5/1200x900n",
-"mileage_km": 33770,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-09T09:13:28.891952+00:00"
 },
 {
 "ad_id": "autoru_1160814847-c45776fc",
