@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T07:44:17.244385+00:00"
+"seen_at": "2026-12-09T07:55:39.845424+00:00"
 },
 {
 "ad_id": "autoru_1161113943-ee14dd9d",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-09T07:44:17.244350+00:00"
+"seen_at": "2026-12-09T07:55:39.845392+00:00"
 },
 {
 "ad_id": "autoru_1161113984-920084dc",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T07:44:17.244338+00:00"
+"seen_at": "2026-12-09T07:55:39.845380+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T07:44:17.244317+00:00"
+"seen_at": "2026-12-09T07:55:39.845359+00:00"
 },
 {
 "ad_id": "autoru_1161118415-f2859f8e",
@@ -77,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T07:44:17.244275+00:00"
+"seen_at": "2026-12-09T07:55:39.845317+00:00"
 },
 {
 "ad_id": "autoru_1161138512-3e75a90d",
@@ -93,7 +93,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T07:43:57.068973+00:00"
+"seen_at": "2026-12-09T07:55:20.748249+00:00"
+},
+{
+"ad_id": "autoru_1161149004-1b2badae",
+"source": "autoru",
+"brand": "Hyundai",
+"model": "Elantra",
+"year": 2005,
+"price": 350000,
+"market_price": 200000,
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/17750173/hgottfloMKT-5NM0sKAfF0XjmFcecHOb_7p4Io-wiyFVzDCTv9JLmsooUEjva33aYwEquYZNAgiaIL13Zf-FRW19OyvI1FbkBRLzneLqyo0hV2AAYvBDTQwGEVMSW_xquxx4FZa12RyJb-lUIO7O5uRIFi_zJQV9dFvQK_GdoFfEqcQ/1200x900n",
+"mileage_km": 306000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Новая Усмань",
+"seen_at": "2026-12-09T07:55:20.748190+00:00"
 },
 {
 "ad_id": "autoru_1134190951-1ba3caea",
@@ -110,21 +126,5 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-09T07:32:45.785460+00:00"
-},
-{
-"ad_id": "autoru_1161149004-1b2badae",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
-"year": 2005,
-"price": 350000,
-"market_price": 200000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/17750173/Y_07XJhESeGbiwVnzwVP16fd_x47Ecnq9Mj99a-e1EjzwYPRd_NhCKKHY6iXRqqVG9aI2L7bITwYuKGrKLM4iblRJ-NhmKyd1-m-Y_ONUQcYUnrxykVijdDsKiqxjKWHkOkqqtE601PpMIy9fpNRYAiATdPwiXrx-m-tQTJoDNnpjRw/1200x900n",
-"mileage_km": 306000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Новая Усмань",
-"seen_at": "2026-12-09T07:10:11.378852+00:00"
 }
 ]
