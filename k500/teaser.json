@@ -3841,17 +3841,10 @@
     "vk_post_id": 400,
     "vk_deleted_at": null
   },
-  "https://auto.drom.ru/voronezh/geely/mk/498863921.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-06T08:52:54.705694+00:00"
-  },
   "_pitch_2026-12-06": {
     "posted_at": "2026-12-06T09:04:44.710824+00:00",
     "message_id": 543,
-    "deleted_at": null
+    "deleted_at": "2026-12-09T09:04:59.826172+00:00"
   },
   "https://auto.drom.ru/voronezh/lada/2107/316046422.html": {
     "posted_at": "2026-12-06T18:04:03.281979+00:00",
@@ -3997,5 +3990,10 @@
     "checked_at": "2026-12-09T05:29:52.355412+00:00",
     "vk_post_id": 408,
     "vk_deleted_at": null
+  },
+  "_pitch_2026-12-09": {
+    "posted_at": "2026-12-09T09:05:02.804781+00:00",
+    "message_id": 558,
+    "deleted_at": null
   }
 }
