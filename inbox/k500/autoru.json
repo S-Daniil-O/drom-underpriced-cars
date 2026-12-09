@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-09T22:55:03.280448+00:00"
+"seen_at": "2026-12-09T23:06:22.847380+00:00"
 },
 {
 "ad_id": "autoru_1161113984-920084dc",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:55:03.280435+00:00"
+"seen_at": "2026-12-09T23:06:22.847369+00:00"
 },
 {
 "ad_id": "autoru_1161114983-1a1c9f2f",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:55:03.280413+00:00"
+"seen_at": "2026-12-09T23:06:22.847351+00:00"
 },
 {
 "ad_id": "autoru_1161118415-f2859f8e",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-09T22:55:03.280390+00:00"
+"seen_at": "2026-12-09T23:06:22.847332+00:00"
 },
 {
 "ad_id": "autoru_1161138512-3e75a90d",
@@ -77,39 +77,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:55:03.280324+00:00"
-},
-{
-"ad_id": "autoru_1161149004-1b2badae",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
-"year": 2005,
-"price": 350000,
-"market_price": 227000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/L84vNhFOm9Wca5pZD4-Tjm16N1DYkAbPGtS7Q13MH6hmawdQDm5c6iOEtNqYHoikZNfz5wWmoy9-B6qTJUazoUqAK92PoSsaiIbVkHBXKFoynm7Kv5vLjElsHVn9jroSbad09aaLXpVTbPaR_7BgQLKaPY-TIoZdvppE44S7AZyrAw/1200x900n",
-"mileage_km": 306000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Новая Усмань",
-"seen_at": "2026-12-09T22:54:45.243980+00:00"
+"seen_at": "2026-12-09T23:06:22.847273+00:00"
 },
 {
 "ad_id": "autoru_1161152368-c945f5c5",
 "source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Priora",
+"brand": "Opel",
+"model": "Vectra",
 "year": 2016,
 "price": 440000,
 "market_price": 340000,
-"url": "https://auto.ru/cars/used/sale/vaz/2170/1161152368-c945f5c5/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2023783/b2b5e5c46f9b495fc770e56ef7ea54c1/1200x900n",
+"url": "https://auto.ru/cars/used/sale/opel/vectra/1161147163-4fe2a657/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21009869/2beb91a4c44d7ecd56632b5bfe4be953/1200x900n",
 "mileage_km": 208000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:54:45.243968+00:00"
+"seen_at": "2026-12-09T23:06:06.846542+00:00"
 },
 {
 "ad_id": "autoru_1161153217-124e01d4",
@@ -125,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Верхняя Плавица",
-"seen_at": "2026-12-09T22:54:45.243956+00:00"
+"seen_at": "2026-12-09T23:06:06.846527+00:00"
 },
 {
 "ad_id": "autoru_1161154672-307a7a93",
@@ -141,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Бутурлиновка",
-"seen_at": "2026-12-09T22:54:45.243941+00:00"
+"seen_at": "2026-12-09T23:06:06.846512+00:00"
 },
 {
 "ad_id": "autoru_1161158473-3eb04d4d",
@@ -157,7 +141,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:54:45.243919+00:00"
+"seen_at": "2026-12-09T23:06:06.846491+00:00"
+},
+{
+"ad_id": "autoru_1161149004-1b2badae",
+"source": "autoru",
+"brand": "Hyundai",
+"model": "Elantra",
+"year": 2005,
+"price": 350000,
+"market_price": 227000,
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/fnSs4-IdM7M78KuSoE3p8UrvCKvAIo7fF8M5Rx2BqD1fYTcknBD-sRYrzYBY9mnz25BBwjcAAlaHhRp4TbRkGjIgJEprkLFyC9gTn5r7vmYGxysx-s2qer_tx9kpOFvbXDZIhr-6aIuDw6_jS1jUyDlBYtvA0k0h_st30Wnwd4bnFw/1200x900n",
+"mileage_km": 306000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Новая Усмань",
+"seen_at": "2026-12-09T23:06:06.846467+00:00"
 },
 {
 "ad_id": "autoru_1134190951-1ba3caea",
@@ -173,6 +173,6 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-09T22:54:45.243873+00:00"
+"seen_at": "2026-12-09T23:06:06.846421+00:00"
 }
 ]
