@@ -11543,5 +11543,20 @@
     "mileage_km": 224018,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/3Y-TUE_e16tzz88lQbnrtylQKtNVy4pmOABSiQ21fCF8OvCmeGu8KoSrPNy8o2b1nnTKcnso3jfHf6sy/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/mitsubishi/lancer/661796176.html": {
+    "posted_at": "2026-12-10T07:56:24.745780+00:00",
+    "message_id": 818,
+    "deleted_at": null,
+    "brand": "Mitsubishi",
+    "model": "Lancer",
+    "year": 2004,
+    "price": 155000,
+    "median_price": 251462.12400000004,
+    "median_sample_size": 3896,
+    "price_rating": null,
+    "mileage_km": 350000,
+    "owners_display": "4 и более",
+    "image_url": "https://s.auto.drom.ru/photo/v2/Ldu8mwQn0NczJGKvFQK7zcR52E9qBWxRYTMjA2GofusqXd62fPXEtmwuD1wYBdRqMEcwZkDmmUylar67/gen272wb.jpg"
   }
 }
