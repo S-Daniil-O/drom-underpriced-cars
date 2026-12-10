@@ -10923,10 +10923,26 @@
    "topic": 3562,
    "title": "Лот №115 · до 28.02",
    "tried": true
+  },
+  "scan-29682": {
+   "n": 116,
+   "url": "https://scanlot.ru/torgi/auto/car/lot/29682/",
+   "name": "https://scanlot.ru/torgi/auto/car/lot/29682/",
+   "vin": null,
+   "target": null,
+   "card": 3589,
+   "added": "2026-12-10T08:50",
+   "end": null,
+   "sent": {},
+   "btn": 5,
+   "head": null,
+   "msgs": [],
+   "topic": 3588,
+   "title": "Лот №116"
   }
  },
- "offset": 177675347,
- "seq": 115,
+ "offset": 177675348,
+ "seq": 116,
  "forum": -1004498088083,
  "owners": [
   1188456401
