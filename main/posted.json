@@ -6078,5 +6078,35 @@
     "mileage_km": 152000,
     "owners_display": null,
     "image_url": "https://s31.auto.drom.ru/photo/v2/CjtEiZewUTLtGfM3BuNHetSTwLmLw-bPs-k5m8gdpBYJVufF75cEKG-g7xYzb_rnO9sVgzDfjuoQig8W/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/volkswagen/passat/949461682.html": {
+    "posted_at": "2026-12-10T03:24:05.791404+00:00",
+    "message_id": 436,
+    "deleted_at": null,
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "year": 2009,
+    "price": 600000,
+    "median_price": 830000.0000000001,
+    "median_sample_size": 9,
+    "price_rating": "нормальная цена",
+    "mileage_km": 215000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/SS5NSozdFbg2WuyyfoouXIMrshylup0DAsk7lHmysnoL9xAkzTPZPDxtJBxYovz98PhRHcFEaY87g9bx/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/kia/rio/818167316.html": {
+    "posted_at": "2026-12-10T03:24:07.951698+00:00",
+    "message_id": 437,
+    "deleted_at": null,
+    "brand": "Kia",
+    "model": "Rio",
+    "year": 2016,
+    "price": 1037000,
+    "median_price": 1302555.55,
+    "median_sample_size": 13,
+    "price_rating": "нормальная цена",
+    "mileage_km": 88812,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/fICYw0kjOLXLkL6SYYJe7WzWx5P7qTaJ9wNgyia_kiJr2KPYvecKieILP0pZxh5HbPk0Xxdc92cGuiqi/gen272wb.jpg"
   }
 }
