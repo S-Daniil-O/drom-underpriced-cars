@@ -3770,7 +3770,7 @@
    "title": "Land Rover Rendzh, 2008 · мин 136 т.р. · до 17.12 · №48",
    "files_done": true,
    "min_price": 135720.0,
-   "requests": 0,
+   "requests": 3,
    "sched_msg": 1265,
    "sched_text": "📊 <b>График снижения цены — лот №48</b>\nLand Rover Rendzh, 2008\n\n<pre>✔️ 05.11–12.11   1 357 200 ₽\n✔️ 12.11–19.11   1 085 760 ₽\n✔️ 19.11–26.11     814 320 ₽\n✔️ 26.11–03.12     542 880 ₽\n✔️ 03.12–10.12     271 440 ₽\n▶️ 10.12–17.12     135 720 ₽</pre>\n🛣 Пробег: 133 126 км\nСейчас: <b>135 720 ₽</b> до 17.12.2026 10:00\nМинимальная: <b>135 720 ₽</b>, приём заявок до 17.12.2026 10:00\n📭 Заявок нет",
    "photos_done": true,
@@ -3814,7 +3814,7 @@
    "ap_ok": true,
    "fresh_msg": 2991,
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №48</b>\n\nУ FRESH сейчас нет Land Rover Rendzh, 2008.\n<a href=\"https://freshauto.ru/cars/used/land-rover/\">Каталог FRESH</a>",
-   "req_max": 0,
+   "req_max": 3,
    "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 135 720 ₽ · с 10.12\", \"callback_data\": \"tgt:48:135720\"}]]}",
    "vc_bids": [
     {
@@ -11017,7 +11017,7 @@
   "-1004451259528": "торги"
  },
  "audit_day": "2026-12-09",
- "req_cursor": 60803,
+ "req_cursor": 60821,
  "ap_day": {
   "date": "2026-12-10",
   "n": 1
