@@ -3879,7 +3879,9 @@
     }
    ],
    "vc_lease": [],
-   "plate": "Н707КС19"
+   "plate": "Н707КС19",
+   "ended": true,
+   "removed": true
   },
   "cdt-391953": {
    "n": 49,
@@ -10999,7 +11001,7 @@
    "ap_ok": true
   }
  },
- "offset": 177675360,
+ "offset": 177675361,
  "seq": 116,
  "forum": -1004498088083,
  "owners": [
