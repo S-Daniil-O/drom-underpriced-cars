@@ -11648,5 +11648,20 @@
     "mileage_km": 100000,
     "owners_display": "2",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/16467568/6920d0ba23a7b1338789aad1fbb6a0c2/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/lada/2109/338309227.html": {
+    "posted_at": "2026-12-10T21:15:06.580335+00:00",
+    "message_id": 825,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2109",
+    "year": 1994,
+    "price": 50000,
+    "median_price": 136578.0,
+    "median_sample_size": 748,
+    "price_rating": null,
+    "mileage_km": 50000,
+    "owners_display": "1",
+    "image_url": "https://s.auto.drom.ru/photo/v2/jCtTi8n5THusGB3OUHEC1udJm53o2bWCukEvGDu2Gt-B7xCbctBZmkp4L2Ll36jCK5r-s3NDwfepFD8U/gen272wb.jpg"
   }
 }
