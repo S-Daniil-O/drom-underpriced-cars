@@ -11783,5 +11783,35 @@
     "mileage_km": 185000,
     "owners_display": "2",
     "image_url": "https://s.auto.drom.ru/photo/v2/fp8iJYMhLuvKZDbE-iT_nsdyfOxyJNXWTz-KUu0_JQIfWP8wxRb6S0lQ_mmmx9pjZW_iTeEMWGQsdcTK/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2105/944216429.html": {
+    "posted_at": "2026-12-11T14:31:08.732419+00:00",
+    "message_id": 834,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2105",
+    "year": 1996,
+    "price": 60000,
+    "median_price": 229999.99999999997,
+    "median_sample_size": 179,
+    "price_rating": null,
+    "mileage_km": 100000,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/6CWQHTr0z7Gs-VPjoXJANX8QisiuJDCOmUla_IyUfevpe0zNYFbkudt4nYlJxl8u9Gg1XwxwkR_9oR8s/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2109/774737753.html": {
+    "posted_at": "2026-12-11T14:31:42.623587+00:00",
+    "message_id": 835,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2109",
+    "year": 1994,
+    "price": 50000,
+    "median_price": 132600.0,
+    "median_sample_size": 811,
+    "price_rating": null,
+    "mileage_km": 50000,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/YpllWp6RcKBP7LtALGftYOi2wM_2LGLQycUvUNo-Gcm3ATGkeZLbQEknPQRApc99_pvtAJX1xmp0yG2R/gen272wb.jpg"
   }
 }
