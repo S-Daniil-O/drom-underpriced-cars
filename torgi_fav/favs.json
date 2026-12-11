@@ -10728,8 +10728,8 @@
    "topic": 3355,
    "title": "Kia Sportage, 2011 · мин 386 т.р. · до 16.12 · №112",
    "tried": true,
-   "requests": 1,
-   "req_max": 1,
+   "requests": 0,
+   "req_max": 0,
    "vc_bids": [
     {
      "start": "2026-08-28",
@@ -10809,7 +10809,6 @@
    "photos_done": true,
    "no_photos": true,
    "hit_target": true,
-   "req_period": "08.12.2026 09:00",
    "req_period_end": "12.12.2026 09:00",
    "req_price": 449820.0
   },
