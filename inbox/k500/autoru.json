@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161138512-3e75a90d",
-"source": "autoru",
-"brand": "Ford",
-"model": "Focus",
-"year": 2007,
-"price": 422000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/ford/focus/1161138512-3e75a90d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20055049/de66c24eb6b7e4336ce0914fc30a7dd4/1200x900n",
-"mileage_km": 269000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T00:57:37.310534+00:00"
-},
-{
 "ad_id": "autoru_1161149004-1b2badae",
 "source": "autoru",
 "brand": "Hyundai",
@@ -24,12 +8,12 @@
 "price": 350000,
 "market_price": 227000,
 "url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/MErPswaoTkgKsrnWJcNLC5tUSy6HvoHhx9SBM_hEIWotT2BlJqr6EykXP_4AJdohM4z9NvlbAqV1y_jY6KrpoYp--Bch5qCOPqavmhnkWOFrUG_xNwhTzubOzwNCapswfK5UTDvu3Jztl0HV7J4XEdsJW6yvXRgp1gNnBdeaXLZwrK0/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/_6hKT0Cfsx2T-9Q92EkkqaJUi6ek4K4R0V4qams0TOWG8tEiDOLYUw0480HGb3MO0a1yMub84doVG_OR1jtZC5J6-iUIRh8FNKAjb_pmDpkH-NeYwviD-fp34igLt2jc51tKImUjdOjsfx6zwBmkPbV6zEc0G1Vr4VeZpmJNjpB5PJU/1200x900n",
 "mileage_km": 306000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новая Усмань",
-"seen_at": "2026-12-11T00:57:37.310510+00:00"
+"seen_at": "2026-12-11T01:08:56.101493+00:00"
 },
 {
 "ad_id": "autoru_1161152368-c945f5c5",
@@ -45,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T00:57:37.310496+00:00"
+"seen_at": "2026-12-11T01:08:56.101480+00:00"
 },
 {
 "ad_id": "autoru_1161153217-124e01d4",
@@ -61,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Верхняя Плавица",
-"seen_at": "2026-12-11T00:57:37.310479+00:00"
+"seen_at": "2026-12-11T01:08:56.101465+00:00"
 },
 {
 "ad_id": "autoru_1161154672-307a7a93",
@@ -77,7 +61,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Бутурлиновка",
-"seen_at": "2026-12-11T00:57:37.310441+00:00"
+"seen_at": "2026-12-11T01:08:56.101448+00:00"
+},
+{
+"ad_id": "autoru_1161138512-3e75a90d",
+"source": "autoru",
+"brand": "Ford",
+"model": "Focus",
+"year": 2007,
+"price": 422000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/ford/focus/1161138512-3e75a90d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20055049/de66c24eb6b7e4336ce0914fc30a7dd4/1200x900n",
+"mileage_km": 269000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T01:08:56.101399+00:00"
 },
 {
 "ad_id": "autoru_1161158473-3eb04d4d",
@@ -93,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T00:57:19.699775+00:00"
+"seen_at": "2026-12-11T01:08:42.510872+00:00"
 },
 {
 "ad_id": "autoru_1161161342-aad5ccb0",
@@ -109,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T00:57:19.699739+00:00"
+"seen_at": "2026-12-11T01:08:42.510857+00:00"
 },
 {
 "ad_id": "autoru_1161165274-fb83e3db",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T00:57:19.699694+00:00"
+"seen_at": "2026-12-11T01:08:42.510842+00:00"
 },
 {
 "ad_id": "autoru_1161165805-1531a472",
@@ -136,12 +136,12 @@
 "price": 350000,
 "market_price": 277000,
 "url": "https://auto.ru/cars/used/sale/nissan/primera/1161165805-1531a472/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/qaYwxJuvnUFaghUPZDmmbpQwxWZDOtzWWrxYlmHxDmgzjFFQ8qDUab1WZzh1nCxVZS9Eh--7Bb2DeIcUxnLSFVC1hAOHvnIfIhb2niQYDTw4FO5UIo0YUt8CKmYtMemANG7aVzrndxUfD4iFoAAgjvDv58eBqPkx-5RZjwpKAFqjJw/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/m1sGUwY_W1Dc4zDT079EgVFeCBNz6MKM27tvGEgw9EE-2Hx4W7NHEqPml4PIqNT99-_VSSPfIfEs8jRgTQcZ4Gh0KXFcCksUTQNT2-Qy-2oYBG2my9fgTLS_839Fk0N5AzDH7ADIIPFYk35ERKZNoX4XCjXM5tR2SnAGvwi4CLtIPbM/1200x900n",
 "mileage_km": 295000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T00:57:19.699681+00:00"
+"seen_at": "2026-12-11T01:08:42.510831+00:00"
 },
 {
 "ad_id": "autoru_1161173071-153ce371",
@@ -157,7 +157,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T00:57:19.699644+00:00"
+"seen_at": "2026-12-11T01:08:42.510808+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-11T00:57:19.699614+00:00"
+"seen_at": "2026-12-11T01:08:42.510776+00:00"
 },
 {
 "ad_id": "autoru_1161175458-f1a5c462",
