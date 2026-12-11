@@ -1,5 +1,21 @@
 [
 {
+"ad_id": "autoru_1161138512-3e75a90d",
+"source": "autoru",
+"brand": "Ford",
+"model": "Focus",
+"year": 2007,
+"price": 422000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/ford/focus/1161138512-3e75a90d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20055049/de66c24eb6b7e4336ce0914fc30a7dd4/1200x900n",
+"mileage_km": 269000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T02:16:21.852819+00:00"
+},
+{
 "ad_id": "autoru_1161149004-1b2badae",
 "source": "autoru",
 "brand": "Hyundai",
@@ -8,12 +24,12 @@
 "price": 350000,
 "market_price": 227000,
 "url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/xB_VIr0UBXMafoth86thjqUfLNJOf8jI0EKgde1iUhj4XdwhmwW5WC5qjl1MkcRTY5dSBjeucm3p-KlRniY4DXiKIv03ls2Kj-PprcZyiCqwgKCXQ0jT0T6PQW3Yqrqh-En7yQxzfmLs-0dLFbisbVEU-KdFhInflLl9X9-72S35BIw/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/Rqj6Z8kQ18EVci_RFP6us3SEkK0iDbVRBHl7tLy2dytoitait0UKanDRY6UzmCtzarxNvUfhvS2bKbpx2Ze1CKNXjtwB5Zukye_pCaEEjTTMJ4unUfWUnUhcLAzsuzBtKavj90-RxX_ksCnDk4FrSDsX0BlasT8HK4f1vGEKD2CVKA/1200x900n",
 "mileage_km": 306000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новая Усмань",
-"seen_at": "2026-12-11T02:05:15.078161+00:00"
+"seen_at": "2026-12-11T02:16:21.852784+00:00"
 },
 {
 "ad_id": "autoru_1161152368-c945f5c5",
@@ -29,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T02:05:15.078149+00:00"
+"seen_at": "2026-12-11T02:16:21.852768+00:00"
 },
 {
 "ad_id": "autoru_1161153217-124e01d4",
@@ -45,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Верхняя Плавица",
-"seen_at": "2026-12-11T02:05:15.078133+00:00"
+"seen_at": "2026-12-11T02:16:21.852749+00:00"
 },
 {
 "ad_id": "autoru_1161154672-307a7a93",
@@ -61,87 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Бутурлиновка",
-"seen_at": "2026-12-11T02:05:15.078117+00:00"
-},
-{
-"ad_id": "autoru_1161138512-3e75a90d",
-"source": "autoru",
-"brand": "Ford",
-"model": "Focus",
-"year": 2007,
-"price": 422000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/ford/focus/1161138512-3e75a90d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20055049/de66c24eb6b7e4336ce0914fc30a7dd4/1200x900n",
-"mileage_km": 269000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T02:05:15.078067+00:00"
-},
-{
-"ad_id": "autoru_1161158473-3eb04d4d",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2109",
-"year": 1990,
-"price": 150000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2109/1161158473-3eb04d4d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17709910/70c5f82a368ee625303b1100f02b8043/1200x900n",
-"mileage_km": 30000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T02:05:01.477999+00:00"
-},
-{
-"ad_id": "autoru_1161161342-aad5ccb0",
-"source": "autoru",
-"brand": "Mercedes-Benz",
-"model": "A-Класс",
-"year": 2002,
-"price": 299000,
-"market_price": 276000,
-"url": "https://auto.ru/cars/used/sale/mercedes/a_klasse/1161161342-aad5ccb0/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20346480/1a61ac6164154c36ef761092ec537a13/1200x900n",
-"mileage_km": 200000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T02:05:01.477981+00:00"
-},
-{
-"ad_id": "autoru_1161165274-fb83e3db",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2107",
-"year": 2003,
-"price": 95000,
-"market_price": 69500,
-"url": "https://auto.ru/cars/used/sale/vaz/2107/1161165274-fb83e3db/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17683531/e3c52f4d163f99ba076ce4427110e959/1200x900n",
-"mileage_km": 98666,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T02:05:01.477964+00:00"
-},
-{
-"ad_id": "autoru_1161165805-1531a472",
-"source": "autoru",
-"brand": "Nissan",
-"model": "Primera",
-"year": 2005,
-"price": 350000,
-"market_price": 277000,
-"url": "https://auto.ru/cars/used/sale/nissan/primera/1161165805-1531a472/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/aiR5Jm28DmahxQ2nomwxQgvySCGncmoL2xQ7dIao0v_ceBOvDoPMGuW1NegTQLZSxjJJXMRHD6r39oK2Maq4sR5MiYfeXT1jFS2_q4YH9g8Sbx84MCae6-PN_XJK5vnE590EUXx-tb3eabtKXUJNqgmT-MGcd3sWwmEJxsE9IqbpbQ8/1200x900n",
-"mileage_km": 295000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T02:05:01.477950+00:00"
+"seen_at": "2026-12-11T02:16:21.852707+00:00"
 },
 {
 "ad_id": "autoru_1161173071-153ce371",
@@ -157,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T02:05:01.477922+00:00"
+"seen_at": "2026-12-11T02:16:08.543319+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -173,7 +109,71 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-11T02:05:01.477890+00:00"
+"seen_at": "2026-12-11T02:16:08.543309+00:00"
+},
+{
+"ad_id": "autoru_1161165274-fb83e3db",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2107",
+"year": 2003,
+"price": 95000,
+"market_price": 69500,
+"url": "https://auto.ru/cars/used/sale/vaz/2107/1161165274-fb83e3db/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17683531/e3c52f4d163f99ba076ce4427110e959/1200x900n",
+"mileage_km": 98666,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T02:16:08.543290+00:00"
+},
+{
+"ad_id": "autoru_1161165805-1531a472",
+"source": "autoru",
+"brand": "Nissan",
+"model": "Primera",
+"year": 2005,
+"price": 350000,
+"market_price": 277000,
+"url": "https://auto.ru/cars/used/sale/nissan/primera/1161165805-1531a472/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/yjpvD6GOlbD9Aiq5LVvFoIpJaEnfS0mXP4D5fC2Py5yA0Uh0OCNkNvmxrrafg1gAJ5AMO6GRZBORJaTL91ArSkO-9E_u7clf32te8bZn3jCQNHmidSw6fJ-UpMLM1CQYf99O2xvtIUvbXSd8-TciQHXeGOu3Zkj7gdbTvZ4c592N0cI/1200x900n",
+"mileage_km": 295000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T02:16:08.543278+00:00"
+},
+{
+"ad_id": "autoru_1161158473-3eb04d4d",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2109",
+"year": 1990,
+"price": 150000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2109/1161158473-3eb04d4d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17709910/70c5f82a368ee625303b1100f02b8043/1200x900n",
+"mileage_km": 30000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T02:16:08.543256+00:00"
+},
+{
+"ad_id": "autoru_1161161342-aad5ccb0",
+"source": "autoru",
+"brand": "Mercedes-Benz",
+"model": "A-Класс",
+"year": 2002,
+"price": 299000,
+"market_price": 276000,
+"url": "https://auto.ru/cars/used/sale/mercedes/a_klasse/1161161342-aad5ccb0/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20346480/1a61ac6164154c36ef761092ec537a13/1200x900n",
+"mileage_km": 200000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T02:16:08.543220+00:00"
 },
 {
 "ad_id": "autoru_1161175458-f1a5c462",
