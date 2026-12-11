@@ -6153,5 +6153,35 @@
     "mileage_km": 29000,
     "owners_display": "1",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/20606978/e5e565da7620515a88fdb95af142b058/1200x900n"
+  },
+  "https://auto.drom.ru/vladivostok/toyota/ractis/886010630.html": {
+    "posted_at": "2026-12-11T02:58:22.671281+00:00",
+    "message_id": 441,
+    "deleted_at": null,
+    "brand": "Toyota",
+    "model": "Ractis",
+    "year": 2016,
+    "price": 870000,
+    "median_price": 1190812.0,
+    "median_sample_size": 5,
+    "price_rating": null,
+    "mileage_km": 45000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/FJAh7AQv7tveg7KEaQxb_GC7hhKcotyN0ATc2gF5VgGzNPiTXbiqnrf5jlYJHo-dSTHuzfLqndKVWAIO/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/vladivostok/toyota/ractis/384807280.html": {
+    "posted_at": "2026-12-11T02:58:25.645168+00:00",
+    "message_id": 442,
+    "deleted_at": null,
+    "brand": "Toyota",
+    "model": "Ractis",
+    "year": 2015,
+    "price": 900000,
+    "median_price": 1212376.0,
+    "median_sample_size": 5,
+    "price_rating": null,
+    "mileage_km": 37000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/Js1oM5vOI_350ea_wk9-kCUpGPBdR3Ik8Tp1iCvaPLRpy1Sidr5eeiVLAkCFU7_lRgDwQT5ya01PEsVN/gen272wb.jpg"
   }
 }
