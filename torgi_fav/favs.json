@@ -10839,7 +10839,6 @@
    "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 371 289 ₽ · с 03.12\", \"callback_data\": \"tgt:113:371289\"}, {\"text\": \"✅ 337 536 ₽ · с 08.12\", \"callback_data\": \"tgt:113:337536\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:113:0\"}]]}",
    "photos_done": true,
    "no_photos": true,
-   "hit_target": true,
    "vc_bids": [
     {
      "start": "2025-08-04",
@@ -11212,7 +11211,7 @@
    "tried": true
   }
  },
- "offset": 177675409,
+ "offset": 177675410,
  "seq": 117,
  "forum": -1004498088083,
  "owners": [
