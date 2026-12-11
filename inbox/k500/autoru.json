@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T22:08:40.951083+00:00"
+"seen_at": "2026-12-11T22:19:54.510461+00:00"
 },
 {
 "ad_id": "autoru_1161153217-124e01d4",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Верхняя Плавица",
-"seen_at": "2026-12-11T22:08:40.951070+00:00"
+"seen_at": "2026-12-11T22:19:54.510445+00:00"
 },
 {
 "ad_id": "autoru_1161154672-307a7a93",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Бутурлиновка",
-"seen_at": "2026-12-11T22:08:40.951057+00:00"
+"seen_at": "2026-12-11T22:19:54.510429+00:00"
 },
 {
 "ad_id": "autoru_1161158057-2f1a99f2",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Поворино",
-"seen_at": "2026-12-11T22:08:40.951043+00:00"
+"seen_at": "2026-12-11T22:19:54.510412+00:00"
 },
 {
 "ad_id": "autoru_1161158473-3eb04d4d",
@@ -77,7 +77,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T22:08:40.951032+00:00"
+"seen_at": "2026-12-11T22:19:54.510400+00:00"
+},
+{
+"ad_id": "autoru_1161165274-fb83e3db",
+"source": "autoru",
+"brand": "Opel",
+"model": "Astra",
+"year": 2003,
+"price": 95000,
+"market_price": 69500,
+"url": "https://auto.ru/cars/used/sale/opel/astra/1161158541-9abbf1db/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17683531/e3c52f4d163f99ba076ce4427110e959/1200x900n",
+"mileage_km": 98666,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T22:19:54.510387+00:00"
+},
+{
+"ad_id": "autoru_1161165805-1531a472",
+"source": "autoru",
+"brand": "Nissan",
+"model": "Primera",
+"year": 2005,
+"price": 350000,
+"market_price": 277000,
+"url": "https://auto.ru/cars/used/sale/nissan/primera/1161165805-1531a472/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/W0FqTH5dkv3S_WTnHS2I-g7U3vCLgltWh3on9LHeFTo4s6eSRUDv2HBA8YBkQ5WzbfNN9gnvbeQGopFl48c0HAbvhnICtj-2ZDEWIyYKHQAY0ZUbF4U2xn_rY3WYalYvVAMyZVJofvnvoseJFnfrW6wBMDdCZqFmOxKRKBo9ujKjd8M/1200x900n",
+"mileage_km": 295000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T22:19:54.510372+00:00"
 },
 {
 "ad_id": "autoru_1161161342-aad5ccb0",
@@ -93,39 +125,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T22:08:40.951013+00:00"
-},
-{
-"ad_id": "autoru_1161165274-fb83e3db",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2107",
-"year": 2003,
-"price": 95000,
-"market_price": 69500,
-"url": "https://auto.ru/cars/used/sale/vaz/2107/1161165274-fb83e3db/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17683531/e3c52f4d163f99ba076ce4427110e959/1200x900n",
-"mileage_km": 98666,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T22:08:40.950993+00:00"
-},
-{
-"ad_id": "autoru_1161165805-1531a472",
-"source": "autoru",
-"brand": "Nissan",
-"model": "Primera",
-"year": 2005,
-"price": 350000,
-"market_price": 277000,
-"url": "https://auto.ru/cars/used/sale/nissan/primera/1161165805-1531a472/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/SgXkWhAxPWCR8Kq1VNchSbFE_OTbLU3M0fHSLF57AZsUUpXbG3SAORFkrYdJvEjoK7qP6WlRpm1NHuJtO60nZryOVfBfR6DgHVgtrBJObB0tvQUdn9dvmTl4k2joWwEzIAmYniHuYvYxOSz9e1OnTtqYf_Q-AkOaXm8XO8-YxGPQCLQ/1200x900n",
-"mileage_km": 295000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T22:08:40.950960+00:00"
+"seen_at": "2026-12-11T22:19:54.510312+00:00"
 },
 {
 "ad_id": "autoru_1161173071-153ce371",
@@ -141,7 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T22:08:23.007826+00:00"
+"seen_at": "2026-12-11T22:19:39.549246+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -157,7 +157,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-11T22:08:23.007816+00:00"
+"seen_at": "2026-12-11T22:19:39.549235+00:00"
 },
 {
 "ad_id": "autoru_1161178835-884b37d0",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T22:08:23.007794+00:00"
+"seen_at": "2026-12-11T22:19:39.549212+00:00"
 },
 {
 "ad_id": "autoru_1161178925-dceac715",
@@ -189,7 +189,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-11T22:08:23.007784+00:00"
+"seen_at": "2026-12-11T22:19:39.549203+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -205,7 +205,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T22:08:23.007762+00:00"
+"seen_at": "2026-12-11T22:19:39.549180+00:00"
 },
 {
 "ad_id": "autoru_1161186378-885c91c2",
@@ -221,7 +221,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T22:08:23.007727+00:00"
+"seen_at": "2026-12-11T22:19:39.549145+00:00"
 },
 {
 "ad_id": "autoru_1161149004-1b2badae",
