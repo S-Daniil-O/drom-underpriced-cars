@@ -195,7 +195,8 @@ def tg(method, files=None, **data):
         if r.get("error_code") == 429:
             time.sleep(int(r.get("parameters", {}).get("retry_after", 5)) + 1)
             continue
-        if not r.get("ok") and data.get("message_thread_id") and "thread not found" in r.get("description", "").lower():
+        if (not r.get("ok") and data.get("message_thread_id") and FORUM and str(data.get("chat_id")) == str(FORUM)
+                and "thread not found" in r.get("description", "").lower()):     # только темы группы «Мои лоты»
             LOST_THREADS.add(int(data["message_thread_id"]))
         return r
     return {"ok": False}
