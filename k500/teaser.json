@@ -3925,11 +3925,13 @@
     "checked_at": "2026-12-08T21:30:26.705700+00:00"
   },
   "https://auto.drom.ru/voronezh/lada/2106/649504170.html": {
-    "posted_at": null,
-    "message_id": null,
+    "posted_at": "2026-12-11T03:14:46.109603+00:00",
+    "message_id": 581,
     "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-08T23:30:55.283159+00:00"
+    "rejected": false,
+    "checked_at": "2026-12-11T03:14:46.109603+00:00",
+    "vk_post_id": 429,
+    "vk_deleted_at": null
   },
   "https://auto.drom.ru/voronezh/lada/2107/119880693.html": {
     "posted_at": "2026-12-09T05:29:41.572882+00:00",
@@ -4187,5 +4189,50 @@
     "deleted_at": null,
     "rejected": true,
     "checked_at": "2026-12-10T21:30:25.419477+00:00"
+  },
+  "https://auto.drom.ru/voronezh/lada/2106/933089847.html": {
+    "posted_at": "2026-12-11T03:14:58.476186+00:00",
+    "message_id": 582,
+    "deleted_at": null,
+    "rejected": false,
+    "checked_at": "2026-12-11T03:14:58.476186+00:00",
+    "vk_post_id": 430,
+    "vk_deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/lada/2115/938122709.html": {
+    "posted_at": "2026-12-11T03:15:05.092560+00:00",
+    "message_id": 583,
+    "deleted_at": null,
+    "rejected": false,
+    "checked_at": "2026-12-11T03:15:05.092560+00:00",
+    "vk_post_id": 431,
+    "vk_deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/lada/2110/919547453.html": {
+    "posted_at": "2026-12-11T03:15:09.472092+00:00",
+    "message_id": 584,
+    "deleted_at": null,
+    "rejected": false,
+    "checked_at": "2026-12-11T03:15:09.472092+00:00",
+    "vk_post_id": 432,
+    "vk_deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/lada/2111/859193626.html": {
+    "posted_at": "2026-12-11T03:15:15.889914+00:00",
+    "message_id": 585,
+    "deleted_at": null,
+    "rejected": false,
+    "checked_at": "2026-12-11T03:15:15.889914+00:00",
+    "vk_post_id": 433,
+    "vk_deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/lada/priora/568375455.html": {
+    "posted_at": "2026-12-11T03:15:22.183018+00:00",
+    "message_id": 586,
+    "deleted_at": null,
+    "rejected": false,
+    "checked_at": "2026-12-11T03:15:22.183018+00:00",
+    "vk_post_id": 434,
+    "vk_deleted_at": null
   }
 }
