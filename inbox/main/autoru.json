@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:49.061855+00:00"
+"seen_at": "2026-12-11T20:38:10.818489+00:00"
 },
 {
 "ad_id": "autoru_1161157228-11b3291d",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-11T20:26:49.061831+00:00"
+"seen_at": "2026-12-11T20:38:10.818465+00:00"
 },
 {
 "ad_id": "autoru_1161157713-b05b4be8",
@@ -45,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:49.061817+00:00"
+"seen_at": "2026-12-11T20:38:10.818450+00:00"
 },
 {
 "ad_id": "autoru_1161157985-8617a178",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:49.061806+00:00"
+"seen_at": "2026-12-11T20:38:10.818439+00:00"
 },
 {
 "ad_id": "autoru_1161158147-d3fe2c4c",
@@ -77,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:49.061796+00:00"
+"seen_at": "2026-12-11T20:38:10.818427+00:00"
 },
 {
 "ad_id": "autoru_1161158556-d29eb2c3",
@@ -93,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:49.061782+00:00"
+"seen_at": "2026-12-11T20:38:10.818414+00:00"
 },
 {
 "ad_id": "autoru_1161160179-11c0cc6c",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:49.061764+00:00"
+"seen_at": "2026-12-11T20:38:10.818396+00:00"
 },
 {
 "ad_id": "autoru_1160013989-8d9b50c3",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:49.061743+00:00"
+"seen_at": "2026-12-11T20:38:10.818373+00:00"
 },
 {
 "ad_id": "autoru_1160814847-c45776fc",
@@ -141,7 +141,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:49.061726+00:00"
+"seen_at": "2026-12-11T20:38:10.818354+00:00"
 },
 {
 "ad_id": "autoru_1161171047-0f14397f",
@@ -157,55 +157,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-11T20:26:49.061694+00:00"
-},
-{
-"ad_id": "autoru_1161062252-8b0f56d7",
-"source": "autoru",
-"brand": "Nissan",
-"model": "Kicks",
-"year": 2023,
-"price": 1357000,
-"market_price": 1538000,
-"url": "https://auto.ru/cars/used/sale/nissan/kicks/1161062252-8b0f56d7/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
-"mileage_km": 5000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803597+00:00"
-},
-{
-"ad_id": "autoru_1161000355-f8058e82",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Passat",
-"year": 2008,
-"price": 1000000,
-"market_price": 581000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161000355-f8058e82/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20341802/4535e9f62ba275a2c249352584280932/1200x900n",
-"mileage_km": 128000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803588+00:00"
+"seen_at": "2026-12-11T20:38:10.818318+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
 "source": "autoru",
-"brand": "Toyota",
-"model": "Land Cruiser Prado",
+"brand": "Renault",
+"model": "Sandero",
 "year": 2023,
 "price": 1390000,
 "market_price": 1670000,
-"url": "https://auto.ru/cars/used/sale/toyota/land_cruiser_prado/1160966402-c55d6b0c/",
+"url": "https://auto.ru/cars/used/sale/renault/sandero/1161174055-e3cc0f1f/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/2166065/230c5344f454a60687ed2940c557ca4b/1200x900n",
 "mileage_km": 24000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803569+00:00"
+"seen_at": "2026-12-11T20:37:51.748533+00:00"
 },
 {
 "ad_id": "autoru_1161180751-8f586d40",
@@ -221,7 +189,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803556+00:00"
+"seen_at": "2026-12-11T20:37:51.748521+00:00"
 },
 {
 "ad_id": "autoru_1160969955-15dc8858",
@@ -237,7 +205,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803539+00:00"
+"seen_at": "2026-12-11T20:37:51.748497+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -253,7 +221,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803528+00:00"
+"seen_at": "2026-12-11T20:37:51.748487+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -269,7 +237,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803519+00:00"
+"seen_at": "2026-12-11T20:37:51.748477+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -285,7 +253,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803508+00:00"
+"seen_at": "2026-12-11T20:37:51.748463+00:00"
 },
 {
 "ad_id": "autoru_1161059852-046f26f1",
@@ -301,7 +269,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-11T20:26:28.803494+00:00"
+"seen_at": "2026-12-11T20:37:51.748451+00:00"
 },
 {
 "ad_id": "autoru_1160626519-809ff3dd",
@@ -317,7 +285,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803479+00:00"
+"seen_at": "2026-12-11T20:37:51.748425+00:00"
 },
 {
 "ad_id": "autoru_1160749524-ba7f469f",
@@ -333,7 +301,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803466+00:00"
+"seen_at": "2026-12-11T20:37:51.748413+00:00"
 },
 {
 "ad_id": "autoru_1161178018-3d30d00e",
@@ -349,7 +317,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803455+00:00"
+"seen_at": "2026-12-11T20:37:51.748401+00:00"
 },
 {
 "ad_id": "autoru_1161179225-05171360",
@@ -365,23 +333,55 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T20:26:28.803434+00:00"
+"seen_at": "2026-12-11T20:37:51.748376+00:00"
+},
+{
+"ad_id": "autoru_1161062252-8b0f56d7",
+"source": "autoru",
+"brand": "Nissan",
+"model": "Kicks",
+"year": 2023,
+"price": 1357000,
+"market_price": 1538000,
+"url": "https://auto.ru/cars/used/sale/nissan/kicks/1161062252-8b0f56d7/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
+"mileage_km": 5000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T20:37:51.748355+00:00"
+},
+{
+"ad_id": "autoru_1161000355-f8058e82",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Passat",
+"year": 2008,
+"price": 1000000,
+"market_price": 581000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161000355-f8058e82/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20341802/4535e9f62ba275a2c249352584280932/1200x900n",
+"mileage_km": 128000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T20:37:51.748338+00:00"
 },
 {
 "ad_id": "autoru_1160966402-c55d6b0c",
 "source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
+"brand": "Toyota",
+"model": "Land Cruiser Prado",
 "year": 1999,
 "price": 1150000,
 "market_price": 853000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160847771-0e8f35b1/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2078760/4FObg3s6j9el1cvlER5NHN8tFL5ulIjG4oWcYaZwcVnYQYP1Szx0v3X1oCMgk64VHUCbc8YluP_5UQkW-brOnuOJQeqaa8u4UwW_O0NmR8aIUBxBVY8kWYz_rAKgx5OjavoXOJ03pVhW5ItrzOxCKu62RGXsV1gUE3bLnFYaoFRtfA/1200x900n",
+"url": "https://auto.ru/cars/used/sale/toyota/land_cruiser_prado/1160966402-c55d6b0c/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2078760/C8shxg7tjt6UTnnbDNFlitFKTzSBWhqYBwBf8BXEqupPYtilbsI6y9B7VFEWwJat22oX3ct0_6dm_OxfXdHw3l_049J8TB0MsfkykfmWEzrzMYMDRpiR-3CL8UvTBH3MSClg9gZUK5NI08hopbhjXsQV6bw8ALxbU4yGDtz8WvGJAsI/1200x900n",
 "mileage_km": 368000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новоподклетное",
-"seen_at": "2026-12-11T20:26:28.803376+00:00"
+"seen_at": "2026-12-11T20:37:51.748273+00:00"
 },
 {
 "ad_id": "autoru_1161188438-cf9bb55a",
