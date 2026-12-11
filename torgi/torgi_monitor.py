@@ -1530,7 +1530,8 @@ def discount(d):
     return 1 - d["min_price"] / d["market"]["price"]
 
 
-BUY_MAX_RATIO = 0.6     # «ТОРГИ»: цена выкупа ниже рынка на 40% и больше — одинаково для всех площадок
+BUY_MAX_RATIO = 0.6     # «ТОРГИ»: цена выкупа ниже рынка на 40% и больше
+BUY_MAX_RATIO_NIS = 0.7  # НИС — мягче: ниже рынка на 30% и больше
 BUY_STEP_FROM_END = 3   # «ТОРГИ»: обычно выкупают на 3-й с конца ступени — до самой нижней цены не доходит
 
 
@@ -1544,9 +1545,9 @@ def buy_price(d):
 
 
 def buy_ok(d):
-    """Для «ТОРГИ»: цена выкупа ниже рынка на 40%+ (все площадки одинаково)."""
+    """Для «ТОРГИ»: цена выкупа ниже рынка на 40%+ (НИС — на 30%+)."""
     bp = buy_price(d)
-    return bool(bp) and bp < d["market"]["price"] * BUY_MAX_RATIO
+    return bool(bp) and bp < d["market"]["price"] * (BUY_MAX_RATIO_NIS if d["source"] == "НИС" else BUY_MAX_RATIO)
 
 
 def min_ok(d):
@@ -2461,7 +2462,7 @@ def main():
         all_deals = deals          # горящие ищем среди всех: перепроверка ниже касается только очереди своего канала
         # «ТОРГИ» — по цене выкупа (3-я с конца ступень), «Крайние предложения» — как раньше, по минимальной
         main = [d for d in deals if buy_ok(d)]
-        log(f"«ТОРГИ»: цена выкупа (3-я с конца) ниже рынка на {round((1 - BUY_MAX_RATIO) * 100)}%+ — {len(main)} из {len(deals)}")
+        log(f"«ТОРГИ»: цена выкупа (3-я с конца) ниже рынка на 40%+ (НИС — 30%+) — {len(main)} из {len(deals)}")
         if "--source=scan" in sys.argv:
             done = json.loads(POSTED_FILE.read_text()) if POSTED_FILE.exists() else {}
             main = [d for d in scan_recheck(main, done, (limit or MAIN_DAILY_LIMIT) * 2) if buy_ok(d)]
