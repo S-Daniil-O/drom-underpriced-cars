@@ -171,6 +171,9 @@ def log(msg):
     print(time.strftime("%H:%M:%S"), msg, flush=True)
 
 
+LOST_THREADS = set()   # темы, которых больше нет в группе (Telegram ответил «thread not found») — heal создаст заново
+
+
 def tg(method, files=None, **data):
     for _ in range(4):
         try:
@@ -181,6 +184,8 @@ def tg(method, files=None, **data):
         if r.get("error_code") == 429:
             time.sleep(int(r.get("parameters", {}).get("retry_after", 5)) + 1)
             continue
+        if not r.get("ok") and data.get("message_thread_id") and "thread not found" in r.get("description", "").lower():
+            LOST_THREADS.add(int(data["message_thread_id"]))
         return r
     return {"ok": False}
 
@@ -492,6 +497,33 @@ def audit_text(st):
     return "\n".join(head + rows + ([f"…ещё лотов: {hidden}"] if hidden else []) + tail)
 
 
+def problems_text(st, skip=()):
+    """Коротко — только то, что бот сам не починил (перешлите это сообщение разработчику).
+    Не пишем об ожидаемом: рынок приходит с iMac, VIN и фото есть не у всех лотов."""
+    rows = []
+    for k, v in sorted(st.d["lots"].items(), key=lambda x: x[1]["n"]):
+        if v.get("removed") or v.get("ended") or v["n"] in skip or v.get("no_sched_said"):
+            continue
+        if not v.get("sched") and not v.get("sched_msg"):    # графика нет ни разу — считаем дни
+            v["no_sched_days"] = v.get("no_sched_days", 0) + 1
+            st.dirty = True
+            if v["no_sched_days"] >= 3:   # три проверки подряд: площадка не отдаёт график — сказать один раз и не повторять
+                r = tg("sendMessage", text=f"ℹ️ Лот №{v['n']}: за 3 дня не удалось получить график снижения цены с площадки "
+                       "(возможно, это не публичное предложение или лот снят). Уведомлений о цене по нему не будет. "
+                       "Удалить лот — кнопка «🗑 Удалить лот» на карточке.", **place(v))
+                if r.get("ok"):
+                    v.setdefault("msgs", []).append(r["result"]["message_id"])
+                v["no_sched_said"] = True
+                continue
+        miss = [t for t, bad in (("темы", FORUM and not v.get("topic")), ("названия", not has_name(v)),
+                                 ("графика", not v.get("sched_msg"))) if bad]
+        if miss:
+            rows.append(f"№{v['n']} {k}: нет " + ", ".join(miss))
+    if not rows:
+        return ""
+    return f"⚠️ Мои лоты — не починилось само ({len(rows)}):\n" + "\n".join(rows[:30])
+
+
 # ---------------------------------------------------------------- команды
 def channel_admins(st):
     """Администраторы канала «Мои лоты» (TORGI_FAV_CHAT_ID) + снимок, сохранённый при /link, чтобы доступ
@@ -563,15 +595,19 @@ def heal(st):
     """Найти лоты, у которых в группе пропала тема или карточка, и восстановить их.
     График и фото после этого приходят заново при проверке; письма досылает скрипт Gmail."""
     if not FORUM:
-        return 0
+        return []
     fixed = []
     for v in sorted(st.d["lots"].values(), key=lambda x: x["n"]):
         if v.get("removed") or v.get("ended") or not v.get("topic"):
             continue
         r = tg("sendChatAction", chat_id=FORUM, message_thread_id=v["topic"], action="typing")
-        topic_gone = "thread not found" in r.get("description", "").lower()
-        if topic_gone and not make_topic(v):
-            continue
+        # sendChatAction на удалённую тему часто отвечает «ok» — верим и ошибкам отправки в эту тему
+        topic_gone = "thread not found" in r.get("description", "").lower() or v["topic"] in LOST_THREADS
+        if topic_gone:
+            LOST_THREADS.discard(v["topic"])
+            log(f"лот №{v['n']}: темы в группе нет — создаю заново")
+            if not make_topic(v):
+                continue
         if not topic_gone and msg_exists(FORUM, v["card"]):
             if v.get("market_msg") and not msg_exists(FORUM, v["market_msg"]):
                 v["market_msg"] = None
@@ -591,6 +627,12 @@ def heal(st):
                 st.dirty = True
             continue
         c = tg("sendMessage", chat_id=FORUM, message_thread_id=v["topic"], text=card_text(v), reply_markup=kb_main(v["n"]))
+        if "thread not found" in c.get("description", "").lower():     # тему удалили — новая тема и карточка в неё
+            LOST_THREADS.discard(v["topic"])
+            log(f"лот №{v['n']}: темы в группе нет — создаю заново")
+            if not make_topic(v):
+                continue
+            c = tg("sendMessage", chat_id=FORUM, message_thread_id=v["topic"], text=card_text(v), reply_markup=kb_main(v["n"]))
         mid = c.get("result", {}).get("message_id")
         if not mid:
             log(f"лот №{v['n']}: карточка не восстановлена: {c.get('description')}")
@@ -612,7 +654,7 @@ def heal(st):
         log(f"восстановлены карточки лотов: {fixed}")
         tg("sendMessage", chat_id=FORUM, text=f"♻️ Восстановлены пропавшие карточки лотов: {', '.join('№' + str(n) for n in fixed)}. "
            "График и фото придут в темы в течение нескольких минут (лоты МЭТС — после 10:00).")
-    return len(fixed)
+    return fixed
 
 
 # ---------------------------------------------------------------- лоты из писем
@@ -1761,10 +1803,9 @@ def daily_audit(st):
         return
     st.d["audit_day"] = today
     st.dirty = True
-    fixed = heal(st)
-    text = audit_text(st)
-    if fixed or "⚠️" in text:
-        tg("sendMessage", chat_id=FORUM, text="🗓 Ежедневная проверка\n" + text)
+    text = problems_text(st, skip=set(heal(st)))   # только что восстановленные дозаполнятся сами
+    if text:
+        tg("sendMessage", chat_id=FORUM, text=text)
 
 
 def u_new(st):
@@ -1797,6 +1838,9 @@ def main():
             subprocess.run(["git", "-C", inbox, "reset", "-q", "--hard", "FETCH_HEAD"], capture_output=True)
             live = json.loads(lots_file.read_text()).get("lots", {}) if lots_file.exists() else {}
             check(st, live, lots_file.parent / "img")
+            if LOST_THREADS:              # тема лота пропала — восстановить сразу, а не на следующий день
+                heal(st)
+                LOST_THREADS.clear()
             try:
                 wants_round(st, lots_file.parent.parent, allowed)
             except Exception as e:  # noqa: BLE001 — поиск по запросам не должен ронять бота
