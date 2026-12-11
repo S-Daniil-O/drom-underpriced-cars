@@ -1,5 +1,21 @@
 [
 {
+"ad_id": "autoru_1161138512-3e75a90d",
+"source": "autoru",
+"brand": "Ford",
+"model": "Focus",
+"year": 2007,
+"price": 422000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/ford/focus/1161138512-3e75a90d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20055049/de66c24eb6b7e4336ce0914fc30a7dd4/1200x900n",
+"mileage_km": 269000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T05:04:32.564499+00:00"
+},
+{
 "ad_id": "autoru_1161149004-1b2badae",
 "source": "autoru",
 "brand": "Hyundai",
@@ -8,12 +24,12 @@
 "price": 350000,
 "market_price": 227000,
 "url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161149004-1b2badae/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/qONSgpZg-N-DcquKkq57Iw2FGMtF9twcjThfmzQh8e7CgyVctRsrCdO9MGKnSVPYKhgd3d_oDNheyV3N019QTCY6OVKTl76wEGsnQ16Vi4EA3DjnNiUx-kkhyjU64xwtghFRD1vBY4Bax4NhUs09XSPLbxHF8JH3goxcnDinDOt8PEI/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1960645/ZgOIebr68Bey6e4WInUC6vwI27RjqHHp8h6SOCnM5zFP2GkU18OYpo6XAYPb2k9ZKBzGZ-qZmAS_6FVxCf5pgV4l8vwV3KObDKai0iDmkgGfizFVHfqeUE_aKjn0kGD-zOXrtc37Md_vOHFcMZlPt75Ww_SY7BzPbNO6LQ_NLXaWBB8/1200x900n",
 "mileage_km": 306000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новая Усмань",
-"seen_at": "2026-12-11T04:53:22.119944+00:00"
+"seen_at": "2026-12-11T05:04:32.564456+00:00"
 },
 {
 "ad_id": "autoru_1161152368-c945f5c5",
@@ -29,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T04:53:22.119931+00:00"
+"seen_at": "2026-12-11T05:04:32.564443+00:00"
 },
 {
 "ad_id": "autoru_1161153217-124e01d4",
@@ -45,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Верхняя Плавица",
-"seen_at": "2026-12-11T04:53:22.119916+00:00"
+"seen_at": "2026-12-11T05:04:32.564427+00:00"
 },
 {
 "ad_id": "autoru_1161154672-307a7a93",
@@ -61,55 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Бутурлиновка",
-"seen_at": "2026-12-11T04:53:22.119900+00:00"
-},
-{
-"ad_id": "autoru_1161138512-3e75a90d",
-"source": "autoru",
-"brand": "Ford",
-"model": "Focus",
-"year": 2007,
-"price": 422000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/ford/focus/1161138512-3e75a90d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20055049/de66c24eb6b7e4336ce0914fc30a7dd4/1200x900n",
-"mileage_km": 269000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T04:53:22.119852+00:00"
-},
-{
-"ad_id": "autoru_1161173071-153ce371",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2106",
-"year": 1987,
-"price": 96000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2106/1161173071-153ce371/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20369579/8912e30f36bb6560b087fc011a2097c5/1200x900n",
-"mileage_km": 50000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-11T04:53:04.936102+00:00"
-},
-{
-"ad_id": "autoru_1160718259-35a44d7d",
-"source": "autoru",
-"brand": "УАЗ",
-"model": "3151",
-"year": 1997,
-"price": 280000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
-"mileage_km": 38200,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Грибановский",
-"seen_at": "2026-12-11T04:53:04.936092+00:00"
+"seen_at": "2026-12-11T05:04:32.564389+00:00"
 },
 {
 "ad_id": "autoru_1161165274-fb83e3db",
@@ -125,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T04:53:04.936072+00:00"
+"seen_at": "2026-12-11T05:04:16.706138+00:00"
 },
 {
 "ad_id": "autoru_1161165805-1531a472",
@@ -136,12 +104,12 @@
 "price": 350000,
 "market_price": 277000,
 "url": "https://auto.ru/cars/used/sale/nissan/primera/1161165805-1531a472/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/0qVKo7H4xvM_u-OZ-T7zluR0VR1LkqszLEfrotOo5XS5oNXdRhk6ZnKBraSTKvQMc2gSx-kGj9HzdyAh0ZjhlT3kwCbC8TggRV4uGIU15wB-XbhRL-np5JWIEX1fF9zAz5H4HocxxZMeFFzkqeahHtooMzBIrxKwOCZsPvBIIRCPGA/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/GlF1E3asj5wgIxhxifTCBPidofpXzQLvwV3xZXZ5r3evDeYuv0Wn3ujdI46_2vY8NmH5xuuf9QmC47IbOxoh-QGl4vVoAT8DynFApBhKfRPNszrSjkDjEcyx85siVKtkQYzfz4mKqgWzsAOmCz-TQt2PG9BKsRPx9x84uNzCA0lEbDI/1200x900n",
 "mileage_km": 295000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T04:53:04.936061+00:00"
+"seen_at": "2026-12-11T05:04:16.706126+00:00"
 },
 {
 "ad_id": "autoru_1161158473-3eb04d4d",
@@ -157,7 +125,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T04:53:04.936039+00:00"
+"seen_at": "2026-12-11T05:04:16.706100+00:00"
 },
 {
 "ad_id": "autoru_1161161342-aad5ccb0",
@@ -173,7 +141,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-11T04:53:04.936003+00:00"
+"seen_at": "2026-12-11T05:04:16.706060+00:00"
+},
+{
+"ad_id": "autoru_1161173071-153ce371",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2106",
+"year": 1987,
+"price": 96000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2106/1161173071-153ce371/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20369579/8912e30f36bb6560b087fc011a2097c5/1200x900n",
+"mileage_km": 50000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-11T05:04:16.706040+00:00"
+},
+{
+"ad_id": "autoru_1160718259-35a44d7d",
+"source": "autoru",
+"brand": "УАЗ",
+"model": "3151",
+"year": 1997,
+"price": 280000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
+"mileage_km": 38200,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Грибановский",
+"seen_at": "2026-12-11T05:04:16.706009+00:00"
 },
 {
 "ad_id": "autoru_1161175458-f1a5c462",
