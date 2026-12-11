@@ -171,7 +171,18 @@ def log(msg):
     print(time.strftime("%H:%M:%S"), msg, flush=True)
 
 
-LOST_THREADS = set()   # темы, которых больше нет в группе (Telegram ответил «thread not found») — heal создаст заново
+LOST_THREADS = set()   # темы, которых больше нет в группе (Telegram ответил «thread not found») — лот снимается
+DIGEST_PING = os.environ.get("TORGI_FAV_PING") or "@S_Daniil_O @ksander_1"   # кого отмечать в выписке «скоро отторгуются»
+
+
+def topic_deleted(st, v):
+    """Тему лота удалили в группе — значит, лот больше не нужен: не ищем и не присылаем по нему ничего."""
+    LOST_THREADS.discard(v.get("topic"))
+    v["ended"] = True
+    v["removed"] = True
+    v["topic_deleted"] = True
+    st.dirty = True
+    log(f"лот №{v['n']}: тема удалена в группе — лот снят с отслеживания")
 
 
 def tg(method, files=None, **data):
@@ -602,13 +613,10 @@ def heal(st):
             continue
         r = tg("sendChatAction", chat_id=FORUM, message_thread_id=v["topic"], action="typing")
         # sendChatAction на удалённую тему часто отвечает «ok» — верим и ошибкам отправки в эту тему
-        topic_gone = "thread not found" in r.get("description", "").lower() or v["topic"] in LOST_THREADS
-        if topic_gone:
-            LOST_THREADS.discard(v["topic"])
-            log(f"лот №{v['n']}: темы в группе нет — создаю заново")
-            if not make_topic(v):
-                continue
-        if not topic_gone and msg_exists(FORUM, v["card"]):
+        if "thread not found" in r.get("description", "").lower() or v["topic"] in LOST_THREADS:
+            topic_deleted(st, v)
+            continue
+        if msg_exists(FORUM, v["card"]):
             if v.get("market_msg") and not msg_exists(FORUM, v["market_msg"]):
                 v["market_msg"] = None
                 v["market_text"] = None
@@ -627,12 +635,9 @@ def heal(st):
                 st.dirty = True
             continue
         c = tg("sendMessage", chat_id=FORUM, message_thread_id=v["topic"], text=card_text(v), reply_markup=kb_main(v["n"]))
-        if "thread not found" in c.get("description", "").lower():     # тему удалили — новая тема и карточка в неё
-            LOST_THREADS.discard(v["topic"])
-            log(f"лот №{v['n']}: темы в группе нет — создаю заново")
-            if not make_topic(v):
-                continue
-            c = tg("sendMessage", chat_id=FORUM, message_thread_id=v["topic"], text=card_text(v), reply_markup=kb_main(v["n"]))
+        if "thread not found" in c.get("description", "").lower():     # тему удалили — лот больше не нужен
+            topic_deleted(st, v)
+            continue
         mid = c.get("result", {}).get("message_id")
         if not mid:
             log(f"лот №{v['n']}: карточка не восстановлена: {c.get('description')}")
@@ -1587,7 +1592,7 @@ def soon_digest(st, now, chat=None):
     if chat is None and not new:
         return
     text = ("📋 <b>Выписка: скоро отторгуются</b> (цена дошла до вашей, до конца периода меньше "
-            f"{WARN_HOURS} ч)\n\n" + "\n".join(rows)) if rows else "📋 Сейчас нет лотов, у которых цена дошла до вашей и до конца периода меньше суток."
+            f"{WARN_HOURS} ч)\n\n" + "\n".join(rows) + f"\n\n{DIGEST_PING}") if rows else "📋 Сейчас нет лотов, у которых цена дошла до вашей и до конца периода меньше суток."
     tg("sendMessage", chat_id=chat or FORUM or CHAT, text=text[:4000], parse_mode="HTML", disable_web_page_preview="true")
 
 
@@ -1838,8 +1843,10 @@ def main():
             subprocess.run(["git", "-C", inbox, "reset", "-q", "--hard", "FETCH_HEAD"], capture_output=True)
             live = json.loads(lots_file.read_text()).get("lots", {}) if lots_file.exists() else {}
             check(st, live, lots_file.parent / "img")
-            if LOST_THREADS:              # тема лота пропала — восстановить сразу, а не на следующий день
-                heal(st)
+            if LOST_THREADS:              # тему лота удалили — снять лот с отслеживания сразу
+                for v in st.d["lots"].values():
+                    if v.get("topic") in LOST_THREADS and not v.get("removed"):
+                        topic_deleted(st, v)
                 LOST_THREADS.clear()
             try:
                 wants_round(st, lots_file.parent.parent, allowed)
