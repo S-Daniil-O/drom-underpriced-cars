@@ -8,6 +8,7 @@
   • /убрать <номер> или кнопка «🗑 Удалить лот» на карточке — удалить лот и всё по нему из канала;
   • /список — что отслеживается;
   • /check или /проверка — у каких лотов всё на месте и чего не хватает;
+  • /выписка — лоты, где цена дошла до вашей и до конца периода меньше суток (сама приходит в общий чат);
   • /хочу BMW 2017-2022 3.0 дизель до 2 млн — искать такие машины на всех площадках и присылать находки;
     /хотелки — ваши запросы, /нехочу <номер> — убрать запрос.
 В группе с темами команда /link переносит лоты в отдельные темы (одна тема — один лот).
@@ -18,6 +19,10 @@
   🆚 сравнение с FRESH (freshauto.ru): такие же машины у дилера, медиана и примеры, обновляется каждый день;
   📉 начался новый период — цена снизилась;  🎯 цена дошла до вашей;  🔔 появилась новая заявка (ЦДТ и ТоргГрупп — в течение 15 минут, МЭТС — раз в день);
   ⏰ за 24 часа до окончания приёма заявок;  🏁 приём заявок закончился (#завершено).
+  📋 выписка в общий чат: лоты с вашей ценой, у которых до конца периода меньше суток.
+  В последние сутки периода заявки (ЦДТ — там их видно сразу) проверяются каждую минуту. Если заявки были, а период
+  сменился — торги считаются законченными: лот закрывается, под последним сообщением кнопки
+  «✅ выкупили — оставить тему» / «❌ не выкупили — удалить лот».
 К карточке лота приходят: 📊 график снижения цены (одно сообщение, обновляется) и все фото лота,
   🔎 проверка по VIN без капчи — лизинг и прошлые торги этой машины (Федресурс), расшифровка VIN
   (делает iMac каждое утро; если Федресурс не ответил — сообщения нет; см. torgi/vin_check.py).
@@ -54,6 +59,9 @@ EDITORS = {u.strip().lstrip("@").lower() for u in os.environ.get("TORGI_FAV_EDIT
 API = f"https://api.telegram.org/bot{TOKEN}"
 WARN_HOURS = 24          # предупреждение за столько часов до окончания приёма заявок
 CHECK_EVERY_MIN = 30     # как часто проверять сроки
+FIGHT_HOURS = 24         # последние сутки периода: заявки по лоту проверяются каждую минуту
+FIGHT_EVERY_SEC = 60
+FIGHT_MAX_LOTS = 15      # не больше стольких лотов в минутной проверке
 LOT_URL = re.compile(r"https?://(?:www\.)?(?:torgi\.cdtrf\.ru/trades/([0-9]+)|m-ets\.ru/([0-9]+-[0-9]+)|"
                      r"bankrot\.torggroup\.org/TradeLot/View/([0-9]+)|etp-profit\.ru/([a-z]{2,8})/([0-9]+)/lots/([0-9]+)|"
                      r"nistp\.ru/bankrot/trade_view\.php\?(?:[^#\s]*&)?trade_nid=([0-9]+)[^#\s]*(?:#lot([0-9]+))?|"
@@ -91,7 +99,7 @@ def topic_title(v):
         t += f" · до {e:%d.%m}"
     if has_name(v):
         t += f" · №{v['n']}"
-    return ("🏁 " + t if v.get("ended") else t)[:128]
+    return ("✅ " + t if v.get("bought") else "🏁 " + t if v.get("ended") else t)[:128]
 
 
 def update_topic(st, v):
@@ -365,7 +373,7 @@ def handle_button(st, q, allowed):
     if q.get("from", {}).get("id") not in allowed:
         tg("answerCallbackQuery", callback_query_id=q["id"], text="Только для администраторов канала", show_alert="true")
         return
-    m = re.fullmatch(r"(del|yes|no|vin|vinok|restrict|tgt):(\d+)(?::(\d+))?", q.get("data") or "")
+    m = re.fullmatch(r"(del|yes|no|vin|vinok|restrict|tgt|bought|lost):(\d+)(?::(\d+))?", q.get("data") or "")
     msg = q.get("message") or {}
     origin = msg.get("chat", {}).get("id")
     if str(origin) not in (str(CHAT), str(FORUM)) or not msg.get("message_id"):
@@ -411,6 +419,20 @@ def handle_button(st, q, allowed):
     elif m.group(1) == "del":
         tg("editMessageReplyMarkup", chat_id=origin, message_id=msg.get("message_id"), reply_markup=kb_confirm(n))
         tg("answerCallbackQuery", callback_query_id=q["id"], text="Подтвердите удаление")
+    elif m.group(1) == "bought":
+        v["bought"] = True
+        st.dirty = True
+        tg("editMessageReplyMarkup", chat_id=origin, message_id=msg.get("message_id"), reply_markup='{"inline_keyboard":[]}')
+        tg("answerCallbackQuery", callback_query_id=q["id"], text="✅ Отмечено: выкупили. Тема остаётся.")
+        r = tg("sendMessage", text=f"✅ Лот №{n} выкуплен — тема остаётся.", **place(v))
+        if r.get("ok"):
+            v.setdefault("msgs", []).append(r["result"]["message_id"])
+        log(f"лот №{n}: выкуплен")
+        update_topic(st, v)
+    elif m.group(1) == "lost":
+        tg("answerCallbackQuery", callback_query_id=q["id"], text=f"Не выкупили — удаляю лот №{n}…")
+        log(f"лот №{n}: не выкупили — удаляю")
+        remove_lot(st, key)
     elif m.group(1) == "no":
         tg("editMessageReplyMarkup", chat_id=origin, message_id=msg.get("message_id"), reply_markup=kb_main(n))
         tg("answerCallbackQuery", callback_query_id=q["id"], text="Отменено")
@@ -760,6 +782,9 @@ def handle(st, msg, allowed):
     urls = [e.get("url") for e in ents if e.get("url")] + re.findall(r"https?://\S+", text)
     lots = st.d["lots"]
 
+    if re.match(r"/(выписка|soon)\b", text):
+        soon_digest(st, now_msk(), chat=chat)
+        return
     if re.match(r"/(check|проверка)\b", text):
         DIRECT.clear()
         heal(st)
@@ -1291,6 +1316,67 @@ def send_photos(st, v, names, img_dir):
 REQ_EVERY_MIN = 15      # как часто проверять заявки по лотам ЦДТ и ТоргГрупп
 
 
+def cur_period(v, now):
+    """Текущий период графика лота: [начало, конец, цена, задаток] или None."""
+    rows = [r for r in v.get("sched") or [] if parse_dt(r[0]) and parse_dt(r[1])]
+    return next((r for r in rows if parse_dt(r[0]) <= now < parse_dt(r[1])), None)
+
+
+def left_text(delta):
+    m = max(int(delta.total_seconds() // 60), 0)
+    return f"{m // 60} ч {m % 60} мин" if m >= 60 else f"{m} мин"
+
+
+def topic_link(v):
+    """Ссылка на тему лота в группе (или на сам лот)."""
+    if FORUM and v.get("topic"):
+        return f"https://t.me/c/{str(FORUM).removeprefix('-100')}/{v['topic']}"
+    return v.get("url") or ""
+
+
+def kb_bought(n):
+    return kb([("✅ Да, выкупили — оставить тему", f"bought:{n}")], [("❌ Нет — удалить лот", f"lost:{n}")])
+
+
+def ask_bought(st, v, text):
+    """Последнее сообщение по лоту — с вопросом «выкупили?»: да — тема остаётся, нет — лот удаляется."""
+    r = tg("sendMessage", text=text + "\n\nВыкупили этот лот?", reply_markup=kb_bought(v["n"]), **place(v))
+    if r.get("ok"):
+        v.setdefault("msgs", []).append(r["result"]["message_id"])
+        v["ask_bought"] = r["result"]["message_id"]
+    st.dirty = True
+
+
+def after_requests(st, v, now):
+    """Заявки поданы, а период сменился — победитель определён по цене прошлого периода, торги по лоту
+    закончены: отслеживать дальше незачем. Возвращает True, если лот закрыт."""
+    req = v.get("requests")
+    if v.get("ended") or not isinstance(req, int):
+        return False
+    if req <= 0:
+        if v.pop("req_period", None):          # заявки отозвали — ждём новых
+            st.dirty = True
+        return False
+    cur = cur_period(v, now)
+    if not cur:
+        return False
+    if not v.get("req_period"):
+        v.update(req_period=cur[0], req_period_end=cur[1], req_price=cur[2])
+        st.dirty = True
+        return False
+    if v["req_period"] == cur[0]:
+        return False
+    name = v["name"] if has_name(v) else ""
+    ask_bought(st, v, f"🏁 Лот №{v['n']} {name}: в периоде до {v.get('req_period_end')} по цене {money(v.get('req_price'))} "
+                      f"были заявки ({req}), период сменился — торги по лоту, скорее всего, закончились. "
+                      "Отслеживание остановлено.\n#завершено")
+    v["ended"] = True
+    st.dirty = True
+    log(f"лот №{v['n']}: период с заявками закончился — лот закрыт")
+    update_topic(st, v)
+    return True
+
+
 def note_requests(st, v, n, sched=None):
     """Запомнить число заявок; если стало больше — уведомить в теме лота и владельцу в личку."""
     try:
@@ -1333,6 +1419,8 @@ def note_requests(st, v, n, sched=None):
     text = (f"🔔 Появилась заявка на интересующий вас лот №{v['n']} — {name}\n"
             f"Заявок было {old}, стало {n}."
             + (f"\nЦена сейчас {money(cur[2])}, период до {cur[1]}." if cur else "")
+            + (f"\n⏳ До конца периода {left_text(parse_dt(cur[1]) - now)} — проверяю заявки каждую минуту."
+               if cur and parse_dt(cur[1]) - now <= timedelta(hours=FIGHT_HOURS) else "")
             + (f"\nПриём заявок до {parse_dt(v['end']):%d.%m.%Y %H:%M}." if v.get("end") and parse_dt(v["end"]) else "")
             + f"\n{v['url']}")
     r = tg("sendMessage", text=text, **place(v))
@@ -1354,8 +1442,11 @@ def lot_status(st, v, status, state, requests=None):
             v.setdefault("msgs", []).append(r["result"]["message_id"])
     if state == "closed":
         req = "" if requests is None else "\n📭 Заявок не было" if requests == 0 else f"\n📨 Заявок: {requests}"
-        say(f"🏁 Лот №{v['n']}: торги завершены на площадке — статус «{status}». Уведомления по лоту остановлены."
-            f"{req}\n#завершено")
+        t = f"🏁 Лот №{v['n']}: торги завершены на площадке — статус «{status}». Уведомления по лоту остановлены.{req}\n#завершено"
+        if (requests if requests is not None else v.get("requests")) == 0:
+            say(t)
+        else:
+            ask_bought(st, v, t)
         v["ended"] = True
         v["closed_status"] = status
         st.dirty = True
@@ -1383,22 +1474,79 @@ def poll_requests(st):
     for lid, v in todo[start:] + todo[:start]:          # по кругу: не успели — продолжим со следующего
         if time.time() > deadline:
             break
-        try:
-            if lid.startswith("cdt-"):
-                d = tm.cdt_detail({"tradeId": lid[4:], "priceBegin": None})
-            elif lid.startswith("tg-"):
-                d = tm.tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
-            else:       # Профит, НИС, Сканлот: статус (завершён/приостановлен) и заявки, если площадка их показывает
-                d = tm.fav_fetch(lid, {**v, "photos_done": True}, DIRECT_DIR, market=False)
-            if d and tm.lot_state(d.get("status")):
-                lot_status(st, v, d["status"], tm.lot_state(d["status"]), d.get("requests"))
-            elif d and d.get("requests") is not None:
-                lot_status(st, v, d.get("status"), None)
-                note_requests(st, v, d["requests"], d.get("schedule"))
-        except Exception as e:  # noqa: BLE001 — сбой площадки или одного лота не должен ронять бота
-            log(f"заявки {lid}: {type(e).__name__}")
+        poll_one(st, lid, v)
         st.d["req_cursor"] = st.d.get("req_cursor", 0) + 1
         time.sleep(1)
+
+
+def poll_one(st, lid, v):
+    """Заявки и статус одного лота прямо с площадки."""
+    try:
+        if lid.startswith("cdt-"):
+            d = tm.cdt_detail({"tradeId": lid[4:], "priceBegin": None})
+        elif lid.startswith("tg-"):
+            d = tm.tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
+        else:       # Профит, НИС, Сканлот: статус (завершён/приостановлен) и заявки, если площадка их показывает
+            d = tm.fav_fetch(lid, {**v, "photos_done": True}, DIRECT_DIR, market=False)
+        if d and tm.lot_state(d.get("status")):
+            lot_status(st, v, d["status"], tm.lot_state(d["status"]), d.get("requests"))
+        elif d and d.get("requests") is not None:
+            lot_status(st, v, d.get("status"), None)
+            note_requests(st, v, d["requests"], d.get("schedule"))
+        after_requests(st, v, now_msk())
+    except Exception as e:  # noqa: BLE001 — сбой площадки или одного лота не должен ронять бота
+        log(f"заявки {lid}: {type(e).__name__}")
+
+
+def fight_lots(st, now):
+    """Лоты в последние сутки периода, где есть заявки или цена дошла до вашей: за них идёт борьба
+    за минуты — заявки проверяются каждую минуту."""
+    out = []
+    for lid, v in st.d["lots"].items():
+        # МЭТС и ТоргГрупп с GitHub не открываются; без счётчика заявок (НИС, Сканлот) смотреть нечего
+        if v.get("ended") or v.get("removed") or lid.startswith(("mets-", "tg-")) or not isinstance(v.get("requests"), int):
+            continue
+        cur = cur_period(v, now)
+        if not cur or parse_dt(cur[1]) - now > timedelta(hours=FIGHT_HOURS):
+            continue
+        if (isinstance(v.get("requests"), int) and v["requests"] > 0) or (v.get("target") and cur[2] <= v["target"]):
+            out.append((parse_dt(cur[1]), lid, v))
+    return [(lid, v) for _, lid, v in sorted(out, key=lambda x: x[0])][:FIGHT_MAX_LOTS]
+
+
+def soon_rows(st, now, mark=False):
+    """Лоты с вашей ценой, у которых до конца периода с этой ценой меньше суток."""
+    rows, new = [], False
+    for lid, v in sorted(st.d["lots"].items(), key=lambda x: x[1]["n"]):
+        if v.get("ended") or v.get("removed") or not v.get("target"):
+            continue
+        cur = cur_period(v, now)
+        if not cur or cur[2] > v["target"]:
+            continue
+        left = parse_dt(cur[1]) - now
+        if not timedelta(0) < left <= timedelta(hours=WARN_HOURS):
+            continue
+        if mark and not v.setdefault("sent", {}).get(f"soon:{cur[0]}"):
+            v["sent"][f"soon:{cur[0]}"] = 1
+            st.dirty = True
+            new = True
+        req = v.get("requests")
+        name = html.escape(v["name"]) if has_name(v) else "лот"
+        rows.append(f'• <a href="{html.escape(topic_link(v))}">№{v["n"]} {name}</a> — сейчас <b>{money(cur[2])}</b> '
+                    f"(ваша {money(v['target'])}), до {parse_dt(cur[1]):%d.%m %H:%M} — через {left_text(left)}"
+                    + ("" if req is None else ", 📭 заявок нет" if req == 0 else f", 📨 заявок: {req}"))
+    return rows, new
+
+
+def soon_digest(st, now, chat=None):
+    """Выписка в общий чат: какие лоты с вашей ценой скоро отторгуются. Сама — когда в списке появился
+    новый лот; по команде /выписка — всегда."""
+    rows, new = soon_rows(st, now, mark=chat is None)
+    if chat is None and not new:
+        return
+    text = ("📋 <b>Выписка: скоро отторгуются</b> (цена дошла до вашей, до конца периода меньше "
+            f"{WARN_HOURS} ч)\n\n" + "\n".join(rows)) if rows else "📋 Сейчас нет лотов, у которых цена дошла до вашей и до конца периода меньше суток."
+    tg("sendMessage", chat_id=chat or FORUM or CHAT, text=text[:4000], parse_mode="HTML", disable_web_page_preview="true")
 
 
 # ---------------------------------------------------------------- уведомления
@@ -1530,6 +1678,8 @@ def check(st, live, img_dir):
             if info.get("requests") is not None and not quiet:
                 note_requests(st, v, info["requests"], sched)
             st.dirty = True
+            if after_requests(st, v, now):
+                continue
             update_schedule(st, v, sched, now, info.get("requests") if info.get("requests") is not None else v.get("requests"))
             if info.get("market"):
                 try:
@@ -1593,7 +1743,11 @@ def check(st, live, img_dir):
             sent["warn"] = 1
             st.dirty = True
         if end and now >= end:
-            say(f"🏁 Лот №{v['n']}: приём заявок закончился ({end:%d.%m.%Y %H:%M}).\n#завершено")
+            t = f"🏁 Лот №{v['n']}: приём заявок закончился ({end:%d.%m.%Y %H:%M}).\n#завершено"
+            if v.get("requests") == 0:
+                say(t)
+            else:
+                ask_bought(st, v, t)
             v["ended"] = True
             st.dirty = True
         update_topic(st, v)
@@ -1635,7 +1789,7 @@ def main():
     add_buttons(st)
     heal(st)
     st.save()
-    next_check = next_refs = next_req = 0
+    next_check = next_refs = next_req = next_fight = 0
     while time.time() < stop:
         if time.time() >= next_check:
             inbox = str(lots_file.parent.parent.parent)
@@ -1651,6 +1805,7 @@ def main():
             for k, v in st.d["lots"].items():
                 if not v.get("ended") and not v.get("sched_msg"):
                     v["tried"] = True      # не повторять проверку сразу: следующая — через полчаса
+            soon_digest(st, now_msk())
             daily_audit(st)
             if st.d.get("want_check"):
                 tg("sendMessage", chat_id=st.d.pop("want_check"), text=audit_text(st))
@@ -1662,12 +1817,18 @@ def main():
             next_req = time.time() + REQ_EVERY_MIN * 60
             poll_requests(st)
             st.save()
+        fight = fight_lots(st, now_msk())
+        if fight and time.time() >= next_fight:      # последние сутки периода — заявки каждую минуту
+            next_fight = time.time() + FIGHT_EVERY_SEC
+            for lid, v in fight:
+                poll_one(st, lid, v)
+            st.save()
         if time.time() >= next_refs:
             next_refs = time.time() + 300
             if poll_mail_refs(st):
                 next_check = 0
             st.save()
-        r = tg("getUpdates", offset=st.d["offset"], timeout=50, allowed_updates='["message","callback_query","channel_post"]')
+        r = tg("getUpdates", offset=st.d["offset"], timeout=20 if fight else 50, allowed_updates='["message","callback_query","channel_post"]')
         for u in r.get("result", []):
             st.d["offset"] = u["update_id"] + 1
             st.dirty = True
