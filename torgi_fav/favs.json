@@ -10711,7 +10711,8 @@
    "end": "2026-12-16T09:00",
    "sent": {
     "period:08.12.2026 09:00": 1,
-    "soon:08.12.2026 09:00": 1
+    "soon:08.12.2026 09:00": 1,
+    "req:1": 1
    },
    "btn": 5,
    "head": 3357,
@@ -10721,13 +10722,14 @@
     3557,
     3558,
     3559,
-    3560
+    3560,
+    3720
    ],
    "topic": 3355,
    "title": "Kia Sportage, 2011 · мин 386 т.р. · до 16.12 · №112",
    "tried": true,
-   "requests": 0,
-   "req_max": 0,
+   "requests": 1,
+   "req_max": 1,
    "vc_bids": [
     {
      "start": "2026-08-28",
@@ -10806,7 +10808,10 @@
    "fresh_text": "🆚 <b>Сравнение с FRESH — лот №112</b>\n\nKia Sportage, 2011: 9 шт., медиана ~1 310 000 ₽ (от 1 040 000 ₽ до 1 445 000 ₽)\n• <a href=\"https://freshauto.ru/cars/kia-sportage-1349086/\">1 310 000 ₽</a> — Kia Sportage 2011, 185 тыс. км, 2.0 AT (150 л.с.)\n• <a href=\"https://freshauto.ru/cars/kia-sportage-1309901/\">1 310 000 ₽</a> — Kia Sportage 2011, 180 тыс. км, 2.0 AT (150 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/kia-sportage-1361113/\">1 380 000 ₽</a> — Kia Sportage 2011, 215 тыс. км, 2.0 AT (163 л.с.)\n\nЦена лота сейчас 449 820 ₽: дешевле FRESH на 860 180 ₽ (66%)\nМинимальная по графику 385 560 ₽: дешевле FRESH на 924 440 ₽ (71%)\n\n<a href=\"https://freshauto.ru/cars/used/kia/sportage/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
    "photos_done": true,
    "no_photos": true,
-   "hit_target": true
+   "hit_target": true,
+   "req_period": "08.12.2026 09:00",
+   "req_period_end": "12.12.2026 09:00",
+   "req_price": 449820.0
   },
   "cdt-387335": {
    "n": 113,
@@ -11389,7 +11394,7 @@
   "-1004451259528": "торги"
  },
  "audit_day": "2026-12-11",
- "req_cursor": 64083,
+ "req_cursor": 64105,
  "ap_day": {
   "date": "2026-12-10",
   "n": 1
