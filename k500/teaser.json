@@ -3963,7 +3963,7 @@
   "https://auto.drom.ru/voronezh/daewoo/nexia/835053495.html": {
     "posted_at": "2026-12-09T17:10:13.776074+00:00",
     "message_id": 561,
-    "deleted_at": null,
+    "deleted_at": "2026-12-12T17:10:26.490163+00:00",
     "rejected": false,
     "checked_at": "2026-12-09T17:10:13.776074+00:00",
     "vk_post_id": 411,
@@ -4265,6 +4265,15 @@
     "rejected": false,
     "checked_at": "2026-12-12T14:12:54.316936+00:00",
     "vk_post_id": 438,
+    "vk_deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/chevrolet/aveo/895824981.html": {
+    "posted_at": "2026-12-12T17:13:07.167328+00:00",
+    "message_id": 595,
+    "deleted_at": null,
+    "rejected": false,
+    "checked_at": "2026-12-12T17:13:07.167328+00:00",
+    "vk_post_id": 439,
     "vk_deleted_at": null
   }
 }
