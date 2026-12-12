@@ -11399,7 +11399,9 @@
    "msgs": [],
    "topic": 3726,
    "title": "Lada Vesta, 2021 · до 10.03 · №118",
-   "tried": true
+   "tried": true,
+   "requests": 0,
+   "req_max": 0
   }
  },
  "offset": 177675433,
@@ -11420,7 +11422,7 @@
   "-1004451259528": "торги"
  },
  "audit_day": "2026-12-12",
- "req_cursor": 66092,
+ "req_cursor": 66115,
  "ap_day": {
   "date": "2026-12-10",
   "n": 1
