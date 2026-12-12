@@ -11903,5 +11903,20 @@
     "mileage_km": 103000,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/0Aul8v0Et01bS-cJDwUGjGQ1TtEVKo8RxE2qelQx7rbYeCCrkJCKJMDrxjMHHo7Wa2fAIbndyNbNpTyg/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/toyota/carina/494458684.html": {
+    "posted_at": "2026-12-12T18:57:52.753398+00:00",
+    "message_id": 842,
+    "deleted_at": null,
+    "brand": "Toyota",
+    "model": "Carina",
+    "year": 1989,
+    "price": 100000,
+    "median_price": 118750.0,
+    "median_sample_size": 357,
+    "price_rating": null,
+    "mileage_km": 500000,
+    "owners_display": "3",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/AM3dnrIn-PhloC9oqceweydhMy3tzEyrt9yinaze9maEaTaQeYRYDffnBKSAFnSCa0vo4V7YC_IADrov/gen272wb.jpg"
   }
 }
