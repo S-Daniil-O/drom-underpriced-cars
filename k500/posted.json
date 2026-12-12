@@ -11858,5 +11858,50 @@
     "mileage_km": 220000,
     "owners_display": null,
     "image_url": "https://s.auto.drom.ru/photo/v2/-wW3zWAk7C_6y9NCuvLq8GDEGWdhw0246MCKRHgb_FVjNSWBVImZV7SGT6-AFVUEKIgQsA3PZ3oWeRTw/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2107/844915802.html": {
+    "posted_at": "2026-12-12T17:58:07.755842+00:00",
+    "message_id": 839,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2107",
+    "year": 2006,
+    "price": 70000,
+    "median_price": 89440.7325,
+    "median_sample_size": 4885,
+    "price_rating": null,
+    "mileage_km": 155555,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/zNzqBs4eKWmXWmFBEeieVtrqCjIQljiX_0_AjJt5O53PscZF8VKbMq92qdG64E7iZ9k7vr7BBlRCtqaw/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/geely/gc6/591597480.html": {
+    "posted_at": "2026-12-12T17:58:18.772399+00:00",
+    "message_id": 840,
+    "deleted_at": null,
+    "brand": "Geely",
+    "model": "GC6",
+    "year": 2014,
+    "price": 165000,
+    "median_price": 200000.0,
+    "median_sample_size": 825,
+    "price_rating": null,
+    "mileage_km": 122000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/1_yjVw2z_o4pdE09dmt7WaXCCkmabSbdp6-LPK6HIi5UpCu2RTGztVjAkUVrVwni8bSFvKuX3ID2NscD/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lifan/smily/117962137.html": {
+    "posted_at": "2026-12-12T17:58:28.453089+00:00",
+    "message_id": 841,
+    "deleted_at": null,
+    "brand": "Lifan",
+    "model": "Smily",
+    "year": 2011,
+    "price": 50000,
+    "median_price": 202752.0,
+    "median_sample_size": 2373,
+    "price_rating": null,
+    "mileage_km": 103000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/0Aul8v0Et01bS-cJDwUGjGQ1TtEVKo8RxE2qelQx7rbYeCCrkJCKJMDrxjMHHo7Wa2fAIbndyNbNpTyg/gen272wb.jpg"
   }
 }
