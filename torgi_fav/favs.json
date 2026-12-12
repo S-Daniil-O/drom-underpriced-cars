@@ -11383,10 +11383,26 @@
    "photos_done": true,
    "no_photos": true,
    "hit_target": true
+  },
+  "tg-23275": {
+   "n": 118,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/23275",
+   "name": "Lada Vesta, 2021",
+   "vin": "XTAGFL110MY557035",
+   "target": 774000,
+   "card": 3727,
+   "added": "2026-12-12T17:18",
+   "end": "2027-03-10T23:59",
+   "sent": {},
+   "btn": 5,
+   "head": 3728,
+   "msgs": [],
+   "topic": 3726,
+   "title": "Lada Vesta, 2021 · до 10.03 · №118"
   }
  },
- "offset": 177675431,
- "seq": 117,
+ "offset": 177675432,
+ "seq": 118,
  "forum": -1004498088083,
  "owners": [
   1188456401
