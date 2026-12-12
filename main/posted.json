@@ -6228,5 +6228,20 @@
     "mileage_km": 30000,
     "owners_display": "1",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/20829654/ce5e9b10f1eb3f4572a2d5a4d617b31c/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/citroen/c5/585287855.html": {
+    "posted_at": "2026-12-12T15:42:23.792304+00:00",
+    "message_id": 446,
+    "deleted_at": null,
+    "brand": "Citroen",
+    "model": "C5",
+    "year": 2010,
+    "price": 620000,
+    "median_price": 747500.0,
+    "median_sample_size": 4824,
+    "price_rating": "хорошая цена",
+    "mileage_km": 102000,
+    "owners_display": "2",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/1mCOWh-mvSVZZ518Hz63gWO8l6ZkP3Moi48yvA2XWJj-11qSPwWZ4H6QmocSeeVAfnhjnS4xoKKcBhUr/gen272wb.jpg"
   }
 }
