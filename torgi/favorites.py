@@ -1607,7 +1607,7 @@ def direct_info(lid, v):
     серверов GitHub) и ТоргГрупп (сайт постоянно требует проверку в браузере — не временная блокировка,
     так отвечает на каждый запрос без настоящего браузера) отсюда не открываются: данные по ним — только
     от iMac, раз в день, когда сайт пускает домашний IP."""
-    if lid.startswith("mets-") or lid.startswith("tg-"):
+    if lid.startswith("mets-") or (lid.startswith("tg-") and not v.get("vin")):   # ТоргГрупп с VIN — через Сканлот
         return {}
     if lid not in DIRECT:
         try:

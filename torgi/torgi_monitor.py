@@ -2021,6 +2021,25 @@ def car_title(text):
     return f"{brand.replace('_', ' ').title()} {model.replace('_', ' ').replace('-', ' ').title()}" + (f", {car[2]}" if car[2] else "")
 
 
+def tg_via_scan(lid, v):
+    """ТоргГрупп часто не пускает сбор (DDoS-Guard). Сканлот копирует её лоты вместе с графиком:
+    ищем там по VIN и берём лот, у которого ссылка на площадку — этот самый лот ТоргГрупп."""
+    vin = v.get("vin")
+    if not vin:
+        return None
+    try:
+        r = requests.get(SCAN_BASE + "/", params={"q": vin}, headers={"User-Agent": UA}, timeout=60)
+    except requests.RequestException:
+        return None
+    ids = list(dict.fromkeys(re.findall(r'/torgi/auto/[a-z0-9_-]+/[a-z0-9_-]+/(\d{1,9})/', r.text)))[:5] if r.ok else []
+    for sid in ids:
+        d = scan_fav_detail(f"scan-{sid}")
+        if d and re.search(rf"/TradeLot/View/0*{lid[3:]}/?$", d.get("etp_url") or "") and d.get("schedule"):
+            log(f"ТоргГрупп {lid}: график взят со Сканлота (scan-{sid})")
+            return {**d, "source": "ТоргГрупп", "url": f"{TG_BASE}/TradeLot/View/{lid[3:]}", "requests": None}
+    return None
+
+
 def nis_fav_detail(lid):
     """Лот НИС для «Моих лотов»: страница торгов → блок лота (график, статус, файлы с фото)."""
     trade, lot = lid[4:].split("-")
@@ -2086,7 +2105,13 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
         d = {"url": f"https://m-ets.ru/{lid[5:]}", "source": "МЭТС"}
         mets_start_price(d)
     elif lid.startswith("tg-"):
-        d = tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
+        try:
+            d = tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
+        except Exception as e:  # noqa: BLE001 — защита ТоргГрупп (DDoS-Guard) — дальше пробуем Сканлот
+            log(f"ТоргГрупп {lid}: {type(e).__name__}")
+            d = None
+        if not d or not d.get("schedule"):
+            d = tg_via_scan(lid, v) or d
     elif lid.startswith("profit-"):
         d = profit_detail({"lot_id": lid.rsplit("-", 1)[-1], "path": profit_path(lid), "name": v.get("name", "")}, any_lot=True)
     elif lid.startswith("nis-"):
