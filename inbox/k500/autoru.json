@@ -1,5 +1,21 @@
 [
 {
+"ad_id": "autoru_1161165274-fb83e3db",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2107",
+"year": 2003,
+"price": 95000,
+"market_price": 69500,
+"url": "https://auto.ru/cars/used/sale/vaz/2107/1161165274-fb83e3db/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17683531/e3c52f4d163f99ba076ce4427110e959/1200x900n",
+"mileage_km": 98666,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-13T12:22:35.969298+00:00"
+},
+{
 "ad_id": "autoru_1161165805-1531a472",
 "source": "autoru",
 "brand": "Nissan",
@@ -8,44 +24,12 @@
 "price": 350000,
 "market_price": 277000,
 "url": "https://auto.ru/cars/used/sale/nissan/primera/1161165805-1531a472/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/DZb_2jaEnWSBK1xVE0RR5Qbp9kBVW7MsIymV-9V9L1r7crC7-xRwCFrH-g4UIs7qVvAaBqHXHEPIM-HNy1UEs5rREb8SHFhaAgJg-P6VNOhuD5hc66A2kxkD2DjFGASBcfQSqUfKI9CyR8D-KG3vEVazhYpkMf4fiQJSxZi_JTi4-4k/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/B87dyHqownaKgGLIOa0F0OFJAQSHDMxF0QFipmKHyKHCdTGIUHVEMWniaYnGujIzYW6JUoYQynafCbDzUd1ZKQ-FJpK9LbjyDZ3aZIxSU00Tgz7tbhR7XAT3l7-Cj3aQlSNHq1epHojDV3UspQwvesvd0wEBIcrybe2n3MsUB_xL0g/1200x900n",
 "mileage_km": 295000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T12:11:15.632945+00:00"
-},
-{
-"ad_id": "autoru_1161178835-884b37d0",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2020,
-"price": 345000,
-"market_price": 483000,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161178835-884b37d0/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/4145772/ba1d58c71392ab6bf8d1f2b726149d11/1200x900n",
-"mileage_km": 147500,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-13T12:11:15.632912+00:00"
-},
-{
-"ad_id": "autoru_1161178925-dceac715",
-"source": "autoru",
-"brand": "Renault",
-"model": "Logan",
-"year": 2010,
-"price": 485000,
-"market_price": 307500,
-"url": "https://auto.ru/cars/used/sale/renault/logan/1161178925-dceac715/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20761562/5233776ac2de591eef1fa42fd35c6e82/1200x900n",
-"mileage_km": 185000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Павловск",
-"seen_at": "2026-12-13T12:11:15.632901+00:00"
+"seen_at": "2026-12-13T12:22:35.969284+00:00"
 },
 {
 "ad_id": "autoru_1161173071-153ce371",
@@ -61,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T12:11:15.632881+00:00"
+"seen_at": "2026-12-13T12:22:35.969256+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -77,23 +61,55 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-13T12:11:15.632868+00:00"
+"seen_at": "2026-12-13T12:22:35.969242+00:00"
+},
+{
+"ad_id": "autoru_1161178835-884b37d0",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2020,
+"price": 345000,
+"market_price": 483000,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161178835-884b37d0/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/4145772/ba1d58c71392ab6bf8d1f2b726149d11/1200x900n",
+"mileage_km": 147500,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-13T12:22:35.969210+00:00"
+},
+{
+"ad_id": "autoru_1161178925-dceac715",
+"source": "autoru",
+"brand": "Renault",
+"model": "Logan",
+"year": 2010,
+"price": 485000,
+"market_price": 307500,
+"url": "https://auto.ru/cars/used/sale/renault/logan/1161178925-dceac715/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20761562/5233776ac2de591eef1fa42fd35c6e82/1200x900n",
+"mileage_km": 185000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Павловск",
+"seen_at": "2026-12-13T12:22:35.969197+00:00"
 },
 {
 "ad_id": "autoru_1161180751-8f586d40",
 "source": "autoru",
-"brand": "Renault",
-"model": "Logan",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
 "year": 2013,
 "price": 450000,
 "market_price": 337500,
-"url": "https://auto.ru/cars/used/sale/renault/logan/1161176630-147e59f9/",
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161180751-8f586d40/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/20446679/6a1ae05a23763fc3357cb947d5ce4061/1200x900n",
 "mileage_km": 165800,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T12:11:15.632843+00:00"
+"seen_at": "2026-12-13T12:22:35.969177+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -109,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T12:11:15.632827+00:00"
+"seen_at": "2026-12-13T12:22:35.969138+00:00"
 },
 {
 "ad_id": "autoru_1161186378-885c91c2",
@@ -125,7 +141,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T12:11:15.632786+00:00"
+"seen_at": "2026-12-13T12:22:17.202043+00:00"
 },
 {
 "ad_id": "autoru_1161188717-6d859ed8",
@@ -141,7 +157,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T12:10:57.298532+00:00"
+"seen_at": "2026-12-13T12:22:17.202021+00:00"
 },
 {
 "ad_id": "autoru_1161195642-b311aa4c",
@@ -157,7 +173,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T12:10:57.298512+00:00"
+"seen_at": "2026-12-13T12:22:17.201994+00:00"
 },
 {
 "ad_id": "autoru_1161199487-846b028b",
@@ -173,23 +189,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-13T12:10:57.298463+00:00"
-},
-{
-"ad_id": "autoru_1161165274-fb83e3db",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2107",
-"year": 2003,
-"price": 95000,
-"market_price": 69500,
-"url": "https://auto.ru/cars/used/sale/vaz/2107/1161165274-fb83e3db/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17683531/e3c52f4d163f99ba076ce4427110e959/1200x900n",
-"mileage_km": 98666,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-13T11:48:40.756584+00:00"
+"seen_at": "2026-12-13T12:22:17.201941+00:00"
 },
 {
 "ad_id": "autoru_1161199961-bd9fdc98",
