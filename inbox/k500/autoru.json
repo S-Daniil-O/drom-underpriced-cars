@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T15:22:35.603368+00:00"
+"seen_at": "2026-12-13T15:33:47.245094+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -29,55 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-13T15:22:35.603356+00:00"
-},
-{
-"ad_id": "autoru_1161178925-dceac715",
-"source": "autoru",
-"brand": "Chery",
-"model": "Tiggo (T11)",
-"year": 2010,
-"price": 485000,
-"market_price": 307500,
-"url": "https://auto.ru/cars/used/sale/chery/tiggo/1161174093-6a8ff241/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20761562/5233776ac2de591eef1fa42fd35c6e82/1200x900n",
-"mileage_km": 185000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Павловск",
-"seen_at": "2026-12-13T15:22:35.603345+00:00"
-},
-{
-"ad_id": "autoru_1161180751-8f586d40",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Priora",
-"year": 2013,
-"price": 450000,
-"market_price": 337500,
-"url": "https://auto.ru/cars/used/sale/vaz/2170/1161180751-8f586d40/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20446679/6a1ae05a23763fc3357cb947d5ce4061/1200x900n",
-"mileage_km": 165800,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-13T15:22:35.603328+00:00"
-},
-{
-"ad_id": "autoru_1132997267-3eb0122e",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2114",
-"year": 2010,
-"price": 259000,
-"market_price": 131000,
-"url": "https://auto.ru/cars/used/sale/vaz/2114/1132997267-3eb0122e/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
-"mileage_km": 190000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-13T15:22:35.603314+00:00"
+"seen_at": "2026-12-13T15:33:47.245080+00:00"
 },
 {
 "ad_id": "autoru_1161178835-884b37d0",
@@ -93,7 +45,55 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T15:22:35.603284+00:00"
+"seen_at": "2026-12-13T15:33:47.245046+00:00"
+},
+{
+"ad_id": "autoru_1161178925-dceac715",
+"source": "autoru",
+"brand": "Renault",
+"model": "Logan",
+"year": 2010,
+"price": 485000,
+"market_price": 307500,
+"url": "https://auto.ru/cars/used/sale/renault/logan/1161178925-dceac715/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20761562/5233776ac2de591eef1fa42fd35c6e82/1200x900n",
+"mileage_km": 185000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Павловск",
+"seen_at": "2026-12-13T15:33:47.245032+00:00"
+},
+{
+"ad_id": "autoru_1161180751-8f586d40",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
+"year": 2013,
+"price": 450000,
+"market_price": 337500,
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161180751-8f586d40/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20446679/6a1ae05a23763fc3357cb947d5ce4061/1200x900n",
+"mileage_km": 165800,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-13T15:33:47.244999+00:00"
+},
+{
+"ad_id": "autoru_1132997267-3eb0122e",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2114",
+"year": 2010,
+"price": 259000,
+"market_price": 131000,
+"url": "https://auto.ru/cars/used/sale/vaz/2114/1132997267-3eb0122e/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
+"mileage_km": 190000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-13T15:33:47.244929+00:00"
 },
 {
 "ad_id": "autoru_1161186378-885c91c2",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T15:22:35.603265+00:00"
+"seen_at": "2026-12-13T15:33:47.244889+00:00"
 },
 {
 "ad_id": "autoru_1161188717-6d859ed8",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T15:22:35.603218+00:00"
+"seen_at": "2026-12-13T15:33:47.244796+00:00"
 },
 {
 "ad_id": "autoru_1161195642-b311aa4c",
@@ -141,7 +141,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T15:22:17.534815+00:00"
+"seen_at": "2026-12-13T15:33:26.307232+00:00"
 },
 {
 "ad_id": "autoru_1161199487-846b028b",
@@ -157,7 +157,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-13T15:22:17.534784+00:00"
+"seen_at": "2026-12-13T15:33:26.307202+00:00"
 },
 {
 "ad_id": "autoru_1161201868-059bb630",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T15:22:17.534744+00:00"
+"seen_at": "2026-12-13T15:33:26.307165+00:00"
 },
 {
 "ad_id": "autoru_1161202395-b542fa2a",
