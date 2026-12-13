@@ -6288,5 +6288,35 @@
     "mileage_km": 250000,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/A_MZG2LMRqS1V8q97qFEiBF9elD9G6h5yFwT0dQ2JxcFRXaN0lFdXhW8yYhCu4fuoNN1V6-x1ceQ6qRo/gen272wb.jpg"
+  },
+  "autoru_1161201987-371bc386": {
+    "posted_at": "2026-12-13T14:03:49.698354+00:00",
+    "message_id": 450,
+    "deleted_at": null,
+    "brand": "Lada (ВАЗ)",
+    "model": "Granta",
+    "year": 2025,
+    "price": 930000,
+    "median_price": 1094294.6660255,
+    "median_sample_size": 6,
+    "price_rating": null,
+    "mileage_km": 25800,
+    "owners_display": "1",
+    "image_url": "https://avatars.avto.ru/get-autoru-vos/20446679/abf585f354c600558544a6471288e2df/1200x900n"
+  },
+  "autoru_1161201989-c82811c5": {
+    "posted_at": "2026-12-13T14:03:52.736389+00:00",
+    "message_id": 451,
+    "deleted_at": null,
+    "brand": "Ford",
+    "model": "Focus",
+    "year": 2012,
+    "price": 723000,
+    "median_price": 860790.0,
+    "median_sample_size": 6,
+    "price_rating": null,
+    "mileage_km": 197000,
+    "owners_display": "2",
+    "image_url": "https://avatars.avto.ru/get-autoru-vos/20200701/df317bacc4c3273537d36696d5ea12c6/1200x900n"
   }
 }
