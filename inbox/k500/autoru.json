@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T02:14:59.654251+00:00"
+"seen_at": "2026-12-13T02:26:11.946147+00:00"
 },
 {
 "ad_id": "autoru_1161165274-fb83e3db",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T02:14:59.654234+00:00"
+"seen_at": "2026-12-13T02:26:11.946126+00:00"
 },
 {
 "ad_id": "autoru_1161165805-1531a472",
@@ -40,12 +40,12 @@
 "price": 350000,
 "market_price": 277000,
 "url": "https://auto.ru/cars/used/sale/nissan/primera/1161165805-1531a472/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/baG6mBTaNjSaDbYZvGt7R5U1uj44l01WmxYIOxIAu6LXOwGBhphE3GGqzpmj-QDGmpqKYlltxIZKZAfkIvssRjjZc71SayrupEYHvqldBKEDPWJuciagJ4MVv7clR1IwIXC8U9eU72FbBiP5V9PM8J4ThpwJJBT7eIfNT0BPqG1SbY4/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19816781/hRzZkXDMqMFgXdhmjwiztrRtXMmzDUT5dXtYcYxa1oO5Zx_alVMKg1E7PUNox32XLClt1AZZFcddSF0dlAIovot2OODY6T_FaX6yo6R1jfVkv2-q88j85Dy7r0ok2fIN3BV6pxLU6JS8AJR-uh1DEpusXptqcfKr4y7g9LXpDuoc8ME/1200x900n",
 "mileage_km": 295000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T02:14:59.654221+00:00"
+"seen_at": "2026-12-13T02:26:11.946112+00:00"
 },
 {
 "ad_id": "autoru_1161173071-153ce371",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T02:14:59.654195+00:00"
+"seen_at": "2026-12-13T02:26:11.946082+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -77,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-13T02:14:59.654182+00:00"
+"seen_at": "2026-12-13T02:26:11.946066+00:00"
 },
 {
 "ad_id": "autoru_1161178835-884b37d0",
@@ -93,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T02:14:59.654151+00:00"
+"seen_at": "2026-12-13T02:26:11.946020+00:00"
 },
 {
 "ad_id": "autoru_1161178925-dceac715",
@@ -109,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-13T02:14:59.654119+00:00"
+"seen_at": "2026-12-13T02:26:11.945923+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -125,23 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T02:14:42.880894+00:00"
-},
-{
-"ad_id": "autoru_1161195642-b311aa4c",
-"source": "autoru",
-"brand": "Daewoo",
-"model": "Matiz",
-"year": 2011,
-"price": 150000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/daewoo/matiz/1161195642-b311aa4c/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/15611445/c5d9f40c21c722dc696c344fd9dcba5c/1200x900n",
-"mileage_km": 187000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-13T02:14:42.880870+00:00"
+"seen_at": "2026-12-13T02:25:53.461541+00:00"
 },
 {
 "ad_id": "autoru_1161186378-885c91c2",
@@ -157,7 +141,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T02:14:42.880853+00:00"
+"seen_at": "2026-12-13T02:25:53.461525+00:00"
 },
 {
 "ad_id": "autoru_1161188717-6d859ed8",
@@ -173,7 +157,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T02:14:42.880809+00:00"
+"seen_at": "2026-12-13T02:25:53.461501+00:00"
+},
+{
+"ad_id": "autoru_1161195642-b311aa4c",
+"source": "autoru",
+"brand": "Daewoo",
+"model": "Matiz",
+"year": 2011,
+"price": 150000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/daewoo/matiz/1161195642-b311aa4c/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/15611445/c5d9f40c21c722dc696c344fd9dcba5c/1200x900n",
+"mileage_km": 187000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-13T02:25:53.461453+00:00"
 },
 {
 "ad_id": "autoru_1161194263-3099142a",
