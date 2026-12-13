@@ -6142,7 +6142,7 @@
   "autoru_1161125896-962a70a1": {
     "posted_at": "2026-12-10T14:14:20.674619+00:00",
     "message_id": 440,
-    "deleted_at": null,
+    "deleted_at": "2026-12-13T14:16:34.037004+00:00",
     "brand": "MG",
     "model": "5",
     "year": 2023,
@@ -6318,5 +6318,20 @@
     "mileage_km": 197000,
     "owners_display": "2",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/20200701/df317bacc4c3273537d36696d5ea12c6/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/skoda/octavia/635306863.html": {
+    "posted_at": "2026-12-13T14:18:40.672612+00:00",
+    "message_id": 452,
+    "deleted_at": null,
+    "brand": "Skoda",
+    "model": "Octavia",
+    "year": 2012,
+    "price": 745000,
+    "median_price": 811107.0975,
+    "median_sample_size": 2267,
+    "price_rating": "отличная цена",
+    "mileage_km": 134000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/RETd0Ls4of4T2bDVy-Yk-zYORQaBGtrqvvD2OB01xX5Rs_KyfHpncixRXPHDNhmt9mo5RWp9umzkVLNS/gen272wb.jpg"
   }
 }
