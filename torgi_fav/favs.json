@@ -9672,7 +9672,7 @@
    "topic": 2920,
    "title": "Лот №101",
    "tried": true,
-   "no_sched_days": 1
+   "no_sched_days": 2
   },
   "tg-17935": {
    "n": 102,
@@ -10214,7 +10214,7 @@
    "topic": 3208,
    "title": "Лот №107",
    "tried": true,
-   "no_sched_days": 1
+   "no_sched_days": 2
   },
   "tg-17683": {
    "n": 108,
@@ -11450,7 +11450,8 @@
    ],
    "vc_lease": [],
    "vc_msg": 3732,
-   "vc_text": "🔎 <b>Проверка по VIN — лот №118</b>\n<code>XTAGFL110MY557035</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 4 (раньше выставлялась 4 раза)\n   • 07.09.2026–07.09.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/aba8b130-e600-4ec3-b866-e2141282b761\">13373</a>\n   • 16.10.2026–16.10.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/ebb94bd2-d5f4-4c9f-b911-cbf4e0ec16d5\">17107</a>\n   • 16.10.2026–16.10.2026 открытый аукцион, торги отменены · <a href=\"https://fedresurs.ru/biddings/1bbfc331-6604-401b-9fcd-84b3a71da1c2\">17088</a>\n   • 25.11.2026–10.03.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/3ebce4d7-bd46-437f-a23f-eb3f1b21ab12\">23273</a>\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>"
+   "vc_text": "🔎 <b>Проверка по VIN — лот №118</b>\n<code>XTAGFL110MY557035</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 4 (раньше выставлялась 4 раза)\n   • 07.09.2026–07.09.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/aba8b130-e600-4ec3-b866-e2141282b761\">13373</a>\n   • 16.10.2026–16.10.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/ebb94bd2-d5f4-4c9f-b911-cbf4e0ec16d5\">17107</a>\n   • 16.10.2026–16.10.2026 открытый аукцион, торги отменены · <a href=\"https://fedresurs.ru/biddings/1bbfc331-6604-401b-9fcd-84b3a71da1c2\">17088</a>\n   • 25.11.2026–10.03.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/3ebce4d7-bd46-437f-a23f-eb3f1b21ab12\">23273</a>\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
+   "no_sched_days": 1
   }
  },
  "offset": 177675437,
@@ -11470,7 +11471,7 @@
   "-1003489771210": "дорогие лоты",
   "-1004451259528": "торги"
  },
- "audit_day": "2026-12-12",
+ "audit_day": "2026-12-13",
  "req_cursor": 67625,
  "ap_day": {
   "date": "2026-12-10",
