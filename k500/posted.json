@@ -11652,7 +11652,7 @@
   "https://auto.drom.ru/voronezh/lada/2109/338309227.html": {
     "posted_at": "2026-12-10T21:15:06.580335+00:00",
     "message_id": 825,
-    "deleted_at": null,
+    "deleted_at": "2026-12-13T21:29:24.989629+00:00",
     "brand": "Лада",
     "model": "2109",
     "year": 1994,
@@ -12008,5 +12008,20 @@
     "mileage_km": 300000,
     "owners_display": "4 и более",
     "image_url": "https://s.auto.drom.ru/photo/v2/1i_P04VW80h3_tYfdb6nvZpjFNbfQ_eWaSB3IP4q9c4enfXaKTy1RMM9ZA0krolrjzOUOEK0XZvAYMPD/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/uaz/3151/638874812.html": {
+    "posted_at": "2026-12-13T21:31:55.652947+00:00",
+    "message_id": 849,
+    "deleted_at": null,
+    "brand": "УАЗ",
+    "model": "3151",
+    "year": 1997,
+    "price": 160000,
+    "median_price": 291003.99999999994,
+    "median_sample_size": 2160,
+    "price_rating": null,
+    "mileage_km": 12000,
+    "owners_display": "2",
+    "image_url": "https://s.auto.drom.ru/photo/v2/1tveslBspANCq7cBkLS0vabKGp7lIijU2Sz58r7R0clKfWmxsOWRlsh02uoshKahjlriJ4IE6Ouv-EfO/gen272wb.jpg"
   }
 }
