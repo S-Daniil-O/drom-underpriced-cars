@@ -13,39 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-13T18:22:58.937903+00:00"
-},
-{
-"ad_id": "autoru_1132997267-3eb0122e",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2114",
-"year": 2010,
-"price": 259000,
-"market_price": 131000,
-"url": "https://auto.ru/cars/used/sale/vaz/2114/1132997267-3eb0122e/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
-"mileage_km": 190000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-13T18:22:58.937870+00:00"
-},
-{
-"ad_id": "autoru_1161186378-885c91c2",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2111",
-"year": 2007,
-"price": 130000,
-"market_price": 97500,
-"url": "https://auto.ru/cars/used/sale/vaz/2111/1161186378-885c91c2/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/5146421/d4b721acd9e2b09cfcc3588dc5dc68d3/1200x900n",
-"mileage_km": 220000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-13T18:22:58.937853+00:00"
+"seen_at": "2026-12-13T18:34:15.982779+00:00"
 },
 {
 "ad_id": "autoru_1161178835-884b37d0",
@@ -61,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T18:22:58.937835+00:00"
+"seen_at": "2026-12-13T18:34:15.982747+00:00"
 },
 {
 "ad_id": "autoru_1161178925-dceac715",
@@ -77,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-13T18:22:58.937812+00:00"
+"seen_at": "2026-12-13T18:34:15.982734+00:00"
 },
 {
 "ad_id": "autoru_1161180751-8f586d40",
@@ -93,7 +61,39 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T18:22:58.937791+00:00"
+"seen_at": "2026-12-13T18:34:15.982715+00:00"
+},
+{
+"ad_id": "autoru_1132997267-3eb0122e",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2114",
+"year": 2010,
+"price": 259000,
+"market_price": 131000,
+"url": "https://auto.ru/cars/used/sale/vaz/2114/1132997267-3eb0122e/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
+"mileage_km": 190000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-13T18:34:15.982697+00:00"
+},
+{
+"ad_id": "autoru_1161186378-885c91c2",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2111",
+"year": 2007,
+"price": 130000,
+"market_price": 97500,
+"url": "https://auto.ru/cars/used/sale/vaz/2111/1161186378-885c91c2/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/5146421/d4b721acd9e2b09cfcc3588dc5dc68d3/1200x900n",
+"mileage_km": 220000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-13T18:34:15.982675+00:00"
 },
 {
 "ad_id": "autoru_1161188717-6d859ed8",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T18:22:58.937748+00:00"
+"seen_at": "2026-12-13T18:34:15.982628+00:00"
 },
 {
 "ad_id": "autoru_1161195642-b311aa4c",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T18:22:38.934885+00:00"
+"seen_at": "2026-12-13T18:33:56.100074+00:00"
 },
 {
 "ad_id": "autoru_1161199487-846b028b",
@@ -141,7 +141,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-13T18:22:38.934856+00:00"
+"seen_at": "2026-12-13T18:33:56.100041+00:00"
 },
 {
 "ad_id": "autoru_1161204029-eb7214bf",
@@ -150,14 +150,14 @@
 "model": "Priora",
 "year": 2012,
 "price": 305000,
-"market_price": null,
+"market_price": 214000,
 "url": "https://auto.ru/cars/used/sale/vaz/2170/1161204029-eb7214bf/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/17711405/e94b6fdf0cad9b20d7550659114e35db/1200x900n",
 "mileage_km": 279920,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-13T18:22:38.934800+00:00"
+"seen_at": "2026-12-13T18:33:56.099980+00:00"
 },
 {
 "ad_id": "autoru_1161173071-153ce371",
