@@ -11993,5 +11993,20 @@
     "mileage_km": 60000,
     "owners_display": null,
     "image_url": "https://s.auto.drom.ru/photo/v2/0PtAJ8cXMz72m3Hzd-SJm-g7xpUNyzJfWQoM0fyjx6D59wF3UkuBxQte09-nO0FxFpUMPYgQ7yCITnyT/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/audi/80/141902430.html": {
+    "posted_at": "2026-12-13T16:31:23.772967+00:00",
+    "message_id": 848,
+    "deleted_at": null,
+    "brand": "Audi",
+    "model": "80",
+    "year": 1991,
+    "price": 140000,
+    "median_price": 258749.99999999997,
+    "median_sample_size": 303,
+    "price_rating": "хорошая цена",
+    "mileage_km": 300000,
+    "owners_display": "4 и более",
+    "image_url": "https://s.auto.drom.ru/photo/v2/1i_P04VW80h3_tYfdb6nvZpjFNbfQ_eWaSB3IP4q9c4enfXaKTy1RMM9ZA0krolrjzOUOEK0XZvAYMPD/gen272wb.jpg"
   }
 }
