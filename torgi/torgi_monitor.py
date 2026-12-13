@@ -2034,7 +2034,7 @@ def tg_via_scan(lid, v):
     ids = list(dict.fromkeys(re.findall(r'/torgi/auto/[a-z0-9_-]+/[a-z0-9_-]+/(\d{1,9})/', r.text)))[:5] if r.ok else []
     for sid in ids:
         d = scan_fav_detail(f"scan-{sid}")
-        if d and re.search(rf"/TradeLot/View/0*{lid[3:]}/?$", d.get("etp_url") or "") and d.get("schedule"):
+        if d and re.fullmatch(rf"https://bankrot\.torggroup\.org/TradeLot/View/0*{int(lid[3:])}/?", d.get("etp_url") or "") and d.get("schedule"):
             log(f"ТоргГрупп {lid}: график взят со Сканлота (scan-{sid})")
             return {**d, "source": "ТоргГрупп", "url": f"{TG_BASE}/TradeLot/View/{lid[3:]}", "requests": None}
     return None
