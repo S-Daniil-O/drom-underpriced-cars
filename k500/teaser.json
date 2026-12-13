@@ -4127,13 +4127,6 @@
     "vk_post_id": 428,
     "vk_deleted_at": null
   },
-  "https://auto.drom.ru/voronezh/volkswagen/passat/652559718.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-10T21:30:25.419477+00:00"
-  },
   "https://auto.drom.ru/voronezh/lada/2106/933089847.html": {
     "posted_at": "2026-12-11T03:14:58.476186+00:00",
     "message_id": 582,
@@ -4347,5 +4340,12 @@
     "checked_at": "2026-12-13T11:32:04.475548+00:00",
     "vk_post_id": 448,
     "vk_deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/volkswagen/passat/652559718.html": {
+    "posted_at": null,
+    "message_id": null,
+    "deleted_at": null,
+    "rejected": true,
+    "checked_at": "2026-12-13T21:47:04.236144+00:00"
   }
 }
