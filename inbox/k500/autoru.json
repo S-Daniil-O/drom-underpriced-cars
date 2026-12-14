@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T06:56:20.418519+00:00"
+"seen_at": "2026-12-14T07:07:35.236898+00:00"
 },
 {
 "ad_id": "autoru_1161178925-dceac715",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-14T06:56:20.418505+00:00"
+"seen_at": "2026-12-14T07:07:35.236884+00:00"
 },
 {
 "ad_id": "autoru_1161195642-b311aa4c",
@@ -45,39 +45,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T06:56:20.418456+00:00"
-},
-{
-"ad_id": "autoru_1161204029-eb7214bf",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Priora",
-"year": 2012,
-"price": 305000,
-"market_price": 205500,
-"url": "https://auto.ru/cars/used/sale/vaz/2170/1161204029-eb7214bf/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17711405/e94b6fdf0cad9b20d7550659114e35db/1200x900n",
-"mileage_km": 279920,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-14T06:56:06.683806+00:00"
+"seen_at": "2026-12-14T07:07:35.236833+00:00"
 },
 {
 "ad_id": "autoru_1161199487-846b028b",
 "source": "autoru",
-"brand": "Daewoo",
-"model": "Matiz",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
 "year": 2010,
 "price": 330000,
 "market_price": 173000,
-"url": "https://auto.ru/cars/used/sale/daewoo/matiz/1161204073-412b1804/",
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161199487-846b028b/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/20793990/f5a0e2f55226b309dc8ad280c8de6964/1200x900n",
 "mileage_km": 219000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-14T06:56:06.683792+00:00"
+"seen_at": "2026-12-14T07:07:15.348906+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -93,7 +77,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T06:56:06.683747+00:00"
+"seen_at": "2026-12-14T07:07:15.348887+00:00"
+},
+{
+"ad_id": "autoru_1161204029-eb7214bf",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
+"year": 2012,
+"price": 305000,
+"market_price": 205500,
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161204029-eb7214bf/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17711405/e94b6fdf0cad9b20d7550659114e35db/1200x900n",
+"mileage_km": 279920,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-14T07:07:15.348840+00:00"
 },
 {
 "ad_id": "autoru_1161180751-8f586d40",
