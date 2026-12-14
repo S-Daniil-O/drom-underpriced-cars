@@ -32,7 +32,7 @@ def kind(s):
         return "ошибка защищённого соединения (сертификат) — проверьте интернет на iMac, возможна подмена"
     if k == "antibot":
         return ("закрылась проверкой браузера (DDoS-Guard) — в браузере открывается, а программе не отдаёт данные. "
-                "Обходить защиту не будем; по «Моим лотам» бот работает по последнему известному графику")
+                "Обходить защиту не будем; в «Моих лотах» такие лоты берутся со Сканлота по VIN")
     if k == "parse":
         return "открывается, но карточки лотов не читаются — похоже, изменила сайт"
     if k == "timeout":
@@ -79,6 +79,12 @@ def main():
             if s.get("ok") and s.get("kind") == "tls":
                 problems.append(f"⚠️ {label}: площадка {src} ответила не с первого раза — была {kind(s)}")
             elif not s.get("ok"):
+                key = f"{folder}|{src}|antibot"
+                if s.get("kind") == "antibot":   # постоянная блокировка — напоминать раз в неделю, не каждый день
+                    last = mem.setdefault("chronic", {}).get(key, "")
+                    if last and last > (now_msk() - timedelta(days=7)).strftime("%Y-%m-%d"):
+                        continue
+                    mem["chronic"][key] = today
                 problems.append(f"❌ {label}: площадка {src} {kind(s)}")
             elif isinstance(prev.get(src), int) and prev[src] >= 50 and s.get("count", 0) < prev[src] / 2:
                 problems.append(f"⚠️ {label}: с площадки {src} пришло {s.get('count')} лотов, в прошлый раз {prev[src]} — "

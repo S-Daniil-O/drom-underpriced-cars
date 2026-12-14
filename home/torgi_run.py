@@ -12,6 +12,7 @@
 Запуск: python torgi_run.py [--dry-run]  (--dry-run: собрать, но не отправлять)
 """
 import fcntl
+import json
 import os
 import shutil
 import subprocess
@@ -128,6 +129,38 @@ def main():
         log("очередь не изменилась")
     lock.close()
 
+    run_lux(env)
+
+    # «Торги Сканлот» — после отправки остальных каналов: сверка цен с Дромом для тысяч лотов
+    # бывает долгой и не должна задерживать основной канал, «горящие» и НИС.
+    # Сканлот временно не отвечает — повторяем через SCAN_RETRY_MIN минут (до SCAN_TRIES раз)
+    for attempt in range(1, SCAN_TRIES + 1):
+        run_scan(env)
+        if source_ok(QUEUE_SCAN, "Сканлот"):
+            break
+        if attempt < SCAN_TRIES:
+            log(f"Сканлот не ответил — повтор через {SCAN_RETRY_MIN} мин (попытка {attempt + 1} из {SCAN_TRIES})")
+            time.sleep(SCAN_RETRY_MIN * 60)
+    if not source_ok(QUEUE_LUX, "Сканлот") and source_ok(QUEUE_SCAN, "Сканлот"):
+        log("«дорогие лоты»: Сканлот снова отвечает — собираю ещё раз")
+        run_lux(env)
+
+
+SCAN_TRIES = 3
+SCAN_RETRY_MIN = 40
+
+
+def source_ok(queue, name):
+    """Площадка в отчёте сбора (status.json) ответила; нет отчёта — считаем, что всё в порядке."""
+    try:
+        with open(os.path.join(queue, "status.json")) as f:
+            s = json.load(f).get("sources", {}).get(name)
+    except (OSError, ValueError):
+        return True
+    return not isinstance(s, dict) or bool(s.get("ok"))
+
+
+def run_lux(env):
     # «Дорогие лоты» — после отправки основных каналов; сбой здесь ничего больше не задевает
     try:
         try:
@@ -157,8 +190,8 @@ def main():
     except Exception as e:  # noqa: BLE001
         log(f"«дорогие лоты» не собраны: {type(e).__name__}: {e}")
 
-    # «Торги Сканлот» — после отправки остальных каналов: сверка цен с Дромом для тысяч лотов
-    # бывает долгой и не должна задерживать основной канал, «горящие» и НИС.
+
+def run_scan(env):
     # Сканлот: те же правила, что для НИС, публикуется в «ТОРГИ» и «Крайние предложения»
     shutil.rmtree(QUEUE_SCAN, ignore_errors=True)
     shutil.rmtree(QUEUE_SCAN_HOT, ignore_errors=True)
@@ -182,6 +215,7 @@ def main():
         log("очередь «Торги Сканлот» отправлена в ветку inbox → GitHub опубликует")
     else:
         log("очередь «Торги Сканлот» не изменилась")
+    lock.close()
 
 
 if __name__ == "__main__":
