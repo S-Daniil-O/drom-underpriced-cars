@@ -2528,7 +2528,8 @@
     2881,
     3220,
     3428,
-    3748
+    3748,
+    3774
    ],
    "topic": 1034,
    "title": "Chevrolet Niva, 2012 · мин 180 т.р. · до 27.01 · №38",
@@ -2646,7 +2647,8 @@
      "url": "https://fedresurs.ru/biddings/67ab731c-5774-4881-9297-558cd7fbea5b"
     }
    ],
-   "vc_lease": []
+   "vc_lease": [],
+   "hit_target": true
   },
   "tg-22196": {
    "n": 39,
@@ -11570,7 +11572,8 @@
    "head": 3773,
    "msgs": [],
    "topic": 3771,
-   "title": "Volkswagen Touareg, 2010 · №119"
+   "title": "Volkswagen Touareg, 2010 · №119",
+   "tried": true
   }
  },
  "offset": 177675471,
