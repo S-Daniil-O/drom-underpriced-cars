@@ -6378,5 +6378,20 @@
     "mileage_km": null,
     "owners_display": null,
     "image_url": "https://s.auto.drom.ru/photo/v2/AGKH2W8nXAGJcxhLUcAj38KFTLwk3QymCMNXuS4rzBPPu-cXiw-PV1Y9EwHba_W8kNyZEb6RrdTKm3F5/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/chevrolet/cruze/878450845.html": {
+    "posted_at": "2026-12-14T17:54:19.653384+00:00",
+    "message_id": 456,
+    "deleted_at": null,
+    "brand": "Chevrolet",
+    "model": "Cruze",
+    "year": 2012,
+    "price": 590000,
+    "median_price": 742000.0,
+    "median_sample_size": 2307,
+    "price_rating": "отличная цена",
+    "mileage_km": 116000,
+    "owners_display": "2",
+    "image_url": "https://s.auto.drom.ru/photo/v2/wG-Sc79abZ9HKSjL7_1N1MVgncG1m8BC56cugafwItVl7nE_qADq7sA_JhpCvO5s7Hh2FXdfa5OhM0KR/gen272wb.jpg"
   }
 }
