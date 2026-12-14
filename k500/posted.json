@@ -12038,5 +12038,20 @@
     "mileage_km": 85000,
     "owners_display": "1",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/hyundai/i20/238598080.html": {
+    "posted_at": "2026-12-14T01:02:25.654312+00:00",
+    "message_id": 851,
+    "deleted_at": null,
+    "brand": "Hyundai",
+    "model": "i20",
+    "year": 2010,
+    "price": 380000,
+    "median_price": 450000.0,
+    "median_sample_size": 2181,
+    "price_rating": "нормальная цена",
+    "mileage_km": 316444,
+    "owners_display": null,
+    "image_url": "https://s31.auto.drom.ru/photo/v2/D_J1J8swJPBoc7OZ0o_8KwmS2a_TZuQwR_zK5uTULL4iGtdzQ8Ri8XVbwdU-JN1Lk27WybojwEY0Jw8L/gen272wb.jpg"
   }
 }
