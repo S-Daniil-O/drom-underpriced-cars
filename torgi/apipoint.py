@@ -1,6 +1,6 @@
 """Платная проверка автомобиля по VIN через apipoint.ru (токен — секрет APIPOINT_TOKEN).
 
-Два запроса на лот (по VIN и по госномеру, ~36 ₽): пробег и его история, техосмотры, ДТП,
+Запросы на лот: по VIN, по госномеру и, если номера нет в лоте, госномер по VIN (39–45 ₽): пробег и его история, техосмотры, ДТП,
 владельцы, залог, прошлые объявления о продаже и их фото. Разбор — в facts(), текст — в text().
 """
 import html
@@ -12,12 +12,16 @@ from datetime import datetime
 import requests
 
 URL = "https://apipoint.ru/api/call"
-# Отчёт «как у Дрома»: всё по VIN одним запросом (25,70 ₽), потом по госномеру (9,90 ₽).
+# Отчёт «как у Дрома»: всё по VIN одним запросом (28,70 ₽), потом по госномеру (9,90 ₽);
+# госномера нигде нет — сначала узнаём его по VIN (vin2number, 6 ₽).
+# zalogvin — реестр залогов с банком и датой (вместо zalog: тот отдаёт только да/нет и часто пусто);
+# eaistobyvinorgosnum — техосмотры с пробегом (вместо eaisto). dtp — кэш apipoint: «нет» в нём не значит, что ДТП не было.
 # api — владельцы с регионами, ПТС, номер двигателя, ограничения и ДТП (формат описан, в отличие от gai);
 # vindecode — расшифровка; elpts — электронный ПТС. Лизинг — бесплатно с iMac (vin_check, Федресурс).
 # Убраны по решению владельца (12.2026): gost, fedresurs, notary, customs, utilization — их разбор оставлен,
 # вернуть источник = дописать его сюда.
-SOURCES = "probeg,probeg2,eaisto,dtp,gibddhistory,zalog,offerbyvin,pic,api,vindecode,elpts"
+SOURCES = "probeg,probeg2,eaistobyvinorgosnum,dtp,gibddhistory,zalogvin,offerbyvin,pic,api,vindecode,elpts"
+NUMBER_SOURCE = "vin2number"
 PLATE_SOURCES = "taxi,carshering,nomerogram,offerbygosnum"     # по госномеру: такси, каршеринг, фото, объявления
 PLATE = re.compile(r"[АВЕКМНОРСТУХ]\d{3}[АВЕКМНОРСТУХ]{2}\d{2,3}")
 _LAT = str.maketrans("ABEKMHOPCTYX", "АВЕКМНОРСТУХ")
@@ -67,6 +71,8 @@ def call(vin, sources=SOURCES, plate=None):
         if not token() or not VIN.fullmatch(vin or ""):
             return None
         body = {"sources": sources, "vin": vin}
+        if "eaistobyvinorgosnum" in sources:
+            body["cache"] = "false"      # по умолчанию ищет только в кэше, а нужны свежие техосмотры
     r = requests.post(URL, json=body, timeout=240,
                       headers={"Authorization": f"Bearer {token()}", "Accept": "application/json"})
     if r.status_code != 200:
@@ -214,7 +220,9 @@ def facts(d):
                 hist.append((dt, km, str(r.get("SourceName") or "")[:30]))
 
     def eaisto():
-        res = _src(d, "eaisto").get("result")
+        res = _src(d, "eaistobyvinorgosnum").get("result") or _src(d, "eaisto").get("result")
+        if res is None:
+            res = _src(d, "eaistobyvinorgosnum").get("result")
         f["to_known"] = isinstance(res, list) or (isinstance(res, dict) and isinstance(res.get("eaisto"), list))
         for r in _list(res, "eaisto"):
             dt = _date(r.get("date") or r.get("datestring"))
@@ -288,7 +296,7 @@ def facts(d):
             f["restrictions"] = True     # номер ИП в ответе — значит, запрет есть
 
     for name, fn in (("пробег", probeg), ("история пробега", probeg2), ("техосмотры", eaisto), ("объявления", offers),
-                     ("ДТП", dtp), ("ГИБДД", gibdd), ("залог", zalog), ("фото", pic), ("ограничения", gai)):
+                     ("ДТП", dtp), ("ГИБДД", gibdd), ("залог", zalog), ("реестр залогов ФНП", lambda: _zalogvin(d, f)), ("фото", pic), ("ограничения", gai)):
         _part(name, fn, f)
     for name, fn in (("ГИБДД (api)", _api), ("реестр залогов", _notary), ("лизинг", _fedresurs), ("расшифровка", _vindecode),
                      ("отзывные", _gost), ("утильсбор", _utilization), ("таможня", _customs), ("ЭПТС", _elpts)):
@@ -381,6 +389,37 @@ def asof_text(dt):
 def _isodate(x):
     m = re.search(r"(\d{4})-(\d\d)-(\d\d)", str(x or ""))
     return datetime(int(m.group(1)), int(m.group(2)), int(m.group(3))) if m else None
+
+
+def _zalogvin(d, f):
+    """Реестр залогов ФНП: залогодержатель, дата, номер. Пустой список при завершённом запросе = залога нет.
+    Залогодатель в отчёт не попадает — это личные данные владельца."""
+    src = _src(d, "zalogvin")
+    rows = src.get("result")
+    if not isinstance(rows, list):
+        return
+    for z in rows:
+        if isinstance(z, dict):
+            f["pledges"].append({"date": _date(z.get("Date")) or _isodate(z.get("Date")), "pledgee": str(z.get("Pledgee") or "")[:120],
+                                 "number": str(z.get("Number") or "")[:40], "removed": bool(z.get("StopDate") or z.get("StopNumber"))})
+    if rows or str(src.get("status") or "").lower() in ("completed", "ok", "200"):
+        f["zalog"] = any(not p["removed"] for p in f["pledges"])
+
+
+def number_by_vin(d):
+    """Ответ vin2number → госномер или пустая строка."""
+    res = _src(d, NUMBER_SOURCE).get("result")
+    return norm_plate(res.get("gosnomer")) if isinstance(res, dict) else ""
+
+
+def add_cost(f, d):
+    """Следующий платный запрос той же проверки: сумма списаний и свежий остаток."""
+    try:
+        f["price"] = f"{float(f.get('price') or 0) + float(d.get('price') or 0):.2f}"
+    except (TypeError, ValueError):
+        pass
+    if d.get("balance") is not None:
+        f["balance"] = d["balance"]
 
 
 def _notary(d, f, hist):
@@ -525,7 +564,7 @@ def text(v, f):
     elif f.get("dtp_has"):
         lines.append("💥 <b>ДТП есть</b>, подробностей источник не дал")
     elif f["dtp_known"]:
-        lines.append(("⚠️" if is_old(f["dtp_asof"]) else "✅") + " ДТП в ответе источника нет" + asof_text(f["dtp_asof"]))
+        lines.append("⚠️ ДТП не найдены, но база источника неполная" + asof_text(f["dtp_asof"]) + " — проверьте на гибдд.рф")
     else:
         lines.append("❔ ДТП: источник не ответил — проверьте на гибдд.рф")
     if f["owners"]:
@@ -571,7 +610,7 @@ def text(v, f):
             lines.append(f"  • <a href=\"{e(o['url'])}\">{s}</a>" if o["url"] else f"  • {s}")
     lines.append("")
     paid = str(f.get("price") or "")
-    lines.append("Источник: apipoint.ru" + (" (повторно из истории, бесплатно)" if paid in ("0", "0.00") else f", запрос {e(paid)} ₽" if paid else ""))
+    lines.append("Источник: apipoint.ru" + (" (повторно из истории, бесплатно)" if paid in ("0", "0.00") else f", списано {e(paid)} ₽" if paid else ""))
     return "\n".join(lines)[:4000]
 
 

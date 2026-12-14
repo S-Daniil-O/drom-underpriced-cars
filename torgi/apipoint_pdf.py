@@ -200,8 +200,7 @@ def build(v, f, lot_url=None):
     if f.get("leasing"):
         rows.append((f"Лизинг: записей {len(f['leasing'])}", "warn"))
     rows.append((f"Обнаружено ДТП: {len(f['dtp'])}", "bad") if f["dtp"] else ("ДТП есть, подробностей источник не дал", "bad") if f.get("dtp_has")
-                else ("ДТП не обнаружено" + apipoint.asof_text(f.get("dtp_asof")),
-                      "warn" if apipoint.is_old(f.get("dtp_asof")) else "ok") if f["dtp_known"]
+                else ("ДТП не найдены, но база неполная: проверьте на гибдд.рф", "warn") if f["dtp_known"]
                 else ("ДТП не проверены: источник не ответил", "warn"))
     if f.get("taxi") is not None:
         rows.append(("Использовался в такси", "bad") if f["taxi"]["found"] else ("Лицензий такси не обнаружено", "ok"))
@@ -275,7 +274,7 @@ def build(v, f, lot_url=None):
     if f["zalog"] is True or active_pledges:
         out.append(status("Автомобиль в залоге", "bad"))
         for z in active_pledges[:4]:
-            out.append(P(f"Дата: {e(_d(z['date']))} · Залогодержатель: <b>{e(z['pledgee'] or '?')}</b>"))
+            out.append(P(f"Дата: {e(_d(z['date']))} · Залогодержатель: <b>{e(z['pledgee'] or '?')}</b>" + (f" · № {e(z['number'])}" if z.get("number") else "")))
         out.append(NOTE("У банкротных лотов залог обычно снимается после торгов — уточните у организатора."))
     elif f["zalog"] is False:
         out.append(status("Не в залоге", "ok"))
@@ -303,7 +302,7 @@ def build(v, f, lot_url=None):
     elif f.get("dtp_has"):
         out.append(status("ДТП есть, подробностей источник не дал", "bad"))
     elif f["dtp_known"]:
-        out.append(status("ДТП не обнаружено" + apipoint.asof_text(f.get("dtp_asof")), "warn" if apipoint.is_old(f.get("dtp_asof")) else "ok"))
+        out.append(status("ДТП не найдены, но база источника неполная" + apipoint.asof_text(f.get("dtp_asof")), "warn"))
     else:
         out.append(status("ДТП не проверены: источник не ответил", "warn"))
     if not f["dtp"]:

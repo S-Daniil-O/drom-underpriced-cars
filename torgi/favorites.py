@@ -272,13 +272,13 @@ def kb(*rows):
 
 
 def kb_main(n):
-    return kb([("🔎 Отчёт по VIN, PDF (~36 ₽)", f"vin:{n}")],
+    return kb([("🔎 Отчёт по VIN, PDF (39–45 ₽)", f"vin:{n}")],
               [("🔓 Ограничения и залог — бесплатно на сайтах", f"restrict:{n}")],
               [("🗑 Удалить лот", f"del:{n}")])
 
 
 def kb_vin(n, again=False):
-    return kb([("✅ " + ("Да, проверить ещё раз" if again else "Да, проверить") + " (~36 ₽)", f"vinok:{n}"), ("Отмена", f"no:{n}")])
+    return kb([("✅ " + ("Да, проверить ещё раз" if again else "Да, проверить") + " (39–45 ₽)", f"vinok:{n}"), ("Отмена", f"no:{n}")])
 
 
 
@@ -415,7 +415,7 @@ def handle_button(st, q, allowed):
         if not r.get("ok"):
             log(f"кнопка VIN лота №{n}: подтверждение не показалось ({r.get('description')})")
         tg("answerCallbackQuery", callback_query_id=q["id"], show_alert="true",
-           text=("Лот уже проверялся. " if v.get("ap_ok") else "") + "Нажмите под карточкой «✅ Да, проверить», чтобы запустить проверку (~36 ₽).")
+           text=("Лот уже проверялся. " if v.get("ap_ok") else "") + "Нажмите под карточкой «✅ Да, проверить», чтобы запустить проверку (39–45 ₽).")
     elif m.group(1) == "vinok":
         tg("editMessageReplyMarkup", chat_id=origin, message_id=msg.get("message_id"), reply_markup=kb_main(n))
         tg("answerCallbackQuery", callback_query_id=q["id"], text=f"Проверяю лот №{n} по VIN, это до 3 минут…")
@@ -461,11 +461,11 @@ def handle_button(st, q, allowed):
 def add_buttons(st):
     """Кнопки на карточках лотов — добавить недостающие и обновить до последнего набора."""
     for v in st.d["lots"].values():
-        if v.get("removed") or v.get("btn") == 5 or (v.get("btn") and v.get("ended")):
+        if v.get("removed") or v.get("btn") == 6 or (v.get("btn") and v.get("ended")):
             continue
         first = not v.get("btn")
         r = tg("editMessageReplyMarkup", chat_id=home(v), message_id=v["card"], reply_markup=kb_main(v["n"]))
-        v["btn"] = 5           # 5 — цена отчёта по VIN ~36 ₽ (было ~11 ₽); 4 — «Ограничения и залог»
+        v["btn"] = 6           # 6 — цена отчёта по VIN 39–45 ₽; 4 — «Ограничения и залог»
         st.dirty = True
         # у карточек из пересланных постов следом идёт строка «МОЙ ЛОТ»
         if first and (v.get("vin") or v.get("forwarded") or not str(v.get("name", "")).startswith("http")):
@@ -584,7 +584,7 @@ def create_lot(st, lid, name=None, vin=None, target=None, end=None, copy_from=No
         return None
     st.d["lots"][lid] = {"n": n, "url": url, "name": name, "vin": vin, "target": target, "card": card,
                          "added": now_msk().strftime("%Y-%m-%dT%H:%M"), "end": end, "sent": {},
-                         "btn": 5, "head": head_id, "msgs": [],
+                         "btn": 6, "head": head_id, "msgs": [],
                          "topic": draft.get("topic"), "title": draft.get("title")}
     st.dirty = True
     return n
@@ -1096,8 +1096,8 @@ def update_vincheck(st, lid, v, res):
     st.dirty = True
 
 
-AP_PER_DAY = 15        # предел платных проверок в сутки (~36 ₽ каждая) — защита от случайных нажатий
-AP_COST = 36           # ₽ за одну проверку лота (по VIN + по госномеру)
+AP_PER_DAY = 15        # предел платных проверок в сутки (39–45 ₽ каждая) — защита от случайных нажатий
+AP_COST = 45           # ₽ за одну проверку лота, самое большее (VIN + поиск госномера + по госномеру)
 AP_LOW_BALANCE = 3 * AP_COST  # предупредить владельца, когда на счёте apipoint меньше
 
 
@@ -1194,19 +1194,32 @@ def apipoint_one(st, v):
     # второй запрос — по госномеру (из текста лота или из техосмотров): такси, каршеринг, фото, объявления
     # номер из ответов по VIN (техосмотры, фото) надёжнее номера из текста объявления — берём его первым
     plate = apipoint.norm_plate(f.get("plate")) or apipoint.norm_plate(v.get("plate"))
+    counted = [paid]             # VIN взят из истории бесплатно — первый платный запрос после него считаем отдельной проверкой
+
+    def extra(sources, **kw):
+        """Дополнительный запрос той же проверки: сначала бесплатная история, потом платный (в пределах дневного лимита)."""
+        try:
+            r = apipoint.history(kw.get("vin"), sources, plate=kw.get("plate"))
+            if r or not (counted[0] or cnt["n"] < AP_PER_DAY):
+                return r
+            if not counted[0]:
+                counted[0] = True
+                cnt["n"] += 1
+                st.dirty = True
+                st.save()
+            r = apipoint.call(kw.get("vin"), sources, plate=kw.get("plate"))
+            if r:
+                apipoint.add_cost(f, r)
+            return r
+        except (requests.RequestException, ValueError) as e:
+            log(f"apipoint {sources}, лот №{v['n']}: {str(e)[:120]}")
+            return None
+
+    if not plate:                # номера нет ни в лоте, ни в ответах — узнать по VIN
+        plate = apipoint.number_by_vin(extra(apipoint.NUMBER_SOURCE, vin=v["vin"]) or {})
     if plate:
         f["plate"] = plate
-        dp = None
-        try:
-            dp = apipoint.history(None, apipoint.PLATE_SOURCES, plate=plate)
-            if not dp and (paid or cnt["n"] < AP_PER_DAY):
-                if not paid:     # VIN взят из истории бесплатно — платный запрос по номеру считаем отдельно
-                    cnt["n"] += 1
-                    st.dirty = True
-                    st.save()
-                dp = apipoint.call(None, apipoint.PLATE_SOURCES, plate=plate)
-        except (requests.RequestException, ValueError) as e:
-            log(f"apipoint по госномеру, лот №{v['n']}: {str(e)[:120]}")
+        dp = extra(apipoint.PLATE_SOURCES, plate=plate)
         if dp:
             try:
                 apipoint.plate_facts(dp, f)
