@@ -442,8 +442,20 @@ def mets_start_price(lot):
     m = re.search(r"Количество заявок:?\s*(\d+)", t)
     if m:
         lot["requests"] = int(m.group(1))
-    m = re.search(r"(Продано!|Торги завершены|Торги отменены|Торги приостановлены|Торги не состоялись|"
-                  r"Торги признаны несостоявшимися|Подведение итогов|Обработка заявок|Пр[иё]ём заявок завершен)", t)
+    status_re = (r"(Продано!|Торги завершены|Торги отменены|Торги приостановлены|Торги не состоялись|"
+                 r"Торги признаны несостоявшимися|Подведение итогов|Обработка заявок|Пр[иё]ём заявок завершен|"
+                 r"Торги в стадии [а-яё]+(?: [а-яё]+)?(?: заявок| торгов)?)")
+    # на странице торгов с несколькими лотами есть общая таблица «Номер лота … Статус» — статус берём
+    # только из строки своего лота (иначе подхватывался статус лота №1, например «Торги завершены»)
+    num = (re.search(r"-(\d+)$", lot["url"].rstrip("/")) or [None, "1"])[1]
+    tbl = t.find("Номер лота Наименование Описание Цена, руб Статус")
+    if tbl >= 0:
+        row = re.search(rf"Лот №{num}\s(.*?)(?=\sЛот №\d|$)", t[tbl:], re.S)
+        m = re.search(status_re, row.group(1)) if row else None
+        t = t[:tbl]               # остальное — чужие лоты
+    else:
+        m = None
+    m = m or re.search(status_re, t)
     if m:
         lot["status"] = m.group(1).rstrip("!")
 
@@ -2210,7 +2222,9 @@ def fav_lots(favs_path, out_path):
     img_dir = Path(out_path).parent / "img"
     shutil.rmtree(img_dir, ignore_errors=True)
     for lid, v in favs.items():
-        if v.get("ended"):
+        # закрытый по статусу площадки, а график ещё идёт — перепроверяем: статус мог быть прочитан ошибочно
+        recheck = lid.startswith("mets-") and v.get("closed_status") and not v.get("removed") and (v.get("end") or "") > time.strftime("%Y-%m-%dT%H:%M")
+        if v.get("ended") and not recheck:
             continue
         try:
             d = fav_fetch(lid, v, img_dir)

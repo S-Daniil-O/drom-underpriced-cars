@@ -1672,11 +1672,31 @@ def update_fresh(st, v, fr, sched, now):
     st.dirty = True
 
 
+def reopen(st, v, status):
+    """Лот закрыли по статусу площадки, а он идёт дальше (статус был прочитан ошибочно) — вернуть в работу."""
+    old = v.pop("closed_status", None)
+    v["ended"] = False
+    v.pop("ask_bought", None)
+    if FORUM and v.get("topic") and v.pop("closed", None):
+        tg("reopenForumTopic", chat_id=FORUM, message_thread_id=v["topic"])
+    r = tg("sendMessage", text=f"♻️ Лот №{v['n']} снова отслеживается: статус «{old}» был ошибочным, "
+                               f"на площадке сейчас «{status or 'идёт приём заявок'}».", **place(v))
+    if r.get("ok"):
+        v.setdefault("msgs", []).append(r["result"]["message_id"])
+    st.dirty = True
+    log(f"лот №{v['n']}: возвращён в работу (был закрыт по статусу «{old}»)")
+    update_topic(st, v)
+
+
 def check(st, live, img_dir):
     now = now_msk()
     for lid, v in st.d["lots"].items():
         if v.get("ended"):
-            continue
+            i = live.get(lid) or {}
+            if not (lid.startswith("mets-") and v.get("closed_status") and not v.get("removed") and not v.get("bought") and i.get("schedule")
+                    and not i.get("closed") and not tm.lot_state(i.get("status"))):
+                continue
+            reopen(st, v, i.get("status"))
         info = live.get(lid) or {}
         photos_dir = img_dir
         need_more = (not info.get("schedule") or not has_name(v) or (not v.get("photos_done") and not info.get("photos"))
