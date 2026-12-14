@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T17:36:54.630283+00:00"
+"seen_at": "2026-12-14T17:48:12.057819+00:00"
 },
 {
 "ad_id": "autoru_1161188717-6d859ed8",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T17:36:54.630257+00:00"
+"seen_at": "2026-12-14T17:48:12.057794+00:00"
 },
 {
 "ad_id": "autoru_1161195642-b311aa4c",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T17:36:54.630228+00:00"
+"seen_at": "2026-12-14T17:48:12.057765+00:00"
 },
 {
 "ad_id": "autoru_1161199487-846b028b",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-14T17:36:54.630186+00:00"
+"seen_at": "2026-12-14T17:48:12.057726+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -77,23 +77,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T17:36:54.630138+00:00"
+"seen_at": "2026-12-14T17:48:12.057680+00:00"
 },
 {
 "ad_id": "autoru_1161209393-b30ca506",
 "source": "autoru",
-"brand": "Kia",
-"model": "Spectra",
+"brand": "Lada (ВАЗ)",
+"model": "2110",
 "year": 2008,
 "price": 290000,
 "market_price": 240000,
-"url": "https://auto.ru/cars/used/sale/kia/spectra/1161209393-b30ca506/",
+"url": "https://auto.ru/cars/used/sale/vaz/2110/1161203497-62a12585/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/6054036/25312e92bc601804f3b2add52d18b902/1200x900n",
 "mileage_km": 216000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T17:36:37.661641+00:00"
+"seen_at": "2026-12-14T17:47:51.740257+00:00"
 },
 {
 "ad_id": "autoru_1161214931-0a22859f",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Селявное",
-"seen_at": "2026-12-14T17:36:37.661598+00:00"
+"seen_at": "2026-12-14T17:47:51.740210+00:00"
 },
 {
 "ad_id": "autoru_1161218496-c2c738a0",
@@ -174,21 +174,5 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-14T13:41:38.079550+00:00"
-},
-{
-"ad_id": "autoru_1161178925-dceac715",
-"source": "autoru",
-"brand": "Renault",
-"model": "Logan",
-"year": 2010,
-"price": 485000,
-"market_price": 307500,
-"url": "https://auto.ru/cars/used/sale/renault/logan/1161178925-dceac715/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20761562/5233776ac2de591eef1fa42fd35c6e82/1200x900n",
-"mileage_km": 185000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Павловск",
-"seen_at": "2026-12-14T11:37:49.079263+00:00"
 }
 ]
