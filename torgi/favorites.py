@@ -1693,9 +1693,13 @@ def check(st, live, img_dir):
     for lid, v in st.d["lots"].items():
         if v.get("ended"):
             i = live.get(lid) or {}
-            if not (lid.startswith("mets-") and v.get("closed_status") and not v.get("removed") and not v.get("bought") and i.get("schedule")
-                    and not i.get("closed") and not tm.lot_state(i.get("status"))):
+            # вернуть только при явном «приём заявок идёт» и один раз (чтобы не мигало при сбоях площадки)
+            if not (lid.startswith("mets-") and v.get("closed_status") and not v.get("removed") and not v.get("bought")
+                    and not v.get("reopened") and i.get("schedule") and not i.get("closed")
+                    and re.search(r"стадии\s+пр[иё][её]?ма\s+заявок|пр[иё][её]?м\s+заявок\s*$", i.get("status") or "", re.I)
+                    and not tm.lot_state(i.get("status"))):
                 continue
+            v["reopened"] = True
             reopen(st, v, i.get("status"))
         info = live.get(lid) or {}
         photos_dir = img_dir

@@ -447,15 +447,13 @@ def mets_start_price(lot):
                  r"Торги в стадии [а-яё]+(?: [а-яё]+)?(?: заявок| торгов)?)")
     # на странице торгов с несколькими лотами есть общая таблица «Номер лота … Статус» — статус берём
     # только из строки своего лота (иначе подхватывался статус лота №1, например «Торги завершены»)
-    num = (re.search(r"-(\d+)$", lot["url"].rstrip("/")) or [None, "1"])[1]
-    tbl = t.find("Номер лота Наименование Описание Цена, руб Статус")
-    if tbl >= 0:
-        row = re.search(rf"Лот №{num}\s(.*?)(?=\sЛот №\d|$)", t[tbl:], re.S)
+    num = re.search(r"/\d+-(\d+)$", lot["url"].rstrip("/"))
+    tbl = re.search(r"Номер\s+лота\s+Наименование.{0,40}?Статус", t)
+    if tbl:                       # своя строка не нашлась — статус неизвестен (не берём чужой)
+        row = re.search(rf"Лот №{num.group(1)}\s(.*?)(?=\sЛот №\d|$)", t[tbl.start():], re.S) if num else None
         m = re.search(status_re, row.group(1)) if row else None
-        t = t[:tbl]               # остальное — чужие лоты
     else:
-        m = None
-    m = m or re.search(status_re, t)
+        m = re.search(status_re, t)
     if m:
         lot["status"] = m.group(1).rstrip("!")
 
