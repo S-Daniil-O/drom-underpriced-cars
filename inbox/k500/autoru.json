@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T08:26:19.040913+00:00"
+"seen_at": "2026-12-14T08:37:24.207361+00:00"
 },
 {
 "ad_id": "autoru_1161178925-dceac715",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-14T08:26:19.040898+00:00"
+"seen_at": "2026-12-14T08:37:24.207350+00:00"
 },
 {
 "ad_id": "autoru_1161180751-8f586d40",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T08:26:19.040875+00:00"
+"seen_at": "2026-12-14T08:37:24.207332+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T08:26:19.040855+00:00"
+"seen_at": "2026-12-14T08:37:24.207318+00:00"
 },
 {
 "ad_id": "autoru_1161186378-885c91c2",
@@ -77,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T08:26:19.040832+00:00"
+"seen_at": "2026-12-14T08:37:24.207301+00:00"
 },
 {
 "ad_id": "autoru_1161188717-6d859ed8",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T08:26:19.040800+00:00"
+"seen_at": "2026-12-14T08:37:24.207277+00:00"
 },
 {
 "ad_id": "autoru_1161195642-b311aa4c",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T08:26:19.040739+00:00"
+"seen_at": "2026-12-14T08:37:24.207223+00:00"
 },
 {
 "ad_id": "autoru_1161199487-846b028b",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-14T08:26:03.959816+00:00"
+"seen_at": "2026-12-14T08:37:09.630127+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -141,7 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T08:26:03.959793+00:00"
+"seen_at": "2026-12-14T08:37:09.630108+00:00"
 },
 {
 "ad_id": "autoru_1161204029-eb7214bf",
@@ -157,6 +157,22 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T08:26:03.959739+00:00"
+"seen_at": "2026-12-14T08:37:09.630078+00:00"
+},
+{
+"ad_id": "autoru_1161209393-b30ca506",
+"source": "autoru",
+"brand": "Kia",
+"model": "Spectra",
+"year": 2008,
+"price": 290000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/kia/spectra/1161209393-b30ca506/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20369579/0d385eccecae3d9aba9e9ec84bca33c6/1200x900n",
+"mileage_km": 216000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-14T08:37:09.630031+00:00"
 }
 ]
