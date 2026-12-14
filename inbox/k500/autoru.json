@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161186378-885c91c2",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2111",
-"year": 2007,
-"price": 130000,
-"market_price": 97500,
-"url": "https://auto.ru/cars/used/sale/vaz/2111/1161186378-885c91c2/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/5146421/d4b721acd9e2b09cfcc3588dc5dc68d3/1200x900n",
-"mileage_km": 220000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-14T18:21:59.711191+00:00"
-},
-{
 "ad_id": "autoru_1161188717-6d859ed8",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -29,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T18:21:59.711169+00:00"
+"seen_at": "2026-12-14T18:33:15.085707+00:00"
 },
 {
 "ad_id": "autoru_1161195642-b311aa4c",
@@ -45,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T18:21:59.711144+00:00"
+"seen_at": "2026-12-14T18:33:15.085678+00:00"
 },
 {
 "ad_id": "autoru_1161199487-846b028b",
@@ -61,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-14T18:21:59.711107+00:00"
+"seen_at": "2026-12-14T18:33:15.085639+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -77,7 +61,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T18:21:59.711064+00:00"
+"seen_at": "2026-12-14T18:33:15.085596+00:00"
+},
+{
+"ad_id": "autoru_1161186378-885c91c2",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2111",
+"year": 2007,
+"price": 130000,
+"market_price": 97500,
+"url": "https://auto.ru/cars/used/sale/vaz/2111/1161186378-885c91c2/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/5146421/d4b721acd9e2b09cfcc3588dc5dc68d3/1200x900n",
+"mileage_km": 220000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-14T18:21:59.711191+00:00"
 },
 {
 "ad_id": "autoru_1161209393-b30ca506",
