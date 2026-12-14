@@ -123,7 +123,8 @@ def _d(x):
 
 def _iso(s):
     try:
-        return datetime.fromisoformat(str(s)[:10])
+        dt = datetime.fromisoformat(str(s)[:10])
+        return dt if dt.year >= 1950 else None      # 0001-01-01 = «по настоящее время»
     except ValueError:
         return None
 
@@ -133,6 +134,8 @@ def build(v, f, lot_url=None):
     if not _fonts():
         return None
     import time
+    import apipoint
+    groups = apipoint.offer_groups(f["offers"])
     DEADLINE[0] = time.monotonic() + 60       # картинки — не дольше минуты на весь отчёт
     st = {
         "h1": ParagraphStyle("h1", fontName="B", fontSize=17, leading=21, textColor=INK),
@@ -188,15 +191,18 @@ def build(v, f, lot_url=None):
     rows.append((f"{len(owners)} владел{'ец' if len(owners) == 1 else 'ьца' if 2 <= len(owners) <= 4 else 'ьцев'} по ПТС",
                  "ok" if len(owners) <= 3 else "warn") if owners else ("Владельцы: нет данных", "na"))
     rows.append((f"Обнаружены ограничения: {len(f['restriction_list']) or 'есть'}", "bad") if f.get("restrictions") is True
-                else ("Ограничений не обнаружено", "ok") if f.get("restrictions") is False else ("Ограничения: нет данных", "na"))
+                else ("Ограничений не обнаружено" + apipoint.asof_text(f.get("restr_asof")),
+                      "warn" if apipoint.is_old(f.get("restr_asof")) else "ok") if f.get("restrictions") is False else ("Ограничения: нет данных", "na"))
     rows.append(("Числится в розыске!", "bad") if f.get("wanted") is True else ("Не числится в розыске", "ok") if f.get("wanted") is False
                 else ("Розыск: нет данных", "na"))
     rows.append(("Числится в залоге", "bad") if f["zalog"] is True else ("Не числится в залоге", "ok") if f["zalog"] is False
-                else ("Залог: нет данных", "na"))
+                else ("Залог не проверен: источник не ответил", "warn"))
     if f.get("leasing"):
         rows.append((f"Лизинг: записей {len(f['leasing'])}", "warn"))
-    rows.append((f"Обнаружено ДТП: {len(f['dtp'])}", "bad") if f["dtp"] else ("ДТП не обнаружено", "ok") if f["dtp_known"]
-                else ("ДТП: нет данных", "na"))
+    rows.append((f"Обнаружено ДТП: {len(f['dtp'])}", "bad") if f["dtp"] else ("ДТП есть, подробностей источник не дал", "bad") if f.get("dtp_has")
+                else ("ДТП не обнаружено" + apipoint.asof_text(f.get("dtp_asof")),
+                      "warn" if apipoint.is_old(f.get("dtp_asof")) else "ok") if f["dtp_known"]
+                else ("ДТП не проверены: источник не ответил", "warn"))
     if f.get("taxi") is not None:
         rows.append(("Использовался в такси", "bad") if f["taxi"]["found"] else ("Лицензий такси не обнаружено", "ok"))
     if f.get("carsharing") is not None:
@@ -205,9 +211,10 @@ def build(v, f, lot_url=None):
         rows.append((f"Отзывных кампаний: {len(f['recalls'])}", "warn") if f["recalls"] else ("Отзывных кампаний не обнаружено", "ok"))
     if f["rollback"]:
         rows.append(("Возможна скрутка пробега", "bad"))
-    rows.append((f"Записей о пробеге: {len(hist)}", "ok") if hist else ("Нет записей о пробеге", "na"))
-    rows.append((f"Обнаружено техосмотров: {len(f['to_cards'] or f['to'])}", "ok") if (f.get("to_cards") or f.get("to")) else ("Техосмотры не обнаружены", "na"))
-    rows.append((f"Объявлений о продаже: {len(f['offers'])}", "ok") if f["offers"] else ("Объявления о продаже не найдены", "na"))
+    rows.append((f"Записей о пробеге: {len(apipoint.hist_groups(hist))}", "ok") if hist else ("Нет записей о пробеге", "na"))
+    rows.append((f"Обнаружено техосмотров: {len(f['to_cards'] or f['to'])}", "ok") if (f.get("to_cards") or f.get("to"))
+                else ("Техосмотры не обнаружены", "na") if f.get("to_known") else ("Техосмотры: нет данных", "na"))
+    rows.append((f"Объявлений о продаже: {len(groups)}", "ok") if f["offers"] else ("Объявления о продаже не найдены", "na"))
     if bids:
         failed = sum(1 for b in bids if b.get("failed"))
         rows.append((f"Торги по банкротству: {len(bids)}" + (f", не состоялись: {failed}" if failed else ""), "warn"))
@@ -233,7 +240,10 @@ def build(v, f, lot_url=None):
 
     # ---------------- владельцы
     if owners:
-        first = min((o["from"] for o in owners if isinstance(o["from"], datetime)), default=None)
+        # срок — сумма периодов владения: время между снятием с учёта и новой постановкой не считаем
+        first = datetime.now() - sum((((o["to"] if isinstance(o["to"], datetime) else datetime.now()) - o["from"])
+                                      for o in owners if isinstance(o["from"], datetime)), timedelta())
+        first = first if any(isinstance(o["from"], datetime) for o in owners) else None
         out.append(H(f"Владельцы по ПТС: {len(owners)}"))
         if first:
             out.append(P(f"Общий срок эксплуатации: <b>{e(_dur(first, None))}</b>"))
@@ -256,7 +266,8 @@ def build(v, f, lot_url=None):
             out.append(P("Исполнительные производства: " + e(", ".join(f["ip_numbers"][:10]))))
         out.append(NOTE("У банкротных лотов ограничения обычно снимают по заявлению управляющего после торгов."))
     elif f.get("restrictions") is False:
-        out.append(status("Нет ограничений на регистрацию", "ok"))
+        out.append(status("Нет ограничений на регистрацию" + apipoint.asof_text(f.get("restr_asof")),
+                          "warn" if apipoint.is_old(f.get("restr_asof")) else "ok"))
     else:
         out.append(status("Ограничения: нет данных", "na"))
     out.append(status("Числится в розыске!", "bad") if f.get("wanted") is True else status("Не в розыске", "ok")
@@ -269,7 +280,8 @@ def build(v, f, lot_url=None):
     elif f["zalog"] is False:
         out.append(status("Не в залоге", "ok"))
     else:
-        out.append(status("Залог: нет данных", "na"))
+        out.append(status("Залог не проверен: источник не ответил", "warn"))
+        out.append(P("Проверьте по VIN: <a href='https://www.reestr-zalogov.ru/search' color='#2563eb'>reestr-zalogov.ru</a> (бесплатно)"))
     old = [z for z in f.get("pledges") or [] if z["removed"]]
     if old:
         out.append(NOTE("Снятые залоги: " + "; ".join(f"{_d(z['date'])} {z['pledgee']}" for z in old[:4])))
@@ -278,15 +290,24 @@ def build(v, f, lot_url=None):
         for x in f["leasing"][:4]:
             link = " · " + _a(x["link"], "сообщение") if _URL.fullmatch(str(x.get("link") or "")) else ""
             out.append(P(f"{e(_d(x['date']))} — {e(x['who'] or '?')}{link}"))
-    else:
+    elif f.get("leasing_known"):
         out.append(status("Лизинг не обнаружен", "ok"))
+    else:
+        out.append(status("Лизинг: не проверено", "na"))
 
     # ---------------- ДТП
     out.append(H(f"ДТП по данным ГИБДД: {len(f['dtp'])}" if f["dtp"] else "ДТП"))
     if f["dtp"]:
-        out.append(table(["Дата и время", "Тип происшествия", "Регион"], [[a["date"], a["type"], a["region"]] for a in f["dtp"]], [35, 80, 55]))
+        out.append(table(["Дата и время", "Тип происшествия", "Автомобиль", "Регион"],
+                         [[a["date"], a["type"], a.get("car") or "", a["region"]] for a in f["dtp"]], [35, 50, 45, 40]))
+    elif f.get("dtp_has"):
+        out.append(status("ДТП есть, подробностей источник не дал", "bad"))
+    elif f["dtp_known"]:
+        out.append(status("ДТП не обнаружено" + apipoint.asof_text(f.get("dtp_asof")), "warn" if apipoint.is_old(f.get("dtp_asof")) else "ok"))
     else:
-        out.append(status("ДТП не обнаружено", "ok") if f["dtp_known"] else status("Нет данных", "na"))
+        out.append(status("ДТП не проверены: источник не ответил", "warn"))
+    if not f["dtp"]:
+        out.append(P("Перед покупкой проверьте по VIN: <a href='https://xn--90adear.xn--p1ai/check/auto' color='#2563eb'>гибдд.рф/check/auto</a> (бесплатно)"))
     out.append(NOTE("Данные ГИБДД о ДТП — с 2015 года; если сотрудников ГИБДД не вызывали (европротокол), записи не будет."))
 
     # ---------------- такси, каршеринг, отзывные кампании
@@ -310,14 +331,16 @@ def build(v, f, lot_url=None):
         out.append(status("Отзывных кампаний не обнаружено", "ok"))
 
     # ---------------- пробег и техосмотры
-    out.append(H(f"Записи о пробеге: {len(hist)}" if hist else "Пробег"))
+    hg = apipoint.hist_groups(hist)
+    out.append(H(f"Записи о пробеге: {len(hg)}" if hist else "Пробег"))
     if hist:
         if f["rollback"]:
             out.append(P("<font color='#d83a2e'><b>Возможна скрутка:</b></font> позже записан меньший пробег, чем раньше."))
         if v.get("mileage") and isinstance(v["mileage"], int) and v["mileage"] + 3000 < hist[-1][1]:
             out.append(P(f"<font color='#d83a2e'><b>В лоте пробег меньше:</b></font> {_km(v['mileage'])} против {_km(hist[-1][1])} на {hist[-1][0]:%d.%m.%Y}."))
-        out.append(table(["Дата", "Пробег", "Источник"], [[f"{d:%d.%m.%Y}", _km(k), s] for d, k, s in hist], [35, 45, 90]))
-        if len(hist) >= 2:
+        out.append(table(["Дата", "Пробег", "Источник"], [[f"{a:%d.%m.%Y}" + (f" – {b:%d.%m.%Y}" if b.date() != a.date() else ""), _km(k), s + (f" (записей: {n})" if n > 4 else "")]
+                          for a, b, k, s, n in hg], [50, 40, 80]))
+        if len({(d.date(), k) for d, k, _ in hist}) >= 2 and len({k for _, k, _ in hist}) >= 2:
             dr = Drawing(170 * mm, 55 * mm)
             lp = LinePlot()
             lp.x, lp.y, lp.width, lp.height = 30, 20, 170 * mm - 45, 55 * mm - 35
@@ -339,7 +362,7 @@ def build(v, f, lot_url=None):
         out.append(table(["Дата", "Действительна до", "Пробег", "№ диагностической карты"],
                          [[_d(c["date"]), _d(c["until"]), _km(c["km"]) if c["km"] else "", c["num"]] for c in f["to_cards"]], [30, 35, 35, 70]))
     else:
-        out.append(status("Техосмотры не обнаружены", "na"))
+        out.append(status("Техосмотры не обнаружены" if f.get("to_known") else "Техосмотры: нет данных", "na"))
     out.append(NOTE("С 1 марта 2022 года техосмотр для личных легковых машин нужен только при регистрационных действиях "
                     "для машин старше 4 лет. Сведения — ЕАИСТО ГИБДД."))
 
@@ -366,13 +389,18 @@ def build(v, f, lot_url=None):
 
     # ---------------- объявления и торги
     if f["offers"] or bids:
-        out.append(H(f"Объявления о продаже и торги: {len(f['offers']) + len(bids)}"))
+        out.append(H(f"Объявления о продаже и торги: {len(groups) + len(bids)}"))
     for b in bids:
         st_ = "не состоялись" if b.get("failed") else str(b.get("status") or "").lower()
         head = f"{_d(_iso(b.get('start')))} – {_d(_iso(b.get('finish')))} · торги по банкротству, {str(b.get('type') or '').lower()}, {st_}"
         link = " · " + _a(b["url"], e(b.get("number") or "Федресурс")) if _URL.fullmatch(str(b.get("url") or "")) else ""
         out.append(P("<b>" + e(head) + "</b>" + link + (f"<br/><font color='#6b7280'>{e(b.get('place') or '')}</font>" if b.get("place") else "")))
-    for o in f["offers"][:8]:
+    for g in list(reversed(groups))[:6]:
+        # в группе — снимки одного объявления: показываем последний, полнее всего заполненный и историю цены
+        o = {**g[-1]}
+        for k in ("descr", "images", "volume", "url"):
+            o[k] = o.get(k) or next((x[k] for x in reversed(g) if x.get(k)), None)
+        o["sold"] = any(x.get("sold") for x in g)
         bits = [f"{o['date']:%d.%m.%Y}" if o["date"] else "", o["city"],
                 f"{o['price']:,} ₽".replace(",", " ") if o["price"] else "", _km(o["km"]) if o["km"] else "",
                 o.get("volume") or "", f"{o['hp']} л.с." if o.get("hp") else "", "продано" if o.get("sold") else ""]
@@ -380,6 +408,12 @@ def build(v, f, lot_url=None):
         if o["url"]:
             head = _a(o["url"], head)
         block = [P("<b>" + head + "</b>")]
+        prices = []
+        for x in g:
+            if x["price"] and x["date"] and (not prices or prices[-1][1] != x["price"]):
+                prices.append((x["date"], x["price"]))
+        if len(prices) > 1:
+            block.append(P("История цены: " + e(" → ".join(f"{d:%d.%m.%Y} {p:,} ₽".replace(",", " ") for d, p in prices))))
         if o.get("descr"):
             block.append(NOTE(o["descr"]))
         pics = [im for im in (_img(u, 40 * mm, 30 * mm) for u in o.get("images") or []) if im]
@@ -418,10 +452,11 @@ def build(v, f, lot_url=None):
     for x in f.get("leasing") or []:
         if x["date"]:
             ev.append((x["date"], f"Лизинг: {x['who'] or '?'}"))
-    for o in f["offers"]:
-        if o["date"]:
-            ev.append((o["date"], "Объявление о продаже" + (f", {o['price']:,} ₽".replace(",", " ") if o["price"] else "")
-                       + (f", {_km(o['km'])}" if o["km"] else "")))
+    for g in groups:
+        if g[0]["date"]:
+            ps = [x["price"] for x in g if x["price"]]
+            price = "" if not ps else f", {ps[0]:,} ₽".replace(",", " ") + (f" → {ps[-1]:,} ₽ (до {g[-1]['date']:%d.%m.%Y})".replace(",", " ") if ps[-1] != ps[0] else "")
+            ev.append((g[0]["date"], "Объявление о продаже" + price + (f", {_km(g[-1]['km'])}" if g[-1]["km"] else "")))
     for b in bids:
         dt = _iso(b.get("start"))
         if dt:
@@ -439,7 +474,7 @@ def build(v, f, lot_url=None):
               "аукционы есть только в платных отчётах (Дром, Автотека, Автокод)."),
             Spacer(1, 10),
             NOTE(f"Источники: apipoint.ru (ГИБДД, ЕАИСТО, реестр залогов, ФГИС «Такси», ЭПТС, объявления, Номерограм), "
-                 f"лизинг и торги — Федресурс. VIN {vin}. Данные актуальны на момент запроса; "
+                 f"лизинг и торги — Федресурс. VIN {vin}. Источники могут отдавать сохранённые ранее сведения; "
                  "перед покупкой сверяйте VIN и документы с автомобилем.")]
     buf = io.BytesIO()
     SimpleDocTemplate(buf, pagesize=A4, leftMargin=20 * mm, rightMargin=20 * mm, topMargin=16 * mm, bottomMargin=16 * mm,

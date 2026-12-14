@@ -1213,12 +1213,16 @@ def apipoint_one(st, v):
             except (TypeError, ValueError, KeyError, AttributeError) as e:
                 log(f"apipoint по госномеру, лот №{v['n']}: не разобран ({type(e).__name__})")
     f["bids"] = v.get("vc_bids") or []
+    f["leasing_known"] = isinstance(v.get("vc_lease"), list)   # Федресурс с iMac отвечал; иначе «не обнаружен» писать нельзя
     if not f.get("leasing") and v.get("vc_lease"):
         # лизинг из бесплатной проверки Федресурса (iMac); прекращённые договоры отмечаем
         f["leasing"] = [{"date": apipoint._isodate(x.get("date")),
                          "who": (x.get("who") or "?") + (" — договор прекращён" if str(x.get("type") or "").startswith("Stop") else ""),
                          "link": x.get("link") if str(x.get("link") or "").startswith("https://fedresurs.ru/") else None}
                         for x in v["vc_lease"]]
+    failed = [k for k, s in f["sources"].items() if s != "ok"] + [k for k in apipoint.SOURCES.split(",") if k not in f["sources"]]
+    if failed:
+        log(f"apipoint лот №{v['n']}: источники без ответа: {', '.join(failed)}")
     if f.get("bad"):
         log(f"apipoint лот №{v['n']}: не разобраны части: {', '.join(f['bad'])}")
     km = f.get("mileage") or (f["history"][-1][1] if f["history"] else None)

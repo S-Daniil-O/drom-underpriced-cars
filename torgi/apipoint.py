@@ -135,6 +135,59 @@ def _list(x, key=None):
     return x if isinstance(x, list) else []
 
 
+def source_states(d):
+    """Источник → ok / ошибка / нет ответа. Без данных о машине: идёт в открытый лог бота."""
+    out = {}
+    for name, x in (d.get("result") or {}).items():
+        bad = x is None or x == "" or x == {} or (isinstance(x, dict) and (
+            x.get("error") or (x.get("error_code") not in (None, 0, "0", "")) or str(x.get("status", "")) in ("400", "404", "429", "500", "502", "503", "504")))
+        out[str(name)[:30]] = "ошибка" if bad else "ok"
+    return out
+
+
+def _bool(x):
+    """true/false, в том числе строкой или числом; остальное — None (не угадываем)."""
+    if isinstance(x, bool):
+        return x
+    return {"true": True, "1": True, "false": False, "0": False}.get(str(x).strip().lower())
+
+
+def _accidents(node):
+    return [{"type": str(a.get("type") or a.get("AccidentType") or "")[:60],
+             "date": str(a.get("date") or a.get("AccidentDateTime") or "")[:16],
+             "region": str(a.get("region") or a.get("RegionName") or "")[:40],
+             "car": " ".join(str(a[k]) for k in ("marka", "model", "year") if a.get(k) not in (None, ""))[:60]}
+            for a in _list(node.get("accident")) if isinstance(a, dict)]
+
+
+def _add_dtp(f, node):
+    """ДТП есть в двух источниках (dtp и api): складываем. «Нет» в одном не отменяет «есть» в другом."""
+    if not isinstance(node, dict):
+        return
+    acc, has = _accidents(node), _bool(node.get("hasDtp"))
+    def key(a):
+        dt = _date(a["date"]) or _isodate(a["date"])
+        return (dt.date() if dt else a["date"], a["type"].lower())
+    seen = {key(a) for a in f["dtp"]}
+    f["dtp"] += [a for a in acc if key(a) not in seen]
+    if has is True:
+        f["dtp_has"] = True
+    if acc or has is not None:
+        f["dtp_known"] = True
+        asof = _asof(node)
+        if asof and (f["dtp_asof"] is None or asof > f["dtp_asof"]):
+            f["dtp_asof"] = asof
+
+
+def _asof(node):
+    """На какую дату источник отдал сведения: он может вернуть старый сохранённый ответ."""
+    for k in ("inspectDt", "requestDate"):
+        x = _date(node.get(k)) or _isodate(node.get(k))
+        if x and 2010 <= x.year <= datetime.now().year + 1:
+            return x
+    return None
+
+
 def facts(d):
     """Ответ apipoint → короткие факты для сообщения, карточки и PDF."""
     f = {"price": d.get("price"), "balance": d.get("balance"), "mileage": None, "history": [], "rollback": False,
@@ -142,7 +195,8 @@ def facts(d):
          "restrictions": None, "restriction_list": [], "wanted": None, "ip_numbers": [],
          "plate": "", "pts": {}, "owner_periods": [], "pledges": [], "leasing": [], "decode": {}, "recalls": [],
          "recalls_known": False, "utilization": None, "customs": [], "customs_known": False, "elpts": None,
-         "to_cards": [], "taxi": None, "carsharing": None, "plate_photos": []}
+         "to_cards": [], "taxi": None, "carsharing": None, "plate_photos": [],
+         "to_known": False, "leasing_known": False, "dtp_asof": None, "restr_asof": None, "sources": source_states(d)}
     hist = []
 
     def probeg():
@@ -160,7 +214,9 @@ def facts(d):
                 hist.append((dt, km, str(r.get("SourceName") or "")[:30]))
 
     def eaisto():
-        for r in _list(_src(d, "eaisto").get("result"), "eaisto"):
+        res = _src(d, "eaisto").get("result")
+        f["to_known"] = isinstance(res, list) or (isinstance(res, dict) and isinstance(res.get("eaisto"), list))
+        for r in _list(res, "eaisto"):
             dt = _date(r.get("date") or r.get("datestring"))
             if dt:
                 f["to"].append(dt)
@@ -185,11 +241,7 @@ def facts(d):
         f["offers"].sort(key=lambda o: o["date"] or datetime.min, reverse=True)
 
     def dtp():
-        src = _src(d, "dtp")
-        dd = src.get("dtpData") or {}
-        f["dtp"] = [{"type": str(a.get("type") or "")[:60], "date": str(a.get("date") or "")[:16],
-                     "region": str(a.get("region") or "")[:40]} for a in _list(dd.get("accident")) if isinstance(a, dict)]
-        f["dtp_known"] = isinstance(dd.get("hasDtp"), bool)
+        _add_dtp(f, _src(d, "dtp").get("dtpData"))
 
     def gibdd():
         g = _src(d, "gibddhistory").get("result")
@@ -217,8 +269,8 @@ def facts(d):
                 f["vehicle"]["Последнее рег. действие"] = t[:80]
 
     def zalog():
-        z = _src(d, "zalog").get("result") or {}
-        f["zalog"] = z.get("zalog") if isinstance(z.get("zalog"), bool) else None
+        z = _src(d, "zalog").get("result")
+        f["zalog"] = _bool(z.get("zalog")) if isinstance(z, dict) else None
 
     def pic():
         src = _src(d, "pic")
@@ -271,24 +323,59 @@ def _api(d, f, hist):
     kinds = {"natural": "Физическое лицо", "legal": "Юридическое лицо"}
     f["owner_periods"] = [{"who": kinds.get(str(p.get("ownerType") or p.get("simplePersonType") or "").lower(),
                                             str(p.get("ownerType") or p.get("simplePersonType") or ""))[:30],
-                           "from": _date(p.get("from")) or _isodate(p.get("from")), "to": _date(p.get("to")) or _isodate(p.get("to")),
+                           "from": _owndate(p.get("from")), "to": _owndate(p.get("to")),
                            "region": str(p.get("region") or "")[:60], "op": str(p.get("lastOperation") or "")[:60]}
                           for p in _list(per) if isinstance(p, dict)]
     rs = vi.get("restrict") or {}
+    f["restr_asof"] = _asof(rs)
     if isinstance(rs.get("hasRestrict"), bool):
         recs = [r for r in _list(rs.get("records")) if isinstance(r, dict)]
         f["restrictions"] = rs["hasRestrict"] or bool(recs)
         f["restriction_list"] = recs or f["restriction_list"]
-    dt = vi.get("dtp") or {}
-    if isinstance(dt.get("hasDtp"), bool) and not f["dtp_known"]:
-        f["dtp_known"] = True
-        f["dtp"] = [{"type": str(a.get("type") or a.get("AccidentType") or "")[:60],
-                     "date": str(a.get("date") or a.get("AccidentDateTime") or "")[:16],
-                     "region": str(a.get("region") or a.get("RegionName") or "")[:40]} for a in _list(dt.get("accident")) if isinstance(a, dict)]
+    _add_dtp(f, vi.get("dtp"))
     for key in ("wanted", "isWanted", "hasWanted"):
         w = vi.get(key) if not isinstance(vi.get(key), dict) else vi[key].get("hasWanted")
         if isinstance(w, bool):
             f["wanted"] = w
+
+
+def _owndate(x):
+    """Дата владения; «01.01.0001» в ответе значит «по настоящее время»."""
+    dt = _date(x) or _isodate(x)
+    return dt if dt and dt.year >= 1950 else None
+
+
+def offer_groups(offers):
+    """Одна продажа — много снимков объявления: склеиваем по городу и мощности, если между снимками до 45 дней."""
+    groups = []
+    for o in sorted(offers, key=lambda o: o["date"] or datetime.min):
+        g = next((g for g in reversed(groups) if o["date"] and g[-1]["date"] and (o["date"] - g[-1]["date"]).days <= 45
+                  and g[-1]["city"] == o["city"] and g[-1].get("hp") == o.get("hp")
+                  and abs((g[-1]["km"] or 0) - (o["km"] or 0)) <= 1000), None)
+        if g is None:
+            groups.append([o])
+        elif not (g[-1]["date"].date() == o["date"].date() and g[-1]["price"] == o["price"] and not o.get("sold")):
+            g.append(o)
+    return groups
+
+
+def hist_groups(hist):
+    """Подряд идущие записи с тем же пробегом и источником → (первая дата, последняя, км, источник, сколько)."""
+    out = []
+    for dt, km, src in hist:
+        if out and out[-1][2] == km and out[-1][3] == src:
+            out[-1] = (out[-1][0], dt, km, src, out[-1][4] + 1)
+        else:
+            out.append((dt, dt, km, src, 1))
+    return out
+
+
+def is_old(dt, days=60):
+    return bool(dt) and (datetime.now() - dt).days > days
+
+
+def asof_text(dt):
+    return f" (сведения на {dt:%d.%m.%Y}" + (" — устарели, перепроверьте)" if is_old(dt) else ")") if dt else ""
 
 
 def _isodate(x):
@@ -429,14 +516,18 @@ def text(v, f):
     if f["rollback"]:
         lines.append("⚠️ <b>Возможна скрутка пробега</b> — позже записан меньший пробег")
     if f["history"]:
-        lines.append("История пробега:\n" + "\n".join(f"  {d:%d.%m.%Y} — {_km(k)} ({e(s)})" for d, k, s in f["history"][-8:]))
+        lines.append("История пробега:\n" + "\n".join(f"  {d:%d.%m.%Y} — {_km(k)} ({e(s)})" for _, d, k, s, _n in hist_groups(f["history"])[-8:]))
     if f.get("to"):
         lines.append(f"🔧 Техосмотров: {len(f['to'])}, последний {max(f['to']):%d.%m.%Y}")
     if f["dtp"]:
         lines.append(f"💥 <b>ДТП: {len(f['dtp'])}</b>\n" + "\n".join(
             f"  {e(a['date'])} — {e(a['type'])}" + (f", {e(a['region'])}" if a["region"] else "") for a in f["dtp"][:6]))
+    elif f.get("dtp_has"):
+        lines.append("💥 <b>ДТП есть</b>, подробностей источник не дал")
     elif f["dtp_known"]:
-        lines.append("✅ ДТП в базе ГИБДД не найдены")
+        lines.append(("⚠️" if is_old(f["dtp_asof"]) else "✅") + " ДТП в ответе источника нет" + asof_text(f["dtp_asof"]))
+    else:
+        lines.append("❔ ДТП: источник не ответил — проверьте на гибдд.рф")
     if f["owners"]:
         lines.append(f"👤 Владельцев по ГИБДД: <b>{len(f['owners'])}</b>\n" + "\n".join(
             f"  {e(a)}: {e(b)} — {e(c) or 'н.в.'}" for a, b, c in f["owners"][-6:]))
@@ -444,6 +535,8 @@ def text(v, f):
         lines.append("🔒 <b>Есть запись о залоге</b> (у банкротных лотов залог снимается после торгов — уточните у организатора)")
     elif f["zalog"] is False:
         lines.append("✅ Залогов не найдено")
+    else:
+        lines.append("❔ <b>Залог не проверен</b>: источник не ответил — проверьте на reestr-zalogov.ru")
     for z in [x for x in f.get("pledges") or [] if not x["removed"]][:2]:
         lines.append(f"   залогодержатель: {e(z['pledgee'] or '?')}" + (f" с {z['date']:%d.%m.%Y}" if z["date"] else ""))
     if f.get("leasing"):
@@ -461,7 +554,7 @@ def text(v, f):
         lines.append(f"🚫 <b>Запреты на регистрацию: {len(f['restriction_list']) or len(f['ip_numbers']) or 'есть'}</b>"
                      " (у банкротных лотов их снимают по заявлению управляющего после торгов)")
     elif f.get("restrictions") is False:
-        lines.append("✅ Запретов на регистрацию не найдено")
+        lines.append(("⚠️" if is_old(f.get("restr_asof")) else "✅") + " Запретов на регистрацию не найдено" + asof_text(f.get("restr_asof")))
     if f.get("ip_numbers"):
         lines.append("Исполнительные производства (нажмите, чтобы скопировать, и вставьте на "
                      "<a href=\"https://fssp.gov.ru/iss/ip\">fssp.gov.ru</a> → «Поиск по номеру ИП»):\n"
@@ -469,8 +562,9 @@ def text(v, f):
     if f.get("wanted") is True:
         lines.append("🚨 <b>Числится в розыске!</b>")
     if f["offers"]:
-        lines.append(f"📰 Прошлые объявления ({len(f['offers'])}):")
-        for o in f["offers"][:5]:
+        groups = offer_groups(f["offers"])
+        lines.append(f"📰 Прошлые объявления ({len(groups)}):")
+        for o in [g[-1] for g in reversed(groups)][:5]:
             bits = [f"{o['date']:%d.%m.%Y}" if o["date"] else "", e(o["city"]),
                     f"{o['price']:,} ₽".replace(",", " ") if o["price"] else "", _km(o["km"]) if o["km"] else ""]
             s = ", ".join(b for b in bits if b)
