@@ -407,8 +407,10 @@ def _zalogvin(d, f):
         if isinstance(z, dict):
             f["pledges"].append({"date": _date(z.get("Date")) or _isodate(z.get("Date")), "pledgee": str(z.get("Pledgee") or "")[:120],
                                  "number": str(z.get("Number") or "")[:40], "removed": bool(z.get("StopDate") or z.get("StopNumber"))})
-    if rows or str(src.get("status") or "").lower() in ("completed", "ok", "200"):
-        f["zalog"] = any(not p["removed"] for p in f["pledges"])
+    if any(not p["removed"] for p in f["pledges"]):
+        f["zalog"] = True
+    elif str(src.get("status") or "").lower() == "completed" and all(isinstance(z, dict) and z.get("Number") for z in rows):
+        f["zalog"] = False           # «нет» — только если запрос завершён и каждая запись распознана
 
 
 def number_by_vin(d):
