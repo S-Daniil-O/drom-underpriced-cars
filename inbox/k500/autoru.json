@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T07:07:35.236898+00:00"
+"seen_at": "2026-12-14T07:18:49.746336+00:00"
 },
 {
 "ad_id": "autoru_1161178925-dceac715",
@@ -29,71 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-14T07:07:35.236884+00:00"
-},
-{
-"ad_id": "autoru_1161195642-b311aa4c",
-"source": "autoru",
-"brand": "Daewoo",
-"model": "Matiz",
-"year": 2011,
-"price": 150000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/daewoo/matiz/1161195642-b311aa4c/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/15611445/c5d9f40c21c722dc696c344fd9dcba5c/1200x900n",
-"mileage_km": 187000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-14T07:07:35.236833+00:00"
-},
-{
-"ad_id": "autoru_1161199487-846b028b",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Priora",
-"year": 2010,
-"price": 330000,
-"market_price": 173000,
-"url": "https://auto.ru/cars/used/sale/vaz/2170/1161199487-846b028b/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20793990/f5a0e2f55226b309dc8ad280c8de6964/1200x900n",
-"mileage_km": 219000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Елань-Коленовский",
-"seen_at": "2026-12-14T07:07:15.348906+00:00"
-},
-{
-"ad_id": "autoru_1161201994-8c4c7d4f",
-"source": "autoru",
-"brand": "Skoda",
-"model": "Octavia",
-"year": 2008,
-"price": 485000,
-"market_price": 705000,
-"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
-"mileage_km": 85000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-14T07:07:15.348887+00:00"
-},
-{
-"ad_id": "autoru_1161204029-eb7214bf",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Priora",
-"year": 2012,
-"price": 305000,
-"market_price": 205500,
-"url": "https://auto.ru/cars/used/sale/vaz/2170/1161204029-eb7214bf/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17711405/e94b6fdf0cad9b20d7550659114e35db/1200x900n",
-"mileage_km": 279920,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-14T07:07:15.348840+00:00"
+"seen_at": "2026-12-14T07:18:49.746325+00:00"
 },
 {
 "ad_id": "autoru_1161180751-8f586d40",
@@ -109,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T06:45:12.511418+00:00"
+"seen_at": "2026-12-14T07:18:49.746307+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -125,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T06:45:12.511401+00:00"
+"seen_at": "2026-12-14T07:18:49.746292+00:00"
 },
 {
 "ad_id": "autoru_1161186378-885c91c2",
@@ -141,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T06:45:12.511381+00:00"
+"seen_at": "2026-12-14T07:18:49.746274+00:00"
 },
 {
 "ad_id": "autoru_1161188717-6d859ed8",
@@ -157,6 +93,70 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-14T06:45:12.511353+00:00"
+"seen_at": "2026-12-14T07:18:49.746249+00:00"
+},
+{
+"ad_id": "autoru_1161195642-b311aa4c",
+"source": "autoru",
+"brand": "Daewoo",
+"model": "Matiz",
+"year": 2011,
+"price": 150000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/daewoo/matiz/1161195642-b311aa4c/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/15611445/c5d9f40c21c722dc696c344fd9dcba5c/1200x900n",
+"mileage_km": 187000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-14T07:18:49.746197+00:00"
+},
+{
+"ad_id": "autoru_1161204029-eb7214bf",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
+"year": 2012,
+"price": 305000,
+"market_price": 205500,
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161204029-eb7214bf/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17711405/e94b6fdf0cad9b20d7550659114e35db/1200x900n",
+"mileage_km": 279920,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-14T07:18:28.559016+00:00"
+},
+{
+"ad_id": "autoru_1161199487-846b028b",
+"source": "autoru",
+"brand": "Daewoo",
+"model": "Matiz",
+"year": 2010,
+"price": 330000,
+"market_price": 173000,
+"url": "https://auto.ru/cars/used/sale/daewoo/matiz/1161204073-412b1804/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20793990/f5a0e2f55226b309dc8ad280c8de6964/1200x900n",
+"mileage_km": 219000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Елань-Коленовский",
+"seen_at": "2026-12-14T07:18:28.559004+00:00"
+},
+{
+"ad_id": "autoru_1161201994-8c4c7d4f",
+"source": "autoru",
+"brand": "Skoda",
+"model": "Octavia",
+"year": 2008,
+"price": 485000,
+"market_price": 705000,
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
+"mileage_km": 85000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-14T07:18:28.558964+00:00"
 }
 ]
