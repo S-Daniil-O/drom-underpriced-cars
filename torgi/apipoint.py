@@ -146,16 +146,16 @@ def source_states(d):
     out = {}
     for name, x in (d.get("result") or {}).items():
         bad = x is None or x == "" or x == {} or (isinstance(x, dict) and (
-            x.get("error") or (x.get("error_code") not in (None, 0, "0", "")) or str(x.get("status", "")) in ("400", "404", "429", "500", "502", "503", "504")))
+            x.get("error") or (x.get("error_code") not in (None, 0, "0", "")) or (_num(x.get("status")) or 0) >= 400 or str(x.get("status", "")).lower() in ("error", "failed", "timeout")))
         out[str(name)[:30]] = "ошибка" if bad else "ok"
     return out
 
 
 def _bool(x):
-    """true/false, в том числе строкой или числом; остальное — None (не угадываем)."""
+    """«Есть» принимаем и строкой/числом, «нет» — только настоящим false: иначе лучше «не проверено» (None)."""
     if isinstance(x, bool):
         return x
-    return {"true": True, "1": True, "false": False, "0": False}.get(str(x).strip().lower())
+    return True if str(x).strip().lower() in ("true", "1") else None
 
 
 def _accidents(node):
@@ -174,8 +174,13 @@ def _add_dtp(f, node):
     def key(a):
         dt = _date(a["date"]) or _isodate(a["date"])
         return (dt.date() if dt else a["date"], a["type"].lower())
-    seen = {key(a) for a in f["dtp"]}
-    f["dtp"] += [a for a in acc if key(a) not in seen]
+    # две аварии одного типа в один день — не дубль: добавляем столько, на сколько второй источник знает больше
+    left = [key(a) for a in f["dtp"]]
+    for a in acc:
+        if key(a) in left:
+            left.remove(key(a))
+        else:
+            f["dtp"].append(a)
     if has is True:
         f["dtp_has"] = True
     if acc or has is not None:
@@ -335,8 +340,8 @@ def _api(d, f, hist):
                            "region": str(p.get("region") or "")[:60], "op": str(p.get("lastOperation") or "")[:60]}
                           for p in _list(per) if isinstance(p, dict)]
     rs = vi.get("restrict") or {}
-    f["restr_asof"] = _asof(rs)
     if isinstance(rs.get("hasRestrict"), bool):
+        f["restr_asof"] = _asof(rs)      # дата — только вместе с вердиктом того же источника
         recs = [r for r in _list(rs.get("records")) if isinstance(r, dict)]
         f["restrictions"] = rs["hasRestrict"] or bool(recs)
         f["restriction_list"] = recs or f["restriction_list"]
