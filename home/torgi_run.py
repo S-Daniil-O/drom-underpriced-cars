@@ -151,13 +151,14 @@ SCAN_RETRY_MIN = 40
 
 
 def source_ok(queue, name):
-    """Площадка в отчёте сбора (status.json) ответила; нет отчёта — считаем, что всё в порядке."""
+    """Площадка в отчёте сбора (status.json) ответила. Нет отчёта или площадки в нём — сбор не удался."""
     try:
         with open(os.path.join(queue, "status.json")) as f:
             s = json.load(f).get("sources", {}).get(name)
-    except (OSError, ValueError):
-        return True
-    return not isinstance(s, dict) or bool(s.get("ok"))
+    except (OSError, ValueError) as e:
+        log(f"{name}: нет отчёта о сборе в {os.path.basename(queue)} ({type(e).__name__})")
+        return False
+    return isinstance(s, dict) and bool(s.get("ok"))
 
 
 def run_lux(env):

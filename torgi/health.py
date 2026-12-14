@@ -58,7 +58,7 @@ def main():
     mem_file = state / "torgi_health.json"
     mem = json.loads(mem_file.read_text()) if mem_file.exists() else {}
     today = now_msk().strftime("%Y-%m-%d")
-    problems = []
+    problems, chronic = [], []
     for folder, label in CHANNELS.items():
         f = inbox / folder / "status.json"
         if not f.exists():
@@ -84,7 +84,7 @@ def main():
                     last = mem.setdefault("chronic", {}).get(key, "")
                     if last and last > (now_msk() - timedelta(days=7)).strftime("%Y-%m-%d"):
                         continue
-                    mem["chronic"][key] = today
+                    chronic.append(key)       # отметим, только когда сообщение дойдёт
                 problems.append(f"❌ {label}: площадка {src} {kind(s)}")
             elif isinstance(prev.get(src), int) and prev[src] >= 50 and s.get("count", 0) < prev[src] / 2:
                 problems.append(f"⚠️ {label}: с площадки {src} пришло {s.get('count')} лотов, в прошлый раз {prev[src]} — "
@@ -105,6 +105,8 @@ def main():
         print(f"проблем: {len(problems)}, отправлено владельцам: {sent} из {len(owners)}")
         if sent:
             mem["last"] = sig
+            for key in chronic:
+                mem.setdefault("chronic", {})[key] = today
     else:
         print(f"проблем: {len(problems)}" + (" (уже сообщалось)" if problems else ""))
     mem["checked"] = now_msk().strftime("%Y-%m-%dT%H:%M")
