@@ -9,15 +9,15 @@
 "price_rating": "нормальная цена",
 "url": "https://auto.drom.ru/voronezh/lada/granta/590503379.html",
 "image_url": "https://s31.auto.drom.ru/photo/v2/1NouyJ5qrX9xAnxn0Bi5FzlRa3npIXV593vb0e082P2FROBMcMqLgHv0A68Qe--m_qzrK4fsQANrM-G2/gen272wb.jpg",
-"market_price": 680000,
-"market_ref_km": 105000,
-"median_sample_size": 9,
+"market_price": 690000,
+"market_ref_km": 97000.0,
+"median_sample_size": 8,
 "owners": 1,
 "owners_display": "1",
 "description": "машина технически исправна, кондиционер заправлен в этом году так же заменен ремень грм и передние колодки. Все работает что должно работать. Состояние хорошое, для своих. Своевременно обслуживался. Только поставил ГБО, еще не оформлено в процессе",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-15T20:26:46.253078+00:00"
+"seen_at": "2026-12-15T23:41:31.856129+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/volkswagen/tiguan/408414001.html",
@@ -37,7 +37,27 @@
 "description": "Состояние по технической части и по кузову на 5. Двухзонный климат, подогрев сидений, зеркал. Складывание зеркал. Сигнализация с автозапуском, 2 ключа. Пассажирское сиденье складывается в ровный пол с задними, сзади в спинках столики, фары диодные линзы, птф так же диодные . Авто во владении с 2020 года, я собственник. Автомобиль без вложений!",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-15T20:26:46.253078+00:00"
+"seen_at": "2026-12-15T23:41:31.856129+00:00"
+},
+{
+"ad_id": "https://auto.drom.ru/voronezh/lada/granta/614102291.html",
+"brand": "Лада",
+"model": "Гранта",
+"year": 2019,
+"price": 560000,
+"mileage_km": 156000,
+"price_rating": "нормальная цена",
+"url": "https://auto.drom.ru/voronezh/lada/granta/614102291.html",
+"image_url": "https://s31.auto.drom.ru/photo/v2/k54HRB4hv0MsEEfv7h92E4_VSLrWNQf2iiKGQsKQAMzqWtoAAEEGXU2avfBKnkN81Z8H17anPdkceAqb/gen272wb.jpg",
+"market_price": 690000,
+"market_ref_km": 90056.0,
+"median_sample_size": 8,
+"owners": 2,
+"owners_display": "2",
+"description": "Продаю авто .Было в одной семье .",
+"special_marks": "",
+"source": "drom",
+"seen_at": "2026-12-15T23:41:31.856129+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/ford/focus/695468707.html",
@@ -55,7 +75,7 @@
 "description": "Отличное состояние",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-15T20:26:46.253078+00:00"
+"seen_at": "2026-12-15T23:41:31.856129+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/nissan/x-trail/356948038.html",
@@ -75,7 +95,7 @@
 "description": "Возможен обмен на ваш авто!!\n\nДвигатель и коробка контрактные!!",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-15T20:26:46.253078+00:00"
+"seen_at": "2026-12-15T23:41:31.856129+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/hyundai/solaris/290557269.html",
@@ -95,27 +115,7 @@
 "description": "Мотор 1.6\nАвтомат\nЗадиров нет\nПо кузову все отлично\nБез ДТП",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-15T20:26:46.253078+00:00"
-},
-{
-"ad_id": "https://auto.drom.ru/voronezh/lada/granta/614102291.html",
-"brand": "Лада",
-"model": "Гранта",
-"year": 2019,
-"price": 560000,
-"mileage_km": 156000,
-"price_rating": "нормальная цена",
-"url": "https://auto.drom.ru/voronezh/lada/granta/614102291.html",
-"image_url": "https://s31.auto.drom.ru/photo/v2/k54HRB4hv0MsEEfv7h92E4_VSLrWNQf2iiKGQsKQAMzqWtoAAEEGXU2avfBKnkN81Z8H17anPdkceAqb/gen272wb.jpg",
-"market_price": 680000,
-"market_ref_km": 91112,
-"median_sample_size": 9,
-"owners": 2,
-"owners_display": "2",
-"description": "Продаю авто .Было в одной семье .",
-"special_marks": "",
-"source": "drom",
-"seen_at": "2026-12-15T20:26:46.253078+00:00"
+"seen_at": "2026-12-15T23:41:31.856129+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/hyundai/solaris/863930900.html",
@@ -135,7 +135,7 @@
 "description": "Нyundаi Sоlaris мoтор 1, 6\n6 ступенчатая корoбка aвтомaт! Прoбег pеальный, подoгрeв cидeний, зeркал, установлeнa мaгнитoлa на андрoйдe с нaвигaциeй, блютуз, упpaвлениeм звонкaми телефонa, грoмкaя связь, кoндициoнeр, Автомобиль в хорошем состоянии, досмотрен, обслужен.\nДва ключа, с автозапуском.\nПишите, звоните отвечу на все вопросы",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-15T20:26:46.253078+00:00"
+"seen_at": "2026-12-15T23:41:31.856129+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/kia/rio/949560714.html",
@@ -155,6 +155,6 @@
 "description": "Продаю KIA RIO 3 рестайлинг, (03.10.26 поменял все масла в машине, 4 новых шруса, новые передние колодки, натяжитель ремня, ремень навесной, ну и фильтра в машине естественно все поменяны) 2017 года выпуска, техническое состояние идеальное, внешнее идеальное тоже. Машина без дтп. За машиной ухаживали, каждые 6000км проводилось ТО с заменой масла(масло BARDAHL XTS 5w30). Машина больше 5 лет в одних руках(предыдущий владелец-мой отец). Не бита и не крашена, в такси автомобиль не работал. Состояние идеального автомобиля, без нареканий. Разумный торг приветствую, готов скинуть скрины истории авто. С машиной отдаю зимнюю резину. Резина видела только одну зиму, лето тоже свежее, один сезон.",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-15T20:26:46.253078+00:00"
+"seen_at": "2026-12-15T23:41:31.856129+00:00"
 }
 ]
