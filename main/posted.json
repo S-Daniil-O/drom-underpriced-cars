@@ -6202,7 +6202,7 @@
   "https://auto.drom.ru/voronezh/lada/largus/381497207.html": {
     "posted_at": "2026-12-12T10:11:48.703908+00:00",
     "message_id": 444,
-    "deleted_at": null,
+    "deleted_at": "2026-12-15T10:21:52.465733+00:00",
     "brand": "Лада",
     "model": "Ларгус",
     "year": 2020,
@@ -6423,5 +6423,20 @@
     "mileage_km": 186000,
     "owners_display": "1",
     "image_url": "https://s31.auto.drom.ru/photo/v2/a7OCIDP7aAO3dxDpP64cOfpwjqgzXywgHkpUXFrdCRa_QbC2pcVxhA_fZgj9rwT7yUhRBeapHQbIcWIR/gen272wb.jpg"
+  },
+  "autoru_1161220069-b0c1e178": {
+    "posted_at": "2026-12-15T10:23:57.524619+00:00",
+    "message_id": 459,
+    "deleted_at": null,
+    "brand": "Skoda",
+    "model": "Octavia",
+    "year": 2012,
+    "price": 900000,
+    "median_price": 1276453.765,
+    "median_sample_size": 5,
+    "price_rating": null,
+    "mileage_km": 101700,
+    "owners_display": "1",
+    "image_url": "https://avatars.avto.ru/get-autoru-vos/19394128/60d3ab5db664696f122102d1dc0b50b0/1200x900n"
   }
 }
