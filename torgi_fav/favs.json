@@ -8301,10 +8301,11 @@
     2819,
     3008,
     3283,
-    3785
+    3785,
+    3798
    ],
    "topic": 2717,
-   "title": "Renault Kaptur, 2017 · мин 486 т.р. · до 02.03 · №90",
+   "title": "🏁 Renault Kaptur, 2017 · мин 486 т.р. · до 02.03 · №90",
    "files_done": true,
    "sched": [
     [
@@ -8412,7 +8413,11 @@
    ],
    "vc_lease": [],
    "req_period_end": "15.12.2026 10:00",
-   "req_price": 769500.0
+   "req_price": 769500.0,
+   "ask_bought": 3798,
+   "ended": true,
+   "closed_status": "Торги завершены",
+   "closed": true
   },
   "mets-248902-3": {
    "n": 91,
@@ -11646,7 +11651,7 @@
   "-1004451259528": "торги"
  },
  "audit_day": "2026-12-15",
- "req_cursor": 72362,
+ "req_cursor": 72383,
  "ap_day": {
   "date": "2026-12-14",
   "n": 1
