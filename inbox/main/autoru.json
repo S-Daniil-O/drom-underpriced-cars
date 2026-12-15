@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-15T08:13:24.594325+00:00"
+"seen_at": "2026-12-15T08:24:40.820069+00:00"
 },
 {
 "ad_id": "autoru_1161196035-e5cd6de3",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T08:13:24.594313+00:00"
+"seen_at": "2026-12-15T08:24:40.820057+00:00"
 },
 {
 "ad_id": "autoru_1161000355-f8058e82",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T08:13:24.594302+00:00"
+"seen_at": "2026-12-15T08:24:40.820045+00:00"
 },
 {
 "ad_id": "autoru_1161196690-422b1cd9",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Калач",
-"seen_at": "2026-12-15T08:13:24.594287+00:00"
+"seen_at": "2026-12-15T08:24:40.820030+00:00"
 },
 {
 "ad_id": "autoru_1161198454-29cfef6d",
@@ -77,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T08:13:24.594270+00:00"
+"seen_at": "2026-12-15T08:24:40.820012+00:00"
 },
 {
 "ad_id": "autoru_1161201933-6682baac",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T08:13:24.594236+00:00"
+"seen_at": "2026-12-15T08:24:40.819976+00:00"
 },
 {
 "ad_id": "autoru_1161201987-371bc386",
@@ -109,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T08:13:24.594225+00:00"
+"seen_at": "2026-12-15T08:24:40.819962+00:00"
 },
 {
 "ad_id": "autoru_1161201989-c82811c5",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T08:13:24.594212+00:00"
+"seen_at": "2026-12-15T08:24:40.819949+00:00"
 },
 {
 "ad_id": "autoru_1161202122-9bd8f647",
@@ -141,7 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T08:13:24.594195+00:00"
+"seen_at": "2026-12-15T08:24:40.819930+00:00"
 },
 {
 "ad_id": "autoru_1161209901-311fe911",
@@ -152,12 +152,12 @@
 "price": 1100000,
 "market_price": 534000,
 "url": "https://auto.ru/cars/used/sale/vaz/2121/1161209901-311fe911/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/17699914/FptrChKvC1uI5u7F5PVILFw2yWGaFPfDWSOYTjRM3Nk8ekMTdOt6qgXMzhj-_iJojwe-2gYBui4JqOgCR5d65oKm2Tflt4UPd9qjGDtkXxSpd0gqu3nqN9CmT7JA4kHESeILVwdRNCSIhdz9lzQuPb09eF9EZz5invDf7ScMpsjC_bQ/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/17699914/kZmjkdQBaoRc1PSngwzvIWSBv8IHES7voyl2sfVuYLJURHzR7qo2fqB1rfXD-5YCN522XlYdWqyGe8blbMv62St9_ng_GxDrg5vt2BHb-QVaWfNQXYZUgcLhoqMZWLp9R6XOltJOrR_CN7OvR956L8tvr7HlXPU8lfnrMaVkXPFyhLg/1200x900n",
 "mileage_km": 83000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-15T08:13:24.594155+00:00"
+"seen_at": "2026-12-15T08:24:40.819889+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -173,7 +173,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T08:13:24.594119+00:00"
+"seen_at": "2026-12-15T08:24:40.819852+00:00"
+},
+{
+"ad_id": "autoru_1161059852-046f26f1",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2024,
+"price": 808000,
+"market_price": 625000,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161059852-046f26f1/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20961665/9bd5ff418233514e4129825375b56ed1/1200x900n",
+"mileage_km": 56000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Борисоглебск",
+"seen_at": "2026-12-15T08:24:22.285246+00:00"
 },
 {
 "ad_id": "autoru_1161210388-1ff82188",
@@ -254,22 +270,6 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-15T08:13:09.034017+00:00"
-},
-{
-"ad_id": "autoru_1161059852-046f26f1",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2024,
-"price": 808000,
-"market_price": 625000,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161059852-046f26f1/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20961665/9bd5ff418233514e4129825375b56ed1/1200x900n",
-"mileage_km": 56000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Борисоглебск",
-"seen_at": "2026-12-15T08:13:09.034007+00:00"
 },
 {
 "ad_id": "autoru_1161062252-8b0f56d7",
