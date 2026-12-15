@@ -13,23 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T10:06:39.601210+00:00"
-},
-{
-"ad_id": "autoru_1161201994-8c4c7d4f",
-"source": "autoru",
-"brand": "Skoda",
-"model": "Octavia",
-"year": 2008,
-"price": 485000,
-"market_price": 705000,
-"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
-"mileage_km": 85000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-15T10:06:39.601187+00:00"
+"seen_at": "2026-12-15T10:17:53.687261+00:00"
 },
 {
 "ad_id": "autoru_1161199487-846b028b",
@@ -45,39 +29,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-15T10:06:39.601114+00:00"
+"seen_at": "2026-12-15T10:17:53.687224+00:00"
 },
 {
-"ad_id": "autoru_1161219514-e9d8d522",
+"ad_id": "autoru_1161201994-8c4c7d4f",
 "source": "autoru",
-"brand": "Chevrolet",
-"model": "Niva",
-"year": 2012,
-"price": 450000,
-"market_price": 399000,
-"url": "https://auto.ru/cars/used/sale/chevrolet/niva/1161219514-e9d8d522/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2127587/319254aef2a3ab190c666347c4a2b07a/1200x900n",
-"mileage_km": 131000,
-"owners_display": "2",
+"brand": "Skoda",
+"model": "Octavia",
+"year": 2008,
+"price": 485000,
+"market_price": 705000,
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
+"mileage_km": 85000,
+"owners_display": "1",
 "seller_type": "PRIVATE",
-"city": "Новохопёрский",
-"seen_at": "2026-12-15T10:06:22.576685+00:00"
-},
-{
-"ad_id": "autoru_1161222633-73884d5b",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2121 (4x4)",
-"year": 2001,
-"price": 195000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2121/1161222633-73884d5b/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19785726/a8e7e0f9d110a81d31beeb648db9736d/1200x900n",
-"mileage_km": 150000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Таловая",
-"seen_at": "2026-12-15T10:06:22.576665+00:00"
+"city": "Воронеж",
+"seen_at": "2026-12-15T10:17:53.687178+00:00"
 },
 {
 "ad_id": "autoru_1161214931-0a22859f",
@@ -93,7 +61,39 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Селявное",
-"seen_at": "2026-12-15T10:06:22.576616+00:00"
+"seen_at": "2026-12-15T10:17:32.931425+00:00"
+},
+{
+"ad_id": "autoru_1161219514-e9d8d522",
+"source": "autoru",
+"brand": "Chevrolet",
+"model": "Niva",
+"year": 2012,
+"price": 450000,
+"market_price": 399000,
+"url": "https://auto.ru/cars/used/sale/chevrolet/niva/1161219514-e9d8d522/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2127587/319254aef2a3ab190c666347c4a2b07a/1200x900n",
+"mileage_km": 131000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Новохопёрский",
+"seen_at": "2026-12-15T10:17:32.931355+00:00"
+},
+{
+"ad_id": "autoru_1161222633-73884d5b",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2121 (4x4)",
+"year": 2001,
+"price": 195000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2121/1161222633-73884d5b/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19785726/a8e7e0f9d110a81d31beeb648db9736d/1200x900n",
+"mileage_km": 150000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Таловая",
+"seen_at": "2026-12-15T10:17:32.931288+00:00"
 },
 {
 "ad_id": "autoru_1161223884-fbbc2e8f",
