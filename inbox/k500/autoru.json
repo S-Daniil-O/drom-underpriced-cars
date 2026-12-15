@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-15T12:32:43.981205+00:00"
+"seen_at": "2026-12-15T12:44:02.427133+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -29,39 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T12:32:43.981158+00:00"
-},
-{
-"ad_id": "autoru_1161214931-0a22859f",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2104",
-"year": 1998,
-"price": 120000,
-"market_price": 64500,
-"url": "https://auto.ru/cars/used/sale/vaz/2104/1161214931-0a22859f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19841076/9fe721bb07be81627dd6bec732be671a/1200x900n",
-"mileage_km": 45000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Селявное",
-"seen_at": "2026-12-15T12:32:24.237580+00:00"
-},
-{
-"ad_id": "autoru_1161219514-e9d8d522",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Niva",
-"year": 2012,
-"price": 450000,
-"market_price": 399000,
-"url": "https://auto.ru/cars/used/sale/chevrolet/niva/1161219514-e9d8d522/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2127587/319254aef2a3ab190c666347c4a2b07a/1200x900n",
-"mileage_km": 131000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Новохопёрский",
-"seen_at": "2026-12-15T12:32:24.237555+00:00"
+"seen_at": "2026-12-15T12:44:02.427088+00:00"
 },
 {
 "ad_id": "autoru_1161222633-73884d5b",
@@ -77,7 +45,39 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Таловая",
-"seen_at": "2026-12-15T12:32:24.237517+00:00"
+"seen_at": "2026-12-15T12:43:42.228901+00:00"
+},
+{
+"ad_id": "autoru_1161214931-0a22859f",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2104",
+"year": 1998,
+"price": 120000,
+"market_price": 64500,
+"url": "https://auto.ru/cars/used/sale/vaz/2104/1161214931-0a22859f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19841076/9fe721bb07be81627dd6bec732be671a/1200x900n",
+"mileage_km": 45000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Селявное",
+"seen_at": "2026-12-15T12:43:42.228874+00:00"
+},
+{
+"ad_id": "autoru_1161219514-e9d8d522",
+"source": "autoru",
+"brand": "Chevrolet",
+"model": "Niva",
+"year": 2012,
+"price": 450000,
+"market_price": 399000,
+"url": "https://auto.ru/cars/used/sale/chevrolet/niva/1161219514-e9d8d522/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2127587/319254aef2a3ab190c666347c4a2b07a/1200x900n",
+"mileage_km": 131000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Новохопёрский",
+"seen_at": "2026-12-15T12:43:42.228833+00:00"
 },
 {
 "ad_id": "autoru_1161195642-b311aa4c",
