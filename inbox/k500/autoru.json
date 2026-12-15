@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Елань-Коленовский",
-"seen_at": "2026-12-15T13:29:06.609936+00:00"
+"seen_at": "2026-12-15T13:40:07.898538+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -29,23 +29,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-15T13:29:06.609891+00:00"
+"seen_at": "2026-12-15T13:40:07.898492+00:00"
+},
+{
+"ad_id": "autoru_1161222633-73884d5b",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2104",
+"year": 2001,
+"price": 195000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2104/1161214931-0a22859f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19785726/a8e7e0f9d110a81d31beeb648db9736d/1200x900n",
+"mileage_km": 150000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Таловая",
+"seen_at": "2026-12-15T13:39:54.630818+00:00"
 },
 {
 "ad_id": "autoru_1161214931-0a22859f",
 "source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2104",
+"brand": "Volkswagen",
+"model": "Passat",
 "year": 1998,
 "price": 120000,
 "market_price": 64500,
-"url": "https://auto.ru/cars/used/sale/vaz/2104/1161214931-0a22859f/",
+"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161230348-d0d54511/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/19841076/9fe721bb07be81627dd6bec732be671a/1200x900n",
 "mileage_km": 45000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Селявное",
-"seen_at": "2026-12-15T13:28:49.884727+00:00"
+"seen_at": "2026-12-15T13:39:54.630790+00:00"
 },
 {
 "ad_id": "autoru_1161219514-e9d8d522",
@@ -61,23 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новохопёрский",
-"seen_at": "2026-12-15T13:28:49.884705+00:00"
-},
-{
-"ad_id": "autoru_1161222633-73884d5b",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2121 (4x4)",
-"year": 2001,
-"price": 195000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2121/1161222633-73884d5b/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19785726/a8e7e0f9d110a81d31beeb648db9736d/1200x900n",
-"mileage_km": 150000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Таловая",
-"seen_at": "2026-12-15T13:28:49.884665+00:00"
+"seen_at": "2026-12-15T13:39:54.630750+00:00"
 },
 {
 "ad_id": "autoru_1161195642-b311aa4c",
