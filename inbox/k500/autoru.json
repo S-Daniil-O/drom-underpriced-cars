@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Селявное",
-"seen_at": "2026-12-16T16:26:23.086153+00:00"
+"seen_at": "2026-12-16T16:37:37.406599+00:00"
 },
 {
 "ad_id": "autoru_1161219514-e9d8d522",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новохопёрский",
-"seen_at": "2026-12-16T16:26:23.086128+00:00"
+"seen_at": "2026-12-16T16:37:37.406570+00:00"
 },
 {
 "ad_id": "autoru_1161222633-73884d5b",
@@ -45,23 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Таловая",
-"seen_at": "2026-12-16T16:26:23.086087+00:00"
-},
-{
-"ad_id": "autoru_1161201994-8c4c7d4f",
-"source": "autoru",
-"brand": "Skoda",
-"model": "Octavia",
-"year": 2008,
-"price": 485000,
-"market_price": 705000,
-"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
-"mileage_km": 85000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T16:26:08.933464+00:00"
+"seen_at": "2026-12-16T16:37:37.406531+00:00"
 },
 {
 "ad_id": "autoru_1161238037-7e0b56ed",
@@ -77,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T16:26:08.933430+00:00"
+"seen_at": "2026-12-16T16:37:18.772748+00:00"
 },
 {
 "ad_id": "autoru_1161240816-98a692f4",
@@ -93,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T16:26:08.933418+00:00"
+"seen_at": "2026-12-16T16:37:18.772738+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -109,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T16:26:08.933400+00:00"
+"seen_at": "2026-12-16T16:37:18.772725+00:00"
 },
 {
 "ad_id": "autoru_1161243001-ed8fe24f",
@@ -120,11 +104,27 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/wbDqY-FOjCTCSQ0t254LauosYBF0FnbSpMlaEeF7Z4w1UokwbUZm4sATsvy8S61E1FXYko85r_EBvZv3KmeArLmUARAApBZmjWhj-007HdqeDt88dOYI5otGcdjAt13HD5Xp8nYQ6DAfczulTB-2VnIHmdO5kxZxId21o9hxDZ5bihw/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/oiLjQtsdx49ibwzPej7lc8od_7odAFEfGaa2MJAS83v54XSPbJ6gBAaICc_9EFHkIQHTcoNltuRfFDU-oCRyZjU_vtUe8k3588ZYn4UGYFxgb2AkbWWRj7ssfM5A-lKuCQaHw_FUCiXWko6s8rQiRZgM5xOWuw0CzlmwWacS3hOANg/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-16T16:26:08.933364+00:00"
+"seen_at": "2026-12-16T16:37:18.772710+00:00"
+},
+{
+"ad_id": "autoru_1161201994-8c4c7d4f",
+"source": "autoru",
+"brand": "Skoda",
+"model": "Octavia",
+"year": 2008,
+"price": 485000,
+"market_price": 705000,
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
+"mileage_km": 85000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T16:37:18.772675+00:00"
 }
 ]
