@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новохопёрский",
-"seen_at": "2026-12-16T20:45:01.581783+00:00"
+"seen_at": "2026-12-16T20:56:16.995203+00:00"
 },
 {
 "ad_id": "autoru_1161214931-0a22859f",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Селявное",
-"seen_at": "2026-12-16T20:45:01.581746+00:00"
+"seen_at": "2026-12-16T20:56:16.995153+00:00"
 },
 {
 "ad_id": "autoru_1161222633-73884d5b",
@@ -45,55 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Таловая",
-"seen_at": "2026-12-16T20:45:01.581710+00:00"
-},
-{
-"ad_id": "autoru_1161241554-ba03a5d8",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2104",
-"year": 2003,
-"price": 140000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2104/1161241554-ba03a5d8/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17660749/688214aef208c420f5b8be60f5c77de1/1200x900n",
-"mileage_km": 85000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T20:44:46.714683+00:00"
-},
-{
-"ad_id": "autoru_1161243001-ed8fe24f",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2012,
-"price": 230000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/0_jcXm42Luacg2inax5TCPR0viYzozz_zRvC6wPUSgebYRWUP3cvnJKinqjR8UhBJx7Qpg-W2qp5ovBJVGstJVCAwpCIn3wJ6YJPg_K4ZKl_Ao0ovY-tPbol8a0tTGMgD688FCgZ-Dwl1gZ1S4RnyPLBtVFGjxGpBx6XimwZOFpv0Q/1200x900n",
-"mileage_km": 300357,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Кантемировка",
-"seen_at": "2026-12-16T20:44:46.714667+00:00"
-},
-{
-"ad_id": "autoru_1161201994-8c4c7d4f",
-"source": "autoru",
-"brand": "Skoda",
-"model": "Octavia",
-"year": 2008,
-"price": 485000,
-"market_price": 705000,
-"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
-"mileage_km": 85000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T20:44:46.714650+00:00"
+"seen_at": "2026-12-16T20:56:16.995113+00:00"
 },
 {
 "ad_id": "autoru_1161238037-7e0b56ed",
@@ -109,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T20:44:46.714604+00:00"
+"seen_at": "2026-12-16T20:55:59.744035+00:00"
 },
 {
 "ad_id": "autoru_1161240816-98a692f4",
@@ -125,7 +77,55 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T20:44:46.714571+00:00"
+"seen_at": "2026-12-16T20:55:59.744024+00:00"
+},
+{
+"ad_id": "autoru_1161201994-8c4c7d4f",
+"source": "autoru",
+"brand": "Toyota",
+"model": "Carina",
+"year": 2008,
+"price": 485000,
+"market_price": 705000,
+"url": "https://auto.ru/cars/used/sale/toyota/carina/1161241079-f64757cd/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
+"mileage_km": 85000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T20:55:59.744014+00:00"
+},
+{
+"ad_id": "autoru_1161241554-ba03a5d8",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2104",
+"year": 2003,
+"price": 140000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2104/1161241554-ba03a5d8/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17660749/688214aef208c420f5b8be60f5c77de1/1200x900n",
+"mileage_km": 85000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T20:55:59.743982+00:00"
+},
+{
+"ad_id": "autoru_1161243001-ed8fe24f",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2012,
+"price": 230000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/2nzLf5IEdGIeSXWpa3uo92EqWnjZjY5o7Kjf089EFSWjpJYQcKj72k-CjfZFsBm5zEFAvfS8g982bNFX71kheYn43lvfys43aR3h5uKWrsplNX8KhQbazJrHqRfyGxdxm5n8tQJlfqVRzgmz1kK4dlmdIDUMA6KAqJ5SNbEAxcAnacs/1200x900n",
+"mileage_km": 300357,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Кантемировка",
+"seen_at": "2026-12-16T20:55:59.743948+00:00"
 },
 {
 "ad_id": "autoru_1161249807-27be845a",
