@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T06:31:27.438793+00:00"
+"seen_at": "2026-12-16T06:42:42.597107+00:00"
 },
 {
 "ad_id": "autoru_1161214931-0a22859f",
@@ -29,7 +29,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Селявное",
-"seen_at": "2026-12-16T06:31:27.438719+00:00"
+"seen_at": "2026-12-16T06:42:42.597028+00:00"
+},
+{
+"ad_id": "autoru_1161238037-7e0b56ed",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2121 (4x4)",
+"year": 2000,
+"price": 300000,
+"market_price": 152500,
+"url": "https://auto.ru/cars/used/sale/vaz/2121/1161238037-7e0b56ed/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/22099016/de1fc489c52db87c4a238932d77db3f1/1200x900n",
+"mileage_km": 129000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T06:42:26.440102+00:00"
 },
 {
 "ad_id": "autoru_1161219514-e9d8d522",
@@ -62,21 +78,5 @@
 "seller_type": "PRIVATE",
 "city": "Таловая",
 "seen_at": "2026-12-16T06:31:07.184256+00:00"
-},
-{
-"ad_id": "autoru_1161238037-7e0b56ed",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2121 (4x4)",
-"year": 2000,
-"price": 300000,
-"market_price": 152500,
-"url": "https://auto.ru/cars/used/sale/vaz/2121/1161238037-7e0b56ed/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/22099016/de1fc489c52db87c4a238932d77db3f1/1200x900n",
-"mileage_km": 129000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T06:31:07.184188+00:00"
 }
 ]
