@@ -12263,5 +12263,50 @@
     "mileage_km": 230000,
     "owners_display": "2",
     "image_url": "https://s.auto.drom.ru/photo/v2/X95Dis9AcKEMOC3ND0DPR-lHe_-ZP45nGKNE8hnPdMpjLki1P-Qf748w1yMouLVngnn2eofQtgi2Nxnm/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/priora/359471518.html": {
+    "posted_at": "2026-12-16T12:46:04.092087+00:00",
+    "message_id": 866,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "Приора",
+    "year": 2012,
+    "price": 250000,
+    "median_price": 329000.0,
+    "median_sample_size": 13119,
+    "price_rating": null,
+    "mileage_km": 230000,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/uxpZeFChbLMOjPbvBGpA9-rKYpmcohH_woGGvmLuXqerajJdvgb_sfnXXNIN3Yk7FWGNxNzMOF8pqh15/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/hyundai/solaris/168890040.html": {
+    "posted_at": "2026-12-16T12:46:06.019011+00:00",
+    "message_id": 867,
+    "deleted_at": null,
+    "brand": "Hyundai",
+    "model": "Solaris",
+    "year": 2013,
+    "price": 300000,
+    "median_price": 429750.0,
+    "median_sample_size": 785,
+    "price_rating": null,
+    "mileage_km": 500000,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/6LJ_3kF6EA-wK-Rn2y4RMsxKga945EGP5v9Bi2dh2-ukgwVPsN1G-CO1c8D1878HSAqbUQUAPzdH3rcg/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/mazda/626/598379627.html": {
+    "posted_at": "2026-12-16T12:46:08.609945+00:00",
+    "message_id": 868,
+    "deleted_at": null,
+    "brand": "Mazda",
+    "model": "626",
+    "year": 1984,
+    "price": 60000,
+    "median_price": 80000.0,
+    "median_sample_size": 189,
+    "price_rating": null,
+    "mileage_km": 325000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/SG9DPsqhhMBk5pTOujRdBsb8etwIWyDnoYZ0B0AuQh9s3yTWAAPx7cBODEPACg0QmvSvWwpiZXxT4RaP/gen272wb.jpg"
   }
 }
