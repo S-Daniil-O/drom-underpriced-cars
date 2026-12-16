@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новохопёрский",
-"seen_at": "2026-12-16T20:33:46.707443+00:00"
+"seen_at": "2026-12-16T20:45:01.581783+00:00"
 },
 {
 "ad_id": "autoru_1161214931-0a22859f",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Селявное",
-"seen_at": "2026-12-16T20:33:46.707405+00:00"
+"seen_at": "2026-12-16T20:45:01.581746+00:00"
 },
 {
 "ad_id": "autoru_1161222633-73884d5b",
@@ -45,55 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Таловая",
-"seen_at": "2026-12-16T20:33:46.707370+00:00"
-},
-{
-"ad_id": "autoru_1161238037-7e0b56ed",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2121 (4x4)",
-"year": 2000,
-"price": 300000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2121/1161238037-7e0b56ed/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/22099016/de1fc489c52db87c4a238932d77db3f1/1200x900n",
-"mileage_km": 129000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T20:33:29.673342+00:00"
-},
-{
-"ad_id": "autoru_1161240816-98a692f4",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2114",
-"year": 2007,
-"price": 320000,
-"market_price": 108500,
-"url": "https://auto.ru/cars/used/sale/vaz/2114/1161240816-98a692f4/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20997557/19dc581a5d71db39ec67d7754c826ab1/1200x900n",
-"mileage_km": 190000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T20:33:29.673332+00:00"
-},
-{
-"ad_id": "autoru_1161201994-8c4c7d4f",
-"source": "autoru",
-"brand": "Toyota",
-"model": "Carina",
-"year": 2008,
-"price": 485000,
-"market_price": 705000,
-"url": "https://auto.ru/cars/used/sale/toyota/carina/1161241079-f64757cd/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
-"mileage_km": 85000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T20:33:29.673321+00:00"
+"seen_at": "2026-12-16T20:45:01.581710+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -109,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T20:33:29.673288+00:00"
+"seen_at": "2026-12-16T20:44:46.714683+00:00"
 },
 {
 "ad_id": "autoru_1161243001-ed8fe24f",
@@ -120,12 +72,60 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/dxLTWoJ1F1bLhCOrWAJO8NgR0dvnf3CT2UWn2BI8Tgv_k_RnqtElt0IHpE6bxNrUc4rkvIQuq_gQylYyNjlmsc0xfvajNgd2LWTGN1YSX5hQek-SPxC9izQPu6ntk852dUA8Aa-H5d7Ha_48Rshhn93X_vs_uC5W5cTor4TH4TZFcw/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/0_jcXm42Luacg2inax5TCPR0viYzozz_zRvC6wPUSgebYRWUP3cvnJKinqjR8UhBJx7Qpg-W2qp5ovBJVGstJVCAwpCIn3wJ6YJPg_K4ZKl_Ao0ovY-tPbol8a0tTGMgD688FCgZ-Dwl1gZ1S4RnyPLBtVFGjxGpBx6XimwZOFpv0Q/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-16T20:33:29.673253+00:00"
+"seen_at": "2026-12-16T20:44:46.714667+00:00"
+},
+{
+"ad_id": "autoru_1161201994-8c4c7d4f",
+"source": "autoru",
+"brand": "Skoda",
+"model": "Octavia",
+"year": 2008,
+"price": 485000,
+"market_price": 705000,
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
+"mileage_km": 85000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T20:44:46.714650+00:00"
+},
+{
+"ad_id": "autoru_1161238037-7e0b56ed",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2121 (4x4)",
+"year": 2000,
+"price": 300000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2121/1161238037-7e0b56ed/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/22099016/de1fc489c52db87c4a238932d77db3f1/1200x900n",
+"mileage_km": 129000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T20:44:46.714604+00:00"
+},
+{
+"ad_id": "autoru_1161240816-98a692f4",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2114",
+"year": 2007,
+"price": 320000,
+"market_price": 108500,
+"url": "https://auto.ru/cars/used/sale/vaz/2114/1161240816-98a692f4/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20997557/19dc581a5d71db39ec67d7754c826ab1/1200x900n",
+"mileage_km": 190000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T20:44:46.714571+00:00"
 },
 {
 "ad_id": "autoru_1161249807-27be845a",
