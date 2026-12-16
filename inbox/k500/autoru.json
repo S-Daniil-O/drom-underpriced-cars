@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новохопёрский",
-"seen_at": "2026-12-16T14:22:32.352445+00:00"
+"seen_at": "2026-12-16T14:33:42.041568+00:00"
 },
 {
 "ad_id": "autoru_1161222633-73884d5b",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Таловая",
-"seen_at": "2026-12-16T14:22:32.352425+00:00"
+"seen_at": "2026-12-16T14:33:42.041546+00:00"
 },
 {
 "ad_id": "autoru_1161214931-0a22859f",
@@ -45,55 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Селявное",
-"seen_at": "2026-12-16T14:22:32.352349+00:00"
-},
-{
-"ad_id": "autoru_1161241554-ba03a5d8",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2104",
-"year": 2003,
-"price": 140000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2104/1161241554-ba03a5d8/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17660749/688214aef208c420f5b8be60f5c77de1/1200x900n",
-"mileage_km": 85000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T14:11:03.118518+00:00"
-},
-{
-"ad_id": "autoru_1161243001-ed8fe24f",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2012,
-"price": 230000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/JkzNoPI9k8V-HxuEg0KWlI3RPielvs7sV51RW3O_hyauFR78POgSVFwfNvk2_g5R0c55LS6JF8ACXOoizQ_A9YsLJQ48rv55ntwMYgyV0K4NuiUeY-ALP8ArUlMkyOwWcHA_Ny21EN-QZ2MZZIFzI3W1CtbL23zuiSocGV0siw1c2AU/1200x900n",
-"mileage_km": 300357,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Кантемировка",
-"seen_at": "2026-12-16T14:11:03.118501+00:00"
-},
-{
-"ad_id": "autoru_1161201994-8c4c7d4f",
-"source": "autoru",
-"brand": "Skoda",
-"model": "Octavia",
-"year": 2008,
-"price": 485000,
-"market_price": 705000,
-"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
-"mileage_km": 85000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T14:11:03.118463+00:00"
+"seen_at": "2026-12-16T14:33:42.041499+00:00"
 },
 {
 "ad_id": "autoru_1161238037-7e0b56ed",
@@ -102,14 +54,14 @@
 "model": "2121 (4x4)",
 "year": 2000,
 "price": 300000,
-"market_price": 152500,
+"market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/2121/1161238037-7e0b56ed/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/22099016/de1fc489c52db87c4a238932d77db3f1/1200x900n",
 "mileage_km": 129000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T13:59:51.377238+00:00"
+"seen_at": "2026-12-16T14:33:27.662949+00:00"
 },
 {
 "ad_id": "autoru_1161240816-98a692f4",
@@ -125,6 +77,54 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T13:59:51.377226+00:00"
+"seen_at": "2026-12-16T14:33:27.662938+00:00"
+},
+{
+"ad_id": "autoru_1161241554-ba03a5d8",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2104",
+"year": 2003,
+"price": 140000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2104/1161241554-ba03a5d8/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17660749/688214aef208c420f5b8be60f5c77de1/1200x900n",
+"mileage_km": 85000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T14:33:27.662923+00:00"
+},
+{
+"ad_id": "autoru_1161243001-ed8fe24f",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2012,
+"price": 230000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/yJ-I-EljzCgh6Dsmi58mThjuqgERsd47WVo2UFpcCX4SJWzV9A-0n9KL5fgmI4lnY4vy9iB9yEIbY1OvdQ_RJ2I6axyMPi6FICzD9P1Dg-aWIx24FXnC6ZBZsXNrRGXcedbnvWYmUFFO4DjxGnGbMM2fh1x-C7qQoc2GAP2v64VHolk/1200x900n",
+"mileage_km": 300357,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Кантемировка",
+"seen_at": "2026-12-16T14:33:27.662906+00:00"
+},
+{
+"ad_id": "autoru_1161201994-8c4c7d4f",
+"source": "autoru",
+"brand": "Skoda",
+"model": "Octavia",
+"year": 2008,
+"price": 485000,
+"market_price": 705000,
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
+"mileage_km": 85000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T14:33:27.662870+00:00"
 }
 ]
