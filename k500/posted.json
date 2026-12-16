@@ -12012,7 +12012,7 @@
   "https://auto.drom.ru/voronezh/uaz/3151/638874812.html": {
     "posted_at": "2026-12-13T21:31:55.652947+00:00",
     "message_id": 849,
-    "deleted_at": null,
+    "deleted_at": "2026-12-16T21:37:55.951991+00:00",
     "brand": "УАЗ",
     "model": "3151",
     "year": 1997,
@@ -12308,5 +12308,20 @@
     "mileage_km": 325000,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/SG9DPsqhhMBk5pTOujRdBsb8etwIWyDnoYZ0B0AuQh9s3yTWAAPx7cBODEPACg0QmvSvWwpiZXxT4RaP/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/renault/clio/835598854.html": {
+    "posted_at": "2026-12-16T21:40:29.530411+00:00",
+    "message_id": 869,
+    "deleted_at": null,
+    "brand": "Renault",
+    "model": "Clio",
+    "year": 2003,
+    "price": 100000,
+    "median_price": 142500.0,
+    "median_sample_size": 750,
+    "price_rating": null,
+    "mileage_km": 260000,
+    "owners_display": "3",
+    "image_url": "https://s.auto.drom.ru/photo/v2/gMJMtpiLDD-ydUrZuGfRiXwNSZ6J61aJU87KFr6-ZZZKVuLmmKeLZM0PY7CztEx-4Nwh_1h4YJ_wDiVK/gen272wb.jpg"
   }
 }
