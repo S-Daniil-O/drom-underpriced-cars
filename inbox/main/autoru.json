@@ -1,37 +1,5 @@
 [
 {
-"ad_id": "autoru_1161209901-311fe911",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2121 (4x4)",
-"year": 2019,
-"price": 1100000,
-"market_price": 534000,
-"url": "https://auto.ru/cars/used/sale/vaz/2121/1161209901-311fe911/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/17699914/_8yDt5AzWlckMfPsbka6-swK9Se8tVCxPLwRFOAiTAiu-Acs6bOAWeft8mtfl6GQbf1dbMo7YfJ87Vogr2xnc9LXJN32wfytaKgoR6FPhRCQMTvBkBm1suPb4CVocIv4nvJAhi9KsiIlGDaszBsGncsH-3nRBdH5yla_nCWkfnMOnE4/1200x900n",
-"mileage_km": 83000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-16T01:49:59.894110+00:00"
-},
-{
-"ad_id": "autoru_1161210388-1ff82188",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Caddy",
-"year": 2008,
-"price": 799000,
-"market_price": 663000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/caddy/1161210388-1ff82188/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/1982232/dd41b8383b0aca95af0cbe5efb869431/1200x900n",
-"mileage_km": 350000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T01:49:59.894098+00:00"
-},
-{
 "ad_id": "autoru_1161201989-c82811c5",
 "source": "autoru",
 "brand": "Ford",
@@ -45,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:59.894076+00:00"
+"seen_at": "2026-12-16T02:01:14.871306+00:00"
 },
 {
 "ad_id": "autoru_1161202122-9bd8f647",
@@ -61,7 +29,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:59.894061+00:00"
+"seen_at": "2026-12-16T02:01:14.871290+00:00"
+},
+{
+"ad_id": "autoru_1161209901-311fe911",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2121 (4x4)",
+"year": 2019,
+"price": 1100000,
+"market_price": 534000,
+"url": "https://auto.ru/cars/used/sale/vaz/2121/1161209901-311fe911/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/17699914/gByy55FEm2vhQKwGHkWG5_ASg_im4XxLmRSfFtUj8SltDPdnxRf9bzNEMcgyUDu5SvxleTcWZY9dP35JWt6FndbCVen6nr8mdtuH7mypV7O2A8Ni1VJfq1SBti031ldyQbewM63Qs2KjDxCifNgxTya7ZoQdbTGvMdSQBQ8oWjzCgzc/1200x900n",
+"mileage_km": 83000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-16T02:01:14.871260+00:00"
+},
+{
+"ad_id": "autoru_1161210388-1ff82188",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Caddy",
+"year": 2008,
+"price": 799000,
+"market_price": 663000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/caddy/1161210388-1ff82188/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/1982232/dd41b8383b0aca95af0cbe5efb869431/1200x900n",
+"mileage_km": 350000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T02:01:14.871247+00:00"
 },
 {
 "ad_id": "autoru_1161218390-8405360e",
@@ -77,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-16T01:49:59.894031+00:00"
+"seen_at": "2026-12-16T02:01:14.871222+00:00"
 },
 {
 "ad_id": "autoru_1161219444-96da7cbd",
@@ -93,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:59.894014+00:00"
+"seen_at": "2026-12-16T02:01:14.871208+00:00"
 },
 {
 "ad_id": "autoru_1161220069-b0c1e178",
@@ -109,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:59.893931+00:00"
+"seen_at": "2026-12-16T02:01:14.871168+00:00"
 },
 {
 "ad_id": "autoru_1161220149-eb77289a",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618556+00:00"
+"seen_at": "2026-12-16T02:00:54.616288+00:00"
 },
 {
 "ad_id": "autoru_1161082879-82378e96",
@@ -141,7 +141,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618544+00:00"
+"seen_at": "2026-12-16T02:00:54.616277+00:00"
 },
 {
 "ad_id": "autoru_1160590322-36e317de",
@@ -157,7 +157,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618534+00:00"
+"seen_at": "2026-12-16T02:00:54.616267+00:00"
 },
 {
 "ad_id": "autoru_1161224053-d02dfcd9",
@@ -173,7 +173,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618520+00:00"
+"seen_at": "2026-12-16T02:00:54.616254+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -189,7 +189,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618509+00:00"
+"seen_at": "2026-12-16T02:00:54.616242+00:00"
 },
 {
 "ad_id": "autoru_1161062252-8b0f56d7",
@@ -205,7 +205,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618492+00:00"
+"seen_at": "2026-12-16T02:00:54.616220+00:00"
 },
 {
 "ad_id": "autoru_1161234460-c972b41c",
@@ -221,7 +221,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618471+00:00"
+"seen_at": "2026-12-16T02:00:54.616206+00:00"
 },
 {
 "ad_id": "autoru_1160966402-c55d6b0c",
@@ -232,12 +232,12 @@
 "price": 1150000,
 "market_price": 853000,
 "url": "https://auto.ru/cars/used/sale/toyota/land_cruiser_prado/1160966402-c55d6b0c/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2078760/LdjDIxdnnlt7v_wOQ2HZhYerfZzpBSpbKLW26UgtpGDKko7pXdrz1wVHQ8WA09lFPZM37RZlqnslfNH_QHz4VfcvKHIwYF5EInO9DtWKx3uvMx1ijb4UUak822fdWMYqKgXgVNzzYK1qrblPyKpa4oq9fYJRVfD8Tp2LQSB3GvSlcsY/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/2078760/Flb9IcwnllJc_9NKENVOf9JgrlUQ7_HQopXzdT74Gqq123f9CxnGgU36DHOkO5TuUSqQWczrBSvXAp1e1V6ITyJX5Sig5a0TqrlfpTMNV6T5OEfY-iydcR-56PS-1X_DRw76Icel_ob2PI1EhDnqgcGuvk2S1lbrkfhjBMc72mFkxF8/1200x900n",
 "mileage_km": 368000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новоподклетное",
-"seen_at": "2026-12-16T01:49:41.618458+00:00"
+"seen_at": "2026-12-16T02:00:54.616193+00:00"
 },
 {
 "ad_id": "autoru_1134284208-74a39e8b",
@@ -248,12 +248,12 @@
 "price": 765000,
 "market_price": 581000,
 "url": "https://auto.ru/cars/used/sale/ford/focus/1134208305-9e626ff1/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19831563/MUgAShyjm0Fk_S58KNWQ8VM_F_SnMCdIWn2GSZ7k6z5U7fRbXck0sYKiqad1GcIRtqUiGxUCisWJuGQhsXuxtXVC-Rua0QhQBirfnsCfGzbUXlcMUlom4iE2Od6kFWbrPWpgMov8g37JTBL2RRmJffIz22uKh1Mbs6o4GlyTdm6gYMo/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/19831563/sQwCdHz3jzb9Jyt68xtT-1w2YqwtPwXwwNUUFWr1Y7RufmY_U_OlJiZhr15b7AXyhpEAMkyo7lIdVpWD4M-4kC034KEzqPraLdEdjufq55sV1VAoKE-amL0nP30NQ5p8OxodZtVh5EsXum4cLBH2yVGD7nNKnOKTtBNAoTuZZUcT3GQ/1200x900n",
 "mileage_km": 9400,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618448+00:00"
+"seen_at": "2026-12-16T02:00:54.616184+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -269,7 +269,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618430+00:00"
+"seen_at": "2026-12-16T02:00:54.616167+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -285,7 +285,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618420+00:00"
+"seen_at": "2026-12-16T02:00:54.616157+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -301,7 +301,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618408+00:00"
+"seen_at": "2026-12-16T02:00:54.616146+00:00"
 },
 {
 "ad_id": "autoru_1161231379-e5f7373a",
@@ -317,7 +317,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T01:49:41.618388+00:00"
+"seen_at": "2026-12-16T02:00:54.616127+00:00"
 },
 {
 "ad_id": "autoru_1161059852-046f26f1",
@@ -333,7 +333,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-16T01:49:41.618329+00:00"
+"seen_at": "2026-12-16T02:00:54.616068+00:00"
 },
 {
 "ad_id": "autoru_1160819890-aff50f13",
