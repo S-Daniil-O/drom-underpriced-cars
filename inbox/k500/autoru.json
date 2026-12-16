@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161214931-0a22859f",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2104",
-"year": 1998,
-"price": 120000,
-"market_price": 64500,
-"url": "https://auto.ru/cars/used/sale/vaz/2104/1161214931-0a22859f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19841076/9fe721bb07be81627dd6bec732be671a/1200x900n",
-"mileage_km": 45000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Селявное",
-"seen_at": "2026-12-16T22:04:02.357391+00:00"
-},
-{
 "ad_id": "autoru_1161219514-e9d8d522",
 "source": "autoru",
 "brand": "Chevrolet",
@@ -29,23 +13,39 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новохопёрский",
-"seen_at": "2026-12-16T22:04:02.357359+00:00"
+"seen_at": "2026-12-16T22:15:17.000906+00:00"
+},
+{
+"ad_id": "autoru_1161214931-0a22859f",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2104",
+"year": 1998,
+"price": 120000,
+"market_price": 64500,
+"url": "https://auto.ru/cars/used/sale/vaz/2104/1161214931-0a22859f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19841076/9fe721bb07be81627dd6bec732be671a/1200x900n",
+"mileage_km": 45000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Селявное",
+"seen_at": "2026-12-16T22:15:17.000874+00:00"
 },
 {
 "ad_id": "autoru_1161222633-73884d5b",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
-"model": "2121 (4x4)",
+"model": "Kalina",
 "year": 2001,
 "price": 195000,
 "market_price": 155000,
-"url": "https://auto.ru/cars/used/sale/vaz/2121/1161222633-73884d5b/",
+"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161216511-ddf1f736/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/19785726/a8e7e0f9d110a81d31beeb648db9736d/1200x900n",
 "mileage_km": 150000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Таловая",
-"seen_at": "2026-12-16T22:04:02.357317+00:00"
+"seen_at": "2026-12-16T22:15:17.000837+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T22:03:41.763651+00:00"
+"seen_at": "2026-12-16T22:15:01.084699+00:00"
 },
 {
 "ad_id": "autoru_1161243001-ed8fe24f",
@@ -72,12 +72,28 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/JDtAUayGv3d66uTnEeNGriKVhE7kkwSnukXanB4zrHS6Z4lt9HA53vT11QW9VjymQ9fticyKLQlePcru7Y1JzWYKCP0U08r6QJuJtytXSx6J6BN0TXdJGBOAs0kWP0ZEhssl6N3773UrKzwF_y-VBu8u8AkQ6rJkWEG6jXzVoDdsqFE/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/lcsXuukdQ9ieYzL_nIB0HQteEaSZKMEiC06MCS1bhWweo0wJAk0V-7TGZhuX9cZuGtHUWM--LXD1369YX6moG5OUXVxcpYjHs55VNtCIIuFVls-dOXg0IIH855Q-Jg5-k_GABdDhchgkcY-rERt2OgKABuMNCgejQbW3x7r1zIbfe1E/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-16T22:03:41.763638+00:00"
+"seen_at": "2026-12-16T22:15:01.084686+00:00"
+},
+{
+"ad_id": "autoru_1161201994-8c4c7d4f",
+"source": "autoru",
+"brand": "Skoda",
+"model": "Octavia",
+"year": 2008,
+"price": 485000,
+"market_price": 705000,
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
+"mileage_km": 85000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-16T22:15:01.084672+00:00"
 },
 {
 "ad_id": "autoru_1161238037-7e0b56ed",
@@ -93,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T22:03:41.763612+00:00"
+"seen_at": "2026-12-16T22:15:01.084633+00:00"
 },
 {
 "ad_id": "autoru_1161240816-98a692f4",
@@ -109,23 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-16T22:03:41.763599+00:00"
-},
-{
-"ad_id": "autoru_1161201994-8c4c7d4f",
-"source": "autoru",
-"brand": "Toyota",
-"model": "Carina",
-"year": 2008,
-"price": 485000,
-"market_price": 705000,
-"url": "https://auto.ru/cars/used/sale/toyota/carina/1161241079-f64757cd/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
-"mileage_km": 85000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-16T22:03:41.763569+00:00"
+"seen_at": "2026-12-16T22:15:01.084599+00:00"
 },
 {
 "ad_id": "autoru_1161249807-27be845a",
