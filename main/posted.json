@@ -6483,5 +6483,20 @@
     "mileage_km": 126000,
     "owners_display": "1",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/19816019/61ee30fe06e924bccda0a9b9d76427b5/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/volkswagen/jetta/458487495.html": {
+    "posted_at": "2026-12-16T14:46:27.393480+00:00",
+    "message_id": 463,
+    "deleted_at": null,
+    "brand": "Volkswagen",
+    "model": "Jetta",
+    "year": 2008,
+    "price": 500000,
+    "median_price": 598105.0,
+    "median_sample_size": 911,
+    "price_rating": "нормальная цена",
+    "mileage_km": 330000,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/Xbvz2Icu4jyKppQ7aELGaHwNfrggh0fIBzFhQ1FBKT9rxv4CACUBcHu0ZQdQzlBO1GqDv_N6jUrWRnFd/gen272wb.jpg"
   }
 }
