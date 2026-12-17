@@ -12368,5 +12368,35 @@
     "mileage_km": 100000,
     "owners_display": "1",
     "image_url": "https://s.auto.drom.ru/photo/v2/XCoyG2FRM_EokjOcSj_8WgTMzo8L5Z15HNc3fb5ButZwWANJQczOy81yMahzckwMC9aCXe-5nRhzshNE/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/renault/megane/378791783.html": {
+    "posted_at": "2026-12-17T12:59:15.990062+00:00",
+    "message_id": 873,
+    "deleted_at": null,
+    "brand": "Renault",
+    "model": "Megane",
+    "year": 2008,
+    "price": 325000,
+    "median_price": 405664.0,
+    "median_sample_size": 3873,
+    "price_rating": "хорошая цена",
+    "mileage_km": 280560,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/K_RS-TTlh9uDroy1Id-JgF11m5l-AOFwvOGYEOEVPlbfMzgZniRMV0NWVZhIcpoTzXi9Mqwb79dVVn_Q/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2104/300518348.html": {
+    "posted_at": "2026-12-17T12:59:19.031091+00:00",
+    "message_id": 874,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2104",
+    "year": 2000,
+    "price": 70000,
+    "median_price": 85000.0,
+    "median_sample_size": 2825,
+    "price_rating": null,
+    "mileage_km": 400000,
+    "owners_display": null,
+    "image_url": "https://s31.auto.drom.ru/photo/v2/MC1LkPWBsenFg5WgoKo-Q2WzTbbPyE13iCn6ZPGOOFOtraj_N61GA6cjCkqC3i58TNk056nLyHcXuVaX/gen272wb.jpg"
   }
 }
