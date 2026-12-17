@@ -6513,5 +6513,50 @@
     "mileage_km": 105000,
     "owners_display": "2",
     "image_url": "https://s.auto.drom.ru/photo/v2/Na-9jsg4bQVfXM5EiiwaX5srgktnKY_-zpQtg1PzoW6Rg_bCT8Txf_kzjiQKofDkfgjCHZpKSjPEa-7u/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/otradnoe-voronezh/volkswagen/polo/593365119.html": {
+    "posted_at": "2026-12-17T22:49:51.334433+00:00",
+    "message_id": 465,
+    "deleted_at": null,
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "year": 2018,
+    "price": 650000,
+    "median_price": 883794.0,
+    "median_sample_size": 7,
+    "price_rating": "хорошая цена",
+    "mileage_km": 312000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/FnigwFR_b1QOLJbCJCaPMq-JwHYbS78BqYVy327tKzL2D-iaoa3t7RLTY9f2iIooz38uYl5gQfnvYDvB/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/volkswagen/polo/835002911.html": {
+    "posted_at": "2026-12-17T22:49:53.271031+00:00",
+    "message_id": 466,
+    "deleted_at": null,
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "year": 2016,
+    "price": 700000,
+    "median_price": 907725.0,
+    "median_sample_size": 9,
+    "price_rating": "нормальная цена",
+    "mileage_km": 170000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/XHvHziEDuIozcLQETXtQqMz3Ow2dYpuUHB9y43VPp7xbsxvsbt2nPSUl-LaWapi3chO1z88LdJWZneUk/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/mitsubishi/lancer/505016876.html": {
+    "posted_at": "2026-12-17T22:49:55.233855+00:00",
+    "message_id": 467,
+    "deleted_at": null,
+    "brand": "Mitsubishi",
+    "model": "Lancer",
+    "year": 2008,
+    "price": 610000,
+    "median_price": 739875.0,
+    "median_sample_size": 5,
+    "price_rating": "нормальная цена",
+    "mileage_km": 214000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/aHY5HPWrEc1vcJTBy2iWKB1skcLtbNVd2ewwT8KJxJnZSgkB_5G581DZIeGN_mXRXpO0V4R_KSLCKGWp/gen272wb.jpg"
   }
 }
