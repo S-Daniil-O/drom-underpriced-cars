@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161219514-e9d8d522",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Niva",
-"year": 2012,
-"price": 450000,
-"market_price": 399000,
-"url": "https://auto.ru/cars/used/sale/chevrolet/niva/1161219514-e9d8d522/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2127587/319254aef2a3ab190c666347c4a2b07a/1200x900n",
-"mileage_km": 131000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Новохопёрский",
-"seen_at": "2026-12-17T19:02:31.552632+00:00"
-},
-{
 "ad_id": "autoru_1161222633-73884d5b",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -29,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Таловая",
-"seen_at": "2026-12-17T19:02:31.552611+00:00"
+"seen_at": "2026-12-17T19:13:42.993797+00:00"
 },
 {
 "ad_id": "autoru_1161238037-7e0b56ed",
@@ -45,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-17T19:02:31.552550+00:00"
+"seen_at": "2026-12-17T19:13:42.993747+00:00"
 },
 {
 "ad_id": "autoru_1161240816-98a692f4",
@@ -61,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-17T19:02:31.552534+00:00"
+"seen_at": "2026-12-17T19:13:42.993734+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -77,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-17T19:02:31.552508+00:00"
+"seen_at": "2026-12-17T19:13:42.993712+00:00"
 },
 {
 "ad_id": "autoru_1161243001-ed8fe24f",
@@ -88,12 +72,12 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/Lb70GlqmrxPJZ2HThZJ9P8KUILa4D0Cq5wB0a3oZ0diTB96dO81TJLYz2mPj6gdQWIAIrPvr7WTvzx9cPqnqceDM4hXSTeiQ1MN5xYMMoF8uXNMM-BCHtA1pLS13lZbWXwKpwj32psPOdfdw1MKcybZk1XYG6viSQC2YxS1dVuKxT24/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/Hr33OIK5Rjet1VgbVfO2P3Bl4TKiR47Npeu1SFv4b3RZfbzxSNJGgA4y6n9uqyh0OKz83vJ_VXM5WLbKDyL8p-8kxo3KMKv2mYqOHenNeMbhPChNgOlRiSp1CQMON0hL6oynIgA8CpmlSXcc-Kshg3hH6pLlvKqkAxEFLte_2dMDsEk/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-17T19:02:31.552462+00:00"
+"seen_at": "2026-12-17T19:13:42.993673+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -109,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-17T19:02:10.390765+00:00"
+"seen_at": "2026-12-17T19:13:28.317390+00:00"
 },
 {
 "ad_id": "autoru_1161254849-13c9ab5b",
@@ -125,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-17T19:02:10.390737+00:00"
+"seen_at": "2026-12-17T19:13:28.317356+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -141,22 +125,22 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-17T19:02:10.390692+00:00"
+"seen_at": "2026-12-17T19:13:28.317309+00:00"
 },
 {
-"ad_id": "autoru_1161214931-0a22859f",
+"ad_id": "autoru_1161219514-e9d8d522",
 "source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2104",
-"year": 1998,
-"price": 120000,
-"market_price": 64500,
-"url": "https://auto.ru/cars/used/sale/vaz/2104/1161214931-0a22859f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19841076/9fe721bb07be81627dd6bec732be671a/1200x900n",
-"mileage_km": 45000,
+"brand": "Chevrolet",
+"model": "Niva",
+"year": 2012,
+"price": 450000,
+"market_price": 399000,
+"url": "https://auto.ru/cars/used/sale/chevrolet/niva/1161219514-e9d8d522/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2127587/319254aef2a3ab190c666347c4a2b07a/1200x900n",
+"mileage_km": 131000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
-"city": "Селявное",
-"seen_at": "2026-12-17T13:03:02.601943+00:00"
+"city": "Новохопёрский",
+"seen_at": "2026-12-17T19:02:31.552632+00:00"
 }
 ]
