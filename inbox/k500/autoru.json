@@ -8,12 +8,12 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/bQD1kWfOfz58hUgiFg9_bM6s3hxevHb4YAiUnLYoAFvxv8NuoHU4g83_tvgwQOI4Nv-Ev2R3xDpXVW9vY63MhlWIzzDVJJYj_SNSTp-cztug3C9oWcKLijFROC-HqyKrhRZdlsKsC3H6-Ba0_FWhE8GBTAcgjteFiCGgN00MfjyhewA/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/knXm6sTpKvmog8XT8x43p21tFBW2qU6AwgaKYjv9g4SPKa_obLgv3gHaTpq9q6sFGudKVKVDAWSwgrC0GeoXYOBpxTqUt6Xm8FEvyQ7EQKPNra1z1nM6GvEEI45lVAvvqRR6erAfhyc1H-pemkp5hSJ9wvesB3Z_9iGipqPPYRCTPg/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-18T11:07:48.650115+00:00"
+"seen_at": "2026-12-18T11:19:01.584621+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T11:07:48.650098+00:00"
+"seen_at": "2026-12-18T11:19:01.584604+00:00"
 },
 {
 "ad_id": "autoru_1161240816-98a692f4",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T11:07:48.650062+00:00"
+"seen_at": "2026-12-18T11:19:01.584554+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -61,39 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T11:07:48.650016+00:00"
-},
-{
-"ad_id": "autoru_1161254849-13c9ab5b",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Kalina",
-"year": 2010,
-"price": 200000,
-"market_price": 198000,
-"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161254849-13c9ab5b/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2127418/ef4df4f355c9ebf49eae14c47af07755/1200x900n",
-"mileage_km": 132576,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T11:07:29.311949+00:00"
-},
-{
-"ad_id": "autoru_1160718259-35a44d7d",
-"source": "autoru",
-"brand": "УАЗ",
-"model": "3151",
-"year": 1997,
-"price": 280000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
-"mileage_km": 38200,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Грибановский",
-"seen_at": "2026-12-18T11:07:29.311922+00:00"
+"seen_at": "2026-12-18T11:19:01.584511+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -109,7 +77,55 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T11:07:29.311877+00:00"
+"seen_at": "2026-12-18T11:18:44.546250+00:00"
+},
+{
+"ad_id": "autoru_1161271784-31b359c6",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2014,
+"price": 435000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161271784-31b359c6/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20363536/831b1dd892eafce24897eae739617488/1200x900n",
+"mileage_km": 98000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T11:18:44.546226+00:00"
+},
+{
+"ad_id": "autoru_1161254849-13c9ab5b",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Kalina",
+"year": 2010,
+"price": 200000,
+"market_price": 198000,
+"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161254849-13c9ab5b/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2127418/ef4df4f355c9ebf49eae14c47af07755/1200x900n",
+"mileage_km": 132576,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T11:18:44.546204+00:00"
+},
+{
+"ad_id": "autoru_1160718259-35a44d7d",
+"source": "autoru",
+"brand": "УАЗ",
+"model": "3151",
+"year": 1997,
+"price": 280000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
+"mileage_km": 38200,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Грибановский",
+"seen_at": "2026-12-18T11:18:44.546160+00:00"
 },
 {
 "ad_id": "autoru_1161222633-73884d5b",
