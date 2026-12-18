@@ -7,6 +7,7 @@
     («750000», «750 тыс», «1,2 млн»; «сбросить цену» — убрать), или /цена <номер> <сумма>;
   • /убрать <номер> или кнопка «🗑 Удалить лот» на карточке — удалить лот и всё по нему из канала;
   • /список — что отслеживается;
+  • /vin <номер> <VIN> — вписать VIN вручную (если в лоте его нет или он с опечаткой), или просто VIN сообщением в теме лота;
   • /check или /проверка — у каких лотов всё на месте и чего не хватает;
   • /выписка — лоты, где цена дошла до вашей и до конца периода меньше суток (сама приходит в общий чат);
   • /хочу BMW 2017-2022 3.0 дизель до 2 млн — искать такие машины на всех площадках и присылать находки;
@@ -277,6 +278,31 @@ def kb_main(n):
               [("🗑 Удалить лот", f"del:{n}")])
 
 
+def no_vin_text(v):
+    if v.get("vin_typo"):
+        return (f"В лоте VIN с опечаткой: {v['vin_typo']} ({len(v['vin_typo'])} знаков вместо 17). "
+                f"Пришлите верный: /vin {v['n']} <VIN> или VIN сообщением в теме лота.")
+    return f"В лоте нет VIN. Если знаете его — /vin {v['n']} <VIN> или VIN сообщением в теме лота."
+
+
+def clean_vin(s):
+    """VIN, набранный руками: русские буквы-двойники → латиница, пробелы и дефисы убираются. Неверный → None."""
+    t = re.sub(r"[\s-]", "", str(s or "").upper()).translate(str.maketrans("ОХТАВЕКМНРСУ", "OXTABEKMHPCY"))
+    return t if apipoint.VIN.fullmatch(t) and re.search(r"\d", t) and re.search(r"[A-Z]", t) else None
+
+
+def set_vin(st, v, vin):
+    """VIN вручную: прежний отчёт по VIN относился к другому номеру — следующая проверка платная заново."""
+    if v.get("vin") == vin:
+        return f"№{v['n']}: VIN уже {vin}."
+    v.update(vin=vin, vin_manual=True, vin_typo="")
+    for k in ("ap_ok", "ap_done", "vc_bids", "vc_lease", "plate_found"):
+        v.pop(k, None)
+    st.dirty = True
+    log(f"лот №{v['n']}: VIN вписан вручную")
+    return f"✅ №{v['n']}: VIN {vin}. Теперь можно нажать «🔎 Отчёт по VIN» под карточкой."
+
+
 def kb_vin(n, again=False):
     return kb([("✅ " + ("Да, проверить ещё раз" if again else "Да, проверить") + " (39–45 ₽)", f"vinok:{n}"), ("Отмена", f"no:{n}")])
 
@@ -408,8 +434,7 @@ def handle_button(st, q, allowed):
         log(f"лот №{n}: своя цена {v.get('target')} (кнопка)")
     elif m.group(1) == "vin":
         if not v.get("vin"):
-            tg("answerCallbackQuery", callback_query_id=q["id"], show_alert="true",
-               text="В лоте нет VIN — проверить нечего.")
+            tg("answerCallbackQuery", callback_query_id=q["id"], show_alert="true", text=no_vin_text(v)[:190])
             return
         r = tg("editMessageReplyMarkup", chat_id=origin, message_id=msg.get("message_id"), reply_markup=kb_vin(n, v.get("ap_ok")))
         if not r.get("ok"):
@@ -427,7 +452,7 @@ def handle_button(st, q, allowed):
     elif m.group(1) == "restrict":
         tg("answerCallbackQuery", callback_query_id=q["id"])
         if not v.get("vin"):
-            tg("sendMessage", text=f"В лоте №{n} нет VIN — проверить нечего.", **place(v))
+            tg("sendMessage", text=no_vin_text(v), **place(v))
             return
         r = tg("sendMessage", text=restrict_links_text(v), parse_mode="HTML", disable_web_page_preview="true", **place(v))
         if r.get("ok"):
@@ -813,6 +838,12 @@ def handle(st, msg, allowed):
         text = (msg.get("text") or "").strip()
         reset = re.fullmatch(r"(?:сбросить|убрать|без)\s+(?:мою\s+)?цен\w*", text, re.I)
         price = parse_money(text)
+        vin = clean_vin(text) if len(text) <= 30 else None
+        if v and vin:                    # VIN, написанный в теме лота, — VIN лота
+            tg("sendMessage", chat_id=chat, message_thread_id=thread, reply_to_message_id=msg["message_id"],
+               allow_sending_without_reply="true",
+               text=set_vin(st, v, vin) if user in allowed else "VIN может вписать только владелец.")
+            return
         if v and (price or reset):       # сумма, написанная в теме лота, — ваша цена
             if user not in allowed:
                 tg("sendMessage", chat_id=chat, message_thread_id=thread, text="Цену может менять только владелец.")
@@ -874,6 +905,14 @@ def handle(st, msg, allowed):
         st.d["wants"] = [w for w in st.d.get("wants", []) if not (w["uid"] == user and w["id"] == int(m.group(1)))]
         st.dirty = True
         tg("sendMessage", chat_id=chat, text="Запрос убран." if len(st.d["wants"]) < before else "Нет такого запроса. /хотелки — ваши запросы.")
+        return
+    m = re.match(r"/(?:vin|вин)(?:@\w+)?\s+(\d+)\s+(.+)", text, re.I)
+    if m or re.match(r"/(?:vin|вин)\b", text, re.I):
+        v = next((x for x in lots.values() if m and x.get("n") == int(m.group(1)) and not x.get("removed")), None)
+        vin = clean_vin(m.group(2)) if m else None
+        tg("sendMessage", chat_id=chat, text=set_vin(st, v, vin) if v and vin else
+           "Нет лота с таким номером. /список — номера." if m and not v else
+           "Так: /vin <номер лота> <VIN> — VIN из 17 знаков (латиница и цифры, без I, O, Q).")
         return
     if text.startswith("/список"):
         act = [(v["n"], k, v) for k, v in lots.items() if not v.get("ended")]
@@ -1739,6 +1778,10 @@ def check(st, live, img_dir):
         quiet = lot_status(st, v, info.get("status"), state) if info.get("status") else bool(v.get("sent", {}).get("paused"))
         if info.get("vin") and not v.get("vin"):
             v["vin"] = info["vin"]
+            v.pop("vin_typo", None)
+            st.dirty = True
+        elif not v.get("vin") and info.get("vin_typo") and v.get("vin_typo") != info["vin_typo"]:
+            v["vin_typo"] = info["vin_typo"]   # для подсказки на кнопке «Отчёт по VIN»
             st.dirty = True
         if info.get("plate") and v.get("plate") != info["plate"]:
             v["plate"] = info["plate"]        # госномер из текста лота — для отчёта по VIN

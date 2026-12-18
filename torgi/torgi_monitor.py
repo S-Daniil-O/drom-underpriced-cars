@@ -1253,6 +1253,13 @@ def parse_vin(text):
     return vin, y
 
 
+def vin_typo(text):
+    """VIN с опечаткой (16 или 18 знаков после слова VIN) — чтобы бот показал его, а не «нет VIN»."""
+    t = text.upper().translate(str.maketrans("ОХТАВЕКМНРСУ", "OXTABEKMHPCY"))
+    m = re.search(r"(?:VIN|ВИН).{0,30}?(?<![A-Z0-9])([A-Z0-9]{16}|[A-Z0-9]{18})(?![A-Z0-9])", t)
+    return m.group(1) if m and re.search(r"\d", m.group(1)) and re.search(r"[A-Z]", m.group(1)) else ""
+
+
 def parse_specs(text):
     """Объём (л), мощность (л.с.), коробка (auto/manual), пробег (км) из текста лота."""
     t = text.lower().replace("ё", "е").replace("\xa0", " ")
@@ -2144,7 +2151,7 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
     out = {"schedule": [list(r[:4]) for r in d["schedule"]], "requests": d.get("requests"),
            "name": name, "vin": vin, "trade": d.get("trade"),
            "status": d.get("status"), "closed": lot_state(d.get("status")),
-           "plate": _lot_plate(text),
+           "plate": _lot_plate(text), "vin_typo": "" if vin else vin_typo(text),
            "mileage": d.get("mileage") or parse_specs(text).get("mileage")}
     if files and not v.get("files_done"):    # файлы лота (большие PDF) — только бот: ТоргГрупп открывается с GitHub
         got = []
