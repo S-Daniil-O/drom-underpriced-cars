@@ -12503,5 +12503,35 @@
     "mileage_km": 90000,
     "owners_display": "4 и более",
     "image_url": "https://s.auto.drom.ru/photo/v2/xa_TqUyZtPUxn8kYkJsLCzOGXM_92IBCetLqaRHEa4t6WHuQX8kAmBbkHOHbm2gUz9RG_9dF7jStlaZg/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/volkswagen/passat/139978062.html": {
+    "posted_at": "2026-12-18T14:23:59.662013+00:00",
+    "message_id": 882,
+    "deleted_at": null,
+    "brand": "Volkswagen",
+    "model": "Passat",
+    "year": 2006,
+    "price": 435000,
+    "median_price": 445000.0,
+    "median_sample_size": 278,
+    "price_rating": "отличная цена",
+    "mileage_km": 302000,
+    "owners_display": null,
+    "image_url": "https://s31.auto.drom.ru/photo/v2/eTqRtybPDL2i5SIXlHtPJOxzMbFdnXY7ch7Y_7pg9pmUpaAor3tqjbq7SWZhmwdW6uSRt2PKTGeMdz97/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/granta/190102204.html": {
+    "posted_at": "2026-12-18T14:24:06.889782+00:00",
+    "message_id": 883,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "Гранта",
+    "year": 2012,
+    "price": 185000,
+    "median_price": 196000.0,
+    "median_sample_size": 9296,
+    "price_rating": "отличная цена",
+    "mileage_km": 415000,
+    "owners_display": null,
+    "image_url": "https://s31.auto.drom.ru/photo/v2/Z27OHof2pSQeQjq9BtQR8OtVa6Zf77YTYCTL_woFGCRl8wie_vFiTwtlzqogYcVXDtdHqaQYzuzVadGB/gen272wb.jpg"
   }
 }
