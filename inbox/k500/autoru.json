@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T15:59:58.568416+00:00"
+"seen_at": "2026-12-18T16:11:14.133011+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T15:59:58.568398+00:00"
+"seen_at": "2026-12-18T16:11:14.132995+00:00"
 },
 {
 "ad_id": "autoru_1161243001-ed8fe24f",
@@ -40,12 +40,12 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/BS0amni6PFT_yB8cHer7C3C3guORhduaiZYwMMZJgTacRSMhudPTLZCxGRN8S9FgHRiQx9O9R0bFfUz6LhZMXDzuQFthLCN5j7TpOOp1jV778K67rD4w2Y8Qk9xpkUkuXYKle79z5wkEmIYwo_5CMJ545Zz67-57EM_2WFirtHPhSw/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/b1FYNhDlONPiJe17y_Y1_Up4uRlV82C0gAnRvKzp0bmoWWlailgplw7HRJMJi3Z3LSzAPxUqyAVDTrezNDmFycOCKpQuXqBTSCdE3bm6OAZF_yUFy8WwD7b52tQMfn6lWC2lWWpgbw8nBjOVqZ8vjdF5hGhZKJoZaIVkaC5xu8GfRQc/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-18T15:59:58.568379+00:00"
+"seen_at": "2026-12-18T16:11:14.132979+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T15:59:58.568359+00:00"
+"seen_at": "2026-12-18T16:11:14.132961+00:00"
 },
 {
 "ad_id": "autoru_1161254849-13c9ab5b",
@@ -77,23 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T15:59:58.568291+00:00"
-},
-{
-"ad_id": "autoru_1161271784-31b359c6",
-"source": "autoru",
-"brand": "Audi",
-"model": "100",
-"year": 2014,
-"price": 435000,
-"market_price": 305500,
-"url": "https://auto.ru/cars/used/sale/audi/100/1161255377-745c9f11/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19798937/8da69fa13fdd84f99bfe0b27f3b5ea28/1200x900n",
-"mileage_km": 98000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T15:59:42.601986+00:00"
+"seen_at": "2026-12-18T16:11:14.132904+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -109,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-18T15:59:42.601948+00:00"
+"seen_at": "2026-12-18T16:10:58.702388+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -125,7 +109,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T15:59:42.601907+00:00"
+"seen_at": "2026-12-18T16:10:58.702319+00:00"
+},
+{
+"ad_id": "autoru_1161271784-31b359c6",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2014,
+"price": 435000,
+"market_price": 305500,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161271784-31b359c6/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17709910/6cd56005947be7c4e732548ab4612216/1200x900n",
+"mileage_km": 98000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T16:10:58.702265+00:00"
 },
 {
 "ad_id": "autoru_1161273531-8fc13675",
