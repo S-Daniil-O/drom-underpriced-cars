@@ -11825,9 +11825,15 @@
    "sent": {},
    "btn": 6,
    "head": 3863,
-   "msgs": [],
+   "msgs": [
+    3870
+   ],
    "topic": 3861,
-   "title": "Lada Granta, 2025 · №121"
+   "title": "Lada Granta, 2025 · №121",
+   "ap_done": "2026-12-18",
+   "ip_numbers": [],
+   "restr": false,
+   "ap_ok": true
   }
  },
  "offset": 177675552,
