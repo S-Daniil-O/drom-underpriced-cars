@@ -908,6 +908,9 @@ def handle(st, msg, allowed):
         return
     m = re.match(r"/(?:vin|вин)(?:@\w+)?\s+(\d+)\s+(.+)", text, re.I)
     if m or re.match(r"/(?:vin|вин)\b", text, re.I):
+        if not owner:                # смена VIN сбрасывает оплаченный отчёт — как /цена и /убрать, только владелец
+            tg("sendMessage", chat_id=chat, text="Вписать VIN может только владелец.")
+            return
         v = next((x for x in lots.values() if m and x.get("n") == int(m.group(1)) and not x.get("removed")), None)
         vin = clean_vin(m.group(2)) if m else None
         tg("sendMessage", chat_id=chat, text=set_vin(st, v, vin) if v and vin else
