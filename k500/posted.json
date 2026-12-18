@@ -12548,5 +12548,20 @@
     "mileage_km": 78000,
     "owners_display": "1",
     "image_url": "https://s31.auto.drom.ru/photo/v2/UghixudbVZvaxzZGRrCWnXdZhQQa3EGIsvuR8g1YHLD8iniSiWUYX_h28OR31RjoG6uBjD60FKN8siqA/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2115/619271047.html": {
+    "posted_at": "2026-12-18T17:39:50.936303+00:00",
+    "message_id": 885,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2115 Самара",
+    "year": 2010,
+    "price": 105000,
+    "median_price": 129570.579,
+    "median_sample_size": 4962,
+    "price_rating": null,
+    "mileage_km": 242748,
+    "owners_display": "4 и более",
+    "image_url": "https://s.auto.drom.ru/photo/v2/SXXG8_YrqYHowEPm27ipeCpPVJU57R-fIFHvvnb4Yr3LRcENJj-mOKRDfQ6-50jSbWwaJM0oxtMGSU_3/gen272wb.jpg"
   }
 }
