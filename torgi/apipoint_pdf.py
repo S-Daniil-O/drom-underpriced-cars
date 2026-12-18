@@ -362,6 +362,8 @@ def build(v, f, lot_url=None):
                          [[_d(c["date"]), _d(c["until"]), _km(c["km"]) if c["km"] else "", c["num"]] for c in f["to_cards"]], [30, 35, 35, 70]))
     else:
         out.append(status("Техосмотры не обнаружены" if f.get("to_known") else "Техосмотры: нет данных", "na"))
+    if f.get("to_from_cache"):
+        out.append(P("<font color='#b45309'>Техосмотры взяты из сохранённой базы apipoint, свежие записи могут отсутствовать.</font>"))
     out.append(NOTE("С 1 марта 2022 года техосмотр для личных легковых машин нужен только при регистрационных действиях "
                     "для машин старше 4 лет. Сведения — ЕАИСТО ГИБДД."))
 

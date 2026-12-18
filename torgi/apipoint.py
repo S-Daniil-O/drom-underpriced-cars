@@ -76,12 +76,15 @@ def call(vin, sources=SOURCES, plate=None):
     r = _post(body)
     if r.status_code in (400, 422) and "cache" in body:
         body.pop("cache")            # параметр не принят — лучше техосмотры из кэша, чем никакого отчёта
-        NO_CACHE.append(True)        # и больше в этом запуске его не передаём (отклонённый запрос не оплачивается)
         r = _post(body)
+        if r.status_code == 200:
+            NO_CACHE.append(True)    # без cache прошло — значит, дело было в нём; в этом запуске больше не передаём
     if r.status_code != 200:
         raise requests.RequestException(f"apipoint: HTTP {r.status_code} {_why(r)}".strip())
     d = r.json()
-    if not isinstance(d.get("result"), dict):
+    if isinstance(d, dict) and "eaistobyvinorgosnum" in sources and "cache" not in body:
+        d["to_from_cache"] = True    # техосмотры из сохранённой базы apipoint — в отчёте так и пишем
+    if not isinstance(d, dict) or not isinstance(d.get("result"), dict):
         raise requests.RequestException(f"apipoint: ответ без result (status {d.get('status')})")
     return d
 
@@ -231,7 +234,7 @@ def facts(d):
          "plate": "", "pts": {}, "owner_periods": [], "pledges": [], "leasing": [], "decode": {}, "recalls": [],
          "recalls_known": False, "utilization": None, "customs": [], "customs_known": False, "elpts": None,
          "to_cards": [], "taxi": None, "carsharing": None, "plate_photos": [],
-         "to_known": False, "leasing_known": False, "dtp_asof": None, "restr_asof": None, "sources": source_states(d)}
+         "to_known": False, "to_from_cache": bool(d.get("to_from_cache")), "leasing_known": False, "dtp_asof": None, "restr_asof": None, "sources": source_states(d)}
     hist = []
 
     def probeg():
