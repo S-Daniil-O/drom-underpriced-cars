@@ -1,51 +1,19 @@
 [
 {
-"ad_id": "autoru_1161240816-98a692f4",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2114",
-"year": 2007,
-"price": 325000,
-"market_price": 108500,
-"url": "https://auto.ru/cars/used/sale/vaz/2114/1161240816-98a692f4/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17642370/04bc282fa6cf5a7f60925748a7b26570/1200x900n",
-"mileage_km": 190000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T12:15:07.083593+00:00"
-},
-{
-"ad_id": "autoru_1161241554-ba03a5d8",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2104",
-"year": 2003,
-"price": 140000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2104/1161241554-ba03a5d8/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17660749/688214aef208c420f5b8be60f5c77de1/1200x900n",
-"mileage_km": 85000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T12:15:07.083574+00:00"
-},
-{
 "ad_id": "autoru_1161243001-ed8fe24f",
 "source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2105",
+"brand": "Hyundai",
+"model": "Getz",
 "year": 2012,
 "price": 230000,
 "market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/2105/1161234145-5a6c7317/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/J22xf9Io7ObwfxroDo-tlUTnZqfRnNdWvF_E94Ax_j6XZhDimMFLE_wOIKjE3x4O6AskvvBlIlUSax4jV1V8wHOPa_TkHppf9YZo2CqH-QzNlDkN2r5Tq8IVV17dBqnFYMgx9j_UmBFxHXOg8Zah_ZKu52ovhD6J-sMPrbSaVi-ykyE/1200x900n",
+"url": "https://auto.ru/cars/used/sale/hyundai/getz/1161223884-fbbc2e8f/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/ZiBcu-r5l674F4pRf43PdXGqMt9QAjvhwosI-gq4U8mf-VTOOerj-zy9UZ5nRUbYwGI7aFRyRKTdj01_1egLk1Jx9UUdB-sT_7ZcuK4teW0vyDFIbUeDtRCeLmjQ72qrWKNcnJYg8PI9qkf-iQ56QouXXtD8HYAZRV7XE7Ye_oLIYd4/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-18T12:15:07.083521+00:00"
+"seen_at": "2026-12-18T12:26:15.285797+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -61,7 +29,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T12:15:07.083477+00:00"
+"seen_at": "2026-12-18T12:26:15.285781+00:00"
+},
+{
+"ad_id": "autoru_1161240816-98a692f4",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2114",
+"year": 2007,
+"price": 325000,
+"market_price": 108500,
+"url": "https://auto.ru/cars/used/sale/vaz/2114/1161240816-98a692f4/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17642370/04bc282fa6cf5a7f60925748a7b26570/1200x900n",
+"mileage_km": 190000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T12:26:15.285729+00:00"
+},
+{
+"ad_id": "autoru_1161241554-ba03a5d8",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2104",
+"year": 2003,
+"price": 140000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/2104/1161241554-ba03a5d8/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17660749/688214aef208c420f5b8be60f5c77de1/1200x900n",
+"mileage_km": 85000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T12:26:15.285686+00:00"
 },
 {
 "ad_id": "autoru_1161254849-13c9ab5b",
@@ -77,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T12:14:49.780476+00:00"
+"seen_at": "2026-12-18T12:26:01.591974+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T12:14:49.780456+00:00"
+"seen_at": "2026-12-18T12:26:01.591953+00:00"
 },
 {
 "ad_id": "autoru_1161271784-31b359c6",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T12:14:49.780437+00:00"
+"seen_at": "2026-12-18T12:26:01.591933+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -125,7 +125,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-18T12:14:49.780395+00:00"
+"seen_at": "2026-12-18T12:26:01.591886+00:00"
 },
 {
 "ad_id": "autoru_1161222633-73884d5b",
