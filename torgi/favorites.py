@@ -1222,8 +1222,13 @@ def apipoint_one(st, v):
         try:
             d = apipoint.call(v["vin"])
         except (requests.RequestException, ValueError) as e:
-            log(f"apipoint лот №{v['n']}: {str(e)[:120]}")
-            return "apipoint.ru не ответил — попробуйте нажать кнопку позже."
+            log(f"apipoint лот №{v['n']}: {type(e).__name__}: {str(e)[:200]}")
+            if isinstance(e, requests.Timeout):
+                return ("apipoint.ru не успел ответить за 4 минуты. Нажмите кнопку ещё раз минут через 10: "
+                        "если ответ всё же пришёл, он возьмётся из истории бесплатно.")
+            why = str(e).replace("apipoint: ", "")[:200]
+            return f"apipoint.ru отказал: {why}. Подробности — в логе бота, разберусь." if "HTTP" in why else \
+                "apipoint.ru не ответил — попробуйте нажать кнопку позже."
     if d is None:
         return "Проверка не выполнена."
     v["ap_done"] = now_msk().strftime("%Y-%m-%d")

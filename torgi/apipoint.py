@@ -72,15 +72,32 @@ def call(vin, sources=SOURCES, plate=None):
             return None
         body = {"sources": sources, "vin": vin}
         if "eaistobyvinorgosnum" in sources:
-            body["cache"] = "false"      # по умолчанию ищет только в кэше, а нужны свежие техосмотры
-    r = requests.post(URL, json=body, timeout=240,
-                      headers={"Authorization": f"Bearer {token()}", "Accept": "application/json"})
+            body["cache"] = False        # по умолчанию ищет только в кэше, а нужны свежие техосмотры (тип — boolean)
+    r = _post(body)
+    if r.status_code in (400, 422) and "cache" in body:
+        body.pop("cache")            # параметр не принят — лучше техосмотры из кэша, чем никакого отчёта
+        r = _post(body)
     if r.status_code != 200:
-        raise requests.RequestException(f"apipoint: HTTP {r.status_code}")
+        raise requests.RequestException(f"apipoint: HTTP {r.status_code} {_why(r)}".strip())
     d = r.json()
     if not isinstance(d.get("result"), dict):
         raise requests.RequestException(f"apipoint: ответ без result (status {d.get('status')})")
     return d
+
+
+def _post(body):
+    return requests.post(URL, json=body, timeout=240,
+                         headers={"Authorization": f"Bearer {token()}", "Accept": "application/json"})
+
+
+def _why(r):
+    """Короткая причина отказа из ответа apipoint (для лога): без токена, одной строкой."""
+    try:
+        j = r.json()
+        msg = j.get("message") or j.get("error") or j.get("errors") or ""
+    except ValueError:
+        msg = r.text
+    return re.sub(r"\s+", " ", str(msg))[:160]
 
 
 def _src(d, name):
