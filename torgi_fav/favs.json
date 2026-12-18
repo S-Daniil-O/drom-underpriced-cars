@@ -11963,10 +11963,26 @@
    "photos_done": true,
    "no_photos": true,
    "hit_target": true
+  },
+  "mets-250835-1": {
+   "n": 123,
+   "url": "https://m-ets.ru/250835-1",
+   "name": "Lada Granta, 2017",
+   "vin": "XTA219110JY267975",
+   "target": 151200,
+   "card": 3903,
+   "added": "2026-12-18T12:11",
+   "end": null,
+   "sent": {},
+   "btn": 6,
+   "head": 3904,
+   "msgs": [],
+   "topic": 3902,
+   "title": "Lada Granta, 2017 · №123"
   }
  },
- "offset": 177675571,
- "seq": 122,
+ "offset": 177675572,
+ "seq": 123,
  "forum": -1004498088083,
  "owners": [
   1188456401
