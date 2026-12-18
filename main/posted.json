@@ -6457,7 +6457,7 @@
   "autoru_1161233939-5aa86c92": {
     "posted_at": "2026-12-15T18:55:50.781415+00:00",
     "message_id": 461,
-    "deleted_at": null,
+    "deleted_at": "2026-12-18T22:30:29.682162+00:00",
     "brand": "Nissan",
     "model": "Teana",
     "year": 2015,
@@ -6618,5 +6618,20 @@
     "mileage_km": 13000,
     "owners_display": "1",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/21167286/1b5df6e6c259a08ab5f1e3b26cf0455d/1200x900n"
+  },
+  "autoru_1161250151-bfeb82fd": {
+    "posted_at": "2026-12-18T22:32:38.867005+00:00",
+    "message_id": 472,
+    "deleted_at": null,
+    "brand": "Volkswagen",
+    "model": "Polo",
+    "year": 2011,
+    "price": 750000,
+    "median_price": 905624.9999999999,
+    "median_sample_size": 6,
+    "price_rating": null,
+    "mileage_km": 52000,
+    "owners_display": "2",
+    "image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/0c568d171cb19985da7408756bc954aa/1200x900n"
   }
 }
