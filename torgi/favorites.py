@@ -1558,6 +1558,7 @@ def poll_one(st, lid, v):
         elif d and d.get("requests") is not None:
             lot_status(st, v, d.get("status"), None)
             note_requests(st, v, d["requests"], d.get("schedule"))
+            v["req_at"] = time.time()          # свежий счётчик прямо с площадки — важнее суточных данных iMac
         after_requests(st, v, now_msk())
     except Exception as e:  # noqa: BLE001 — сбой площадки или одного лота не должен ронять бота
         log(f"заявки {lid}: {type(e).__name__}")
@@ -1761,6 +1762,8 @@ def check(st, live, img_dir):
         elif v.get("sched"):           # площадка не ответила — график и уведомления по последним данным
             sched = v["sched"]
             info = {**info, "requests": None}
+        if time.time() - (v.get("req_at") or 0) < 6 * 3600:
+            info = {**info, "requests": None}  # заявки уже проверены с площадки напрямую — данные iMac старее
         if sched:
             v["end"] = max(parse_dt(r[1]) for r in sched).strftime("%Y-%m-%dT%H:%M")
             v["min_price"] = min(r[2] for r in sched)
