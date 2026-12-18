@@ -1643,17 +1643,23 @@ def mets_round(st, inbox):
     except (OSError, ValueError, AttributeError):
         return
     fresh = (now_msk() - timedelta(minutes=30)).strftime("%Y-%m-%dT%H:%M")
+    soon = (now_msk() + timedelta(minutes=5)).strftime("%Y-%m-%dT%H:%M")    # метка из будущего — неверные данные
     for lid, v in lots.items():
         x = data.get(lid)
-        if not isinstance(x, dict) or not isinstance(x.get("at"), str) or x["at"] < fresh or x["at"] <= v.get("mets_at", ""):
+        if not isinstance(x, dict) or not isinstance(x.get("at"), str) or not fresh <= x["at"] <= soon \
+                or x["at"] <= v.get("mets_at", ""):
             continue
         v["mets_at"] = x["at"]
         st.dirty = True
         status, req = x.get("status"), x.get("requests")
         state = tm.lot_state(status) if isinstance(status, str) else None
+        if state == "closed" and v.get("mets_closed_seen") != status:
+            v["mets_closed_seen"] = status       # закрыть лот, только если «завершено» повторится в следующей проверке
+            continue
         if state:
             lot_status(st, v, status, state, req if isinstance(req, int) else None)
             continue
+        v.pop("mets_closed_seen", None)
         lot_status(st, v, status, None)
         if isinstance(req, int):
             note_requests(st, v, req, v.get("sched"))
