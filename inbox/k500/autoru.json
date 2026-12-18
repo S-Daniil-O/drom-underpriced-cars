@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Таловая",
-"seen_at": "2026-12-18T04:46:30.241888+00:00"
+"seen_at": "2026-12-18T04:57:49.345139+00:00"
 },
 {
 "ad_id": "autoru_1161238037-7e0b56ed",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T04:46:30.241845+00:00"
+"seen_at": "2026-12-18T04:57:49.345095+00:00"
 },
 {
 "ad_id": "autoru_1161240816-98a692f4",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T04:46:30.241833+00:00"
+"seen_at": "2026-12-18T04:57:49.345082+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T04:46:30.241815+00:00"
+"seen_at": "2026-12-18T04:57:49.345065+00:00"
 },
 {
 "ad_id": "autoru_1161243001-ed8fe24f",
@@ -72,12 +72,12 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/rKWBCgU8WJrUYrNXLZJYpkpVTr9VqzWknhzy3MgJl-rtytOWiyxfFxLAFaUFFgKLjlzXWOv2WvZJ3427E5HpnAVRppFyLlNoy8z-52B79uJnNRwFwV9RXbxMFkTjW5USssoKbd9YShFbHRUp0uIzcQNAlwQ5oARfZWMjM2pbyKVjQwE/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/PwIz3CtVYBF_PgAgWhgOXQyO-FWWOCLXjoQOJ22gdmjMEm1cY9Jh5sKbGPSA1nQKk-ko7OnFA6clPhEDhH_YtkBaoq-skHt9RlWEQ6OwaZzTPdYPKN5HLIH7uS4f_JK5nfBeyJXWR5lvpg6JgQGPLJzmalWHMuuB99rviL4lagSsBWk/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-18T04:46:30.241796+00:00"
+"seen_at": "2026-12-18T04:57:49.345046+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -93,39 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T04:46:30.241757+00:00"
-},
-{
-"ad_id": "autoru_1160718259-35a44d7d",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Sonata",
-"year": 1997,
-"price": 280000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/hyundai/sonata/1161094572-f40d6e2a/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
-"mileage_km": 38200,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Грибановский",
-"seen_at": "2026-12-18T04:46:09.685495+00:00"
-},
-{
-"ad_id": "autoru_1132997267-3eb0122e",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2114",
-"year": 2010,
-"price": 259000,
-"market_price": 131000,
-"url": "https://auto.ru/cars/used/sale/vaz/2114/1132997267-3eb0122e/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
-"mileage_km": 190000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T04:46:09.685474+00:00"
+"seen_at": "2026-12-18T04:57:49.345008+00:00"
 },
 {
 "ad_id": "autoru_1161254849-13c9ab5b",
@@ -141,6 +109,38 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T04:46:09.685426+00:00"
+"seen_at": "2026-12-18T04:57:34.237544+00:00"
+},
+{
+"ad_id": "autoru_1160718259-35a44d7d",
+"source": "autoru",
+"brand": "УАЗ",
+"model": "3151",
+"year": 1997,
+"price": 280000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
+"mileage_km": 38200,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Грибановский",
+"seen_at": "2026-12-18T04:57:34.237520+00:00"
+},
+{
+"ad_id": "autoru_1132997267-3eb0122e",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2114",
+"year": 2010,
+"price": 259000,
+"market_price": 131000,
+"url": "https://auto.ru/cars/used/sale/vaz/2114/1132997267-3eb0122e/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
+"mileage_km": 190000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T04:57:34.237479+00:00"
 }
 ]
