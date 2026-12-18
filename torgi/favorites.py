@@ -1653,13 +1653,14 @@ def mets_round(st, inbox):
         st.dirty = True
         status, req = x.get("status"), x.get("requests")
         state = tm.lot_state(status) if isinstance(status, str) else None
-        if state == "closed" and v.get("mets_closed_seen") != status:
+        if state != "closed":
+            v.pop("mets_closed_seen", None)      # подтверждение «завершено» — только две проверки подряд
+        elif v.get("mets_closed_seen") != status:
             v["mets_closed_seen"] = status       # закрыть лот, только если «завершено» повторится в следующей проверке
             continue
         if state:
             lot_status(st, v, status, state, req if isinstance(req, int) else None)
             continue
-        v.pop("mets_closed_seen", None)
         lot_status(st, v, status, None)
         if isinstance(req, int):
             note_requests(st, v, req, v.get("sched"))
