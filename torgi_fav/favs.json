@@ -11904,10 +11904,26 @@
    "ap_ok": true,
    "tried": true,
    "no_sched_days": 1
+  },
+  "cdt-394049": {
+   "n": 122,
+   "url": "https://torgi.cdtrf.ru/trades/394049",
+   "name": "Hyundai Solaris, 2019",
+   "vin": "Z94K241CBLR195705",
+   "target": 504000,
+   "card": 3896,
+   "added": "2026-12-18T12:10",
+   "end": "2026-12-21T09:00",
+   "sent": {},
+   "btn": 6,
+   "head": 3897,
+   "msgs": [],
+   "topic": 3895,
+   "title": "Hyundai Solaris, 2019 · до 21.12 · №122"
   }
  },
- "offset": 177675568,
- "seq": 121,
+ "offset": 177675569,
+ "seq": 122,
  "forum": -1004498088083,
  "owners": [
   1188456401
