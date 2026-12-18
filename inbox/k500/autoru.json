@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161201994-8c4c7d4f",
-"source": "autoru",
-"brand": "Skoda",
-"model": "Octavia",
-"year": 2008,
-"price": 485000,
-"market_price": 705000,
-"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
-"mileage_km": 85000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T12:59:58.620839+00:00"
-},
-{
 "ad_id": "autoru_1161240816-98a692f4",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -29,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T12:59:58.620805+00:00"
+"seen_at": "2026-12-18T13:11:16.297084+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -45,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T12:59:58.620782+00:00"
+"seen_at": "2026-12-18T13:11:16.297067+00:00"
 },
 {
 "ad_id": "autoru_1161243001-ed8fe24f",
@@ -56,12 +40,28 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/V8-8YQon3yFEfyY49YWGU1scvfRsLCudzwAJeHAucJ5-JHJPEa3XALKiDSG0cuLSq55p9fNTbjxKXq61zuXSWO0a_R6O2sZvaeiDXQRh5gfCNQoPtCCBvzN8KTO_wMjsIb_OKpxIMxrmuMAGiYrp-xqmUzd000iFVo-h9ZxRoNllLQ/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/quWXCxf35DQqLQOEPR-UwFUZhJaByjne0z3RkT88xw3NIdaFK01sOe4TmDfmsO-lV8Nxtn8wFOrg32L3EdGfxLtt4RH4Emj8lZhPqtUSR6r8mHPqDeCnqSzucDZ_td98WE_vP_ZKwlMM_GleJJwh8KpvMp9-hwZUkO9vhamtUbC5oMI/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-18T12:59:58.620740+00:00"
+"seen_at": "2026-12-18T13:11:16.297048+00:00"
+},
+{
+"ad_id": "autoru_1161201994-8c4c7d4f",
+"source": "autoru",
+"brand": "Skoda",
+"model": "Octavia",
+"year": 2008,
+"price": 485000,
+"market_price": 705000,
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161201994-8c4c7d4f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2176395/3d8270c6f4871adf6535ec299765f1d9/1200x900n",
+"mileage_km": 85000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T13:11:16.297010+00:00"
 },
 {
 "ad_id": "autoru_1161254849-13c9ab5b",
@@ -77,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T12:59:44.276686+00:00"
+"seen_at": "2026-12-18T13:10:56.480066+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -93,7 +93,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-18T12:59:44.276662+00:00"
+"seen_at": "2026-12-18T13:10:56.480043+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T12:59:44.276640+00:00"
+"seen_at": "2026-12-18T13:10:56.480021+00:00"
 },
 {
 "ad_id": "autoru_1161271784-31b359c6",
@@ -125,7 +125,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T12:59:44.276603+00:00"
+"seen_at": "2026-12-18T13:10:56.480001+00:00"
+},
+{
+"ad_id": "autoru_1161273531-8fc13675",
+"source": "autoru",
+"brand": "Mitsubishi",
+"model": "Outlander",
+"year": 2002,
+"price": 400000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/mitsubishi/outlander/1161273531-8fc13675/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17698338/51af3aee40310aaa23c4a2478a74a830/1200x900n",
+"mileage_km": 200000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T13:10:56.479961+00:00"
 },
 {
 "ad_id": "autoru_1161222633-73884d5b",
