@@ -6815,7 +6815,8 @@
    "vc_lease": [],
    "ended": true,
    "closed_status": "Торги завершены",
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "cdt-383980": {
    "n": 77,
@@ -11707,7 +11708,7 @@
    "no_sched_said": true
   }
  },
- "offset": 177675518,
+ "offset": 177675519,
  "seq": 119,
  "forum": -1004498088083,
  "owners": [
