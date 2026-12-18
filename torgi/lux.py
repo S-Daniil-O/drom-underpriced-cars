@@ -116,7 +116,7 @@ def from_nis():
 
 def scan_no_schedule(row):
     """ScanLot не показал график снижения, но приём заявок идёт: лот с текущей ценой, минимальная неизвестна."""
-    r = requests.get(tm.SCAN_BASE + row["path"], headers={"User-Agent": tm.UA}, timeout=60)
+    r = requests.get(tm.SCAN_BASE + row["path"], headers={"User-Agent": tm.SCAN_UA}, timeout=60)
     s = r.text if r.ok else ""
     status = tm.strip_html((re.search(r'<div class="trade-status[^"]*">(.*?)</div></div>', s, re.S) or [None, ""])[1])
     period = re.search(r'class="period"><span>с [^<]*</span>\s*<span>по ([\d.]{10} [\d:]{5})', s)

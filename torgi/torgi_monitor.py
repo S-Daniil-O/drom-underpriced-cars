@@ -160,6 +160,8 @@ USE_PROFIT = True  # etp-profit.ru (Профит)
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
       "(KHTML, like Gecko) Chrome/128.0 Safari/537.36")
+# Сканлот обрывает соединение, если программа выдаёт себя за Chrome; честное имя программы пропускает
+SCAN_UA = "torgi-monitor/1.0 (+private bankruptcy auction monitor)"
 TG_TOKEN = os.environ.get("TORGI_BOT_TOKEN", "")
 TG_CHAT = os.environ.get("TORGI_CHAT_ID", "-1004451259528")
 
@@ -924,7 +926,7 @@ def scan_list():
         return rows
     rows, seen, page, last = [], set(), 1, None
     s = requests.Session()
-    s.headers["User-Agent"] = UA
+    s.headers["User-Agent"] = SCAN_UA
     while page <= 1000:
         for attempt in range(5):           # обрыв на одной из сотен страниц не должен срывать весь обход
             try:
@@ -975,7 +977,7 @@ def _scan_year(title):
 
 def scan_detail(row):
     """Страница лота ScanLot → лот в общем формате (график снижения, минимальная цена, регион, фото)."""
-    r = requests.get(SCAN_BASE + row["path"], headers={"User-Agent": UA}, timeout=60)
+    r = requests.get(SCAN_BASE + row["path"], headers={"User-Agent": SCAN_UA}, timeout=60)
     if not r.ok:
         return None
     s = r.text
@@ -2038,7 +2040,7 @@ def tg_via_scan(lid, v):
     if not vin:
         return None
     try:
-        r = requests.get(SCAN_BASE + "/", params={"q": vin}, headers={"User-Agent": UA}, timeout=60)
+        r = requests.get(SCAN_BASE + "/", params={"q": vin}, headers={"User-Agent": SCAN_UA}, timeout=60)
     except requests.RequestException:
         return None
     ids = list(dict.fromkeys(re.findall(r'/torgi/auto/[a-z0-9_-]+/[a-z0-9_-]+/(\d{1,9})/', r.text)))[:5] if r.ok else []
@@ -2090,7 +2092,7 @@ def scan_fav_detail(lid):
         d["trade"] = d.get("code")
         return d
     try:                        # графика нет — торги, скорее всего, закончились: берём статус
-        r = requests.get(SCAN_BASE + path, headers={"User-Agent": UA}, timeout=60)
+        r = requests.get(SCAN_BASE + path, headers={"User-Agent": SCAN_UA}, timeout=60)
     except requests.RequestException:
         return None
     m = re.search(r'<div class="trade-status[^"]*">(.*?)</div></div>', r.text, re.S) if r.ok else None

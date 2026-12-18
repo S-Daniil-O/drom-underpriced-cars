@@ -1759,6 +1759,13 @@ def check(st, live, img_dir):
             if v.get("sched") != sched:
                 v["sched"] = sched     # запомнить: если площадка временно закроется, бот работает по нему
                 st.dirty = True
+            v.pop("no_sched_days", None)
+            if v.pop("no_sched_said", None):   # раньше писали «график не получить» — сообщить, что получен
+                r = tg("sendMessage", text=f"✅ Лот №{v['n']}: график снижения цены получен, уведомления по лоту работают.",
+                       **place(v))
+                if r.get("ok"):
+                    v.setdefault("msgs", []).append(r["result"]["message_id"])
+                st.dirty = True
         elif v.get("sched"):           # площадка не ответила — график и уведомления по последним данным
             sched = v["sched"]
             info = {**info, "requests": None}
