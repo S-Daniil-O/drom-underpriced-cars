@@ -48,9 +48,10 @@ import requests
 
 import torgi_monitor as tm    # разбор площадок (ЦДТ и ТоргГрупп открываются с GitHub, МЭТС — нет)
 import vin_check              # текст сообщения «Проверка по VIN» (сама проверка — на iMac)
-import apipoint_pdf           # PDF-отчёт по данным apipoint
+import apipoint_pdf           # PDF-отчёт (разделы как у Дрома)
+import avtovincod            # платная проверка по VIN (avtovincod.ru): ГИБДД, ДТП, расчёты ремонта, залог, суды, ОСАГО, объявления
 import wants                  # поиск по запросам «/хочу …» по всем площадкам
-import apipoint               # платная проверка по VIN (apipoint.ru): пробег, ДТП, владельцы, залог, объявления
+import apipoint               # разбор VIN и госномера, текст отчёта (сам apipoint.ru больше не вызывается)
 
 TOKEN = os.environ["TORGI_BOT_TOKEN"]
 CHAT = os.environ["TORGI_FAV_CHAT_ID"]
@@ -273,7 +274,7 @@ def kb(*rows):
 
 
 def kb_main(n):
-    return kb([("🔎 Отчёт по VIN, PDF (39–45 ₽)", f"vin:{n}")],
+    return kb([("🔎 Отчёт по VIN, PDF (~75 ₽)", f"vin:{n}")],
               [("🔓 Ограничения и залог — бесплатно на сайтах", f"restrict:{n}")],
               [("🗑 Удалить лот", f"del:{n}")])
 
@@ -296,7 +297,9 @@ def set_vin(st, v, vin):
     if v.get("vin") == vin:
         return f"№{v['n']}: VIN уже {vin}."
     v.update(vin=vin, vin_manual=True, vin_typo="")
-    for k in ("ap_ok", "ap_done", "vc_bids", "vc_lease", "plate_found"):
+    if v.get("avc_wait"):
+        return f"№{v['n']}: по старому VIN ещё собирается отчёт — дождитесь его, потом меняйте VIN."
+    for k in ("ap_ok", "ap_done", "vc_bids", "vc_lease", "plate_found", "avc_id", "avc_vin"):
         v.pop(k, None)
     st.dirty = True
     log(f"лот №{v['n']}: VIN вписан вручную")
@@ -304,7 +307,7 @@ def set_vin(st, v, vin):
 
 
 def kb_vin(n, again=False):
-    return kb([("✅ " + ("Да, проверить ещё раз" if again else "Да, проверить") + " (39–45 ₽)", f"vinok:{n}"), ("Отмена", f"no:{n}")])
+    return kb([("✅ " + ("Да, проверить ещё раз" if again else "Да, проверить") + " (~75 ₽)", f"vinok:{n}"), ("Отмена", f"no:{n}")])
 
 
 
@@ -440,12 +443,12 @@ def handle_button(st, q, allowed):
         if not r.get("ok"):
             log(f"кнопка VIN лота №{n}: подтверждение не показалось ({r.get('description')})")
         tg("answerCallbackQuery", callback_query_id=q["id"], show_alert="true",
-           text=("Лот уже проверялся. " if v.get("ap_ok") else "") + "Нажмите под карточкой «✅ Да, проверить», чтобы запустить проверку (39–45 ₽).")
+           text=("Лот уже проверялся. " if v.get("ap_ok") else "") + "Нажмите под карточкой «✅ Да, проверить», чтобы запустить проверку (~75 ₽, до 90 ₽).")
     elif m.group(1) == "vinok":
         tg("editMessageReplyMarkup", chat_id=origin, message_id=msg.get("message_id"), reply_markup=kb_main(n))
-        tg("answerCallbackQuery", callback_query_id=q["id"], text=f"Проверяю лот №{n} по VIN, это до 3 минут…")
+        tg("answerCallbackQuery", callback_query_id=q["id"], text=f"Заказываю отчёт по лоту №{n}…")
         log(f"кнопка VIN лота №{n}: запускаю проверку")
-        res = apipoint_one(st, v)
+        res = avc_one(st, v)
         log(f"кнопка VIN лота №{n}: {res or 'готово'}")
         if res:
             tg("sendMessage", text=res, **place(v))
@@ -486,11 +489,11 @@ def handle_button(st, q, allowed):
 def add_buttons(st):
     """Кнопки на карточках лотов — добавить недостающие и обновить до последнего набора."""
     for v in st.d["lots"].values():
-        if v.get("removed") or v.get("btn") == 6 or (v.get("btn") and v.get("ended")):
+        if v.get("removed") or v.get("btn") == 7 or (v.get("btn") and v.get("ended")):
             continue
         first = not v.get("btn")
         r = tg("editMessageReplyMarkup", chat_id=home(v), message_id=v["card"], reply_markup=kb_main(v["n"]))
-        v["btn"] = 6           # 6 — цена отчёта по VIN 39–45 ₽; 4 — «Ограничения и залог»
+        v["btn"] = 7           # 7 — отчёт avtovincod ~75 ₽; 6 — apipoint 39–45 ₽; 4 — «Ограничения и залог»
         st.dirty = True
         # у карточек из пересланных постов следом идёт строка «МОЙ ЛОТ»
         if first and (v.get("vin") or v.get("forwarded") or not str(v.get("name", "")).startswith("http")):
@@ -1138,9 +1141,7 @@ def update_vincheck(st, lid, v, res):
     st.dirty = True
 
 
-AP_PER_DAY = 15        # предел платных проверок в сутки (39–45 ₽ каждая) — защита от случайных нажатий
-AP_COST = 45           # ₽ за одну проверку лота, самое большее (VIN + поиск госномера + по госномеру)
-AP_LOW_BALANCE = 3 * AP_COST  # предупредить владельца, когда на счёте apipoint меньше
+AVC_PER_DAY = 10       # предел платных отчётов в сутки (~75 ₽, до 90 ₽ каждый) — защита от случайных нажатий
 
 
 WANTS_PER_USER = 10
@@ -1195,97 +1196,122 @@ def wants_round(st, inbox, allowed):
             log(f"запрос №{w['id']}: отправлено находок {sent}")
 
 
-def apipoint_one(st, v):
-    """Платная проверка apipoint по кнопке: сообщение с результатом в тему лота. Возвращает текст ошибки или None."""
-    if not apipoint.token():
-        return "Проверка по VIN не подключена (нет токена apipoint)."
+def avc_one(st, v):
+    """Платный отчёт avtovincod по кнопке. Готов сразу — PDF в тему лота; ДТП из ГИБДД ещё идут — заказ
+    запоминается и опрашивается в avc_tick. Возвращает текст ошибки для темы лота или None."""
+    if not avtovincod.token():
+        return "Проверка по VIN не подключена (нет ключа avtovincod)."
+    if not apipoint.VIN.fullmatch(v.get("vin") or ""):
+        return "Проверка не выполнена: в лоте нет корректного VIN."
+    if v.get("avc_wait"):
+        return "Отчёт по этому лоту уже собирается — пришлю PDF сюда, как только ГИБДД ответит по ДТП."
+    if v.get("ap_ok") and v.get("avc_id") and v.get("avc_vin") == v["vin"]:
+        try:                     # отчёт уже оплачен — забрать его ещё раз бесплатно
+            rep = avtovincod.poll(v["avc_id"])
+        except (requests.RequestException, ValueError) as e:
+            log(f"avtovincod лот №{v['n']}: прежний отчёт не забрался ({type(e).__name__})")
+            rep = None
+        if rep and rep.get("status") == "done":
+            avc_finish(st, v, rep, again=True)
+            return None
     day = now_msk().strftime("%Y-%m-%d")
-    cnt = st.d.setdefault("ap_day", {})
+    cnt = st.d.setdefault("avc_day", {})
     if cnt.get("date") != day:
         cnt.clear()
         cnt.update(date=day, n=0)
-    if cnt["n"] >= AP_PER_DAY:
-        return f"Сегодня уже {AP_PER_DAY} проверок по VIN — это дневной предел, чтобы случайно не потратить деньги. Завтра можно снова."
-    if not apipoint.VIN.fullmatch(v.get("vin") or ""):
-        return "Проверка не выполнена: в лоте нет корректного VIN."
-    d = None
-    if not v.get("ap_ok"):       # отчёта ещё не было — сначала бесплатно взять уже оплаченный ответ из истории
-        try:
-            d = apipoint.history(v["vin"])
-        except (requests.RequestException, ValueError) as e:
-            log(f"apipoint история, лот №{v['n']}: {type(e).__name__}")
-    paid = d is None             # VIN-ответ платный (не из истории) — тогда запрос по госномеру входит в ту же проверку
-    if d is None:
-        cnt["n"] += 1            # учесть до запроса: при сбое деньги могли списаться
-        st.dirty = True
-        st.save()
-        try:
-            d = apipoint.call(v["vin"])
-        except (requests.RequestException, ValueError, TypeError, AttributeError) as e:
-            log(f"apipoint лот №{v['n']}: {type(e).__name__}: {str(e)[:200]}")
-            if isinstance(e, requests.Timeout):
-                return ("apipoint.ru не успел ответить за 4 минуты. Нажмите кнопку ещё раз минут через 10: "
-                        "если ответ всё же пришёл, он возьмётся из истории бесплатно.")
-            code = re.search(r"HTTP (\d{3})", str(e))
-            return (f"apipoint.ru отказал (код {code.group(1)}). Причина записана в лог бота — сообщите, разберусь."
-                    if code else "apipoint.ru не ответил — попробуйте нажать кнопку позже.")
-    if d is None:
-        return "Проверка не выполнена."
-    v["ap_done"] = now_msk().strftime("%Y-%m-%d")
+    if cnt["n"] >= AVC_PER_DAY:
+        return f"Сегодня уже {AVC_PER_DAY} отчётов по VIN — это дневной предел, чтобы случайно не потратить деньги. Завтра можно снова."
+    cnt["n"] += 1                # учесть до запроса: при сбое деньги могли списаться
     st.dirty = True
+    st.save()
     try:
-        f = apipoint.facts(d)
-    except (TypeError, ValueError, KeyError, AttributeError) as e:
-        log(f"apipoint лот №{v['n']}: неверный ответ ({type(e).__name__})")
-        return "apipoint.ru прислал ответ, который не удалось разобрать. Повторное нажатие возьмёт его из истории бесплатно."
-    # второй запрос — по госномеру (из текста лота или из техосмотров): такси, каршеринг, фото, объявления
-    # номер из ответов по VIN (техосмотры, фото) надёжнее номера из текста объявления — берём его первым
-    plate = apipoint.norm_plate(f.get("plate")) or apipoint.norm_plate(v.get("plate"))
-    counted = [paid]             # VIN взят из истории бесплатно — первый платный запрос после него считаем отдельной проверкой
+        # тот же ключ в тот же день — повторное нажатие после сбоя сети не оплачивается второй раз
+        rep = avtovincod.order(v["vin"], key=f"lot{v['n']}-{v['vin']}-{day}")
+    except (requests.RequestException, ValueError, TypeError, AttributeError) as e:
+        log(f"avtovincod лот №{v['n']}: {type(e).__name__}: {str(e)[:200]}")
+        if isinstance(e, requests.Timeout):
+            return "avtovincod.ru не ответил за 2 минуты. Нажмите кнопку ещё раз через несколько минут — второй раз за тот же день не спишут."
+        if "INSUFFICIENT_BALANCE" in str(e) or "HTTP 402" in str(e):
+            return "На счёте avtovincod.ru не хватает денег на отчёт. Пополните баланс в кабинете avtovincod.ru и нажмите ещё раз."
+        code = re.search(r"HTTP (\d{3})", str(e))
+        return (f"avtovincod.ru отказал (код {code.group(1)}). Причина записана в лог бота — сообщите, разберусь."
+                if code else "avtovincod.ru не ответил — попробуйте нажать кнопку позже.")
+    v.update(avc_id=rep["id"], avc_vin=v["vin"], ap_done=day)
+    st.dirty = True
+    if rep.get("status") == "running":
+        v["avc_wait"] = {"since": time.time(), "next": time.time() + 60}
+        r = tg("sendMessage", text=f"⏳ Отчёт по VIN для лота №{v['n']} заказан. Всё, кроме ДТП, уже собрано; "
+                                   f"ДТП из ГИБДД приходят за 15–40 минут — пришлю PDF сюда.", **place(v))
+        if r.get("ok"):
+            v.setdefault("msgs", []).append(r["result"]["message_id"])
+        log(f"avtovincod лот №{v['n']}: заказ {rep['id']}, ждём {', '.join(avtovincod.pending(rep))}")
+        st.save()
+        return None
+    avc_finish(st, v, rep)
+    return None
 
-    def extra(sources, **kw):
-        """Дополнительный запрос той же проверки: сначала бесплатная история, потом платный (в пределах дневного лимита)."""
+
+def avc_tick(st):
+    """Заказанные отчёты: раз в минуту бесплатно спросить, готовы ли. Дольше WAIT_MIN не ждём —
+    недоделанные разделы отменяются (их не спишут), отчёт уходит с пометкой."""
+    for v in st.d["lots"].values():
+        w = v.get("avc_wait")
+        if not w or time.time() < w.get("next", 0):
+            continue
+        if v.get("removed"):
+            v.pop("avc_wait", None)
+            st.dirty = True
+            continue
+        late = time.time() - w.get("since", 0) > avtovincod.WAIT_MIN * 60
         try:
-            r = apipoint.history(kw.get("vin"), sources, plate=kw.get("plate"))
-            if r or not (counted[0] or cnt["n"] < AP_PER_DAY):
-                return r
-            if not counted[0]:
-                counted[0] = True
-                cnt["n"] += 1
-                st.dirty = True
-                st.save()
-            r = apipoint.call(kw.get("vin"), sources, plate=kw.get("plate"))
-            if r:
-                apipoint.add_cost(f, r)
-            return r
+            rep = avtovincod.poll(v["avc_id"])
+            if rep and rep.get("status") == "running" and late:
+                avtovincod.cancel(v["avc_id"])
+                rep = avtovincod.poll(v["avc_id"]) or rep
         except (requests.RequestException, ValueError) as e:
-            log(f"apipoint {sources}, лот №{v['n']}: {str(e)[:120]}")
-            return None
+            w["next"] = time.time() + 120
+            st.dirty = True
+            log(f"avtovincod лот №{v['n']}: опрос не прошёл ({type(e).__name__})")
+            if not late:
+                continue
+            rep = None
+        if rep and rep.get("status") == "running" and not late:
+            w["next"] = time.time() + 60
+            st.dirty = True
+            continue
+        v.pop("avc_wait", None)
+        st.dirty = True
+        if not rep:
+            tg("sendMessage", text=f"avtovincod.ru так и не отдал отчёт по лоту №{v['n']}. Нажмите «🔎 Отчёт по VIN» ещё раз.", **place(v))
+            log(f"avtovincod лот №{v['n']}: отчёт потерян")
+            continue
+        avc_finish(st, v, rep)
 
-    if not plate:                # номера нет ни в лоте, ни в ответах — узнать по VIN
-        plate = apipoint.number_by_vin(extra(apipoint.NUMBER_SOURCE, vin=v["vin"]) or {})
-    if plate:
-        f["plate"] = plate
-        dp = extra(apipoint.PLATE_SOURCES, plate=plate)
-        if dp:
-            try:
-                apipoint.plate_facts(dp, f)
-            except (TypeError, ValueError, KeyError, AttributeError) as e:
-                log(f"apipoint по госномеру, лот №{v['n']}: не разобран ({type(e).__name__})")
+
+def avc_finish(st, v, rep, again=False):
+    """Готовый (или недоделанный по времени) отчёт → текст и PDF в тему лота."""
+    try:
+        f = avtovincod.facts(rep)
+    except (TypeError, ValueError, KeyError, AttributeError) as e:
+        log(f"avtovincod лот №{v['n']}: неверный ответ ({type(e).__name__})")
+        tg("sendMessage", text="avtovincod.ru прислал отчёт, который не удалось разобрать. Сообщите — разберусь.", **place(v))
+        return
+    if again:
+        f["price"] = 0
     f["bids"] = v.get("vc_bids") or []
-    f["leasing_known"] = isinstance(v.get("vc_lease"), list)   # Федресурс с iMac отвечал; иначе «не обнаружен» писать нельзя
-    if not f.get("leasing") and v.get("vc_lease"):
-        # лизинг из бесплатной проверки Федресурса (iMac); прекращённые договоры отмечаем
+    if not f.get("leasing_known") and isinstance(v.get("vc_lease"), list):
+        # раздел лизинга не ответил — берём бесплатную проверку Федресурса с iMac
+        f["leasing_known"] = True
         f["leasing"] = [{"date": apipoint._isodate(x.get("date")),
                          "who": (x.get("who") or "?") + (" — договор прекращён" if str(x.get("type") or "").startswith("Stop") else ""),
                          "link": x.get("link") if str(x.get("link") or "").startswith("https://fedresurs.ru/") else None}
                         for x in v["vc_lease"]]
-    failed = [k for k, s in f["sources"].items() if s != "ok"] + [k for k in apipoint.SOURCES.split(",") if k not in f["sources"]]
+    failed = [k for k, s in f["sources"].items() if s != "ok"]
     if failed:
-        log(f"apipoint лот №{v['n']}: источники без ответа: {', '.join(failed)}")
+        log(f"avtovincod лот №{v['n']}: разделы без ответа: {', '.join(failed)}")
     if f.get("bad"):
-        log(f"apipoint лот №{v['n']}: не разобраны части: {', '.join(f['bad'])}")
-    km = f.get("mileage") or (f["history"][-1][1] if f["history"] else None)
+        log(f"avtovincod лот №{v['n']}: не разобраны части: {', '.join(f['bad'])}")
+    km = f.get("mileage")
     if km and not isinstance(v.get("mileage"), int):
         v["mileage"] = km
     if f.get("ip_numbers") or f.get("restrictions") is not None:
@@ -1296,36 +1322,24 @@ def apipoint_one(st, v):
     try:
         pdf = apipoint_pdf.build(v, f, v.get("url"))
     except Exception as e:  # noqa: BLE001 — без PDF отправим текстом
-        log(f"apipoint лот №{v['n']}: PDF не собрался ({type(e).__name__}: {str(e)[:100]})")
+        log(f"avtovincod лот №{v['n']}: PDF не собрался ({type(e).__name__}: {str(e)[:100]})")
     r = {}
     if pdf:
         cap = text if len(text) <= 1024 else text[:text.rfind("\n", 0, 1000)] + "\n…подробно — в файле"
         r = tg("sendDocument", files={"document": (f"otchet_{v.get('vin')}.pdf", pdf, "application/pdf")},
                caption=cap, parse_mode="HTML", **place(v))
         if not r.get("ok"):
-            log(f"apipoint лот №{v['n']}: PDF не отправился: {r.get('description')}")
+            log(f"avtovincod лот №{v['n']}: PDF не отправился: {r.get('description')}")
     if not r.get("ok"):
         r = tg("sendMessage", text=text, parse_mode="HTML", disable_web_page_preview="true", **place(v))
     if r.get("ok"):
         v.setdefault("msgs", []).append(r["result"]["message_id"])
         v["ap_ok"] = True
     else:
-        log(f"apipoint лот №{v['n']}: {r.get('description')}")
-    if f["photos"]:
-        media = [{"type": "photo", "media": u} for u in f["photos"]]
-        media[0]["caption"] = f"📷 Фото из прошлых объявлений — лот №{v['n']}"
-        r = tg("sendMediaGroup", media=json.dumps(media), **place(v))
-        if r.get("ok"):
-            v.setdefault("msgs", []).extend(m["message_id"] for m in r["result"])
-    log(f"apipoint лот №{v['n']}: проверен, списано {f.get('price')} ₽, остаток {f.get('balance')} ₽")
-    bal = apipoint._num(f.get("balance"))
-    if bal is not None and bal < AP_LOW_BALANCE and st.d.get("ap_low") != day:
-        st.d["ap_low"] = day
-        for uid in st.d.get("owners", []):
-            tg("sendMessage", chat_id=uid, text=f"💳 На счёте apipoint.ru осталось {bal} ₽ — примерно на "
-                                                f"{int(bal // AP_COST)} проверок. Пополните, чтобы кнопка «Проверить по VIN» работала.")
+        log(f"avtovincod лот №{v['n']}: {r.get('description')}")
+    st.dirty = True
+    log(f"avtovincod лот №{v['n']}: готово, {avtovincod.dump(rep)}")
     st.save()
-    return None
 
 
 def restrict_links_text(v):
@@ -2000,6 +2014,10 @@ def main():
                 log(f"ошибка обработки: {e}")
         if u_new(st):
             next_check = 0
+        try:
+            avc_tick(st)
+        except Exception as e:  # noqa: BLE001 — сбой опроса отчётов не должен ронять бота
+            log(f"avtovincod: опрос отчётов: {type(e).__name__}: {str(e)[:150]}")
         st.save()
     log("время работы вышло")
 

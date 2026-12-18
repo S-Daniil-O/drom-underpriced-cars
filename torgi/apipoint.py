@@ -579,7 +579,8 @@ def _km(x):
 def text(v, f):
     e = html.escape
     lines = [f"🔎 <b>Проверка по VIN — лот №{v['n']}</b>", f"<code>{e(v.get('vin') or '')}</code>"
-             + (f" · госномер {e(f['plate'])}" if f.get("plate") else ""), ""]
+             + (f" · госномер {e(f['plate'])}" if f.get("plate") else "")
+             + (f" (на {f['plate_asof']:%d.%m.%Y}, мог смениться)" if f.get("plate_asof") else ""), ""]
     last = f["history"][-1] if f["history"] else None
     km = f.get("mileage") or (last[1] if last else None)
     if km:
@@ -594,13 +595,29 @@ def text(v, f):
         lines.append(f"🔧 Техосмотров: {len(f['to'])}, последний {max(f['to']):%d.%m.%Y}")
     if f["dtp"]:
         lines.append(f"💥 <b>ДТП: {len(f['dtp'])}</b>\n" + "\n".join(
-            f"  {e(a['date'])} — {e(a['type'])}" + (f", {e(a['region'])}" if a["region"] else "") for a in f["dtp"][:6]))
+            f"  {e(a['date'])} — {e(a['type'])}" + (f" ({e(a['role'].lower())})" if a.get("role") else "")
+            + (f", {e(a['damage'])}" if a.get("damage") else f", {e(a['region'])}" if a["region"] else "") for a in f["dtp"][:6]))
     elif f.get("dtp_has"):
         lines.append("💥 <b>ДТП есть</b>, подробностей источник не дал")
+    elif f.get("dtp_live"):
+        lines.append("✅ ДТП в базе ГИБДД не найдены (проверено сейчас; без вызова ГИБДД записей не бывает)")
     elif f["dtp_known"]:
         lines.append("⚠️ ДТП не найдены, но база источника неполная" + asof_text(f["dtp_asof"]) + " — проверьте на гибдд.рф")
     else:
         lines.append("❔ ДТП: источник не ответил — проверьте на гибдд.рф")
+    for r in (f.get("repairs") or [])[-3:]:
+        lines.append(f"🧾 <b>Расчёт ремонта</b> {r['date']:%d.%m.%Y}: {e(r['total'] or 'сумма не указана')}" if r["date"]
+                     else f"🧾 <b>Расчёт ремонта</b>: {e(r['total'] or 'сумма не указана')}")
+    if f.get("damage"):
+        lines.append(f"⚠️ <b>Повреждения и выплаты вне ГИБДД: {len(f['damage'])}</b>\n" + "\n".join(
+            f"  {e(x['kind'])}" + (f" {x['date']:%Y}" if x["date"] and x.get("year_only") else f" {x['date']:%d.%m.%Y}" if x["date"] else "")
+            + (f" — {e(x['text'])}" if x["text"] else "") for x in f["damage"][:5]))
+    if f.get("euro"):
+        lines.append(f"📝 <b>Европротоколы: {len(f['euro'])}</b> (" + e(", ".join(f"{x['date']:%d.%m.%Y}" for x in f["euro"][:4] if x["date"])) + ")")
+    if f.get("owner_periods") and not f["owners"]:
+        lines.append(f"👤 Владельцев по ГИБДД: <b>{len(f['owner_periods'])}</b>"
+                     + (f" (периодов регистрации {f['reg_periods']} — встык идущие считаем одним владельцем)"
+                        if (f.get("reg_periods") or 0) > len(f["owner_periods"]) else ""))
     if f["owners"]:
         lines.append(f"👤 Владельцев по ГИБДД: <b>{len(f['owners'])}</b>\n" + "\n".join(
             f"  {e(a)}: {e(b)} — {e(c) or 'н.в.'}" for a, b, c in f["owners"][-6:]))
@@ -620,6 +637,14 @@ def text(v, f):
         lines.append("🚗 <b>Был в каршеринге</b>" + (f": {e(f['carsharing']['company'])}" if f["carsharing"]["company"] else ""))
     if f.get("recalls"):
         lines.append(f"🛠 Отзывные кампании: {len(f['recalls'])}")
+    if f.get("courts"):
+        cases = list(dict.fromkeys(c["case"] for c in f["courts"] if c["case"]))
+        lines.append(f"⚖️ <b>Арбитражные дела по VIN: {len(cases) or len(f['courts'])}</b> " + e(", ".join(cases[:3])))
+    if f.get("osago_known"):
+        act = [p for p in f.get("osago") or [] if p["active"]]
+        lines.append(f"🛡 ОСАГО действует до {act[0]['end']:%d.%m.%Y} ({e(act[0]['company'])})" if act and act[0]["end"]
+                     else "🛡 Действующего полиса ОСАГО нет" + (f", последний закончился {f['osago'][0]['end']:%d.%m.%Y}"
+                                                              if f.get("osago") and f["osago"][0]["end"] else ""))
     if f.get("bids"):
         failed = sum(1 for b in f["bids"] if b.get("failed"))
         lines.append(f"🔨 Торги по банкротству: {len(f['bids'])}" + (f", не состоялись: {failed}" if failed else ""))
@@ -644,7 +669,7 @@ def text(v, f):
             lines.append(f"  • <a href=\"{e(o['url'])}\">{s}</a>" if o["url"] else f"  • {s}")
     lines.append("")
     paid = str(f.get("price") or "")
-    lines.append("Источник: apipoint.ru" + (" (повторно из истории, бесплатно)" if paid in ("0", "0.00") else f", списано {e(paid)} ₽" if paid else ""))
+    lines.append("Источник: " + e(f.get("src") or "apipoint.ru") + (" (повторно из истории, бесплатно)" if paid in ("0", "0.00") else f", списано {e(paid)} ₽" if paid else ""))
     return "\n".join(lines)[:4000]
 
 
