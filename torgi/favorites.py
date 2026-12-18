@@ -1221,14 +1221,14 @@ def apipoint_one(st, v):
         st.save()
         try:
             d = apipoint.call(v["vin"])
-        except (requests.RequestException, ValueError) as e:
+        except (requests.RequestException, ValueError, TypeError, AttributeError) as e:
             log(f"apipoint лот №{v['n']}: {type(e).__name__}: {str(e)[:200]}")
             if isinstance(e, requests.Timeout):
                 return ("apipoint.ru не успел ответить за 4 минуты. Нажмите кнопку ещё раз минут через 10: "
                         "если ответ всё же пришёл, он возьмётся из истории бесплатно.")
-            why = str(e).replace("apipoint: ", "")[:200]
-            return f"apipoint.ru отказал: {why}. Подробности — в логе бота, разберусь." if "HTTP" in why else \
-                "apipoint.ru не ответил — попробуйте нажать кнопку позже."
+            code = re.search(r"HTTP (\d{3})", str(e))
+            return (f"apipoint.ru отказал (код {code.group(1)}). Причина записана в лог бота — сообщите, разберусь."
+                    if code else "apipoint.ru не ответил — попробуйте нажать кнопку позже.")
     if d is None:
         return "Проверка не выполнена."
     v["ap_done"] = now_msk().strftime("%Y-%m-%d")

@@ -71,11 +71,12 @@ def call(vin, sources=SOURCES, plate=None):
         if not token() or not VIN.fullmatch(vin or ""):
             return None
         body = {"sources": sources, "vin": vin}
-        if "eaistobyvinorgosnum" in sources:
+        if "eaistobyvinorgosnum" in sources and not NO_CACHE:
             body["cache"] = False        # по умолчанию ищет только в кэше, а нужны свежие техосмотры (тип — boolean)
     r = _post(body)
     if r.status_code in (400, 422) and "cache" in body:
         body.pop("cache")            # параметр не принят — лучше техосмотры из кэша, чем никакого отчёта
+        NO_CACHE.append(True)        # и больше в этом запуске его не передаём (отклонённый запрос не оплачивается)
         r = _post(body)
     if r.status_code != 200:
         raise requests.RequestException(f"apipoint: HTTP {r.status_code} {_why(r)}".strip())
@@ -85,19 +86,25 @@ def call(vin, sources=SOURCES, plate=None):
     return d
 
 
+NO_CACHE = []
+
+
 def _post(body):
     return requests.post(URL, json=body, timeout=240,
                          headers={"Authorization": f"Bearer {token()}", "Accept": "application/json"})
 
 
 def _why(r):
-    """Короткая причина отказа из ответа apipoint (для лога): без токена, одной строкой."""
+    """Короткая причина отказа из JSON-ответа apipoint — только для лога; токен вырезается."""
     try:
         j = r.json()
-        msg = j.get("message") or j.get("error") or j.get("errors") or ""
-    except ValueError:
-        msg = r.text
-    return re.sub(r"\s+", " ", str(msg))[:160]
+    except Exception:  # noqa: BLE001 — не JSON (страница ошибки) — без подробностей
+        return ""
+    msg = (j.get("message") or j.get("error") or j.get("errors") or "") if isinstance(j, dict) else ""
+    msg = re.sub(r"\s+", " ", str(msg))
+    if token():
+        msg = msg.replace(token(), "***")
+    return re.sub(r"(?i)bearer\s+\S+", "Bearer ***", msg)[:160]
 
 
 def _src(d, name):
