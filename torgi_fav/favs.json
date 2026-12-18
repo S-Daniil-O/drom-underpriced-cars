@@ -5948,7 +5948,8 @@
    "ask_bought": 3816,
    "ended": true,
    "closed_status": "Торги завершены",
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "tg-16201": {
    "n": 70,
@@ -11708,7 +11709,7 @@
    "no_sched_said": true
   }
  },
- "offset": 177675519,
+ "offset": 177675520,
  "seq": 119,
  "forum": -1004498088083,
  "owners": [
