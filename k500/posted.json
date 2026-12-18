@@ -12222,7 +12222,7 @@
   "https://auto.drom.ru/voronezh/lada/21099/351797326.html": {
     "posted_at": "2026-12-15T18:56:17.314374+00:00",
     "message_id": 863,
-    "deleted_at": null,
+    "deleted_at": "2026-12-18T22:30:26.067564+00:00",
     "brand": "Лада",
     "model": "21099",
     "year": 2000,
@@ -12237,7 +12237,7 @@
   "https://auto.drom.ru/voronezh/lada/2110/520147838.html": {
     "posted_at": "2026-12-15T21:26:31.833795+00:00",
     "message_id": 864,
-    "deleted_at": null,
+    "deleted_at": "2026-12-18T22:30:27.343983+00:00",
     "brand": "Лада",
     "model": "2110",
     "year": 2002,
@@ -12252,7 +12252,7 @@
   "https://auto.drom.ru/voronezh/mitsubishi/dion/434114745.html": {
     "posted_at": "2026-12-15T21:26:34.112590+00:00",
     "message_id": 865,
-    "deleted_at": null,
+    "deleted_at": "2026-12-18T22:30:28.636037+00:00",
     "brand": "Mitsubishi",
     "model": "Dion",
     "year": 2001,
@@ -12563,5 +12563,20 @@
     "mileage_km": 242748,
     "owners_display": "4 и более",
     "image_url": "https://s.auto.drom.ru/photo/v2/SXXG8_YrqYHowEPm27ipeCpPVJU57R-fIFHvvnb4Yr3LRcENJj-mOKRDfQ6-50jSbWwaJM0oxtMGSU_3/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2112/266767559.html": {
+    "posted_at": "2026-12-18T22:33:00.051022+00:00",
+    "message_id": 886,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2112",
+    "year": 2005,
+    "price": 120000,
+    "median_price": 146528.0,
+    "median_sample_size": 8583,
+    "price_rating": null,
+    "mileage_km": 250000,
+    "owners_display": "3",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/s59F-R44_-ez-IaEmZSLS0OPczNHkyB_8nOdJYt3GANhqwv8g2m-SZXE-IblrcHwhr9MYkRCWP1SB5y7/gen272wb.jpg"
   }
 }
