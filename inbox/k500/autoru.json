@@ -1,69 +1,5 @@
 [
 {
-"ad_id": "autoru_1160718259-35a44d7d",
-"source": "autoru",
-"brand": "УАЗ",
-"model": "3151",
-"year": 1997,
-"price": 280000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
-"mileage_km": 38200,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Грибановский",
-"seen_at": "2026-12-18T13:44:37.482818+00:00"
-},
-{
-"ad_id": "autoru_1132997267-3eb0122e",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2114",
-"year": 2010,
-"price": 259000,
-"market_price": 131000,
-"url": "https://auto.ru/cars/used/sale/vaz/2114/1132997267-3eb0122e/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
-"mileage_km": 190000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T13:44:37.482797+00:00"
-},
-{
-"ad_id": "autoru_1161254849-13c9ab5b",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Kalina",
-"year": 2010,
-"price": 200000,
-"market_price": 198000,
-"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161254849-13c9ab5b/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2127418/ef4df4f355c9ebf49eae14c47af07755/1200x900n",
-"mileage_km": 132576,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T13:44:37.482779+00:00"
-},
-{
-"ad_id": "autoru_1161271784-31b359c6",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2014,
-"price": 435000,
-"market_price": 305500,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161271784-31b359c6/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17709910/6cd56005947be7c4e732548ab4612216/1200x900n",
-"mileage_km": 98000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T13:44:37.482732+00:00"
-},
-{
 "ad_id": "autoru_1161240816-98a692f4",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -77,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T13:22:24.015615+00:00"
+"seen_at": "2026-12-18T13:56:11.456678+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -93,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T13:22:24.015598+00:00"
+"seen_at": "2026-12-18T13:56:11.456661+00:00"
 },
 {
 "ad_id": "autoru_1161243001-ed8fe24f",
@@ -104,12 +40,12 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/sBKESzDlCrQgrmw7vdFxUnGdkh0aXmLinrysGLqJmxNPHCI6ZOZHG3wtZ3riQtt5pettSSAc6cut1dc_yerMsNGL-4VEScPwxKUi7lUZWlzih-QbDxOx3MNlq23nuO7pvm8CcraYNvm2_FTC9MfFRe-v5Pbi8gZ_iIxcJbG6qu0yQtw/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/wGAzi0dlcOGeF5Ek_DhGCOFfjhsCssgErSW3cSlJyR1YmPh36p_sLu17VyuZEyAPiMoZlIIp4ZRTrr8cfE-cmGS5kHJDTw7EVwumjBBj_mm0REbR-Qnjs-dBWwc7PkRWlin0pw2abmsvGRAa2jcwypHcmkQVbu63q1sF-nI4d6zikyE/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-18T13:22:24.015579+00:00"
+"seen_at": "2026-12-18T13:56:11.456643+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -125,7 +61,71 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T13:22:24.015541+00:00"
+"seen_at": "2026-12-18T13:56:11.456605+00:00"
+},
+{
+"ad_id": "autoru_1161254849-13c9ab5b",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Kalina",
+"year": 2010,
+"price": 200000,
+"market_price": 198000,
+"url": "https://auto.ru/cars/used/sale/vaz/kalina/1161254849-13c9ab5b/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2127418/ef4df4f355c9ebf49eae14c47af07755/1200x900n",
+"mileage_km": 132576,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T13:55:53.014366+00:00"
+},
+{
+"ad_id": "autoru_1132997267-3eb0122e",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Jetta",
+"year": 2010,
+"price": 259000,
+"market_price": 131000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/jetta/1161260951-23070396/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
+"mileage_km": 190000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T13:55:53.014347+00:00"
+},
+{
+"ad_id": "autoru_1161271784-31b359c6",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2014,
+"price": 435000,
+"market_price": 305500,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161271784-31b359c6/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17709910/6cd56005947be7c4e732548ab4612216/1200x900n",
+"mileage_km": 98000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T13:55:53.014330+00:00"
+},
+{
+"ad_id": "autoru_1160718259-35a44d7d",
+"source": "autoru",
+"brand": "УАЗ",
+"model": "3151",
+"year": 1997,
+"price": 280000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
+"mileage_km": 38200,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Грибановский",
+"seen_at": "2026-12-18T13:55:53.014286+00:00"
 },
 {
 "ad_id": "autoru_1161273531-8fc13675",
