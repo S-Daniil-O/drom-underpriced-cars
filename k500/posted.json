@@ -12428,5 +12428,20 @@
     "mileage_km": 120000,
     "owners_display": "2",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/2029491/cc467e193a95326327ca17a635a935e2/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/lada/2114/676060967.html": {
+    "posted_at": "2026-12-18T06:47:15.093892+00:00",
+    "message_id": 877,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2114 Самара",
+    "year": 2007,
+    "price": 130000,
+    "median_price": 158255.0,
+    "median_sample_size": 9756,
+    "price_rating": null,
+    "mileage_km": 170000,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/GQKHWZu8tJwmk0M6ZSYDVSBLqD-lB8vD3YZd_ZJkQQaKM88jZU_rhwtUaCOqzv65PpRHZWpK2g6f45_3/gen272wb.jpg"
   }
 }
