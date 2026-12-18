@@ -3,13 +3,10 @@
 Ответ разбирается в тот же словарь фактов, что раньше давал apipoint, — текст и PDF общие (apipoint.text, apipoint_pdf).
 Документация: https://avtovincod.ru/docs/ (метод /report — https://avtovincod.ru/docs/report/).
 """
-import ipaddress
 import json
 import os
 import re
-import socket
 from datetime import datetime
-from urllib.parse import urlsplit
 
 import requests
 
@@ -77,21 +74,15 @@ def cancel(rid):
         pass
 
 
+# сайты, с которых PDF скачивает фото: avtovincod (Номерограм, аукционы) и площадки объявлений с их хранилищами картинок.
+# Только этот список — картинки с других адресов в отчёт не попадают (защита от подсунутых ссылок).
+PHOTO = re.compile(r"https://(?:[\w-]+\.)*(?:avtovincod\.ru|used-cars\.ru|drom\.ru|auto\.ru|avito\.ru|avito\.st|"
+                   r"avatars\.mds\.yandex\.net)/[\w./?=&%~+-]+")
+
+
 def photo_ok(url):
-    """Картинку можно скачивать: https, обычное имя сайта, адрес в интернете (не внутренняя сеть)."""
-    try:
-        u = urlsplit(str(url or ""))
-        host = u.hostname or ""
-        if u.scheme != "https" or "." not in host or u.port not in (None, 443) or u.username or u.password:
-            return False
-        try:
-            ipaddress.ip_address(host)
-            return False                       # голый IP-адрес — не картинка с сайта
-        except ValueError:
-            pass
-        return all(ipaddress.ip_address(a[4][0]).is_global for a in socket.getaddrinfo(host, 443, proto=socket.IPPROTO_TCP))
-    except (OSError, ValueError, UnicodeError):
-        return False
+    """Картинку можно скачивать: https и сайт из списка PHOTO."""
+    return bool(PHOTO.fullmatch(str(url or "")))
 
 
 # ---------------------------------------------------------------- разбор
@@ -267,7 +258,7 @@ def facts(rep):
                 f["damage"].append({"date": _d(ev.get("date")) or (datetime(int(ev["year"]), 1, 1) if _n(ev.get("year")) else None),
                                     "year_only": not ev.get("date") and bool(_n(ev.get("year"))),
                                     "kind": kinds.get(t, _s(t, 40)), "text": ", ".join(b for b in bits if b),
-                                    "photos": [p["url"] for p in _l(ev.get("photos")) if isinstance(p.get("url"), str)][:6]})
+                                    "photos": [p["url"] for p in _l(ev.get("photos")) if photo_ok(p.get("url"))][:6]})
         f["repairs"].sort(key=lambda r: r["date"] or datetime.min)
         f["damage"].sort(key=lambda r: r["date"] or datetime.min)
 
@@ -364,7 +355,7 @@ def facts(rep):
             url = o.get("url") if isinstance(o.get("url"), str) and re.fullmatch(r"https://[^\s'\"<>]+", o["url"]) else None
             f["offers"].append({"date": dt, "price": _n(o.get("price")), "km": km, "city": _s(o.get("city"), 40), "url": url,
                                 "sold": o.get("sold") is True, "damaged": o.get("damaged") is True,
-                                "images": [u for u in (o.get("photos") or []) if isinstance(u, str) and u.startswith("https://")][:4],
+                                "images": [u for u in (o.get("photos") or []) if photo_ok(u)][:4],
                                 "descr": _s(o.get("description"), 300), "volume": _s(o.get("volume"), 60), "hp": _n(o.get("horsepower"))})
         f["offers"].sort(key=lambda o: o["date"] or datetime.min, reverse=True)
         f["photos"] = [u for o in f["offers"] for u in o["images"]][:9]
@@ -373,7 +364,7 @@ def facts(rep):
         d = _ok(bl, "nomerogram")
         if d is None:
             return
-        f["plate_photos"] = [u for u in (d.get("photos") or []) if isinstance(u, str) and u.startswith("https://")][:9]
+        f["plate_photos"] = [u for u in (d.get("photos") or []) if photo_ok(u)][:9]
 
     def decode():
         d = _ok(bl, "decode")
