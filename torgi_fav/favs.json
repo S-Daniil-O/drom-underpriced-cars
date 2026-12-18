@@ -10603,7 +10603,8 @@
    "req_price": 2925000.0,
    "ask_bought": 3821,
    "ended": true,
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "cdt-397098": {
    "n": 110,
@@ -11696,7 +11697,7 @@
    "no_sched_said": true
   }
  },
- "offset": 177675504,
+ "offset": 177675505,
  "seq": 119,
  "forum": -1004498088083,
  "owners": [
