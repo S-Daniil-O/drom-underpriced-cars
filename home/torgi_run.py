@@ -53,6 +53,7 @@ def self_update():
                        check=True, capture_output=True, text=True, timeout=120)
         for name in ("torgi_monitor.py", "vin_check.py", "lux.py", "etp_profit_ca.pem", "apipoint.py"):   # vin_check.py — проверка VIN для «Моих лотов», lux.py — «дорогие лоты»
             shutil.copy2(os.path.join(CODE_REPO, "torgi", name), os.path.join(WORK, name))
+        shutil.copy2(os.path.join(CODE_REPO, "home", "mets_watch.py"), os.path.join(HERE, "mets_watch.py"))
         new_run = os.path.join(CODE_REPO, "home", "torgi_run.py")
         me = os.path.join(HERE, "torgi_run.py")
         changed = open(new_run, "rb").read() != open(me, "rb").read()
@@ -66,10 +67,23 @@ def self_update():
         log(f"обновить скрипты не удалось, работаю на текущих: {e}")
 
 
+def start_mets_watch(dry):
+    """Заявки по лотам МЭТС из «Моих лотов» в течение дня (GitHub МЭТС не открывает) — фоновый процесс
+    до 09:50 завтра; второй экземпляр сам не запустится (замок mets_watch.lock)."""
+    script = os.path.join(HERE, "mets_watch.py")
+    if dry or not os.path.exists(script):
+        return
+    out = open(os.path.join(HERE, "mets_watch.log"), "a")
+    subprocess.Popen([sys.executable, "-u", script], cwd=HERE, stdout=out, stderr=subprocess.STDOUT,
+                     stdin=subprocess.DEVNULL, start_new_session=True)
+    log("фоновая проверка заявок МЭТС запущена (журнал mets_watch.log)")
+
+
 def main():
     dry = "--dry-run" in sys.argv
     if "--no-update" not in sys.argv:
         self_update()
+    start_mets_watch(dry)
     os.makedirs(os.path.dirname(POSTED), exist_ok=True)
     git("fetch", "-q", "origin", "state")
     with open(POSTED, "w") as f:

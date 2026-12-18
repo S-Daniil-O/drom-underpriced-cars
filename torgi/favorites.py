@@ -1628,6 +1628,39 @@ def poll_one(st, lid, v):
         log(f"заявки {lid}: {type(e).__name__}")
 
 
+def mets_round(st, inbox):
+    """Заявки и статус лотов МЭТС — их в течение дня проверяет домашний iMac (GitHub МЭТС не открывает)
+    и кладёт в ветку inbox: inbox/mets_live.json."""
+    lots = {k: v for k, v in st.d["lots"].items() if k.startswith("mets-") and not v.get("ended") and not v.get("removed")}
+    if not lots:
+        return
+    repo = str(inbox.parent)
+    subprocess.run(["git", "-C", repo, "fetch", "-q", "--depth=1", "origin", "inbox"], capture_output=True, timeout=60)
+    subprocess.run(["git", "-C", repo, "reset", "-q", "--hard", "FETCH_HEAD"], capture_output=True, timeout=60)
+    f = inbox / "mets_live.json"
+    try:
+        data = json.loads(f.read_text()).get("lots") or {}
+    except (OSError, ValueError, AttributeError):
+        return
+    fresh = (now_msk() - timedelta(minutes=30)).strftime("%Y-%m-%dT%H:%M")
+    for lid, v in lots.items():
+        x = data.get(lid)
+        if not isinstance(x, dict) or not isinstance(x.get("at"), str) or x["at"] < fresh or x["at"] <= v.get("mets_at", ""):
+            continue
+        v["mets_at"] = x["at"]
+        st.dirty = True
+        status, req = x.get("status"), x.get("requests")
+        state = tm.lot_state(status) if isinstance(status, str) else None
+        if state:
+            lot_status(st, v, status, state, req if isinstance(req, int) else None)
+            continue
+        lot_status(st, v, status, None)
+        if isinstance(req, int):
+            note_requests(st, v, req, v.get("sched"))
+            v["req_at"] = time.time()           # свежее суточных данных iMac
+        after_requests(st, v, now_msk())
+
+
 def fight_lots(st, now):
     """Лоты в последние сутки периода, где есть заявки или цена дошла до вашей: за них идёт борьба
     за минуты — заявки проверяются каждую минуту."""
@@ -1961,7 +1994,7 @@ def main():
     add_buttons(st)
     heal(st)
     st.save()
-    next_check = next_refs = next_req = next_fight = 0
+    next_check = next_refs = next_req = next_fight = next_mets = 0
     while time.time() < stop:
         if time.time() >= next_check:
             inbox = str(lots_file.parent.parent.parent)
@@ -2004,6 +2037,13 @@ def main():
                     break
                 poll_one(st, lid, v)
                 st.d["fight_cursor"] = st.d.get("fight_cursor", 0) + 1
+            st.save()
+        if time.time() >= next_mets:                 # МЭТС: данные iMac из ветки inbox — раз в минуту
+            next_mets = time.time() + 60
+            try:
+                mets_round(st, lots_file.parent.parent)
+            except Exception as e:  # noqa: BLE001
+                log(f"МЭТС с iMac: ошибка {type(e).__name__}")
             st.save()
         if time.time() >= next_refs:
             next_refs = time.time() + 300
