@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T19:00:41.171839+00:00"
+"seen_at": "2026-12-18T19:11:50.628709+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T19:00:41.171820+00:00"
+"seen_at": "2026-12-18T19:11:50.628671+00:00"
 },
 {
 "ad_id": "autoru_1161243001-ed8fe24f",
@@ -37,15 +37,15 @@
 "brand": "Lada (ВАЗ)",
 "model": "Granta",
 "year": 2012,
-"price": 230000,
+"price": 200000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/dsbtqZv_jLCtzyJB_2SaN_DssRtXqo2Yxl_ig0hNzFUPePGE7dkE4ZGQ3u6ROo3GjwCUFkR80D4ftQIOFhnBLtu7A83k7Eo5-bJA9VwQi3Cn5yx52NRmSHoU-f8H2NclvBr-1__1A_0_WlNVneWn2iUo5UzGdh688J12rn4TbPlnRiE/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/8NsfVV1tLWdffW52WRYBMX9qAwXvi7XzxryySu8-qt_5DXbh-ELqla82dk5nyggGUduqeVcwJ8R8QEFsaPcpAF5dAm461k-Pbul_bHJUSUZC3Fq9E5J8GLn_zWOBtKaIdloNKQVsupSUji7vG76U6At45u2otlZy2qMh7zZagGRdmQ/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-18T19:00:41.171790+00:00"
+"seen_at": "2026-12-18T19:11:50.628634+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T19:00:41.171765+00:00"
+"seen_at": "2026-12-18T19:11:50.628595+00:00"
 },
 {
 "ad_id": "autoru_1161254849-13c9ab5b",
@@ -77,39 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T19:00:41.171687+00:00"
-},
-{
-"ad_id": "autoru_1132997267-3eb0122e",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2114",
-"year": 2010,
-"price": 259000,
-"market_price": 131000,
-"url": "https://auto.ru/cars/used/sale/vaz/2114/1132997267-3eb0122e/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
-"mileage_km": 190000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T19:00:22.270418+00:00"
-},
-{
-"ad_id": "autoru_1161271784-31b359c6",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2014,
-"price": 435000,
-"market_price": 305500,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161271784-31b359c6/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17709910/6cd56005947be7c4e732548ab4612216/1200x900n",
-"mileage_km": 98000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T19:00:22.270375+00:00"
+"seen_at": "2026-12-18T19:11:50.628473+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -125,7 +93,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-18T19:00:22.270284+00:00"
+"seen_at": "2026-12-18T19:11:31.453504+00:00"
+},
+{
+"ad_id": "autoru_1132997267-3eb0122e",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "2114",
+"year": 2010,
+"price": 259000,
+"market_price": 131000,
+"url": "https://auto.ru/cars/used/sale/vaz/2114/1132997267-3eb0122e/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18152297/6b0242248f665d6623df6c5d980e01b9/1200x900n",
+"mileage_km": 190000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T19:11:31.453453+00:00"
+},
+{
+"ad_id": "autoru_1161271784-31b359c6",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2014,
+"price": 435000,
+"market_price": 305500,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161271784-31b359c6/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17709910/6cd56005947be7c4e732548ab4612216/1200x900n",
+"mileage_km": 98000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-18T19:11:31.453407+00:00"
 },
 {
 "ad_id": "autoru_1161278410-f6cc5de4",
@@ -142,21 +142,5 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-18T18:14:58.107553+00:00"
-},
-{
-"ad_id": "autoru_1161273531-8fc13675",
-"source": "autoru",
-"brand": "Mitsubishi",
-"model": "Outlander",
-"year": 2002,
-"price": 400000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/mitsubishi/outlander/1161273531-8fc13675/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17698338/51af3aee40310aaa23c4a2478a74a830/1200x900n",
-"mileage_km": 200000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-18T13:10:56.479961+00:00"
 }
 ]
