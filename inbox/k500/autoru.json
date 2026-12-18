@@ -8,12 +8,12 @@
 "price": 230000,
 "market_price": null,
 "url": "https://auto.ru/cars/used/sale/vaz/granta/1161243001-ed8fe24f/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/Us4LhTnubDnOr6TC_eaTvDJfFtP0BsAYaSs7THGiOV0xfkaSjK7gm1TS5OTi4FuZ_zS9w_WS_MUOnt96CeqQ4bSqfsutI2U9Lv2vu0glNb2IXkd_fOhJXy0QoO6t44tv3E1JpP5X6J6PGBREHZe-I2GtUuGDAINiclErQ2dB77XKiAA/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/21009869/amto0Bd9RRzq5oxvd4TiAWhzE-fRMoy4OWWk8bwNCAa1gkJQKHPq6ERsUdNVdW_fo52ncgtPTizUaz5Lq8SB6I7Nwc0zT-9neQHUhe2bDddCHDmfFrj9Voe8XJkGq0j5aUtQ3xB-JvLNHqeR7J_fdX5VRSWj_BjrdBzhi3IqQe6Xbg/1200x900n",
 "mileage_km": 300357,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Кантемировка",
-"seen_at": "2026-12-18T18:38:09.269816+00:00"
+"seen_at": "2026-12-18T18:49:27.575396+00:00"
 },
 {
 "ad_id": "autoru_1161201994-8c4c7d4f",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T18:38:09.269798+00:00"
+"seen_at": "2026-12-18T18:49:27.575373+00:00"
 },
 {
 "ad_id": "autoru_1161254849-13c9ab5b",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T18:38:09.269757+00:00"
+"seen_at": "2026-12-18T18:49:27.575327+00:00"
 },
 {
 "ad_id": "autoru_1161240816-98a692f4",
@@ -61,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T18:38:09.269727+00:00"
+"seen_at": "2026-12-18T18:49:27.575292+00:00"
 },
 {
 "ad_id": "autoru_1161241554-ba03a5d8",
@@ -77,23 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T18:38:09.269683+00:00"
-},
-{
-"ad_id": "autoru_1160718259-35a44d7d",
-"source": "autoru",
-"brand": "УАЗ",
-"model": "3151",
-"year": 1997,
-"price": 280000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
-"mileage_km": 38200,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Грибановский",
-"seen_at": "2026-12-18T18:37:46.592166+00:00"
+"seen_at": "2026-12-18T18:49:27.575241+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -109,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T18:37:46.592139+00:00"
+"seen_at": "2026-12-18T18:49:06.940726+00:00"
 },
 {
 "ad_id": "autoru_1161271784-31b359c6",
@@ -125,7 +109,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-18T18:37:46.592097+00:00"
+"seen_at": "2026-12-18T18:49:06.940694+00:00"
+},
+{
+"ad_id": "autoru_1160718259-35a44d7d",
+"source": "autoru",
+"brand": "УАЗ",
+"model": "3151",
+"year": 1997,
+"price": 280000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/uaz/3151/1160718259-35a44d7d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2157912/3261845c5baf3ffc26b6f5c4e3deec4e/1200x900n",
+"mileage_km": 38200,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Грибановский",
+"seen_at": "2026-12-18T18:49:06.940585+00:00"
 },
 {
 "ad_id": "autoru_1161278410-f6cc5de4",
