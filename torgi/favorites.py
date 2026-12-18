@@ -63,7 +63,8 @@ WARN_HOURS = 24          # предупреждение за столько ча
 CHECK_EVERY_MIN = 30     # как часто проверять сроки
 FIGHT_HOURS = 24         # последние сутки периода: заявки по лоту проверяются каждую минуту
 FIGHT_EVERY_SEC = 60
-FIGHT_MAX_LOTS = 15      # не больше стольких лотов в минутной проверке
+FIGHT_MAX_LOTS = 30      # не больше стольких лотов в минутной проверке
+END_WATCH_MIN = 20       # последние 20 минут любого периода — заявки каждую минуту по всем лотам
 LOT_URL = re.compile(r"https?://(?:www\.)?(?:torgi\.cdtrf\.ru/trades/([0-9]+)|m-ets\.ru/([0-9]+-[0-9]+)|"
                      r"bankrot\.torggroup\.org/TradeLot/View/([0-9]+)|etp-profit\.ru/([a-z]{2,8})/([0-9]+)/lots/([0-9]+)|"
                      r"nistp\.ru/bankrot/trade_view\.php\?(?:[^#\s]*&)?trade_nid=([0-9]+)[^#\s]*(?:#lot([0-9]+))?|"
@@ -1547,6 +1548,8 @@ def note_requests(st, v, n, sched=None):
             + (f"\nЦена сейчас {money(cur[2])}, период до {cur[1]}." if cur else "")
             + (f"\n⏳ До конца периода {left_text(parse_dt(cur[1]) - now)} — проверяю заявки каждую минуту."
                if cur and parse_dt(cur[1]) - now <= timedelta(hours=FIGHT_HOURS) else "")
+            + (f"\n❗ Период только что сменился ({cur[0]}) — заявка, скорее всего, подана в прошлом периоде, по его цене."
+               if cur and now - parse_dt(cur[0]) <= timedelta(minutes=30) else "")
             + (f"\nПриём заявок до {parse_dt(v['end']):%d.%m.%Y %H:%M}." if v.get("end") and parse_dt(v["end"]) else "")
             + f"\n{v['url']}")
     r = tg("sendMessage", text=text, **place(v))
@@ -1634,7 +1637,13 @@ def fight_lots(st, now):
         if v.get("ended") or v.get("removed") or lid.startswith(("mets-", "tg-")) or not isinstance(v.get("requests"), int):
             continue
         cur = cur_period(v, now)
+        if cur and now - parse_dt(cur[0]) <= timedelta(minutes=5):   # заявки последней минуты прошлого периода
+            out.append((parse_dt(cur[1]), lid, v))
+            continue
         if not cur or parse_dt(cur[1]) - now > timedelta(hours=FIGHT_HOURS):
+            continue
+        if parse_dt(cur[1]) - now <= timedelta(minutes=END_WATCH_MIN):   # заявку подают в последние минуты
+            out.append((parse_dt(cur[1]), lid, v))
             continue
         if (isinstance(v.get("requests"), int) and v["requests"] > 0) or (v.get("target") and cur[2] <= v["target"]):
             out.append((parse_dt(cur[1]), lid, v))
