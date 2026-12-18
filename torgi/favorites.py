@@ -1997,8 +1997,13 @@ def main():
         fight = fight_lots(st, now_msk())
         if fight and time.time() >= next_fight:      # последние сутки периода — заявки каждую минуту
             next_fight = time.time() + FIGHT_EVERY_SEC
-            for lid, v in fight:
+            deadline = time.time() + FIGHT_EVERY_SEC        # не дольше минуты: бот должен отвечать на кнопки
+            start = st.d.get("fight_cursor", 0) % len(fight)
+            for lid, v in fight[start:] + fight[:start]:     # не успели всех — продолжим с этого места
+                if time.time() > deadline:
+                    break
                 poll_one(st, lid, v)
+                st.d["fight_cursor"] = st.d.get("fight_cursor", 0) + 1
             st.save()
         if time.time() >= next_refs:
             next_refs = time.time() + 300
