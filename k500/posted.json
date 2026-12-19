@@ -12578,5 +12578,20 @@
     "mileage_km": 250000,
     "owners_display": "3",
     "image_url": "https://s31.auto.drom.ru/photo/v2/s59F-R44_-ez-IaEmZSLS0OPczNHkyB_8nOdJYt3GANhqwv8g2m-SZXE-IblrcHwhr9MYkRCWP1SB5y7/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/chery/kimo/623365412.html": {
+    "posted_at": "2026-12-19T03:10:39.655319+00:00",
+    "message_id": 887,
+    "deleted_at": null,
+    "brand": "Chery",
+    "model": "Kimo A1",
+    "year": 2008,
+    "price": 140000,
+    "median_price": 180000.0,
+    "median_sample_size": 777,
+    "price_rating": null,
+    "mileage_km": 198563,
+    "owners_display": "4 и более",
+    "image_url": "https://s.auto.drom.ru/photo/v2/kuffnZkDyhSbStPuXVC5L6UGTfEuaVDqSHYh7dXMF_xvAhigFbgELY3fqEYH4wQ073fY8l2IyWoiHwmP/gen272wb.jpg"
   }
 }
