@@ -12638,5 +12638,20 @@
     "mileage_km": 325000,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/XBH3nFoxmWnuQts5uO75EWtZNmbURj_mygyqKKOy6EmYaGZhI7o22YX1VbvnzBEgjg1RFRTN0Y-GTH1q/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/volkswagen/jetta/681803634.html": {
+    "posted_at": "2026-12-19T23:03:07.650721+00:00",
+    "message_id": 891,
+    "deleted_at": null,
+    "brand": "Volkswagen",
+    "model": "Jetta",
+    "year": 2010,
+    "price": 390000,
+    "median_price": 420000.0,
+    "median_sample_size": 1683,
+    "price_rating": "отличная цена",
+    "mileage_km": 207000,
+    "owners_display": "2",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/SnSwQnoBsbO8DM_zWXvskw3hG7XnUHiRhULIUZZERdBnxZf00HEl6uLW-SSkKM_Qw_Inhfv8OkNAOTWI/gen272wb.jpg"
   }
 }
