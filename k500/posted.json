@@ -12608,5 +12608,35 @@
     "mileage_km": 189553,
     "owners_display": "4 и более",
     "image_url": "https://s31.auto.drom.ru/photo/v2/e8PTDwZQYXaNil2OwqosNaq9cflyFS-7nMVilBVlEqre24Z2u85s3BbYu_u_oT1BxMLaXpd8h6Sg2o-O/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2114/916711000.html": {
+    "posted_at": "2026-12-19T19:07:03.663295+00:00",
+    "message_id": 889,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2114 Самара",
+    "year": 2009,
+    "price": 85000,
+    "median_price": 168000.12,
+    "median_sample_size": 2175,
+    "price_rating": null,
+    "mileage_km": 244444,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/jcR_Y57Pex02bHDpcu9elxI2S0dUIJ0merilIITBYK82-1wgs7JbSIx7mBoyFUq9jeo7bYVMzh-SPB8g/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/mazda/mazda3/287767404.html": {
+    "posted_at": "2026-12-19T19:07:07.733676+00:00",
+    "message_id": 890,
+    "deleted_at": null,
+    "brand": "Mazda",
+    "model": "Mazda3",
+    "year": 2006,
+    "price": 355000,
+    "median_price": 375000.0,
+    "median_sample_size": 173,
+    "price_rating": "отличная цена",
+    "mileage_km": 325000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/XBH3nFoxmWnuQts5uO75EWtZNmbURj_mygyqKKOy6EmYaGZhI7o22YX1VbvnzBEgjg1RFRTN0Y-GTH1q/gen272wb.jpg"
   }
 }
