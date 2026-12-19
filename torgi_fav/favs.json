@@ -8594,7 +8594,9 @@
     }
    ],
    "vc_lease": [],
-   "hit_target": true
+   "hit_target": true,
+   "mets_at": "2026-12-19T10:00",
+   "req_at": 1797663679.086005
   },
   "cdt-396765": {
    "n": 92,
@@ -9089,7 +9091,9 @@
    ],
    "vc_lease": [],
    "ended": false,
-   "reopened": true
+   "reopened": true,
+   "mets_at": "2026-12-19T10:00",
+   "req_at": 1797663679.0860224
   },
   "mets-249067-1": {
    "n": 96,
@@ -9375,7 +9379,9 @@
      "url": "https://fedresurs.ru/biddings/4e5aa7d3-f54c-49c0-8dd4-e4188be0c509"
     }
    ],
-   "vc_lease": []
+   "vc_lease": [],
+   "mets_at": "2026-12-19T10:00",
+   "req_at": 1797663679.0860336
   },
   "mets-249107-1": {
    "n": 98,
@@ -9415,10 +9421,11 @@
     3015,
     3217,
     3723,
-    3877
+    3877,
+    3941
    ],
    "topic": 2749,
-   "title": "Kia Optima, 2017 · мин 143 т.р. · до 10.04 · №98",
+   "title": "🏁 Kia Optima, 2017 · мин 143 т.р. · до 10.04 · №98",
    "tried": true,
    "mileage": 197000,
    "sched": [
@@ -9585,7 +9592,12 @@
    "vc_lease": [],
    "req_period": "12.12.2026 10:00",
    "req_period_end": "19.12.2026 10:00",
-   "req_price": 1286523.0
+   "req_price": 1286523.0,
+   "mets_at": "2026-12-19T10:00",
+   "req_at": 1797663679.086043,
+   "ask_bought": 3941,
+   "ended": true,
+   "closed": true
   },
   "cdt-397726": {
    "n": 99,
@@ -10871,7 +10883,9 @@
    "restr": false,
    "ap_ok": true,
    "avc_id": "rp_300f18f3600fd9f3d09917f6",
-   "avc_vin": "X4X5E59420D950432"
+   "avc_vin": "X4X5E59420D950432",
+   "mets_at": "2026-12-19T10:00",
+   "req_at": 1797663680.097755
   },
   "tg-23938": {
    "n": 112,
@@ -11363,7 +11377,9 @@
    "vc_lease": [],
    "vc_msg": 3621,
    "vc_text": "🔎 <b>Проверка по VIN — лот №115</b>\n<code>X4XJD19420WF67382</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза, не состоялись: 2)\n   • 14.09.2026–19.10.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/ffd8e802-7106-4dfb-84cc-d9d911b0dbd4\">232688-МЭТС-2</a>\n   • 26.10.2026–01.12.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/248ea0a8-8e79-46c6-9bf2-0eee4078ac21\">241251-МЭТС-2</a>\n   • 14.12.2026–28.02.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/d8bc0c9b-ce33-486e-9632-a37d16a2caf0\">251047-МЭТС-2</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
-   "photos_done": true
+   "photos_done": true,
+   "mets_at": "2026-12-19T10:00",
+   "req_at": 1797663680.0977747
   },
   "scan-29682": {
    "n": 116,
@@ -11568,7 +11584,9 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №117</b>\n<code>XWEEH811AE0000809</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза, не состоялись: 2)\n   • 20.07.2026–24.08.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/c676c067-c71f-4b4c-b258-a4138b2a1a65\">222150-МЭТС-1</a>\n   • 14.10.2026–19.11.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/ccec9832-c815-4323-86d4-c6ef4f4be190\">240156-МЭТС-1</a>\n   • 10.12.2026–29.01.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/f8c4979f-c219-436f-84a7-30b88c8a4219\">251394-МЭТС-1</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "photos_done": true,
    "no_photos": true,
-   "hit_target": true
+   "hit_target": true,
+   "mets_at": "2026-12-19T10:00",
+   "req_at": 1797663680.0977824
   },
   "tg-23275": {
    "n": 118,
@@ -11896,7 +11914,11 @@
    "topic": 3855,
    "title": "Mercedes-Benz Gla-Class, 2015 · №120",
    "tried": true,
-   "no_sched_days": 1
+   "no_sched_days": 1,
+   "mets_at": "2026-12-19T10:00",
+   "requests": 0,
+   "req_max": 0,
+   "req_at": 1797663680.0977895
   },
   "mets-252942-1": {
    "n": 121,
@@ -11920,7 +11942,11 @@
    "restr": false,
    "ap_ok": true,
    "tried": true,
-   "no_sched_days": 1
+   "no_sched_days": 1,
+   "mets_at": "2026-12-19T10:00",
+   "requests": 0,
+   "req_max": 0,
+   "req_at": 1797663680.0977948
   },
   "cdt-394049": {
    "n": 122,
@@ -11997,7 +12023,11 @@
    "msgs": [],
    "topic": 3902,
    "title": "Lada Granta, 2017 · №123",
-   "tried": true
+   "tried": true,
+   "mets_at": "2026-12-19T10:00",
+   "requests": 0,
+   "req_max": 0,
+   "req_at": 1797663680.0978007
   },
   "mets-251699-1": {
    "n": 124,
@@ -12014,7 +12044,11 @@
    "msgs": [],
    "topic": 3907,
    "title": "Лот №124",
-   "tried": true
+   "tried": true,
+   "mets_at": "2026-12-19T10:00",
+   "requests": 0,
+   "req_max": 0,
+   "req_at": 1797663680.0978067
   }
  },
  "offset": 177675609,
