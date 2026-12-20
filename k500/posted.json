@@ -12653,5 +12653,20 @@
     "mileage_km": 207000,
     "owners_display": "2",
     "image_url": "https://s12.auto.drom.ru/photo/v2/SnSwQnoBsbO8DM_zWXvskw3hG7XnUHiRhULIUZZERdBnxZf00HEl6uLW-SSkKM_Qw_Inhfv8OkNAOTWI/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/priora/623393344.html": {
+    "posted_at": "2026-12-20T01:59:46.175685+00:00",
+    "message_id": 892,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "Приора",
+    "year": 2011,
+    "price": 250000,
+    "median_price": 299238.75000000006,
+    "median_sample_size": 17,
+    "price_rating": "отличная цена",
+    "mileage_km": 250000,
+    "owners_display": "4 и более",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/Sji58WqCBLNFVu_ghQl4qGwUVXdXAijPbjnOaqc7q7Z0yb77BqB5nfWsDaH_aewBjlK-ZotjyKQ4UOnK/gen272wb.jpg"
   }
 }
