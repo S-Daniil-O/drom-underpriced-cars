@@ -12575,10 +12575,26 @@
    "topic": 4027,
    "title": "Ford Focus, 2012 · до 08.02 · №126",
    "tried": true
+  },
+  "scan-12772": {
+   "n": 127,
+   "url": "https://scanlot.ru/torgi/auto/car/lot/12772/",
+   "name": "Skoda Octavia, 2014",
+   "vin": "XW8AD6NE5EH029264",
+   "target": 906300,
+   "card": 4031,
+   "added": "2026-12-20T22:45",
+   "end": "2027-01-18T23:59",
+   "sent": {},
+   "btn": 6,
+   "head": 4032,
+   "msgs": [],
+   "topic": 4030,
+   "title": "Skoda Octavia, 2014 · до 18.01 · №127"
   }
  },
- "offset": 177675637,
- "seq": 126,
+ "offset": 177675638,
+ "seq": 127,
  "forum": -1004498088083,
  "owners": [
   1188456401
