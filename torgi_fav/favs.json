@@ -12609,10 +12609,26 @@
    "topic": 4033,
    "title": "Nissan Pathfinder, 2011 · до 13.02 · №128",
    "tried": true
+  },
+  "scan-6935": {
+   "n": 129,
+   "url": "https://scanlot.ru/torgi/auto/car/lot/6935/",
+   "name": "Nissan Patrol, 2011",
+   "vin": "JN1TANY62U0016685",
+   "target": 1305000,
+   "card": 4037,
+   "added": "2026-12-20T22:52",
+   "end": "2027-03-31T23:59",
+   "sent": {},
+   "btn": 6,
+   "head": 4038,
+   "msgs": [],
+   "topic": 4036,
+   "title": "Nissan Patrol, 2011 · до 31.03 · №129"
   }
  },
- "offset": 177675641,
- "seq": 128,
+ "offset": 177675642,
+ "seq": 129,
  "forum": -1004498088083,
  "owners": [
   1188456401
