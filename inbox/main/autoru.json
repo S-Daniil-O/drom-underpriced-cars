@@ -1,67 +1,19 @@
 [
 {
-"ad_id": "autoru_1161088835-6cfa640c",
-"source": "autoru",
-"brand": "Renault",
-"model": "Megane",
-"year": 2019,
-"price": 1450000,
-"market_price": 1347500,
-"url": "https://auto.ru/cars/used/sale/renault/megane/1161088835-6cfa640c/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19831563/a98cb473697b62283f5ffa1efefac12b/1200x900n",
-"mileage_km": 74500,
-"owners_display": null,
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T03:56:08.312241+00:00"
-},
-{
-"ad_id": "autoru_1161264943-506bfa45",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2024,
-"price": 900000,
-"market_price": 744500,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161264943-506bfa45/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21116822/a115310e3f737ef06b58dada875ac896/1200x900n",
-"mileage_km": 37800,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T03:56:08.312226+00:00"
-},
-{
-"ad_id": "autoru_1160626519-809ff3dd",
-"source": "autoru",
-"brand": "Chery",
-"model": "Tiggo 4 Pro",
-"year": 2023,
-"price": 1270000,
-"market_price": 1235500,
-"url": "https://auto.ru/cars/used/sale/chery/tiggo_4_pro/1160626519-809ff3dd/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20467659/22aed268ab65e338df3ec9b42798c740/1200x900n",
-"mileage_km": 90000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T03:56:08.312209+00:00"
-},
-{
 "ad_id": "autoru_1160749524-ba7f469f",
 "source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
+"brand": "Volkswagen",
+"model": "Passat",
 "year": 2004,
 "price": 550000,
 "market_price": 247000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160749524-ba7f469f/",
+"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161260956-53219495/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/2155444/33a49ae9a98d702e0c8c9660eb231305/1200x900n",
 "mileage_km": 141800,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:56:08.312196+00:00"
+"seen_at": "2026-12-20T04:07:18.285768+00:00"
 },
 {
 "ad_id": "autoru_1161122175-95b85a5c",
@@ -77,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-20T03:56:08.312179+00:00"
+"seen_at": "2026-12-20T04:07:18.285751+00:00"
 },
 {
 "ad_id": "autoru_1161142655-f3650a49",
@@ -93,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:56:08.312162+00:00"
+"seen_at": "2026-12-20T04:07:18.285733+00:00"
 },
 {
 "ad_id": "autoru_1161276647-e87b8869",
@@ -109,103 +61,87 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:56:08.312147+00:00"
+"seen_at": "2026-12-20T04:07:18.285720+00:00"
+},
+{
+"ad_id": "autoru_1161088835-6cfa640c",
+"source": "autoru",
+"brand": "Renault",
+"model": "Megane",
+"year": 2019,
+"price": 1450000,
+"market_price": 1347500,
+"url": "https://auto.ru/cars/used/sale/renault/megane/1161088835-6cfa640c/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19831563/a98cb473697b62283f5ffa1efefac12b/1200x900n",
+"mileage_km": 74500,
+"owners_display": null,
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T04:07:18.285691+00:00"
+},
+{
+"ad_id": "autoru_1161264943-506bfa45",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2024,
+"price": 900000,
+"market_price": 744500,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161264943-506bfa45/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21116822/a115310e3f737ef06b58dada875ac896/1200x900n",
+"mileage_km": 37800,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T04:07:18.285675+00:00"
+},
+{
+"ad_id": "autoru_1160626519-809ff3dd",
+"source": "autoru",
+"brand": "Chery",
+"model": "Tiggo 4 Pro",
+"year": 2023,
+"price": 1270000,
+"market_price": 1235500,
+"url": "https://auto.ru/cars/used/sale/chery/tiggo_4_pro/1160626519-809ff3dd/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20467659/22aed268ab65e338df3ec9b42798c740/1200x900n",
+"mileage_km": 90000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T04:07:18.285656+00:00"
 },
 {
 "ad_id": "autoru_1161143491-0326a0a7",
 "source": "autoru",
-"brand": "Skoda",
-"model": "Octavia",
+"brand": "Hyundai",
+"model": "Elantra",
 "year": 2016,
 "price": 1380000,
 "market_price": 1396000,
-"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161143491-0326a0a7/",
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160749524-ba7f469f/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/2027711/479497f8c8497f3ea79ad8ba18720eff/1200x900n",
 "mileage_km": 135250,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:56:08.312103+00:00"
-},
-{
-"ad_id": "autoru_1161224053-d02dfcd9",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Polo",
-"year": 2016,
-"price": 1050000,
-"market_price": 1001000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/polo/1161224053-d02dfcd9/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20102415/54df8ae16930ba3d3bfb85284b3ba2b3/1200x900n",
-"mileage_km": 78209,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T03:55:49.899733+00:00"
-},
-{
-"ad_id": "autoru_1161284270-1e5599ad",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Passat",
-"year": 2010,
-"price": 895000,
-"market_price": 589000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161284270-1e5599ad/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17923922/fab8d41e3e6a563eddd53a86c82589e7/1200x900n",
-"mileage_km": 280000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Павловск",
-"seen_at": "2026-12-20T03:55:49.899693+00:00"
-},
-{
-"ad_id": "autoru_1160847555-6a01a8c6",
-"source": "autoru",
-"brand": "Haval",
-"model": "M6",
-"year": 2023,
-"price": 1320000,
-"market_price": 1533000,
-"url": "https://auto.ru/cars/used/sale/haval/m6/1160847555-6a01a8c6/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19682479/4d6930f68c4bf0804d6b5408f8892b18/1200x900n",
-"mileage_km": 24000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T03:55:49.899679+00:00"
-},
-{
-"ad_id": "autoru_1160848320-36771256",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Bora",
-"year": 2023,
-"price": 1430000,
-"market_price": 1564000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/bora/1160848320-36771256/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2166065/30f35da7b91b14b8b80139a64584308a/1200x900n",
-"mileage_km": 16000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T03:55:49.899670+00:00"
+"seen_at": "2026-12-20T04:07:18.285620+00:00"
 },
 {
 "ad_id": "autoru_1161059852-046f26f1",
 "source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
+"brand": "Kia",
+"model": "Rio",
 "year": 2024,
 "price": 808000,
 "market_price": 625000,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161059852-046f26f1/",
+"url": "https://auto.ru/cars/used/sale/kia/rio/1161282835-4c5c142a/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/20961665/9bd5ff418233514e4129825375b56ed1/1200x900n",
 "mileage_km": 56000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-20T03:55:49.899662+00:00"
+"seen_at": "2026-12-20T04:07:04.411769+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -221,7 +157,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:55:49.899652+00:00"
+"seen_at": "2026-12-20T04:07:04.411760+00:00"
 },
 {
 "ad_id": "autoru_1161062252-8b0f56d7",
@@ -237,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:55:49.899637+00:00"
+"seen_at": "2026-12-20T04:07:04.411744+00:00"
 },
 {
 "ad_id": "autoru_1161287894-50909afb",
@@ -253,7 +189,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:55:49.899624+00:00"
+"seen_at": "2026-12-20T04:07:04.411726+00:00"
 },
 {
 "ad_id": "autoru_1161288740-fed99016",
@@ -269,7 +205,71 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:55:49.899608+00:00"
+"seen_at": "2026-12-20T04:07:04.411712+00:00"
+},
+{
+"ad_id": "autoru_1161224053-d02dfcd9",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Polo",
+"year": 2016,
+"price": 1050000,
+"market_price": 1001000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/polo/1161224053-d02dfcd9/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20102415/54df8ae16930ba3d3bfb85284b3ba2b3/1200x900n",
+"mileage_km": 78209,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T04:07:04.411699+00:00"
+},
+{
+"ad_id": "autoru_1161284270-1e5599ad",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Passat",
+"year": 2010,
+"price": 895000,
+"market_price": 589000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/passat/1161284270-1e5599ad/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17923922/fab8d41e3e6a563eddd53a86c82589e7/1200x900n",
+"mileage_km": 280000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Павловск",
+"seen_at": "2026-12-20T04:07:04.411681+00:00"
+},
+{
+"ad_id": "autoru_1160847555-6a01a8c6",
+"source": "autoru",
+"brand": "Haval",
+"model": "M6",
+"year": 2023,
+"price": 1320000,
+"market_price": 1533000,
+"url": "https://auto.ru/cars/used/sale/haval/m6/1160847555-6a01a8c6/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19682479/4d6930f68c4bf0804d6b5408f8892b18/1200x900n",
+"mileage_km": 24000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T04:07:04.411665+00:00"
+},
+{
+"ad_id": "autoru_1160848320-36771256",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Bora",
+"year": 2023,
+"price": 1430000,
+"market_price": 1564000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/bora/1160848320-36771256/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2166065/30f35da7b91b14b8b80139a64584308a/1200x900n",
+"mileage_km": 16000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T04:07:04.411655+00:00"
 },
 {
 "ad_id": "autoru_1161288949-068719d7",
@@ -285,7 +285,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:55:49.899591+00:00"
+"seen_at": "2026-12-20T04:07:04.411637+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -301,7 +301,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T03:55:49.899536+00:00"
+"seen_at": "2026-12-20T04:07:04.411579+00:00"
 },
 {
 "ad_id": "autoru_1160819890-aff50f13",
@@ -318,21 +318,5 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-20T02:59:44.311345+00:00"
-},
-{
-"ad_id": "autoru_1160319878-b96ee2e0",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Solaris",
-"year": 2022,
-"price": 1460000,
-"market_price": 1543500,
-"url": "https://auto.ru/cars/used/sale/hyundai/solaris/1160319878-b96ee2e0/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/947a70f467150ef7efa0431eeb2d1916/1200x900n",
-"mileage_km": 48000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-19T21:57:01.252050+00:00"
 }
 ]
