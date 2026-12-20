@@ -12558,10 +12558,26 @@
    "vc_msg": 3975,
    "vc_text": "🔎 <b>Проверка по VIN — лот №124</b>\n<code>X4XXA15440DW83104</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза, не состоялись: 1)\n   • 28.09.2026–02.11.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/2771fe20-5b94-47b7-9d45-a9f73179b5d7\">235459-МЭТС-1</a>\n   • 05.11.2026–10.12.2026 открытый аукцион, не состоялись · <a href=\"https://fedresurs.ru/biddings/e9c4ac7b-51e1-4a20-a1dc-e259826224e6\">243803-МЭТС-1</a>\n   • 11.12.2026–12.01.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/64ffba5c-d92d-4c8a-aab9-414f95476c0c\">251699-МЭТС-1</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "photos_done": true
+  },
+  "scan-15549": {
+   "n": 126,
+   "url": "https://scanlot.ru/torgi/auto/car/lot/15549/",
+   "name": "Ford Focus, 2012",
+   "vin": "X9FKXXEEBKCB59648",
+   "target": 522900,
+   "card": 4028,
+   "added": "2026-12-20T21:14",
+   "end": "2027-02-08T23:59",
+   "sent": {},
+   "btn": 6,
+   "head": 4029,
+   "msgs": [],
+   "topic": 4027,
+   "title": "Ford Focus, 2012 · до 08.02 · №126"
   }
  },
- "offset": 177675635,
- "seq": 125,
+ "offset": 177675636,
+ "seq": 126,
  "forum": -1004498088083,
  "owners": [
   1188456401
