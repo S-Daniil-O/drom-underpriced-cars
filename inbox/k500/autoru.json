@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-20T11:14:29.789976+00:00"
+"seen_at": "2026-12-20T11:25:38.903088+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T11:14:29.789945+00:00"
+"seen_at": "2026-12-20T11:25:38.903063+00:00"
 },
 {
 "ad_id": "autoru_1161271784-31b359c6",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T11:14:29.789919+00:00"
+"seen_at": "2026-12-20T11:25:38.903042+00:00"
 },
 {
 "ad_id": "autoru_1161281966-642d83c0",
@@ -61,55 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T11:14:29.789847+00:00"
-},
-{
-"ad_id": "autoru_1161287963-aa6f60d9",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "2114",
-"year": 2013,
-"price": 425000,
-"market_price": 387000,
-"url": "https://auto.ru/cars/used/sale/vaz/2114/1161283807-a8305b1f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/1871391/e3681fdd7638decfaa51394af19d1191/1200x900n",
-"mileage_km": 120000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T11:14:09.232571+00:00"
-},
-{
-"ad_id": "autoru_1161290876-01870c8e",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Aveo",
-"year": 2007,
-"price": 410000,
-"market_price": 174000,
-"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1161290876-01870c8e/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17699839/7e4aab7cb80e08865247e7f87b588a62/1200x900n",
-"mileage_km": 216000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-20T11:14:09.232550+00:00"
-},
-{
-"ad_id": "autoru_1161291124-5cf33441",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Priora",
-"year": 2007,
-"price": 320000,
-"market_price": 120000,
-"url": "https://auto.ru/cars/used/sale/vaz/2170/1161291124-5cf33441/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18170382/fd2844d8e0f895a43476575401cb1db9/1200x900n",
-"mileage_km": 230000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Лиски",
-"seen_at": "2026-12-20T11:14:09.232537+00:00"
+"seen_at": "2026-12-20T11:25:38.902979+00:00"
 },
 {
 "ad_id": "autoru_1161284044-62fd1fdb",
@@ -125,7 +77,55 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T11:14:09.232494+00:00"
+"seen_at": "2026-12-20T11:25:23.838987+00:00"
+},
+{
+"ad_id": "autoru_1161287963-aa6f60d9",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2013,
+"price": 425000,
+"market_price": 387000,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161287963-aa6f60d9/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/1871391/e3681fdd7638decfaa51394af19d1191/1200x900n",
+"mileage_km": 120000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T11:25:23.838883+00:00"
+},
+{
+"ad_id": "autoru_1161290876-01870c8e",
+"source": "autoru",
+"brand": "Chevrolet",
+"model": "Aveo",
+"year": 2007,
+"price": 410000,
+"market_price": 174000,
+"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1161290876-01870c8e/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17699839/7e4aab7cb80e08865247e7f87b588a62/1200x900n",
+"mileage_km": 216000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-20T11:25:23.838569+00:00"
+},
+{
+"ad_id": "autoru_1161291124-5cf33441",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Priora",
+"year": 2007,
+"price": 320000,
+"market_price": 120000,
+"url": "https://auto.ru/cars/used/sale/vaz/2170/1161291124-5cf33441/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18170382/fd2844d8e0f895a43476575401cb1db9/1200x900n",
+"mileage_km": 230000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Лиски",
+"seen_at": "2026-12-20T11:25:23.838491+00:00"
 },
 {
 "ad_id": "autoru_1161254849-13c9ab5b",
