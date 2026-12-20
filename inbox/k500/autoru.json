@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T07:18:52.286534+00:00"
+"seen_at": "2026-12-20T07:30:15.531070+00:00"
 },
 {
 "ad_id": "autoru_1160718259-35a44d7d",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-20T07:18:52.286505+00:00"
+"seen_at": "2026-12-20T07:30:15.531042+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T07:18:52.286475+00:00"
+"seen_at": "2026-12-20T07:30:15.531016+00:00"
 },
 {
 "ad_id": "autoru_1161271784-31b359c6",
@@ -61,23 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T07:18:52.286431+00:00"
-},
-{
-"ad_id": "autoru_1161287963-aa6f60d9",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2013,
-"price": 425000,
-"market_price": 387000,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161287963-aa6f60d9/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/1871391/e3681fdd7638decfaa51394af19d1191/1200x900n",
-"mileage_km": 120000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T07:18:33.983976+00:00"
+"seen_at": "2026-12-20T07:30:15.530975+00:00"
 },
 {
 "ad_id": "autoru_1161281966-642d83c0",
@@ -93,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T07:18:33.983949+00:00"
+"seen_at": "2026-12-20T07:29:56.332877+00:00"
 },
 {
 "ad_id": "autoru_1161284044-62fd1fdb",
@@ -109,6 +93,22 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T07:18:33.983908+00:00"
+"seen_at": "2026-12-20T07:29:56.332860+00:00"
+},
+{
+"ad_id": "autoru_1161287963-aa6f60d9",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2013,
+"price": 425000,
+"market_price": 387000,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161287963-aa6f60d9/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/1871391/e3681fdd7638decfaa51394af19d1191/1200x900n",
+"mileage_km": 120000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T07:29:56.332817+00:00"
 }
 ]
