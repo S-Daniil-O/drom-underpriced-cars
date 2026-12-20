@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Грибановский",
-"seen_at": "2026-12-20T11:03:11.796304+00:00"
+"seen_at": "2026-12-20T11:14:29.789976+00:00"
 },
 {
 "ad_id": "autoru_1132997267-3eb0122e",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T11:03:11.796278+00:00"
+"seen_at": "2026-12-20T11:14:29.789945+00:00"
 },
 {
 "ad_id": "autoru_1161271784-31b359c6",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T11:03:11.796256+00:00"
+"seen_at": "2026-12-20T11:14:29.789919+00:00"
 },
 {
 "ad_id": "autoru_1161281966-642d83c0",
@@ -61,39 +61,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T11:03:11.796190+00:00"
-},
-{
-"ad_id": "autoru_1161284044-62fd1fdb",
-"source": "autoru",
-"brand": "ГАЗ",
-"model": "21 «Волга»",
-"year": 1961,
-"price": 300000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/gaz/21/1161284044-62fd1fdb/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2161763/b63cda6d4c6ae15cc174ca6665c6ba47/1200x900n",
-"mileage_km": 55000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T11:02:51.391523+00:00"
+"seen_at": "2026-12-20T11:14:29.789847+00:00"
 },
 {
 "ad_id": "autoru_1161287963-aa6f60d9",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
-"model": "Granta",
+"model": "2114",
 "year": 2013,
 "price": 425000,
 "market_price": 387000,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161287963-aa6f60d9/",
+"url": "https://auto.ru/cars/used/sale/vaz/2114/1161283807-a8305b1f/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/1871391/e3681fdd7638decfaa51394af19d1191/1200x900n",
 "mileage_km": 120000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T11:02:51.391501+00:00"
+"seen_at": "2026-12-20T11:14:09.232571+00:00"
 },
 {
 "ad_id": "autoru_1161290876-01870c8e",
@@ -109,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-20T11:02:51.391476+00:00"
+"seen_at": "2026-12-20T11:14:09.232550+00:00"
 },
 {
 "ad_id": "autoru_1161291124-5cf33441",
@@ -125,7 +109,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-20T11:02:51.391444+00:00"
+"seen_at": "2026-12-20T11:14:09.232537+00:00"
+},
+{
+"ad_id": "autoru_1161284044-62fd1fdb",
+"source": "autoru",
+"brand": "ГАЗ",
+"model": "21 «Волга»",
+"year": 1961,
+"price": 300000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/gaz/21/1161284044-62fd1fdb/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2161763/b63cda6d4c6ae15cc174ca6665c6ba47/1200x900n",
+"mileage_km": 55000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T11:14:09.232494+00:00"
 },
 {
 "ad_id": "autoru_1161254849-13c9ab5b",
