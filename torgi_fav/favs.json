@@ -12592,10 +12592,26 @@
    "topic": 4030,
    "title": "Skoda Octavia, 2014 · до 18.01 · №127",
    "tried": true
+  },
+  "scan-9063": {
+   "n": 128,
+   "url": "https://scanlot.ru/torgi/auto/car/lot/9063/",
+   "name": "Nissan Pathfinder, 2011",
+   "vin": "VSKJAWR51U0418835",
+   "target": 936000,
+   "card": 4034,
+   "added": "2026-12-20T22:51",
+   "end": "2027-02-13T23:59",
+   "sent": {},
+   "btn": 6,
+   "head": 4035,
+   "msgs": [],
+   "topic": 4033,
+   "title": "Nissan Pathfinder, 2011 · до 13.02 · №128"
   }
  },
- "offset": 177675639,
- "seq": 127,
+ "offset": 177675640,
+ "seq": 128,
  "forum": -1004498088083,
  "owners": [
   1188456401
