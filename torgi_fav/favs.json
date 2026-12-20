@@ -12626,10 +12626,26 @@
    "topic": 4036,
    "title": "Nissan Patrol, 2011 · до 31.03 · №129",
    "tried": true
+  },
+  "scan-21519": {
+   "n": 130,
+   "url": "https://scanlot.ru/torgi/auto/car/lot/21519/",
+   "name": "Skoda Rapid, 2016",
+   "vin": "XW8AG1NH5GK113482",
+   "target": 540000,
+   "card": 4040,
+   "added": "2026-12-20T22:56",
+   "end": "2027-03-25T23:59",
+   "sent": {},
+   "btn": 6,
+   "head": 4041,
+   "msgs": [],
+   "topic": 4039,
+   "title": "Skoda Rapid, 2016 · до 25.03 · №130"
   }
  },
- "offset": 177675643,
- "seq": 129,
+ "offset": 177675644,
+ "seq": 130,
  "forum": -1004498088083,
  "owners": [
   1188456401
