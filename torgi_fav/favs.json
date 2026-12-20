@@ -12643,10 +12643,26 @@
    "topic": 4039,
    "title": "Skoda Rapid, 2016 · до 25.03 · №130",
    "tried": true
+  },
+  "scan-1875": {
+   "n": 131,
+   "url": "https://scanlot.ru/torgi/auto/car/lot/1875/",
+   "name": "Volvo S60, 2011",
+   "vin": "YV1FS485BB2038161",
+   "target": 190000,
+   "card": 4043,
+   "added": "2026-12-20T23:02",
+   "end": "2026-12-25T09:00",
+   "sent": {},
+   "btn": 6,
+   "head": 4044,
+   "msgs": [],
+   "topic": 4042,
+   "title": "Volvo S60, 2011 · до 25.12 · №131"
   }
  },
- "offset": 177675645,
- "seq": 130,
+ "offset": 177675646,
+ "seq": 131,
  "forum": -1004498088083,
  "owners": [
   1188456401
