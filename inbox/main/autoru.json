@@ -13,71 +13,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T21:31:58.110273+00:00"
-},
-{
-"ad_id": "autoru_1161288740-fed99016",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
-"year": 2023,
-"price": 1490000,
-"market_price": 1888000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161288740-fed99016/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17683531/42359c3ab87d6fc28193464a1e5ca633/1200x900n",
-"mileage_km": 28183,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T21:31:58.110249+00:00"
-},
-{
-"ad_id": "autoru_1161288949-068719d7",
-"source": "autoru",
-"brand": "Ford",
-"model": "Kuga",
-"year": 2013,
-"price": 1100000,
-"market_price": 1387500,
-"url": "https://auto.ru/cars/used/sale/ford/kuga/1161288949-068719d7/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/16047437/820c5a94f18d1164c88a3ae176100297/1200x900n",
-"mileage_km": 20000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T21:31:58.110234+00:00"
-},
-{
-"ad_id": "autoru_1161290407-55545324",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Cruze",
-"year": 2014,
-"price": 870000,
-"market_price": 786000,
-"url": "https://auto.ru/cars/used/sale/chevrolet/cruze/1161290407-55545324/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/20223974/xKSR64iDPvFVGbXhiUazrox5N6hznJ2GSkVlT2uB066FMWERH3AD2p8vcuqWwnE9j9EY5_KY2EPlb1YnyaAEHALFUoB6N-YgyUdvxPWiM6EsJLSIea5gp4huWUsNY5PlsEMhl_WI6zB4lnic1eosHvU2NzfbXNimHZRU0rLJ4irlxrE/1200x900n",
-"mileage_km": 148145,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T21:31:58.110215+00:00"
+"seen_at": "2026-12-20T21:43:12.776654+00:00"
 },
 {
 "ad_id": "autoru_1161143491-0326a0a7",
 "source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
+"brand": "Skoda",
+"model": "Octavia",
 "year": 2016,
 "price": 1380000,
 "market_price": 1396000,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1134124074-f0702baf/",
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161143491-0326a0a7/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/2027711/479497f8c8497f3ea79ad8ba18720eff/1200x900n",
 "mileage_km": 135250,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T21:31:58.110202+00:00"
+"seen_at": "2026-12-20T21:43:12.776634+00:00"
 },
 {
 "ad_id": "autoru_1161224053-d02dfcd9",
@@ -93,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T21:31:58.110183+00:00"
+"seen_at": "2026-12-20T21:43:12.776616+00:00"
 },
 {
 "ad_id": "autoru_1161284270-1e5599ad",
@@ -109,7 +61,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-20T21:31:58.110166+00:00"
+"seen_at": "2026-12-20T21:43:12.776599+00:00"
 },
 {
 "ad_id": "autoru_1161287894-50909afb",
@@ -125,7 +77,55 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T21:31:58.110144+00:00"
+"seen_at": "2026-12-20T21:43:12.776578+00:00"
+},
+{
+"ad_id": "autoru_1161288740-fed99016",
+"source": "autoru",
+"brand": "Hyundai",
+"model": "Elantra",
+"year": 2023,
+"price": 1490000,
+"market_price": 1888000,
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1161288740-fed99016/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17683531/42359c3ab87d6fc28193464a1e5ca633/1200x900n",
+"mileage_km": 28183,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T21:43:12.776558+00:00"
+},
+{
+"ad_id": "autoru_1161288949-068719d7",
+"source": "autoru",
+"brand": "Ford",
+"model": "Kuga",
+"year": 2013,
+"price": 1100000,
+"market_price": 1387500,
+"url": "https://auto.ru/cars/used/sale/ford/kuga/1161288949-068719d7/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/16047437/820c5a94f18d1164c88a3ae176100297/1200x900n",
+"mileage_km": 20000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T21:43:12.776541+00:00"
+},
+{
+"ad_id": "autoru_1161290407-55545324",
+"source": "autoru",
+"brand": "Chevrolet",
+"model": "Cruze",
+"year": 2014,
+"price": 870000,
+"market_price": 786000,
+"url": "https://auto.ru/cars/used/sale/chevrolet/cruze/1161290407-55545324/",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/20223974/yxnZ93WnY0xSv4c3_sE1BzHx60a1-kQXQ0MLsNT8y9f1xxbogXWqtx2Lh2RsNnHnZlxkRs3oomb_r2aTwF4OBBDs4CxGwgk6OQUWSbh8nYfE93Zg-ElIkjnCHw32RnUZyFvl7Z0lywbTP8YS-4gkxGwsN32dgEFNcVdz5kjaSA3HKD4/1200x900n",
+"mileage_km": 148145,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T21:43:12.776517+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -141,7 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T21:31:58.110104+00:00"
+"seen_at": "2026-12-20T21:43:12.776474+00:00"
 },
 {
 "ad_id": "autoru_1160966402-c55d6b0c",
@@ -152,12 +152,12 @@
 "price": 1135000,
 "market_price": 853000,
 "url": "https://auto.ru/cars/used/sale/toyota/land_cruiser_prado/1160966402-c55d6b0c/",
-"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1728862/W6M-h-KKOI1NllB1daHyL0CV6E6LRMuA7fA_koi1bqp61Aezu5fThu9VU8k7kYugKdZXejpvdSo3GlGIKWQzVv3FUuWyACNpEO7saj4kQL3exOle-_Hu1vruKqdYf8g2qwuNxgJkXrLUBbZtqgKPFDoEA1g4mFWIqWGtVtNNVcndFw/1200x900n",
+"image_url": "https://photo.auto.ru/photo/get-autoru-vos/1728862/quag823fMSkAv4H4q8qX57_Lp8uakz0cwZG49b3qhHXrCMXaDsMc-bQ3QulE6nnWL5j-sRRpwKmqparnoFca6Uj9Zrs6HH33yGPl5v8Ol6gEh_tgoyOn5az1cLPxSITQVOAb89ihf2HZFD-pJoCrZzsFLEpxlBhVguW8dDex-5Qolq0/1200x900n",
 "mileage_km": 368000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Новоподклетное",
-"seen_at": "2026-12-20T21:31:42.539641+00:00"
+"seen_at": "2026-12-20T21:42:56.324315+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T21:31:42.539622+00:00"
+"seen_at": "2026-12-20T21:42:56.324289+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -189,7 +189,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T21:31:42.539613+00:00"
+"seen_at": "2026-12-20T21:42:56.324279+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -205,39 +205,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-20T21:31:42.539603+00:00"
-},
-{
-"ad_id": "autoru_1161294723-eaab7c8b",
-"source": "autoru",
-"brand": "SsangYong",
-"model": "Actyon Sports",
-"year": 2012,
-"price": 650000,
-"market_price": 891000,
-"url": "https://auto.ru/cars/used/sale/ssang_yong/actyon_sport/1161294723-eaab7c8b/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/83aa90f4f5dba872cd7d36cd9640bd71/1200x900n",
-"mileage_km": 140000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-20T21:31:42.539580+00:00"
-},
-{
-"ad_id": "autoru_1161062252-8b0f56d7",
-"source": "autoru",
-"brand": "Nissan",
-"model": "Kicks",
-"year": 2023,
-"price": 1357000,
-"market_price": 1538000,
-"url": "https://auto.ru/cars/used/sale/nissan/kicks/1161062252-8b0f56d7/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
-"mileage_km": 5000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-20T21:31:42.539565+00:00"
+"seen_at": "2026-12-20T21:42:56.324269+00:00"
 },
 {
 "ad_id": "autoru_1161059852-046f26f1",
@@ -253,7 +221,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-20T21:31:42.539476+00:00"
+"seen_at": "2026-12-20T21:42:56.324257+00:00"
+},
+{
+"ad_id": "autoru_1161294723-eaab7c8b",
+"source": "autoru",
+"brand": "SsangYong",
+"model": "Actyon Sports",
+"year": 2012,
+"price": 650000,
+"market_price": 891000,
+"url": "https://auto.ru/cars/used/sale/ssang_yong/actyon_sport/1161294723-eaab7c8b/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/83aa90f4f5dba872cd7d36cd9640bd71/1200x900n",
+"mileage_km": 140000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-20T21:42:56.324228+00:00"
+},
+{
+"ad_id": "autoru_1161062252-8b0f56d7",
+"source": "autoru",
+"brand": "Nissan",
+"model": "Kicks",
+"year": 2023,
+"price": 1357000,
+"market_price": 1538000,
+"url": "https://auto.ru/cars/used/sale/nissan/kicks/1161062252-8b0f56d7/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
+"mileage_km": 5000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-20T21:42:56.324168+00:00"
 },
 {
 "ad_id": "autoru_1160819890-aff50f13",
