@@ -11280,7 +11280,8 @@
    "vc_text": "🔎 <b>Проверка по VIN — лот №125</b>\n<code>JF1SHJLS5BG228645</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 1\n   • 09.11.2026–21.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/33150c19-ab2d-46c1-9ba3-6441ef6360cf\">392137</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "ask_bought": 4069,
    "ended": true,
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "mets-251047-2": {
    "n": 115,
@@ -12744,7 +12745,7 @@
    "no_sched_days": 1
   }
  },
- "offset": 177675658,
+ "offset": 177675659,
  "seq": 132,
  "forum": -1004498088083,
  "owners": [
