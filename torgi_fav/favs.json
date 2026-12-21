@@ -12370,7 +12370,8 @@
    "vc_msg": 3965,
    "vc_text": "🔎 <b>Проверка по VIN — лот №122</b>\n<code>Z94K241CBLR195705</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 22.06.2026–27.07.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/42de521e-5a42-4fe0-b576-b9605c72a4ee\">355416</a>\n   • 08.08.2026–12.09.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/cd2747ed-498d-4af1-b6bb-d1612d14590c\">368138</a>\n   • 16.11.2026–21.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/76b18481-667b-485c-9b16-869ff97a82ce\">394049</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "ended": true,
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "mets-250835-1": {
    "n": 123,
@@ -12746,7 +12747,7 @@
    "no_sched_days": 1
   }
  },
- "offset": 177675661,
+ "offset": 177675663,
  "seq": 132,
  "forum": -1004498088083,
  "owners": [
