@@ -12758,5 +12758,20 @@
     "mileage_km": 30000,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/Xy4lHhF_0b-FkThUE_aFwIM4XlXyjUD8IYxJyOP9v0QLTxGuQ3YS7TjfrQq1YYK179eVEFjLwnmw-zr8/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/chevrolet/lacetti/541278129.html": {
+    "posted_at": "2026-12-21T13:14:38.097805+00:00",
+    "message_id": 899,
+    "deleted_at": null,
+    "brand": "Chevrolet",
+    "model": "Lacetti",
+    "year": 2008,
+    "price": 280000,
+    "median_price": 385013.25,
+    "median_sample_size": 4676,
+    "price_rating": null,
+    "mileage_km": 252900,
+    "owners_display": "4 и более",
+    "image_url": "https://s.auto.drom.ru/photo/v2/tpPDwTzHhisl9QZ0B5VNoBFq51ZDSTHh2FS2g_En_3se5NEqLR9zQEMkMeWJcsKme-LvKe1MyaRXgt7c/gen272wb.jpg"
   }
 }
