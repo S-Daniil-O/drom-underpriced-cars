@@ -4572,24 +4572,10 @@
     "vk_post_id": 473,
     "vk_deleted_at": null
   },
-  "https://auto.drom.ru/voronezh/audi/100/150821912.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-18T22:33:14.082142+00:00"
-  },
-  "https://auto.drom.ru/voronezh/lada/priora/919048714.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-18T22:33:14.082142+00:00"
-  },
   "autoru_1161243001-ed8fe24f": {
     "posted_at": "2026-12-18T22:33:21.305126+00:00",
     "message_id": 643,
-    "deleted_at": null,
+    "deleted_at": "2026-12-21T22:39:42.933016+00:00",
     "rejected": false,
     "checked_at": "2026-12-18T22:33:21.305126+00:00",
     "vk_post_id": 474,
@@ -4728,5 +4714,12 @@
     "checked_at": "2026-12-21T15:00:24.691411+00:00",
     "vk_post_id": 481,
     "vk_deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/audi/100/150821912.html": {
+    "posted_at": null,
+    "message_id": null,
+    "deleted_at": null,
+    "rejected": true,
+    "checked_at": "2026-12-21T22:43:03.003318+00:00"
   }
 }
