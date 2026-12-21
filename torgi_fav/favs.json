@@ -12619,7 +12619,8 @@
    "msgs": [],
    "topic": 4027,
    "title": "Ford Focus, 2012 · до 08.02 · №126",
-   "tried": true
+   "tried": true,
+   "no_sched_days": 1
   },
   "scan-12772": {
    "n": 127,
@@ -12636,7 +12637,8 @@
    "msgs": [],
    "topic": 4030,
    "title": "Skoda Octavia, 2014 · до 18.01 · №127",
-   "tried": true
+   "tried": true,
+   "no_sched_days": 1
   },
   "scan-9063": {
    "n": 128,
@@ -12653,7 +12655,8 @@
    "msgs": [],
    "topic": 4033,
    "title": "Nissan Pathfinder, 2011 · до 13.02 · №128",
-   "tried": true
+   "tried": true,
+   "no_sched_days": 1
   },
   "scan-6935": {
    "n": 129,
@@ -12670,7 +12673,8 @@
    "msgs": [],
    "topic": 4036,
    "title": "Nissan Patrol, 2011 · до 31.03 · №129",
-   "tried": true
+   "tried": true,
+   "no_sched_days": 1
   },
   "scan-21519": {
    "n": 130,
@@ -12687,7 +12691,8 @@
    "msgs": [],
    "topic": 4039,
    "title": "Skoda Rapid, 2016 · до 25.03 · №130",
-   "tried": true
+   "tried": true,
+   "no_sched_days": 1
   },
   "scan-1875": {
    "n": 131,
@@ -12704,7 +12709,8 @@
    "msgs": [],
    "topic": 4042,
    "title": "Volvo S60, 2011 · до 25.12 · №131",
-   "tried": true
+   "tried": true,
+   "no_sched_days": 1
   },
   "scan-27575": {
    "n": 132,
@@ -12721,7 +12727,8 @@
    "msgs": [],
    "topic": 4045,
    "title": "Bmw 3-Series, 2011 · №132",
-   "tried": true
+   "tried": true,
+   "no_sched_days": 1
   }
  },
  "offset": 177675653,
@@ -12741,7 +12748,7 @@
   "-1003489771210": "дорогие лоты",
   "-1004451259528": "торги"
  },
- "audit_day": "2026-12-20",
+ "audit_day": "2026-12-21",
  "req_cursor": 81594,
  "ap_day": {
   "date": "2026-12-18",
