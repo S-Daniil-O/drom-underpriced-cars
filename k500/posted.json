@@ -12743,5 +12743,20 @@
     "mileage_km": 256000,
     "owners_display": "2",
     "image_url": "https://s12.auto.drom.ru/photo/v2/3LEQD8kyidkYqDcpbZUj9U9_HZi7GgSDmu5yRiHdC5MMeVqcYcGsgFBls1jvM5GzuHPzmn5wZ7NWjVKr/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2105/894796428.html": {
+    "posted_at": "2026-12-21T12:43:01.893833+00:00",
+    "message_id": 898,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2105",
+    "year": 1994,
+    "price": 65000,
+    "median_price": 80000.0,
+    "median_sample_size": 912,
+    "price_rating": null,
+    "mileage_km": 30000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/Xy4lHhF_0b-FkThUE_aFwIM4XlXyjUD8IYxJyOP9v0QLTxGuQ3YS7TjfrQq1YYK179eVEFjLwnmw-zr8/gen272wb.jpg"
   }
 }
