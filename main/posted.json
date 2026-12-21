@@ -6723,5 +6723,20 @@
     "mileage_km": 140000,
     "owners_display": "2",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/83aa90f4f5dba872cd7d36cd9640bd71/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/ford/focus/129167494.html": {
+    "posted_at": "2026-12-21T08:12:43.620840+00:00",
+    "message_id": 479,
+    "deleted_at": null,
+    "brand": "Ford",
+    "model": "Focus",
+    "year": 2009,
+    "price": 500000,
+    "median_price": 592485.0,
+    "median_sample_size": 13,
+    "price_rating": "нормальная цена",
+    "mileage_km": 255000,
+    "owners_display": "2",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/6K3-0K9zKN5xIViXxEewbwpx8yOlwX3fUakJlO9fp-oxqRmFu1YpQDlo6CP9EOThMHhDd-UrWdsb__eE/gen272wb.jpg"
   }
 }
