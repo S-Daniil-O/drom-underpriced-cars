@@ -8747,7 +8747,7 @@
     }
    ],
    "vc_lease": [],
-   "req_at": 1797838167.7679176
+   "req_at": 1797838233.5426273
   },
   "mets-248578-1": {
    "n": 93,
@@ -11243,7 +11243,7 @@
    "photos_done": true,
    "no_photos": true,
    "hit_target": true,
-   "req_at": 1797838166.5915344,
+   "req_at": 1797838232.32494,
    "req_period": "14.12.2026 12:00",
    "req_period_end": "21.12.2026 12:00",
    "req_price": 565926.0
@@ -12840,5 +12840,5 @@
   "date": "2026-12-18",
   "n": 1
  },
- "fight_cursor": 3958
+ "fight_cursor": 3960
 }
