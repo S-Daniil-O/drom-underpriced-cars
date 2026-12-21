@@ -13,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-21T15:08:07.146214+00:00"
+"seen_at": "2026-12-21T15:19:17.552075+00:00"
 },
 {
 "ad_id": "autoru_1161287963-aa6f60d9",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-21T15:08:07.146184+00:00"
+"seen_at": "2026-12-21T15:19:17.552043+00:00"
 },
 {
 "ad_id": "autoru_1161290876-01870c8e",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-21T15:08:07.146160+00:00"
+"seen_at": "2026-12-21T15:19:17.552017+00:00"
 },
 {
 "ad_id": "autoru_1161291124-5cf33441",
@@ -61,6 +61,22 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-21T15:08:07.146124+00:00"
+"seen_at": "2026-12-21T15:19:17.551981+00:00"
+},
+{
+"ad_id": "autoru_1161307537-533c6d1b",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2016,
+"price": 230000,
+"market_price": 319500,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161307537-533c6d1b/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2015661/7bd4ddadd2c20a7e295e80e1a61a5c60/1200x900n",
+"mileage_km": 228000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-21T15:19:03.309004+00:00"
 }
 ]
