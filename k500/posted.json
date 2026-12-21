@@ -12537,7 +12537,7 @@
   "https://auto.drom.ru/voronezh/lada/granta/583474953.html": {
     "posted_at": "2026-12-18T14:54:20.002347+00:00",
     "message_id": 884,
-    "deleted_at": null,
+    "deleted_at": "2026-12-21T14:57:28.669195+00:00",
     "brand": "Лада",
     "model": "Гранта",
     "year": 2016,
@@ -12773,5 +12773,20 @@
     "mileage_km": 252900,
     "owners_display": "4 и более",
     "image_url": "https://s.auto.drom.ru/photo/v2/tpPDwTzHhisl9QZ0B5VNoBFq51ZDSTHh2FS2g_En_3se5NEqLR9zQEMkMeWJcsKme-LvKe1MyaRXgt7c/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/ford/scorpio/454106234.html": {
+    "posted_at": "2026-12-21T15:00:18.170222+00:00",
+    "message_id": 900,
+    "deleted_at": null,
+    "brand": "Ford",
+    "model": "Scorpio",
+    "year": 1986,
+    "price": 110000,
+    "median_price": 133000.0,
+    "median_sample_size": 363,
+    "price_rating": null,
+    "mileage_km": 98000,
+    "owners_display": "3",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/fGp1S8ZeMKZhQ5yXVWbR8m-xkKfABSsmJvKXiZRQadEmmAishH_hTouqBP6dmqyop1121Vgn3fUKsLQG/gen272wb.jpg"
   }
 }
