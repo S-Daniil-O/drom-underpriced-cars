@@ -12878,5 +12878,20 @@
     "mileage_km": 350000,
     "owners_display": null,
     "image_url": "https://s31.auto.drom.ru/photo/v2/GU1tRlhMoCljY_W51eli3ytplOWHCdRw2pnM0sVYvmCHmygRFmKPzpPZYdzfltr4uX3CZb_2jrx5xXcC/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/kalina/474359047.html": {
+    "posted_at": "2026-12-22T19:04:13.205279+00:00",
+    "message_id": 907,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "Калина",
+    "year": 2008,
+    "price": 170000,
+    "median_price": 246714.99999999997,
+    "median_sample_size": 6101,
+    "price_rating": "отличная цена",
+    "mileage_km": 177000,
+    "owners_display": "3",
+    "image_url": "https://s.auto.drom.ru/photo/v2/9aG-usKiyfxSoQcRxMio8BKy-hVw3B8kB5PREfltt4WoUXkPeP6bW_AOv6XoQO5G2rA8ICb2nDWQYHiB/gen272wb.jpg"
   }
 }
