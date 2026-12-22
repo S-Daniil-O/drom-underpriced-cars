@@ -10,7 +10,8 @@
   • /vin <номер> <VIN> — вписать VIN вручную (если в лоте его нет или он с опечаткой), или просто VIN сообщением в теме лота;
   • /check или /проверка — у каких лотов всё на месте и чего не хватает;
   • /выписка — лоты, где цена дошла до вашей и до конца периода меньше суток (сама приходит в общий чат);
-  • /хочу BMW 2017-2022 3.0 дизель до 2 млн — искать такие машины на всех площадках и присылать находки;
+  • /хочу BMW 2017-2022 3.0 дизель до 2 млн — искать такие машины на всех площадках:
+    один список на запрос, бот сам его дополняет;
     /хотелки — ваши запросы, /нехочу <номер> — убрать запрос.
 В группе с темами команда /link переносит лоты в отдельные темы (одна тема — один лот).
 Команды принимаются только от администраторов канала «Мои лоты».
@@ -33,6 +34,7 @@
 Состояние: ветка state, torgi_fav/favs.json.
 Запуск: python torgi/favorites.py <favs.json> <lots.json> [минут работы]
 """
+import hashlib
 import html
 import json
 import os
@@ -414,8 +416,23 @@ def handle_button(st, q, allowed):
             tg("answerCallbackQuery", callback_query_id=q["id"], text="Этот лот удалён владельцем.", show_alert="true")
             return
         n = create_lot(st, lid, note="\n🎯 Добавлен из поиска по запросу.")
+        for w in st.d.get("wants", []):      # в списке у лота появится «⭐ №…» вместо кнопки
+            if n and w.get("msg") == (q.get("message") or {}).get("message_id") and w["uid"] == who.get("id"):
+                show_want(st, w)
         tg("answerCallbackQuery", callback_query_id=q["id"], show_alert="true",
            text=f"✅ Добавлен в «Мои лоты»: №{n}" if n else "Не удалось создать тему — проверьте права бота в группе.")
+        return
+    wm = re.fullmatch(r"(wpg|wshow):(\d{1,9})(?::(\d{1,4}))?", q.get("data") or "")
+    if wm:                                   # список по запросу «/хочу»: листать или прислать заново — только его автору
+        w = next((w for w in st.d.get("wants", []) if w["id"] == int(wm.group(2)) and w["uid"] == q.get("from", {}).get("id")), None)
+        tg("answerCallbackQuery", callback_query_id=q["id"], **({} if w else {"text": "Запрос уже убран"}))
+        if w and wm.group(1) == "wshow":
+            drop_want_msgs(w, f"📋 Список по запросу №{w['id']} — ниже")
+            w["page"] = 0
+            show_want(st, w)
+        elif w and w.get("msg") == (q.get("message") or {}).get("message_id"):
+            w["page"] = int(wm.group(3) or 0)
+            show_want(st, w)
         return
     if q.get("from", {}).get("id") not in allowed:
         tg("answerCallbackQuery", callback_query_id=q["id"], text="Только для администраторов канала", show_alert="true")
@@ -895,17 +912,25 @@ def handle(st, msg, allowed):
         st.dirty = True
         tg("sendMessage", chat_id=chat, text=f"🎯 Запрос №{st.d['want_seq']}: {wants.describe(q)}\n"
                                               "Ищу на ЦДТ, МЭТС, НИС и площадках ScanLot (ТоргГрупп, Альфалот и др.). "
-                                              "Битые и проблемные лоты пропускаю. Подходящие пришлю сюда — сразу и дальше после каждого сбора (раз в день).")
+                                              "Битые и проблемные лоты пропускаю. Сейчас пришлю список одним сообщением и буду его дополнять "
+                                              "после каждого сбора (раз в день): новые лоты — сверху с 🆕, закончившиеся убираю.")
         st.d["wants_now"] = True
         return
     if re.match(r"/хотелки\b", text):
         mine = [w for w in st.d.get("wants", []) if w["uid"] == user]
-        tg("sendMessage", chat_id=chat, text="\n".join(f"№{w['id']}: {wants.describe(w['q'])} (найдено {len(w['seen'])})" for w in mine)
-           + "\n\nУбрать: /нехочу <номер>" if mine else "Запросов нет. Пример: /хочу BMW 2017-2022 3.0 дизель до 2 млн")
+        if not mine:
+            tg("sendMessage", chat_id=chat, text="Запросов нет. Пример: /хочу BMW 2017-2022 3.0 дизель до 2 млн")
+            return
+        tg("sendMessage", chat_id=chat, reply_markup=kb(*[[(f"📋 Показать список №{w['id']}", f"wshow:{w['id']}")] for w in mine]),
+           text="\n".join(f"№{w['id']}: {wants.describe(w['q'])} (в списке {len(w.get('items') or {})})" for w in mine)
+           + "\n\nУбрать запрос: /нехочу <номер>")
         return
     m = re.match(r"/нехочу\s+(\d+)", text)
     if m:
         before = len(st.d.get("wants", []))
+        for w in st.d.get("wants", []):
+            if w["uid"] == user and w["id"] == int(m.group(1)):
+                drop_want_msgs(w, f"🗑 Запрос №{w['id']} убран")
         st.d["wants"] = [w for w in st.d.get("wants", []) if not (w["uid"] == user and w["id"] == int(m.group(1)))]
         st.dirty = True
         tg("sendMessage", chat_id=chat, text="Запрос убран." if len(st.d["wants"]) < before else "Нет такого запроса. /хотелки — ваши запросы.")
@@ -1146,13 +1171,66 @@ AVC_PER_DAY = 10       # предел платных отчётов в сутк�
 
 
 WANTS_PER_USER = 10
-WANTS_PER_ROUND = 8      # находок по одному запросу за раз — остальные придут в следующий проход (через 30 минут)
 WANT_FILES = ("torgi", "torgi_nis", "torgi_scan")   # inbox/<папка>/active.json — все лоты площадок от iMac
 
 
+def drop_want_msgs(w, stub):
+    """Убрать из лички прежний список и уведомление. Старше 48 часов Telegram удалить не даёт — остаётся пометка."""
+    for key in ("msg", "news"):
+        mid = w.pop(key, None)
+        if mid and not tg("deleteMessage", chat_id=w["uid"], message_id=mid).get("ok"):
+            tg("editMessageText", chat_id=w["uid"], message_id=mid, text=stub, reply_markup='{"inline_keyboard":[]}')
+    w.pop("shown", None)
+
+
+def show_want(st, w):
+    """Показать список по запросу: дополнить прежнее сообщение или, если его нет, прислать новое."""
+    now = now_msk()
+    last = wants.pages(w) - 1
+    page = w["page"] = min(max(int(w.get("page") or 0), 0), last)
+    mine, add = {}, []
+    for i, lid, lot in wants.page_items(w, page, now):
+        # лот Сканлота, выставленный на знакомой площадке, — сразу её номером (там заявки и статус)
+        fav = lot_id(lot.get("etp_url")) or (lid if FAV_KEY.fullmatch(lid) else None)
+        v = st.d["lots"].get(fav) if fav else None
+        if v and not v.get("removed"):
+            mine[lid] = v["n"]
+        elif fav:
+            add.append((f"⭐ {i}", f"wadd:{fav}"))
+    rows = [add[i:i + 5] for i in range(0, len(add), 5)]
+    if last:
+        rows.append([("◀️", f"wpg:{w['id']}:{(page - 1) % (last + 1)}"), (f"{page + 1} из {last + 1}", f"wpg:{w['id']}:{page}"),
+                     ("▶️", f"wpg:{w['id']}:{(page + 1) % (last + 1)}")])
+    text = wants.list_text(w, page, now, mine, st.d.get("wants_warn", ""))
+    if add:
+        text += "\n\n⭐ с номером — добавить лот в «Мои лоты»"
+    markup = kb(*rows)
+    shown = hashlib.sha1((text + markup).encode()).hexdigest()
+    if w.get("msg") and w.get("shown") == shown:
+        return True
+    st.dirty = True
+    args = dict(chat_id=w["uid"], text=text, parse_mode="HTML", disable_web_page_preview="true", reply_markup=markup)
+    if w.get("msg"):
+        r = tg("editMessageText", message_id=w["msg"], **args)
+        d = str(r.get("description")).lower()
+        if r.get("ok") or "not modified" in d:
+            w["shown"] = shown
+            return True
+        if "not found" not in d and "can't be edited" not in d:     # временный сбой — попробуем в следующий раз
+            log(f"запрос №{w['id']}: список не обновился ({r.get('description')})")
+            return False
+    r = tg("sendMessage", **args)
+    if not r.get("ok"):
+        log(f"запрос №{w['id']}: список не отправился ({r.get('description')})")
+        return False
+    w["msg"], w["shown"] = r["result"]["message_id"], shown
+    return True
+
+
 def wants_round(st, inbox, allowed):
-    """Новые лоты, подходящие под запросы «/хочу», — в личку автору запроса. Запросы тех, у кого
-    доступа больше нет (не администратор и не редактор), удаляются — находки им не уходят."""
+    """Запросы «/хочу»: у каждого один список в личке автора. Новые лоты дописываются (и приходит короткое
+    уведомление), закончившиеся убираются. Запросы тех, у кого доступа больше нет (не администратор
+    и не редактор), удаляются — находки им не уходят."""
     if st.d.pop("wants_now", None):
         st.dirty = True
     if not st.d.get("wants"):
@@ -1163,38 +1241,66 @@ def wants_round(st, inbox, allowed):
         log(f"поиск по запросам: убрано запросов без доступа {len(st.d['wants']) - len(keep)}")
         st.d["wants"] = keep
         st.dirty = True
-    lots = {}
+    lots, ok, unknown, asof, bad = {}, set(), set(), "", False
     for folder in WANT_FILES:
         f = inbox / folder / "active.json"
         try:
-            lots.update(json.loads(f.read_text()).get("lots", {}) if f.exists() else {})
+            data = json.loads(f.read_text()) if f.exists() else {}
         except ValueError:
             log(f"поиск по запросам: {folder}/active.json не читается")
-    now = datetime.now()
+            data = {}
+        if not data.get("lots"):
+            bad = bad or folder == "torgi_scan"
+        lots.update(data.get("lots") or {})
+        ok |= set(data.get("sources_ok") or [])
+        unknown |= set(data.get("unknown") or [])
+        asof = max(asof, str(data.get("created") or ""))
+    warn = "Сканлот сейчас не отвечает: новые лоты ТоргГрупп, Альфалот и др. пока не добавляются" if bad else ""
+    if st.d.get("wants_warn", "") != warn:
+        st.d["wants_warn"] = warn
+        st.dirty = True
+    now = now_msk()
     for w in st.d["wants"]:
-        seen, sent = set(w["seen"]), 0
-        for lid, lot in lots.items():
-            if lid in seen or sent >= WANTS_PER_ROUND:
-                continue
+        w["q"] = wants.parse(w["text"]) or w["q"]      # запросы, разобранные прежней версией, — по новым правилам
+        old, seen = w.get("items") or {}, set(w["seen"])
+        first_time = "items" not in w and not seen     # только что созданный запрос: весь список — не «новые»
+        items = {}
+        for lid, lot in {**old, **lots}.items():
+            if lid not in lots and lot.get("source") in ok and lid not in unknown:
+                continue                               # площадка ответила, а лота нет — снят
             notes = wants.match(w["q"], lot, now)
             if notes is None:
                 continue
-            # лот Сканлота, выставленный на знакомой площадке, — сразу её номером (там заявки и статус)
-            fav = lot_id(lot.get("etp_url")) or (lid if FAV_KEY.fullmatch(lid) else None)
-            markup = kb([("⭐ В мои лоты", f"wadd:{fav}")]) if fav and not (fav in st.d["lots"] and not st.d["lots"][fav].get("removed")) else None
-            r = tg("sendMessage", chat_id=w["uid"], text=wants.found_text(w, lot, notes), parse_mode="HTML",
-                   disable_web_page_preview="true", **({"reply_markup": markup} if markup else {}))
-            if not r.get("ok"):
-                log(f"запрос №{w['id']}: не отправилось ({r.get('description')})")
-                if "blocked" in str(r.get("description")) or "chat not found" in str(r.get("description")):
-                    break                       # автор не писал боту или заблокировал — не пытаться сто раз
-                continue
-            w["seen"].append(lid)
-            sent += 1
+            first = old[lid].get("first", "") if lid in old else "" if first_time or lid in seen else now.strftime("%Y-%m-%dT%H:%M")
+            items[lid] = {**{k: x for k, x in lot.items() if x not in (None, "", False) and k not in ("km", "first", "notes")},
+                          **({"notes": notes} if notes else {}), **({"first": first} if first else {})}
+        # одна машина и на своей площадке, и на Сканлоте — оставить площадку
+        vins = {x["vin"] for lid, x in items.items() if x.get("vin") and not lid.startswith("scan-")}
+        items = {lid: x for lid, x in items.items() if not (lid.startswith("scan-") and x.get("vin") in vins)}
+        known = {x["vin"] for x in old.values() if x.get("vin")}
+        fresh = [x for lid, x in items.items() if lid not in old and x.get("first") and x.get("vin") not in known]
+        if items != w.get("items") or (asof and w.get("asof") != asof):
+            w["items"], w["asof"] = items, asof
             st.dirty = True
-        w["seen"] = w["seen"][-1500:]
-        if sent:
-            log(f"запрос №{w['id']}: отправлено находок {sent}")
+        had = bool(w.get("msg"))
+        if fresh:
+            w["page"] = 0                              # новые лоты — вверху первой страницы
+        if not show_want(st, w):
+            w["items"] = {k: x for k, x in items.items() if x not in fresh}    # не дошло — сообщим в следующий раз
+            continue
+        added = [lid for lid in items if lid not in seen]
+        if added:
+            w["seen"] = (w["seen"] + added)[-1500:]
+            st.dirty = True
+        if fresh and had:                              # правка сообщения приходит без звука — короткое уведомление
+            if w.get("news"):
+                tg("deleteMessage", chat_id=w["uid"], message_id=w.pop("news"))
+            r = tg("sendMessage", chat_id=w["uid"], text=wants.news_text(w, fresh), parse_mode="HTML",
+                   disable_web_page_preview="true", reply_to_message_id=w["msg"], allow_sending_without_reply="true")
+            if r.get("ok"):
+                w["news"] = r["result"]["message_id"]
+            st.dirty = True
+            log(f"запрос №{w['id']}: в список добавлено {len(fresh)}")
 
 
 def avc_one(st, v):
