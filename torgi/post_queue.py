@@ -247,7 +247,7 @@ NAV_TEXT = """🧭 НАВИГАЦИЯ ПО КАНАЛУ — нажмите на 
 #суперцена — ниже рынка на 80% и больше
 
 🏛 Площадка
-#ЦДТ · #МЭТС · #ТоргГрупп · #Профит · #НИС · #АрбБитЛот · #ЮжнаяЭТП · #Сканлот
+#ЦДТ · #МЭТС · #ТоргГрупп · #Профит · #НИС · #АрбБитЛот · #ЮжнаяЭТП · #АукционПРО · #Сканлот
 
 ⛔ #завершено — торги прошли или лот снят
 
@@ -281,7 +281,7 @@ def navigation(state_file):
 
 
 SOURCES = {"cdt": "ЦДТ", "mets": "МЭТС", "tg": "ТоргГрупп", "nis": "НИС", "scan": "Сканлот", "profit": "Профит",
-           "arb": "АрбБитЛот", "ug": "Южная ЭТП"}
+           "arb": "АрбБитЛот", "ug": "Южная ЭТП", "apro": "АукционПРО"}
 CLEANUP_MAX = 400   # не больше стольких постов за один запуск (остальное — в следующий)
 
 
@@ -394,7 +394,8 @@ def apply_edits(edits, posted, posted_file):
 # по ней повтор определять нельзя (пропустили бы другую машину).
 LOT_URL = re.compile(r"https://(?:m-ets\.ru/\d+-\d+|bankrot\.torggroup\.org/TradeLot/View/\d+|"
                      r"torgi\.cdtrf\.ru/trades/\d+|etp-profit\.ru/[a-z]+/\d+/lots/\d+|scanlot\.ru/torgi/auto/[\w-]+/[\w-]+/\d+|"
-                     r"(?:torgi\.arbbitlot|torgibankrot)\.ru/public/public-offers/lots/view/\d+)/?")
+                     r"(?:torgi\.arbbitlot|torgibankrot)\.ru/public/public-offers/lots/view/\d+|"
+                     r"au-pro\.ru/TradeLot/View/\d+)/?")
 
 
 def car_keys(text):

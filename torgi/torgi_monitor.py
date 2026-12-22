@@ -156,6 +156,7 @@ USE_CDT = True     # torgi.cdtrf.ru
 USE_METS = True    # m-ets.ru
 USE_TG = True      # bankrot.torggroup.org (ТоргГрупп)
 USE_PROFIT = True  # etp-profit.ru (Профит)
+USE_APRO = True  # АукционПРО (au-pro.ru)
 USE_ITENDER = True  # АрбБитЛот и Южная ЭТП (площадки на движке iTender)
 # ======================================================================
 
@@ -528,33 +529,86 @@ def tg_detail(row, any_lot=False):
     return _tradelot_parse(s, row, url, any_lot)
 
 
-def apro_detail(lid):
-    """Лот АукционПРО (au-pro.ru) для «Моих лотов»: движок и страница лота — как у ТоргГрупп. Заявок не показывает."""
-    url = f"{APRO_BASE}/TradeLot/View/{lid[5:]}"
-    try:
-        r = requests.get(url, headers={"User-Agent": SCAN_UA}, timeout=60)
-        r.raise_for_status()
-    except requests.RequestException:
-        return None
+APRO_STATUSES = {"34": "Прием заявок", "32": "Подтвержден"}    # подтверждён — приём заявок ещё не начался
+APRO_MAX_PAGES = 60
+
+
+def _apro_get(path, **kw):
+    r = requests.get(APRO_BASE + path, headers={"User-Agent": SCAN_UA, "X-Requested-With": "XMLHttpRequest"}, timeout=60, **kw)
+    r.raise_for_status()
     r.encoding = "utf-8"
-    d = _tradelot_parse(r.text, {"lot_id": lid[5:], "name": "", "status": ""}, url, True, APRO_BASE)
-    return {**d, "source": "АукционПРО", "id": lid} if d else None
+    return r.text
 
 
-def _tradelot_parse(s, row, url, any_lot, base=TG_BASE):
+def apro_list():
+    """Публичные предложения АукционПРО (движок ТоргГрупп, по 20 на страницу, машины — по названию)."""
+    rows, seen = [], set()
+    for st, st_name in APRO_STATUSES.items():
+        page, pages = 1, 1
+        while page <= min(pages, APRO_MAX_PAGES):
+            t = _apro_get("/Trade/AllSearch", params={"pageSize": 20, "currentPage": page, "sortBy": "TradeId", "asc": "False",
+                                                      "types": 33, "LotStateId": st, "HasSearchCriteria": "True"})
+            pages = max([pages] + [int(x) for x in re.findall(r"currentPage=(\d+)", t)])
+            for tr in re.findall(r"<tr.*?</tr>", t, re.S):
+                m = re.search(r'href="/TradeLot/View/(\d+)">([^<]{6,})</a>', tr)
+                if not m or m.group(1) in seen:
+                    continue
+                if st_name not in strip_html(tr):      # фильтр не сработал — не тащим весь архив площадки
+                    raise requests.RequestException("АукционПРО: фильтр по статусу не применился")
+                seen.add(m.group(1))
+                trade = re.search(r'href="/Trade/View/(\d+)"', tr)
+                rows.append({"lot_id": m.group(1), "name": html.unescape(m.group(2)).strip(), "status": st_name,
+                             "trade": trade.group(1) if trade else None})
+            page += 1
+            time.sleep(1)
+    log(f"АукционПРО: {len(rows)} лотов публичного предложения (все категории)")
+    return rows
+
+
+def apro_detail(row, any_lot=False):
+    """Карточка лота АукционПРО (au-pro.ru): страница — как у ТоргГрупп. Числа заявок площадка не показывает."""
+    if not any_lot and not parse_car(row["name"]):
+        return None
+    lid = str(row["lot_id"])
+    try:
+        s = _apro_get(f"/TradeLot/View/{lid}")
+        # на странице — первые 10 ступеней графика, остальные — на следующих страницах таблицы: берём её целиком
+        full = ""
+        if re.search(r"LotIntervalViewTable/[^\"']*currentPage=2\b", s):
+            full = _apro_get(f"/TradeLot/LotIntervalViewTable/{lid}", params={
+                "pageSize": 200, "currentPage": 1, "sortBy": "StartPriceDate", "asc": "True", "lotId": lid})
+    except requests.RequestException:
+        return None                    # половину графика не отдаём: минимальная цена была бы неверной
+    d = _tradelot_parse(s, row, f"{APRO_BASE}/TradeLot/View/{lid}", True, APRO_BASE, full)
+    if not d:
+        return None
+    trade = row.get("trade") or (re.search(r'href="/Trade/View/(\d+)"', s) or [None, None])[1]
+    region = d["region"] or _court_region(APRO_BASE, f"/Trade/View/{trade}" if trade else "")
+    return {**d, "source": "АукционПРО", "id": f"apro-{lid}", "title": row["name"] if row["name"] and not any_lot else d["title"], "region": region, "region_name": region}
+
+
+def _tradelot_parse(s, row, url, any_lot, base=TG_BASE, full=""):
     t = strip_html(re.sub(r"<script.*?</script>|<style.*?</style>", "", s, flags=re.S))
+    trade_no = (re.search(r"публичном предложении\s*№\s*(\d+)", t) or [None, None])[1]
+    if base != TG_BASE:         # сначала на странице — сведения о торгах со своим «Наименованием» (часто имя должника)
+        t = t[max(t.find("Информация о лоте №"), 0):]
     field = lambda name: (re.search(re.escape(name) + r":?\s*(.*?)\s+(?=[А-ЯЁ][а-яё ,()]{3,60}:)", t) or [None, ""])[1]
     if not any_lot and "легков" not in field("Категория").lower():
         return None
     sched = []
     blk = t[t.find("Интервалы снижения цены"):t.find("Документы", t.find("Интервалы снижения цены"))]
+    if full:                    # таблица графика целиком (на странице лота — только первые ступени)
+        blk = strip_html(full)
     blk = re.sub(r"(\d\d\.\d\d\.\d{4}) (\d{1,2}):(\d\d):\d\d", lambda m: f"{m[1]} {int(m[2]):02d}:{m[3]}", blk)   # АукционПРО: «0:00:00»
     for m in re.finditer(r"(\d\d\.\d\d\.\d{4} \d\d:\d\d) (\d\d\.\d\d\.\d{4} \d\d:\d\d) (\d\d\.\d\d\.\d{4} \d\d:\d\d) "
-                         r"(\d\d\.\d\d\.\d{4} \d\d:\d\d) ([\d ]+,\d\d) ([\d ]+,\d\d) ([\d ]+,\d\d)", blk):
+                         r"(\d\d\.\d\d\.\d{4} \d\d:\d\d) ([\d ]+,\d\d) ([\d ]+,\d\d)(?: ([\d ]+,\d\d))?", blk):
         # начало приёма заявок на интервале, окончание приёма, цена, задаток
-        sched.append([m.group(2), m.group(3), to_float(m.group(7)), to_float(m.group(6))])
+        # колонки «снижение, %» может не быть: цена — всегда последнее число, задаток — перед ней
+        nums = [x for x in (m.group(5), m.group(6), m.group(7)) if x]
+        sched.append([m.group(2), m.group(3), to_float(nums[-1]), to_float(nums[-2])])
     if not sched:
         return None
+    sched.sort(key=lambda x: _dt(x[0]) or datetime.max)
     prices = [x[2] for x in sched]
     cur = (hot_info({"schedule": sched}) or {}).get("current_price")
     req = re.search(r"Количество предоставленных заявок на участие в торгах:\s*(\d+)", t)
@@ -571,7 +625,7 @@ def _tradelot_parse(s, row, url, any_lot, base=TG_BASE):
     return {
         "source": "ТоргГрупп", "id": f"tg-{row['lot_id']}", "url": url,
         "title": re.split(r"\s+Дата и время", field("Наименование"))[0] if any_lot else row["name"],
-        "trade": (re.search(r"публичном предложении\s*№\s*(\d+)", t) or [None, None])[1],
+        "trade": trade_no,
         "description": (desc + " " + field("Порядок ознакомления с имуществом"))[:3000],
         "start_price": to_float(field("Начальная цена продажи имущества, руб")) or prices[0],
         "current_price": cur or prices[0], "min_price": min(prices),
@@ -822,21 +876,53 @@ def itender_list(site):
 
 def itender_court(site, trade):
     """Регион по арбитражному суду со страницы торгов (один запрос на торги)."""
-    if not trade:
+    return _court_region(ITENDER[site][1], f"/public/public-offers/view/{trade}/" if trade else "")
+
+
+# номер дела начинается с кода суда: А62-6747/2025 — Смоленская область (только регионы в пределах нашего сбора)
+COURT_CODES = {"06": "Астраханская область", "07": "Республика Башкортостан", "08": "Белгородская область", "09": "Брянская область",
+               "11": "Владимирская область", "12": "Волгоградская область", "13": "Вологодская область", "14": "Воронежская область",
+               "17": "Ивановская область", "23": "Калужская область", "31": "Костромская область", "32": "Краснодарский край",
+               "35": "Курская область", "36": "Липецкая область", "38": "Республика Марий Эл", "39": "Республика Мордовия",
+               "40": "Москва", "41": "Московская область", "43": "Нижегородская область", "44": "Новгородская область",
+               "48": "Орловская область", "49": "Пензенская область", "52": "Псковская область", "53": "Ростовская область",
+               "54": "Рязанская область", "55": "Самарская область", "56": "Санкт-Петербург", "57": "Саратовская область",
+               "62": "Смоленская область", "63": "Ставропольский край", "64": "Тамбовская область", "65": "Республика Татарстан",
+               "66": "Тверская область", "68": "Тульская область", "72": "Ульяновская область", "79": "Чувашская Республика",
+               "82": "Ярославская область"}
+
+
+def _court_name(page):
+    """Регион арбитражного суда из текста страницы торгов: название суда или, если его нет, код в номере дела."""
+    first = ""
+    for m in itertools.chain(re.finditer(r"Наименование арбитражного суда:\s*(?:Арбитражн\w+ суд\w*\s+)?([А-ЯЁа-яё .\-–]{5,80})", page, re.I),
+                             re.finditer(r"Арбитражн\w+ суд\w*\s+([А-ЯЁа-яё .\-–]{5,80})", page, re.I)):
+        c = re.split(r"\s+(?:ИНН|Номер|Дата|Должник|Сведения|Основание|Наименование|от|по)(?=\s|$)", " " + m.group(1))[0].strip(" .-–")
+        c = c.title() if c.isupper() else c
+        c = re.sub(r"(?i)\b(?:города|г\.)\s*Москв[ыа]", "г. Москва", c)
+        c = re.sub(r"(?i)\b(?:города|г\.)\s*Санкт-Петербурга?.*", "Санкт-Петербург", c)
+        if region_km({"region": c}) is not None:
+            return c
+        if not first and re.search(r"област|кра[йя]|республик|округ|город", c, re.I):
+            first = c                          # дальний регион: в канал не пойдёт, но виден в «/хочу»
+    m = re.search(r"Номер дела о банкротстве:\s*[АA](\d\d)-", page)
+    return first or (COURT_CODES.get(m.group(1), "") if m else "")
+
+
+def _court_region(base, path):
+    if not path:
         return ""
-    if (site, trade) not in _itender_courts:
+    if (base, path) not in _itender_courts:
         court = ""
         try:
-            r = requests.get(f"{ITENDER[site][1]}/public/public-offers/view/{trade}/", headers={"User-Agent": SCAN_UA}, timeout=60)
-            m = re.search(r"Арбитражный суд\s+([А-ЯЁа-яё .\-–]{5,80})", strip_html(r.text)) if r.ok else None
-            court = m.group(1).strip() if m else ""
+            r = requests.get(base + path, headers={"User-Agent": SCAN_UA}, timeout=60)
+            r.encoding = "utf-8"
+            if r.ok:
+                court = _court_name(strip_html(re.sub(r"<script.*?</script>|<style.*?</style>", "", r.text, flags=re.S)))
         except requests.RequestException:
             pass
-        court = re.sub(r"\b(?:города|г\.)\s*Москвы\b", "г. Москва", court)
-        court = re.sub(r"\b(?:города|г\.)\s*Санкт-Петербурга\b", "Санкт-Петербург", court)
-        court = re.split(r"\s+(?:ИНН|Номер|Дата|Должник|Сведения|Основание|Наименование|№)", court)[0]
-        _itender_courts[site, trade] = court + " (по суду)" if court else ""
-    return _itender_courts[site, trade]
+        _itender_courts[base, path] = court + " (по суду)" if court else ""
+    return _itender_courts[base, path]
 
 
 def itender_detail(row, any_lot=False):
@@ -1777,7 +1863,7 @@ CITY_STEMS = {"Воронежская": "воронеж", "Белгородск�
 
 PRICE_TAGS = [(100_000, "#до100тыс"), (300_000, "#до300тыс"), (500_000, "#до500тыс"), (1_000_000, "#до1млн")]
 SOURCE_TAGS = {"ЦДТ": "#ЦДТ", "МЭТС": "#МЭТС", "ТоргГрупп": "#ТоргГрупп", "НИС": "#НИС", "Сканлот": "#Сканлот", "Профит": "#Профит",
-               "АрбБитЛот": "#АрбБитЛот", "Южная ЭТП": "#ЮжнаяЭТП"}
+               "АрбБитЛот": "#АрбБитЛот", "Южная ЭТП": "#ЮжнаяЭТП", "АукционПРО": "#АукционПРО"}
 
 
 def _is_moscow_city(d):
@@ -2010,7 +2096,7 @@ def tg_send(d):
 
 
 # ---------------------------------------------------------------- фото лотов
-IMAGE_HOSTS = ("torgi.cdtrf.ru", "m-ets.ru", "bankrot.torggroup.org", "nistp.ru", "scanlot.ru", "etp-profit.ru")
+IMAGE_HOSTS = ("torgi.cdtrf.ru", "m-ets.ru", "bankrot.torggroup.org", "nistp.ru", "scanlot.ru", "etp-profit.ru", "au-pro.ru")
 
 
 def image_url_ok(url):
@@ -2336,7 +2422,7 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
         if not d or not d.get("schedule"):
             d = tg_via_scan(lid, v) or scan_cached(lid) or d
     elif lid.startswith("apro-"):
-        d = apro_detail(lid)
+        d = apro_detail({"lot_id": lid[5:], "name": v.get("name", ""), "status": ""}, any_lot=True)
     elif lid.startswith("profit-"):
         d = profit_detail({"lot_id": lid.rsplit("-", 1)[-1], "path": profit_path(lid), "name": v.get("name", "")}, any_lot=True)
     elif itender_url(lid):
@@ -2598,6 +2684,12 @@ def main():
                 pf = [x for x in ex.map(profit_detail, rows) if x]
             log(f"Профит: легковых с графиком снижения: {len(pf)}")
             lots += pf
+        if USE_APRO and not only_nis:
+            rows = with_retries("АукционПРО", apro_list) or []
+            with ThreadPoolExecutor(2) as ex:
+                ap = [x for x in ex.map(apro_detail, rows) if x]
+            log(f"АукционПРО: легковых с графиком снижения: {len(ap)}")
+            lots += ap
         if USE_ITENDER and not only_nis:
             for site, (src, _) in ITENDER.items():
                 rows = with_retries(src, lambda site=site: itender_list(site)) or []
