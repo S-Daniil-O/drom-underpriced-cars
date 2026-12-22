@@ -12861,7 +12861,8 @@
    "btn": 7,
    "head": 4091,
    "msgs": [
-    4145
+    4145,
+    4146
    ],
    "topic": 4089,
    "title": "Hyundai Solaris, 2020 · №134",
@@ -12875,10 +12876,9 @@
    "avc_id": "rp_36029a320f525ba870324c42",
    "avc_vin": "Z94K241CAMR220488",
    "ap_done": "2026-12-22",
-   "avc_wait": {
-    "since": 1797967274.3122635,
-    "next": 1797969630.3320336
-   }
+   "ip_numbers": [],
+   "restr": false,
+   "ap_ok": true
   },
   "mets-253639-1": {
    "n": 135,
