@@ -12761,10 +12761,26 @@
    "title": "Bmw 3-Series, 2011 · №132",
    "tried": true,
    "no_sched_days": 1
+  },
+  "nis-507101-5": {
+   "n": 133,
+   "url": "https://nistp.ru/bankrot/trade_view.php?trade_nid=507101#lot5",
+   "name": "https://nistp.ru/bankrot/trade_view.php?trade_nid=507101#lot5",
+   "vin": "5YJXCCE45JF123959",
+   "target": 4500000,
+   "card": 4085,
+   "added": "2026-12-22T11:22",
+   "end": "2026-12-30T23:59",
+   "sent": {},
+   "btn": 6,
+   "head": 4086,
+   "msgs": [],
+   "topic": 4084,
+   "title": "Лот №133 · до 30.12"
   }
  },
- "offset": 177675669,
- "seq": 132,
+ "offset": 177675670,
+ "seq": 133,
  "forum": -1004498088083,
  "owners": [
   1188456401
