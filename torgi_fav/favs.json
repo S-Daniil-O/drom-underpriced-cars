@@ -12820,10 +12820,26 @@
    "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 2 250 000 ₽ · с 26.12\", \"callback_data\": \"tgt:133:2250000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:133:0\"}]]}",
    "photos_done": true,
    "no_photos": true
+  },
+  "mets-253491-1": {
+   "n": 134,
+   "url": "https://m-ets.ru/253491-1",
+   "name": "Hyundai Solaris, 2020",
+   "vin": "Z94K241CAMR220488",
+   "target": 708766,
+   "card": 4090,
+   "added": "2026-12-22T11:26",
+   "end": null,
+   "sent": {},
+   "btn": 6,
+   "head": 4091,
+   "msgs": [],
+   "topic": 4089,
+   "title": "Hyundai Solaris, 2020 · №134"
   }
  },
- "offset": 177675672,
- "seq": 133,
+ "offset": 177675673,
+ "seq": 134,
  "forum": -1004498088083,
  "owners": [
   1188456401
