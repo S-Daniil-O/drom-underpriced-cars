@@ -4590,13 +4590,6 @@
     "vk_post_id": 475,
     "vk_deleted_at": null
   },
-  "https://auto.drom.ru/voronezh/renault/scenic/669223878.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-19T05:10:34.921019+00:00"
-  },
   "_pitch_2026-12-19": {
     "posted_at": "2026-12-19T09:13:11.139073+00:00",
     "message_id": 646,
@@ -4721,5 +4714,12 @@
     "deleted_at": null,
     "rejected": true,
     "checked_at": "2026-12-21T22:43:03.003318+00:00"
+  },
+  "https://auto.drom.ru/voronezh/renault/scenic/669223878.html": {
+    "posted_at": null,
+    "message_id": null,
+    "deleted_at": null,
+    "rejected": true,
+    "checked_at": "2026-12-22T05:26:13.031009+00:00"
   }
 }
