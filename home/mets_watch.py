@@ -115,6 +115,8 @@ def main():
                     continue
                 last[lid] = {"requests": d.get("requests"), "status": d.get("status"),
                              "at": now_msk().strftime("%Y-%m-%dT%H:%M")}
+                if not lots[lid].get("sched") and d.get("schedule"):     # новый лот: бот ещё не знает графика
+                    last[lid].update(schedule=d["schedule"], name=tm.car_title(d.get("title") or ""), vin=d.get("page_vin"))
             data = {k: x for k, x in last.items() if k in lots}
             sig = json.dumps({k: (x["requests"], x["status"]) for k, x in data.items()}, sort_keys=True)
             # пишем при изменениях и раз в 15 минут (метка свежести для бота)

@@ -73,9 +73,9 @@ LOT_URL = re.compile(r"https?://(?:www\.)?(?:torgi\.cdtrf\.ru/trades/([0-9]+)|m-
                      r"nistp\.ru/bankrot/trade_view\.php\?(?:[^#\s]*&)?trade_nid=([0-9]+)[^#\s]*(?:#lot([0-9]+))?|"
                      r"scanlot\.ru/torgi/auto/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+/([0-9]+)|"
                      r"torgi\.arbbitlot\.ru/public/public-offers/lots/view/([0-9]+)|"
-                     r"torgibankrot\.ru/public/public-offers/lots/view/([0-9]+))")
+                     r"torgibankrot\.ru/public/public-offers/lots/view/([0-9]+)|au-pro\.ru/TradeLot/View/([0-9]+))")
 # номер лота в «Моих лотах» (кнопки «⭐ В мои лоты» из поиска)
-FAV_KEY = re.compile(r"cdt-\d{1,12}|mets-\d{1,12}-\d{1,12}|tg-\d{1,12}|profit-[a-z]{2,8}-\d{1,12}-\d{1,12}|nis-\d{1,12}-\d{1,6}|scan-\d{1,12}|arb-\d{1,12}|ug-\d{1,12}")
+FAV_KEY = re.compile(r"cdt-\d{1,12}|mets-\d{1,12}-\d{1,12}|tg-\d{1,12}|profit-[a-z]{2,8}-\d{1,12}-\d{1,12}|nis-\d{1,12}-\d{1,6}|scan-\d{1,12}|arb-\d{1,12}|ug-\d{1,12}|apro-\d{1,12}")
 
 
 FORUM = None   # id группы с темами (после /link): у каждого лота своя тема
@@ -275,6 +275,8 @@ def lot_id(url):
         return f"arb-{int(m.group(10))}"
     if m.group(11):
         return f"ug-{int(m.group(11))}"
+    if m.group(12):
+        return f"apro-{int(m.group(12))}"
     return f"tg-{int(m.group(3))}"
 
 
@@ -569,7 +571,8 @@ def problems_text(st, skip=()):
     for k, v in sorted(st.d["lots"].items(), key=lambda x: x[1]["n"]):
         if v.get("removed") or v.get("ended") or v["n"] in skip or v.get("no_sched_said"):
             continue
-        if not v.get("sched") and not v.get("sched_msg"):    # графика нет ни разу — считаем дни
+        new = (v.get("added") or "") > (now_msk() - timedelta(days=1)).strftime("%Y-%m-%dT%H:%M")   # график ещё в пути
+        if not v.get("sched") and not v.get("sched_msg") and not new:    # графика нет ни разу — считаем дни
             v["no_sched_days"] = v.get("no_sched_days", 0) + 1
             st.dirty = True
             if v["no_sched_days"] >= 3:   # три проверки подряд: площадка не отдаёт график — сказать один раз и не повторять
@@ -581,7 +584,7 @@ def problems_text(st, skip=()):
                 v["no_sched_said"] = True
                 continue
         miss = [t for t, bad in (("темы", FORUM and not v.get("topic")), ("названия", not has_name(v)),
-                                 ("графика", not v.get("sched_msg"))) if bad]
+                                 ("графика", not v.get("sched_msg") and not new)) if bad]
         if miss:
             rows.append(f"№{v['n']} {k}: нет " + ", ".join(miss))
     if not rows:
@@ -819,11 +822,48 @@ def is_editor(st, who):
     return True
 
 
+_scan_map = {}
+
+
+def scan_etp_map():
+    """Номер лота Сканлота → наш номер на исходной площадке (каталог от 20.12.2026, scan_etp.json)."""
+    if not _scan_map:
+        try:
+            raw = json.loads((Path(__file__).parent / "scan_etp.json").read_text())
+            _scan_map.update({k: x for k, x in raw.items() if isinstance(x, str) and FAV_KEY.fullmatch(x)})
+        except (OSError, ValueError, AttributeError):
+            _scan_map["-"] = ""
+    return _scan_map
+
+
+def leave_scanlot(st):
+    """Лоты, добавленные через Сканлот, вести по исходной площадке: Сканлот нас больше не пускает."""
+    lots = st.d["lots"]
+    for lid in [k for k, v in lots.items() if k.startswith("scan-") and not v.get("removed") and not v.get("ended")]:
+        new = scan_etp_map().get(lid[5:])
+        if not new or new in lots:
+            continue
+        v = lots.pop(lid)
+        lots[new] = v
+        v.update(url=canonical_url(new), scan=lid[5:], tried=False)
+        for k in ("no_sched_days", "no_sched_said", "st_at"):
+            v.pop(k, None)
+        if not v.get("photos_done") or v.get("no_photos"):
+            v.update(photos_done=False, no_photos=False)
+        if v.get("card"):
+            tg("editMessageText", chat_id=home(v), message_id=v["card"], text=card_text(v), reply_markup=kb_main(v["n"]))
+        st.dirty = True
+        log(f"лот №{v['n']}: {lid} → {new}")
+
+
 def scan_to_etp(lid):
     """Сканлот — агрегатор: если лот выставлен на площадке, которую мы читаем сами, ведём его по ней
     (там заявки, статус и файлы); иначе — по странице Сканлота."""
     if not lid.startswith("scan-"):
         return lid
+    known = scan_etp_map().get(lid[5:])      # сохранено, пока Сканлот был доступен
+    if known:
+        return known
     try:
         r = requests.get(canonical_url(lid), headers={"User-Agent": tm.UA}, timeout=30)
         etp = (re.search(r'<a href="(https://[^"]+)" class="btn btn-primary"', r.text) or [None, ""])[1] if r.ok else ""
@@ -847,6 +887,8 @@ def canonical_url(lid):
         return f"{tm.SCAN_BASE}/torgi/auto/car/lot/{lid[5:]}/"
     if tm.itender_url(lid):         # АрбБитЛот, Южная ЭТП
         return tm.itender_url(lid)
+    if lid.startswith("apro-"):
+        return f"{tm.APRO_BASE}/TradeLot/View/{lid[5:]}"
     return f"https://bankrot.torggroup.org/TradeLot/View/{lid[3:]}"
 
 
@@ -988,7 +1030,7 @@ def handle(st, msg, allowed):
             tg("sendMessage", chat_id=chat, text="Чтобы задать свою цену лоту: нажмите кнопку с ценой под графиком в теме лота, "
                "или напишите сумму прямо в теме лота, или здесь: /цена <номер лота> <сумма>.")
             return
-        tg("sendMessage", chat_id=chat, text="Не нашёл ссылку на лот (ЦДТ, МЭТС, ТоргГрупп, Профит, НИС, Сканлот, АрбБитЛот, Южная ЭТП). "
+        tg("sendMessage", chat_id=chat, text="Не нашёл ссылку на лот (ЦДТ, МЭТС, ТоргГрупп, Профит, НИС, Сканлот, АрбБитЛот, Южная ЭТП, АукционПРО). "
            "Перешлите пост из канала или пришлите ссылку.")
         return
     lid = scan_to_etp(lid)
@@ -1782,6 +1824,7 @@ def lot_status(st, v, status, state, requests=None):
 def poll_requests(st):
     """Заявки и статус лотов — прямо с площадок (МЭТС закрыта для GitHub: раз в день с iMac)."""
     deadline = time.time() + 180          # не дольше 3 минут, чтобы бот не переставал отвечать
+    leave_scanlot(st)
     reopen_by_requests(st, now_msk(), deadline)
     todo = [(k, v) for k, v in st.d["lots"].items()
             if not v.get("ended") and not v.get("removed") and not k.startswith("mets-")]
@@ -1842,6 +1885,16 @@ def mets_round(st, inbox):
         v["mets_at"] = x["at"]
         if x.get("status"):
             v["st_at"] = time.time()
+        rows = x.get("schedule") if not v.get("sched") else None    # новый лот: график, не дожидаясь утреннего сбора
+        if isinstance(rows, list):
+            good = [r for r in rows if isinstance(r, list) and len(r) >= 3 and isinstance(r[0], str) and isinstance(r[1], str)
+                    and parse_dt(r[0]) and parse_dt(r[1]) and isinstance(r[2], (int, float)) and r[2] > 0]
+            if good and len(good) == len(rows):
+                v["sched"] = good                 # сообщение с графиком отправит ближайшая проверка (check)
+        if isinstance(x.get("name"), str) and x["name"] and not has_name(v):
+            v["name"] = x["name"][:80]
+        if isinstance(x.get("vin"), str) and tm.parse_vin(x["vin"])[0] and not v.get("vin"):
+            v["vin"] = x["vin"]
         st.dirty = True
         status, req = x.get("status"), x.get("requests")
         state = tm.lot_state(status) if isinstance(status, str) else None

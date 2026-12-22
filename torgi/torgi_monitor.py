@@ -463,6 +463,7 @@ def mets_start_price(lot):
 
 # ---------------------------------------------------------------- ТоргГрупп
 TG_BASE = "https://bankrot.torggroup.org"
+APRO_BASE = "https://au-pro.ru"
 TG_STATUSES = {"32": "Объявлены", "34": "Приём заявок"}   # LotStateId: подтверждён / приём заявок
 
 
@@ -524,12 +525,30 @@ def tg_detail(row, any_lot=False):
         s = _tg_get(requests, url, headers={"User-Agent": UA})
     except requests.RequestException:
         return None
+    return _tradelot_parse(s, row, url, any_lot)
+
+
+def apro_detail(lid):
+    """Лот АукционПРО (au-pro.ru) для «Моих лотов»: движок и страница лота — как у ТоргГрупп. Заявок не показывает."""
+    url = f"{APRO_BASE}/TradeLot/View/{lid[5:]}"
+    try:
+        r = requests.get(url, headers={"User-Agent": SCAN_UA}, timeout=60)
+        r.raise_for_status()
+    except requests.RequestException:
+        return None
+    r.encoding = "utf-8"
+    d = _tradelot_parse(r.text, {"lot_id": lid[5:], "name": "", "status": ""}, url, True, APRO_BASE)
+    return {**d, "source": "АукционПРО", "id": lid} if d else None
+
+
+def _tradelot_parse(s, row, url, any_lot, base=TG_BASE):
     t = strip_html(re.sub(r"<script.*?</script>|<style.*?</style>", "", s, flags=re.S))
     field = lambda name: (re.search(re.escape(name) + r":?\s*(.*?)\s+(?=[А-ЯЁ][а-яё ,()]{3,60}:)", t) or [None, ""])[1]
     if not any_lot and "легков" not in field("Категория").lower():
         return None
     sched = []
     blk = t[t.find("Интервалы снижения цены"):t.find("Документы", t.find("Интервалы снижения цены"))]
+    blk = re.sub(r"(\d\d\.\d\d\.\d{4}) (\d{1,2}):(\d\d):\d\d", lambda m: f"{m[1]} {int(m[2]):02d}:{m[3]}", blk)   # АукционПРО: «0:00:00»
     for m in re.finditer(r"(\d\d\.\d\d\.\d{4} \d\d:\d\d) (\d\d\.\d\d\.\d{4} \d\d:\d\d) (\d\d\.\d\d\.\d{4} \d\d:\d\d) "
                          r"(\d\d\.\d\d\.\d{4} \d\d:\d\d) ([\d ]+,\d\d) ([\d ]+,\d\d) ([\d ]+,\d\d)", blk):
         # начало приёма заявок на интервале, окончание приёма, цена, задаток
@@ -545,9 +564,9 @@ def tg_detail(row, any_lot=False):
     for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", s[s.find('id="divDocuments"'):], re.S):
         m = re.search(r"""href=['"](/Document/Details/[0-9a-f-]+)['"][^>]*>([^<]+)</a>""", tr)
         if m and re.search(r"Изображени|фото|photo", strip_html(tr), re.I):
-            files.append({"url": TG_BASE + m.group(1), "name": html.unescape(m.group(2)).strip()})
+            files.append({"url": base + m.group(1), "name": html.unescape(m.group(2)).strip()})
     desc = field("Сведения об имуществе, его составе, характеристиках, описание")
-    m = re.search(r"Статус:\s*([А-ЯЁа-яё ]{3,40}?)\s+Категория", t)
+    m = re.search(r"Статус:\s*([А-ЯЁа-яё ]{3,40}?)\s+(?:Категория|Порядок оформления)", t)
     status = m.group(1).strip() if m else row["status"]
     return {
         "source": "ТоргГрупп", "id": f"tg-{row['lot_id']}", "url": url,
@@ -559,8 +578,8 @@ def tg_detail(row, any_lot=False):
         "end_date": sched[-1][1][:10], "status": status,
         "region": field("Регион местонахождения имущества"),
         "region_name": field("Регион местонахождения имущества"),
-        "image": f"{TG_BASE}/Picture/Show/{pics[0]}" if pics else None,
-        "photos": [f"{TG_BASE}/Picture/Show/{i}" for i in dict.fromkeys(pics)],
+        "image": f"{base}/Picture/Show/{pics[0]}" if pics else None,
+        "photos": [f"{base}/Picture/Show/{i}" for i in dict.fromkeys(pics)],
         "files": files,
         "schedule": sched,
         "requests": int(req.group(1)) if req else None,
@@ -1248,8 +1267,9 @@ def scan_cards(rows):
             lot["current_price"] = next((x[2] for x in lot["schedule"] if _dt(x[0]) and _dt(x[1])
                                          and _dt(x[0]).timestamp() <= now < _dt(x[1]).timestamp()), lot["current_price"])
             lots.append(lot)
-    live = {r["id"] for r in rows}
-    cache = {k: v for k, v in cache.items() if k in live}      # снятые с торгов — из кэша
+    if rows and not _scan_incomplete[0]:       # каталог прочитан целиком: снятые с торгов — из кэша
+        live = {r["id"] for r in rows}
+        cache = {k: v for k, v in cache.items() if k in live}
     SCAN_CACHE_FILE.write_text(json.dumps(cache, ensure_ascii=False))
     if failed:
         log(f"ScanLot: не загрузились страницы {failed} лотов")
@@ -2225,6 +2245,24 @@ def tg_via_scan(lid, v):
     return None
 
 
+def scan_cached(lid):
+    """График из сохранённых на iMac карточек Сканлота: сам график по ходу торгов не меняется, а сайт или
+    площадка могут не открываться. Статус и заявки в сохранённой карточке старые — их не берём."""
+    try:
+        cache = json.loads(SCAN_CACHE_FILE.read_text())
+    except (OSError, ValueError):
+        return None
+    for sid, c in cache.items():
+        lot = (c or {}).get("lot")
+        if not lot or not lot.get("schedule"):
+            continue
+        if lid == f"scan-{sid}" or (lid.startswith("tg-") and re.fullmatch(
+                rf"https://bankrot\.torggroup\.org/TradeLot/View/0*{int(lid[3:])}/?", lot.get("etp_url") or "")):
+            log(f"«Мои лоты»: {lid} — график из сохранённой карточки Сканлота")
+            return {**lot, "status": None, "requests": None, "photos": [lot["image"]] if lot.get("image") else []}
+    return None
+
+
 def nis_fav_detail(lid):
     """Лот НИС для «Моих лотов»: страница торгов → блок лота (график, статус, файлы с фото)."""
     trade, lot = lid[4:].split("-")
@@ -2296,7 +2334,9 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
             log(f"ТоргГрупп {lid}: {type(e).__name__}")
             d = None
         if not d or not d.get("schedule"):
-            d = tg_via_scan(lid, v) or d
+            d = tg_via_scan(lid, v) or scan_cached(lid) or d
+    elif lid.startswith("apro-"):
+        d = apro_detail(lid)
     elif lid.startswith("profit-"):
         d = profit_detail({"lot_id": lid.rsplit("-", 1)[-1], "path": profit_path(lid), "name": v.get("name", "")}, any_lot=True)
     elif itender_url(lid):
@@ -2304,7 +2344,11 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
     elif lid.startswith("nis-"):
         d = nis_fav_detail(lid)
     elif lid.startswith("scan-"):
-        d = scan_fav_detail(lid)
+        try:
+            d = scan_fav_detail(lid)
+        except requests.RequestException:
+            d = None
+        d = d or scan_cached(lid)
     if d and not d.get("schedule") and lot_state(d.get("status")):
         return {"status": d["status"], "closed": lot_state(d["status"]), "requests": d.get("requests")}   # торги прошли
     if not d or not d.get("schedule"):
@@ -2392,6 +2436,8 @@ def fav_lots(favs_path, out_path):
     """График, заявки, название и фото по лотам из «Моих лотов» (ветка state: torgi_fav/favs.json).
     Нужно прежде всего для МЭТС: она не открывается с серверов GitHub. ЦДТ и ТоргГрупп бот
     может загрузить и сам. Фото скачиваются, пока бот не отметил лот как photos_done."""
+    global TG_RETRY_PAUSE
+    TG_RETRY_PAUSE = 5          # долгие повторы уже были в основном сборе
     favs = json.loads(Path(favs_path).read_text()).get("lots", {}) if Path(favs_path).exists() else {}
     out = {}
     img_dir = Path(out_path).parent / "img"
