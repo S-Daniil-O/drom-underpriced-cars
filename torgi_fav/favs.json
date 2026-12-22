@@ -5127,13 +5127,13 @@
     }
    ],
    "vc_lease": [],
-   "req_at": 1797981199.7158413,
+   "req_at": 1797981699.8266196,
    "ap_done": "2026-12-18",
    "mileage": 91588,
    "ip_numbers": [],
    "restr": false,
    "ap_ok": true,
-   "st_at": 1797981199.7158284
+   "st_at": 1797981699.8266046
   },
   "cdt-394567": {
    "n": 63,
@@ -6433,11 +6433,11 @@
     }
    ],
    "vc_lease": [],
-   "req_at": 1797981201.68831,
+   "req_at": 1797981539.7457788,
    "ended": false,
    "reopen_tries": 1,
    "req_done": 1,
-   "st_at": 1797981201.6882975
+   "st_at": 1797981539.7457585
   },
   "mets-246354-1": {
    "n": 74,
@@ -8127,8 +8127,8 @@
     }
    ],
    "vc_lease": [],
-   "req_at": 1797981234.2808254,
-   "st_at": 1797981234.2808113
+   "req_at": 1797981571.4354408,
+   "st_at": 1797981571.435422
   },
   "cdt-397261": {
    "n": 88,
@@ -8777,8 +8777,8 @@
     }
    ],
    "vc_lease": [],
-   "req_at": 1797981236.2887871,
-   "st_at": 1797981236.2887745
+   "req_at": 1797981573.227284,
+   "st_at": 1797981573.2272694
   },
   "mets-248578-1": {
    "n": 93,
@@ -9779,8 +9779,8 @@
    ],
    "vc_lease": [],
    "plate": "М619НО797",
-   "req_at": 1797981238.2524838,
-   "st_at": 1797981238.252472
+   "req_at": 1797981575.024001,
+   "st_at": 1797981575.0239873
   },
   "mets-248747-1": {
    "n": 100,
@@ -11838,166 +11838,6 @@
    "closed_status": "Завершен",
    "closed": true
   },
-  "scan-17677": {
-   "n": 119,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/17677/",
-   "name": "Volkswagen Touareg, 2010",
-   "vin": "XW8ZZZ7PZBG002501",
-   "target": 700000,
-   "card": 3772,
-   "added": "2026-12-14T17:05",
-   "end": "2026-12-25T10:00",
-   "sent": {
-    "period:13.12.2026 10:00": 1,
-    "period:19.12.2026 10:00": 1
-   },
-   "btn": 7,
-   "head": 3773,
-   "msgs": [
-    3775,
-    3831,
-    3851,
-    3852,
-    3853,
-    3880,
-    3881,
-    3882,
-    3944,
-    3945
-   ],
-   "topic": 3771,
-   "title": "Volkswagen Touareg, 2010 · мин 700 т.р. · до 25.12 · №119",
-   "tried": true,
-   "ap_done": "2026-12-14",
-   "mileage": 152939,
-   "ip_numbers": [],
-   "restr": true,
-   "ap_ok": true,
-   "files_done": true,
-   "trade": "20626",
-   "sched": [
-    [
-     "20.10.2026 10:00",
-     "26.10.2026 10:00",
-     1000000.0,
-     null
-    ],
-    [
-     "26.10.2026 10:00",
-     "01.11.2026 10:00",
-     970000.0,
-     null
-    ],
-    [
-     "01.11.2026 10:00",
-     "07.11.2026 10:00",
-     940000.0,
-     null
-    ],
-    [
-     "07.11.2026 10:00",
-     "13.11.2026 10:00",
-     910000.0,
-     null
-    ],
-    [
-     "13.11.2026 10:00",
-     "19.11.2026 10:00",
-     880000.0,
-     null
-    ],
-    [
-     "19.11.2026 10:00",
-     "25.11.2026 10:00",
-     850000.0,
-     null
-    ],
-    [
-     "25.11.2026 10:00",
-     "01.12.2026 10:00",
-     820000.0,
-     null
-    ],
-    [
-     "01.12.2026 10:00",
-     "07.12.2026 10:00",
-     790000.0,
-     null
-    ],
-    [
-     "07.12.2026 10:00",
-     "13.12.2026 10:00",
-     760000.0,
-     null
-    ],
-    [
-     "13.12.2026 10:00",
-     "19.12.2026 10:00",
-     730000.0,
-     null
-    ],
-    [
-     "19.12.2026 10:00",
-     "25.12.2026 10:00",
-     700000.0,
-     null
-    ]
-   ],
-   "min_price": 700000.0,
-   "sched_msg": 3852,
-   "sched_text": "📊 <b>График снижения цены — лот №119</b>\nVolkswagen Touareg, 2010\n\n<pre>✔️ 20.10–26.10   1 000 000 ₽\n✔️ 26.10–01.11     970 000 ₽\n✔️ 01.11–07.11     940 000 ₽\n✔️ 07.11–13.11     910 000 ₽\n✔️ 13.11–19.11     880 000 ₽\n✔️ 19.11–25.11     850 000 ₽\n✔️ 25.11–01.12     820 000 ₽\n✔️ 01.12–07.12     790 000 ₽\n✔️ 07.12–13.12     760 000 ₽\n✔️ 13.12–19.12     730 000 ₽\n▶️ 19.12–25.12     700 000 ₽</pre>\n🛣 Пробег: 152 939 км\nСейчас: <b>700 000 ₽</b> до 25.12.2026 10:00\nМинимальная: <b>700 000 ₽</b>, приём заявок до 25.12.2026 10:00\n🎯 Ваша цена 700 000 ₽: с 19.12.2026",
-   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 700 000 ₽ · с 19.12\", \"callback_data\": \"tgt:119:700000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:119:0\"}]]}",
-   "market_msg": 3880,
-   "market_text": "📈 <b>Рыночная цена — лот №119</b>\n\nДром: ~1 625 000 ₽ (медиана 40 объявл.)\nАвто.ру: нет данных\n\n<b>Среднерыночная: ~1 625 000 ₽</b>\nЦена сейчас 700 000 ₽: ниже рынка на 57%\nМинимальная 700 000 ₽: ниже рынка на 57%\n\nРынок — объявления той же модели и года по всей России, состояние машины не учитывается.",
-   "fresh_msg": 3881,
-   "fresh_text": "🆚 <b>Сравнение с FRESH — лот №119</b>\n\nVolkswagen Touareg, 2009–2011: 4 шт., медиана ~1 799 000 ₽ (от 1 366 400 ₽ до 2 094 000 ₽)\n• <a href=\"https://freshauto.ru/cars/volkswagen-touareg-1362350/\">1 619 000 ₽</a> — Volkswagen Touareg 2010, 208 тыс. км, 2.5d AT (174 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/volkswagen-touareg-1318691/\">1 979 000 ₽</a> — Volkswagen Touareg 2011, 395 тыс. км, 4.1d AT (340 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/volkswagen-touareg-1354582/\">2 094 000 ₽</a> — Volkswagen Touareg 2011, 163 тыс. км, 3.0d AT (245 л.с.) 4WD\n\nЦена лота сейчас 700 000 ₽: дешевле FRESH на 1 099 000 ₽ (61%)\nМинимальная по графику 700 000 ₽: дешевле FRESH на 1 099 000 ₽ (61%)\n\n<a href=\"https://freshauto.ru/cars/used/volkswagen/touareg/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
-   "vc_bids": [
-    {
-     "start": "2026-05-25",
-     "finish": "2026-05-25",
-     "number": "960000329985",
-     "type": "Открытый аукцион",
-     "status": "Торги не состоялись",
-     "failed": false,
-     "place": "Российский аукционный дом",
-     "url": "https://fedresurs.ru/biddings/e68b0437-38fb-4333-86c9-756776b5228a"
-    },
-    {
-     "start": "2026-07-03",
-     "finish": "2026-07-03",
-     "number": "960000331765",
-     "type": "Открытый аукцион",
-     "status": "Торги не состоялись",
-     "failed": false,
-     "place": "Российский аукционный дом",
-     "url": "https://fedresurs.ru/biddings/8b56d534-0de3-4892-8d2c-097e4b219dad"
-    },
-    {
-     "start": "2026-07-07",
-     "finish": "2026-09-22",
-     "number": "960000333313",
-     "type": "Публичное предложение",
-     "status": "Завершенные",
-     "failed": false,
-     "place": "Российский аукционный дом",
-     "url": "https://fedresurs.ru/biddings/ad7daae4-802d-42bd-bece-c38cace74e78"
-    },
-    {
-     "start": "2026-10-20",
-     "finish": "2026-12-25",
-     "number": "20626",
-     "type": "Публичное предложение",
-     "status": "Открыт прием заявок",
-     "failed": false,
-     "place": "\"ТоргГрупп\"",
-     "url": "https://fedresurs.ru/biddings/8b3c2805-d2a7-4849-b8d5-43250e32f0c9"
-    }
-   ],
-   "vc_lease": [],
-   "vc_msg": 3882,
-   "vc_text": "🔎 <b>Проверка по VIN — лот №119</b>\n<code>XW8ZZZ7PZBG002501</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 4 (раньше выставлялась 3 раза)\n   • 25.05.2026–25.05.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/e68b0437-38fb-4333-86c9-756776b5228a\">960000329985</a>\n   • 03.07.2026–03.07.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/8b56d534-0de3-4892-8d2c-097e4b219dad\">960000331765</a>\n   • 07.07.2026–22.09.2026 публичное предложение, завершенные · <a href=\"https://fedresurs.ru/biddings/ad7daae4-802d-42bd-bece-c38cace74e78\">960000333313</a>\n   • 20.10.2026–25.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/8b3c2805-d2a7-4849-b8d5-43250e32f0c9\">20626</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
-   "hit_target": true
-  },
   "mets-252814-1": {
    "n": 120,
    "url": "https://m-ets.ru/252814-1",
@@ -12663,132 +12503,6 @@
    "photos_done": true,
    "st_at": 1797980756.2237918
   },
-  "scan-15549": {
-   "n": 126,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/15549/",
-   "name": "Ford Focus, 2012",
-   "vin": "X9FKXXEEBKCB59648",
-   "target": 522900,
-   "card": 4028,
-   "added": "2026-12-20T21:14",
-   "end": "2027-02-08T23:59",
-   "sent": {},
-   "btn": 7,
-   "head": 4029,
-   "msgs": [],
-   "topic": 4027,
-   "title": "Ford Focus, 2012 · до 08.02 · №126",
-   "tried": true,
-   "no_sched_days": 2
-  },
-  "scan-12772": {
-   "n": 127,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/12772/",
-   "name": "Skoda Octavia, 2014",
-   "vin": "XW8AD6NE5EH029264",
-   "target": 906300,
-   "card": 4031,
-   "added": "2026-12-20T22:45",
-   "end": "2027-01-18T23:59",
-   "sent": {},
-   "btn": 7,
-   "head": 4032,
-   "msgs": [],
-   "topic": 4030,
-   "title": "Skoda Octavia, 2014 · до 18.01 · №127",
-   "tried": true,
-   "no_sched_days": 2
-  },
-  "scan-9063": {
-   "n": 128,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/9063/",
-   "name": "Nissan Pathfinder, 2011",
-   "vin": "VSKJAWR51U0418835",
-   "target": 936000,
-   "card": 4034,
-   "added": "2026-12-20T22:51",
-   "end": "2027-02-13T23:59",
-   "sent": {},
-   "btn": 7,
-   "head": 4035,
-   "msgs": [],
-   "topic": 4033,
-   "title": "Nissan Pathfinder, 2011 · до 13.02 · №128",
-   "tried": true,
-   "no_sched_days": 2
-  },
-  "scan-6935": {
-   "n": 129,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/6935/",
-   "name": "Nissan Patrol, 2011",
-   "vin": "JN1TANY62U0016685",
-   "target": 1305000,
-   "card": 4037,
-   "added": "2026-12-20T22:52",
-   "end": "2027-03-31T23:59",
-   "sent": {},
-   "btn": 7,
-   "head": 4038,
-   "msgs": [],
-   "topic": 4036,
-   "title": "Nissan Patrol, 2011 · до 31.03 · №129",
-   "tried": true,
-   "no_sched_days": 2
-  },
-  "scan-21519": {
-   "n": 130,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/21519/",
-   "name": "Skoda Rapid, 2016",
-   "vin": "XW8AG1NH5GK113482",
-   "target": 540000,
-   "card": 4040,
-   "added": "2026-12-20T22:56",
-   "end": "2027-03-25T23:59",
-   "sent": {},
-   "btn": 7,
-   "head": 4041,
-   "msgs": [],
-   "topic": 4039,
-   "title": "Skoda Rapid, 2016 · до 25.03 · №130",
-   "tried": true,
-   "no_sched_days": 2
-  },
-  "scan-1875": {
-   "n": 131,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/1875/",
-   "name": "Volvo S60, 2011",
-   "vin": "YV1FS485BB2038161",
-   "target": 190000,
-   "card": 4043,
-   "added": "2026-12-20T23:02",
-   "end": "2026-12-25T09:00",
-   "sent": {},
-   "btn": 7,
-   "head": 4044,
-   "msgs": [],
-   "topic": 4042,
-   "title": "Volvo S60, 2011 · до 25.12 · №131",
-   "tried": true,
-   "no_sched_days": 2
-  },
-  "scan-27575": {
-   "n": 132,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/27575/",
-   "name": "Bmw 3-Series, 2011",
-   "vin": "X4XPG98460E712475",
-   "target": 521400,
-   "card": 4046,
-   "added": "2026-12-20T23:06",
-   "end": null,
-   "sent": {},
-   "btn": 7,
-   "head": 4047,
-   "msgs": [],
-   "topic": 4045,
-   "title": "Bmw 3-Series, 2011 · №132",
-   "tried": true,
-   "no_sched_days": 2
-  },
   "nis-507101-5": {
    "n": 133,
    "url": "https://nistp.ru/bankrot/trade_view.php?trade_nid=507101#lot5",
@@ -12847,7 +12561,7 @@
    "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 2 250 000 ₽ · с 26.12\", \"callback_data\": \"tgt:133:2250000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:133:0\"}]]}",
    "photos_done": true,
    "no_photos": true,
-   "st_at": 1797981176.741264
+   "st_at": 1797981596.4102461
   },
   "mets-253491-1": {
    "n": 134,
@@ -12902,41 +12616,6 @@
    "requests": 0,
    "req_max": 0,
    "req_at": 1797980756.2239223
-  },
-  "scan-33907": {
-   "n": 136,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/33907/",
-   "name": "Lada Granta, 2024",
-   "vin": "XTA219040S1144354",
-   "target": 480000,
-   "card": 4097,
-   "added": "2026-12-22T11:32",
-   "end": "2027-04-05T23:59",
-   "sent": {},
-   "btn": 7,
-   "head": 4098,
-   "msgs": [],
-   "topic": 4096,
-   "title": "Lada Granta, 2024 · до 05.04 · №136",
-   "tried": true,
-   "no_sched_days": 1
-  },
-  "scan-31322": {
-   "n": 137,
-   "url": "https://scanlot.ru/torgi/auto/car/lot/31322/",
-   "name": "Kia Sorento, 2006",
-   "vin": "KNEJC521865548112",
-   "target": 460000,
-   "card": 4101,
-   "added": "2026-12-22T11:35",
-   "end": "2027-03-26T23:59",
-   "sent": {},
-   "btn": 7,
-   "head": 4102,
-   "msgs": [],
-   "topic": 4100,
-   "title": "Kia Sorento, 2006 · до 26.03 · №137",
-   "tried": true
   },
   "cdt-404283": {
    "n": 138,
@@ -13019,8 +12698,8 @@
    "sched_text": "📊 <b>График снижения цены — лот №138</b>\nLada Vesta, 2021\n\n<pre>▶️ 22.12–27.12     900 000 ₽\n   27.12–01.01     810 000 ₽\n   01.01–06.01     720 000 ₽\n   06.01–11.01     630 000 ₽\n   11.01–16.01     540 000 ₽\n   16.01–21.01     450 000 ₽\n   21.01–26.01     360 000 ₽\n   26.01–31.01     270 000 ₽\n   31.01–05.02     180 000 ₽</pre>\nСейчас: <b>900 000 ₽</b> до 27.12.2026 10:00\nМинимальная: <b>180 000 ₽</b>, приём заявок до 05.02.2027 10:00\n🎯 Ваша цена 450 000 ₽: с 16.01.2027\n📭 Заявок нет",
    "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"🎯 900 000 ₽ · с 22.12\", \"callback_data\": \"tgt:138:900000\"}, {\"text\": \"🎯 810 000 ₽ · с 27.12\", \"callback_data\": \"tgt:138:810000\"}], [{\"text\": \"🎯 720 000 ₽ · с 01.01\", \"callback_data\": \"tgt:138:720000\"}, {\"text\": \"🎯 630 000 ₽ · с 06.01\", \"callback_data\": \"tgt:138:630000\"}], [{\"text\": \"🎯 540 000 ₽ · с 11.01\", \"callback_data\": \"tgt:138:540000\"}, {\"text\": \"✅ 450 000 ₽ · с 16.01\", \"callback_data\": \"tgt:138:450000\"}], [{\"text\": \"🎯 360 000 ₽ · с 21.01\", \"callback_data\": \"tgt:138:360000\"}, {\"text\": \"🎯 270 000 ₽ · с 26.01\", \"callback_data\": \"tgt:138:270000\"}], [{\"text\": \"🎯 180 000 ₽ · с 31.01\", \"callback_data\": \"tgt:138:180000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:138:0\"}]]}",
    "photos_done": true,
-   "req_at": 1797981182.2217534,
-   "st_at": 1797981182.22174
+   "req_at": 1797981598.3927956,
+   "st_at": 1797981598.3927512
   },
   "mets-253718-1": {
    "n": 139,
@@ -13065,6 +12744,355 @@
    "requests": 0,
    "req_max": 0,
    "req_at": 1797980756.2239373
+  },
+  "tg-20670": {
+   "n": 119,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/20670",
+   "name": "Volkswagen Touareg, 2010",
+   "vin": "XW8ZZZ7PZBG002501",
+   "target": 700000,
+   "card": 3772,
+   "added": "2026-12-14T17:05",
+   "end": "2026-12-25T10:00",
+   "sent": {
+    "period:13.12.2026 10:00": 1,
+    "period:19.12.2026 10:00": 1
+   },
+   "btn": 7,
+   "head": 3773,
+   "msgs": [
+    3775,
+    3831,
+    3851,
+    3852,
+    3853,
+    3880,
+    3881,
+    3882,
+    3944,
+    3945
+   ],
+   "topic": 3771,
+   "title": "Volkswagen Touareg, 2010 · мин 700 т.р. · до 25.12 · №119",
+   "tried": false,
+   "ap_done": "2026-12-14",
+   "mileage": 152939,
+   "ip_numbers": [],
+   "restr": true,
+   "ap_ok": true,
+   "files_done": true,
+   "trade": "20626",
+   "sched": [
+    [
+     "20.10.2026 10:00",
+     "26.10.2026 10:00",
+     1000000.0,
+     null
+    ],
+    [
+     "26.10.2026 10:00",
+     "01.11.2026 10:00",
+     970000.0,
+     null
+    ],
+    [
+     "01.11.2026 10:00",
+     "07.11.2026 10:00",
+     940000.0,
+     null
+    ],
+    [
+     "07.11.2026 10:00",
+     "13.11.2026 10:00",
+     910000.0,
+     null
+    ],
+    [
+     "13.11.2026 10:00",
+     "19.11.2026 10:00",
+     880000.0,
+     null
+    ],
+    [
+     "19.11.2026 10:00",
+     "25.11.2026 10:00",
+     850000.0,
+     null
+    ],
+    [
+     "25.11.2026 10:00",
+     "01.12.2026 10:00",
+     820000.0,
+     null
+    ],
+    [
+     "01.12.2026 10:00",
+     "07.12.2026 10:00",
+     790000.0,
+     null
+    ],
+    [
+     "07.12.2026 10:00",
+     "13.12.2026 10:00",
+     760000.0,
+     null
+    ],
+    [
+     "13.12.2026 10:00",
+     "19.12.2026 10:00",
+     730000.0,
+     null
+    ],
+    [
+     "19.12.2026 10:00",
+     "25.12.2026 10:00",
+     700000.0,
+     null
+    ]
+   ],
+   "min_price": 700000.0,
+   "sched_msg": 3852,
+   "sched_text": "📊 <b>График снижения цены — лот №119</b>\nVolkswagen Touareg, 2010\n\n<pre>✔️ 20.10–26.10   1 000 000 ₽\n✔️ 26.10–01.11     970 000 ₽\n✔️ 01.11–07.11     940 000 ₽\n✔️ 07.11–13.11     910 000 ₽\n✔️ 13.11–19.11     880 000 ₽\n✔️ 19.11–25.11     850 000 ₽\n✔️ 25.11–01.12     820 000 ₽\n✔️ 01.12–07.12     790 000 ₽\n✔️ 07.12–13.12     760 000 ₽\n✔️ 13.12–19.12     730 000 ₽\n▶️ 19.12–25.12     700 000 ₽</pre>\n🛣 Пробег: 152 939 км\nСейчас: <b>700 000 ₽</b> до 25.12.2026 10:00\nМинимальная: <b>700 000 ₽</b>, приём заявок до 25.12.2026 10:00\n🎯 Ваша цена 700 000 ₽: с 19.12.2026",
+   "sched_kb": "{\"inline_keyboard\": [[{\"text\": \"✅ 700 000 ₽ · с 19.12\", \"callback_data\": \"tgt:119:700000\"}], [{\"text\": \"✖️ Сбросить мою цену\", \"callback_data\": \"tgt:119:0\"}]]}",
+   "market_msg": 3880,
+   "market_text": "📈 <b>Рыночная цена — лот №119</b>\n\nДром: ~1 625 000 ₽ (медиана 40 объявл.)\nАвто.ру: нет данных\n\n<b>Среднерыночная: ~1 625 000 ₽</b>\nЦена сейчас 700 000 ₽: ниже рынка на 57%\nМинимальная 700 000 ₽: ниже рынка на 57%\n\nРынок — объявления той же модели и года по всей России, состояние машины не учитывается.",
+   "fresh_msg": 3881,
+   "fresh_text": "🆚 <b>Сравнение с FRESH — лот №119</b>\n\nVolkswagen Touareg, 2009–2011: 4 шт., медиана ~1 799 000 ₽ (от 1 366 400 ₽ до 2 094 000 ₽)\n• <a href=\"https://freshauto.ru/cars/volkswagen-touareg-1362350/\">1 619 000 ₽</a> — Volkswagen Touareg 2010, 208 тыс. км, 2.5d AT (174 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/volkswagen-touareg-1318691/\">1 979 000 ₽</a> — Volkswagen Touareg 2011, 395 тыс. км, 4.1d AT (340 л.с.) 4WD\n• <a href=\"https://freshauto.ru/cars/volkswagen-touareg-1354582/\">2 094 000 ₽</a> — Volkswagen Touareg 2011, 163 тыс. км, 3.0d AT (245 л.с.) 4WD\n\nЦена лота сейчас 700 000 ₽: дешевле FRESH на 1 099 000 ₽ (61%)\nМинимальная по графику 700 000 ₽: дешевле FRESH на 1 099 000 ₽ (61%)\n\n<a href=\"https://freshauto.ru/cars/used/volkswagen/touareg/\">Все такие машины на FRESH</a>\nFRESH — дилер в Москве: машины проверены, с гарантией, поэтому цены обычно выше частных объявлений.",
+   "vc_bids": [
+    {
+     "start": "2026-05-25",
+     "finish": "2026-05-25",
+     "number": "960000329985",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "Российский аукционный дом",
+     "url": "https://fedresurs.ru/biddings/e68b0437-38fb-4333-86c9-756776b5228a"
+    },
+    {
+     "start": "2026-07-03",
+     "finish": "2026-07-03",
+     "number": "960000331765",
+     "type": "Открытый аукцион",
+     "status": "Торги не состоялись",
+     "failed": false,
+     "place": "Российский аукционный дом",
+     "url": "https://fedresurs.ru/biddings/8b56d534-0de3-4892-8d2c-097e4b219dad"
+    },
+    {
+     "start": "2026-07-07",
+     "finish": "2026-09-22",
+     "number": "960000333313",
+     "type": "Публичное предложение",
+     "status": "Завершенные",
+     "failed": false,
+     "place": "Российский аукционный дом",
+     "url": "https://fedresurs.ru/biddings/ad7daae4-802d-42bd-bece-c38cace74e78"
+    },
+    {
+     "start": "2026-10-20",
+     "finish": "2026-12-25",
+     "number": "20626",
+     "type": "Публичное предложение",
+     "status": "Открыт прием заявок",
+     "failed": false,
+     "place": "\"ТоргГрупп\"",
+     "url": "https://fedresurs.ru/biddings/8b3c2805-d2a7-4849-b8d5-43250e32f0c9"
+    }
+   ],
+   "vc_lease": [],
+   "vc_msg": 3882,
+   "vc_text": "🔎 <b>Проверка по VIN — лот №119</b>\n<code>XW8ZZZ7PZBG002501</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 4 (раньше выставлялась 3 раза)\n   • 25.05.2026–25.05.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/e68b0437-38fb-4333-86c9-756776b5228a\">960000329985</a>\n   • 03.07.2026–03.07.2026 открытый аукцион, торги не состоялись · <a href=\"https://fedresurs.ru/biddings/8b56d534-0de3-4892-8d2c-097e4b219dad\">960000331765</a>\n   • 07.07.2026–22.09.2026 публичное предложение, завершенные · <a href=\"https://fedresurs.ru/biddings/ad7daae4-802d-42bd-bece-c38cace74e78\">960000333313</a>\n   • 20.10.2026–25.12.2026 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/8b3c2805-d2a7-4849-b8d5-43250e32f0c9\">20626</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
+   "hit_target": true,
+   "scan": "17677",
+   "photos_done": false,
+   "no_photos": false
+  },
+  "mets-253333-1": {
+   "n": 126,
+   "url": "https://m-ets.ru/253333-1",
+   "name": "Ford Focus, 2012",
+   "vin": "X9FKXXEEBKCB59648",
+   "target": 522900,
+   "card": 4028,
+   "added": "2026-12-20T21:14",
+   "end": "2027-02-08T23:59",
+   "sent": {},
+   "btn": 7,
+   "head": 4029,
+   "msgs": [],
+   "topic": 4027,
+   "title": "Ford Focus, 2012 · до 08.02 · №126",
+   "tried": false,
+   "scan": "15549",
+   "photos_done": false,
+   "no_photos": false
+  },
+  "mets-252995-1": {
+   "n": 127,
+   "url": "https://m-ets.ru/252995-1",
+   "name": "Skoda Octavia, 2014",
+   "vin": "XW8AD6NE5EH029264",
+   "target": 906300,
+   "card": 4031,
+   "added": "2026-12-20T22:45",
+   "end": "2027-01-18T23:59",
+   "sent": {},
+   "btn": 7,
+   "head": 4032,
+   "msgs": [],
+   "topic": 4030,
+   "title": "Skoda Octavia, 2014 · до 18.01 · №127",
+   "tried": false,
+   "scan": "12772",
+   "photos_done": false,
+   "no_photos": false
+  },
+  "apro-10533": {
+   "n": 128,
+   "url": "https://au-pro.ru/TradeLot/View/10533",
+   "name": "Nissan Pathfinder, 2011",
+   "vin": "VSKJAWR51U0418835",
+   "target": 936000,
+   "card": 4034,
+   "added": "2026-12-20T22:51",
+   "end": "2027-02-13T23:59",
+   "sent": {},
+   "btn": 7,
+   "head": 4035,
+   "msgs": [],
+   "topic": 4033,
+   "title": "Nissan Pathfinder, 2011 · до 13.02 · №128",
+   "tried": false,
+   "scan": "9063",
+   "photos_done": false,
+   "no_photos": false,
+   "st_at": 1797981615.452922
+  },
+  "tg-25524": {
+   "n": 129,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/25524",
+   "name": "Nissan Patrol, 2011",
+   "vin": "JN1TANY62U0016685",
+   "target": 1305000,
+   "card": 4037,
+   "added": "2026-12-20T22:52",
+   "end": "2027-03-31T23:59",
+   "sent": {},
+   "btn": 7,
+   "head": 4038,
+   "msgs": [],
+   "topic": 4036,
+   "title": "Nissan Patrol, 2011 · до 31.03 · №129",
+   "tried": false,
+   "scan": "6935",
+   "photos_done": false,
+   "no_photos": false
+  },
+  "tg-25152": {
+   "n": 130,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/25152",
+   "name": "Skoda Rapid, 2016",
+   "vin": "XW8AG1NH5GK113482",
+   "target": 540000,
+   "card": 4040,
+   "added": "2026-12-20T22:56",
+   "end": "2027-03-25T23:59",
+   "sent": {},
+   "btn": 7,
+   "head": 4041,
+   "msgs": [],
+   "topic": 4039,
+   "title": "Skoda Rapid, 2016 · до 25.03 · №130",
+   "tried": false,
+   "scan": "21519",
+   "photos_done": false,
+   "no_photos": false
+  },
+  "tg-18339": {
+   "n": 131,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/18339",
+   "name": "Volvo S60, 2011",
+   "vin": "YV1FS485BB2038161",
+   "target": 190000,
+   "card": 4043,
+   "added": "2026-12-20T23:02",
+   "end": "2026-12-25T09:00",
+   "sent": {},
+   "btn": 7,
+   "head": 4044,
+   "msgs": [],
+   "topic": 4042,
+   "title": "Volvo S60, 2011 · до 25.12 · №131",
+   "tried": false,
+   "scan": "1875",
+   "photos_done": false,
+   "no_photos": false
+  },
+  "ug-78843": {
+   "n": 132,
+   "url": "https://torgibankrot.ru/public/public-offers/lots/view/78843/",
+   "name": "Bmw 3-Series, 2011",
+   "vin": "X4XPG98460E712475",
+   "target": 521400,
+   "card": 4046,
+   "added": "2026-12-20T23:06",
+   "end": null,
+   "sent": {},
+   "btn": 7,
+   "head": 4047,
+   "msgs": [],
+   "topic": 4045,
+   "title": "Bmw 3-Series, 2011 · №132",
+   "tried": false,
+   "scan": "27575",
+   "photos_done": false,
+   "no_photos": false,
+   "st_at": 1797981663.0503542
+  },
+  "tg-25889": {
+   "n": 136,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/25889",
+   "name": "Lada Granta, 2024",
+   "vin": "XTA219040S1144354",
+   "target": 480000,
+   "card": 4097,
+   "added": "2026-12-22T11:32",
+   "end": "2027-04-05T23:59",
+   "sent": {},
+   "btn": 7,
+   "head": 4098,
+   "msgs": [],
+   "topic": 4096,
+   "title": "Lada Granta, 2024 · до 05.04 · №136",
+   "tried": false,
+   "scan": "33907",
+   "photos_done": false,
+   "no_photos": false
+  },
+  "tg-25141": {
+   "n": 137,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/25141",
+   "name": "Kia Sorento, 2006",
+   "vin": "KNEJC521865548112",
+   "target": 460000,
+   "card": 4101,
+   "added": "2026-12-22T11:35",
+   "end": "2027-03-26T23:59",
+   "sent": {},
+   "btn": 7,
+   "head": 4102,
+   "msgs": [],
+   "topic": 4100,
+   "title": "Kia Sorento, 2006 · до 26.03 · №137",
+   "tried": false,
+   "scan": "31322",
+   "photos_done": false,
+   "no_photos": false,
+   "st_at": 1797981683.154746,
+   "requests": 0,
+   "req_max": 0,
+   "req_at": 1797981683.1547592
   }
  },
  "offset": 177675714,
@@ -13085,7 +13113,7 @@
   "-1004451259528": "торги"
  },
  "audit_day": "2026-12-22",
- "req_cursor": 84602,
+ "req_cursor": 84622,
  "ap_day": {
   "date": "2026-12-18",
   "n": 4
