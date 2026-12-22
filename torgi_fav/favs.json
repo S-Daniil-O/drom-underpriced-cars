@@ -10932,7 +10932,8 @@
    "req_price": 1210000.0,
    "ask_bought": 4003,
    "ended": true,
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "tg-23938": {
    "n": 112,
@@ -12994,7 +12995,7 @@
    "tried": true
   }
  },
- "offset": 177675688,
+ "offset": 177675689,
  "seq": 139,
  "forum": -1004498088083,
  "owners": [
