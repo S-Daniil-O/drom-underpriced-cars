@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-22T17:10:26.502222+00:00"
+"seen_at": "2026-12-22T17:21:50.462480+00:00"
 },
 {
 "ad_id": "autoru_1161309390-097640e7",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-22T17:10:10.712280+00:00"
+"seen_at": "2026-12-22T17:21:30.450445+00:00"
 },
 {
 "ad_id": "autoru_1161290876-01870c8e",
@@ -46,37 +46,5 @@
 "seller_type": "PRIVATE",
 "city": "Россошь",
 "seen_at": "2026-12-22T16:36:57.795865+00:00"
-},
-{
-"ad_id": "autoru_1161317247-f18742f5",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Aveo",
-"year": 2004,
-"price": 260000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1161317247-f18742f5/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17709910/954d38d9c6d56156177689f50d92d983/1200x900n",
-"mileage_km": 190000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-22T11:21:52.393297+00:00"
-},
-{
-"ad_id": "autoru_1161317284-f9d25c5d",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2018,
-"price": 440000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161317284-f9d25c5d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18185687/8c014ed01f21e4253ae5305f0742dadb/1200x900n",
-"mileage_km": 326000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-22T11:10:42.311438+00:00"
 }
 ]
