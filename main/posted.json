@@ -6768,5 +6768,20 @@
     "mileage_km": 100000,
     "owners_display": "1",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/2155525/ab5a4fda28638c5394e3987e7d09cc1b/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/mitsubishi/pajero/304741747.html": {
+    "posted_at": "2026-12-22T09:39:57.442721+00:00",
+    "message_id": 482,
+    "deleted_at": null,
+    "brand": "Mitsubishi",
+    "model": "Pajero",
+    "year": 2007,
+    "price": 1200000,
+    "median_price": 1540499.9999999998,
+    "median_sample_size": 2055,
+    "price_rating": "хорошая цена",
+    "mileage_km": 262000,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/sAuTaVBtZrtE6x6lxSDTw7tTjIMTg7xe_E8fHJrrpi3kdSsu7NlnIpMM7J3f4bT8QMg7NLGElpFpwpYb/gen272wb.jpg"
   }
 }
