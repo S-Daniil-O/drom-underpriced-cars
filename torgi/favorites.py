@@ -1654,7 +1654,7 @@ def after_requests(st, v, now, status=None):
     log(f"лот №{v['n']}: период с заявками закончился — ждём решения площадки")
 
 
-def reopen_by_requests(st, now):
+def reopen_by_requests(st, now, deadline=float("inf")):
     """Раньше лот закрывался сам, как только заканчивался период с заявкой. Такие лоты, если они ещё
     продаются, вернуть в работу (МЭТС отсюда не открыть: вернуть сразу, а «завершено» увидит iMac)."""
     for lid, v in list(st.d["lots"].items()):
@@ -1662,6 +1662,8 @@ def reopen_by_requests(st, now):
         if not (v.get("ended") and v.get("req_period")) or v.get("closed_status") or v.get("removed") or v.get("bought") \
                 or not end or end <= now or v.get("reopen_tries", 0) >= 10:
             continue
+        if time.time() > deadline:             # не успели — продолжим в следующий раз
+            break
         v["reopen_tries"] = v.get("reopen_tries", 0) + 1
         st.dirty = True
         status = None
@@ -1765,8 +1767,10 @@ def lot_status(st, v, status, state, requests=None):
             sent["paused"] = status
             st.dirty = True
         return True
-    if sent.get("paused") and status and not tm.lot_state(status):   # приём заявок возобновился
-        sent.pop("paused")
+    if sent.pop("paused", None):           # приём заявок возобновился
+        st.dirty = True
+        if not status:                     # статуса на странице нет — утверждать, что приём идёт, не можем
+            return False
         forget_requests(v)
         cur = cur_period(v, now_msk())
         say(f"♻️ Лот №{v['n']}: приём заявок снова идёт — лот продолжает продаваться."
@@ -1777,8 +1781,8 @@ def lot_status(st, v, status, state, requests=None):
 
 def poll_requests(st):
     """Заявки и статус лотов — прямо с площадок (МЭТС закрыта для GitHub: раз в день с iMac)."""
-    reopen_by_requests(st, now_msk())
     deadline = time.time() + 180          # не дольше 3 минут, чтобы бот не переставал отвечать
+    reopen_by_requests(st, now_msk(), deadline)
     todo = [(k, v) for k, v in st.d["lots"].items()
             if not v.get("ended") and not v.get("removed") and not k.startswith("mets-")]
     start = st.d.get("req_cursor", 0) % max(len(todo), 1)
@@ -1803,10 +1807,12 @@ def poll_one(st, lid, v):
             v["st_at"] = time.time()           # статус прочитан сейчас — суточный с iMac уже не нужен
         if d and tm.lot_state(d.get("status")):
             lot_status(st, v, d["status"], tm.lot_state(d["status"]), d.get("requests"))
-        elif d and d.get("requests") is not None:
-            lot_status(st, v, d.get("status"), None)
-            note_requests(st, v, d["requests"], d.get("schedule"))
-            v["req_at"] = time.time()          # свежий счётчик прямо с площадки — важнее суточных данных iMac
+        elif d:
+            if d.get("status") or d.get("requests") is not None:   # НИС, Сканлот: счётчика нет, но паузу снять надо
+                lot_status(st, v, d.get("status"), None)
+            if d.get("requests") is not None:
+                note_requests(st, v, d["requests"], d.get("schedule"))
+                v["req_at"] = time.time()      # свежий счётчик прямо с площадки — важнее суточных данных iMac
         after_requests(st, v, now_msk(), (d or {}).get("status"))
     except Exception as e:  # noqa: BLE001 — сбой площадки или одного лота не должен ронять бота
         log(f"заявки {lid}: {type(e).__name__}")
