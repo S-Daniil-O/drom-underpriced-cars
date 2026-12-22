@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161290876-01870c8e",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Aveo",
-"year": 2007,
-"price": 410000,
-"market_price": 162000,
-"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1161290876-01870c8e/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/17699839/7e4aab7cb80e08865247e7f87b588a62/1200x900n",
-"mileage_km": 216000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-22T16:36:57.795865+00:00"
-},
-{
 "ad_id": "autoru_1161291124-5cf33441",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -29,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Лиски",
-"seen_at": "2026-12-22T16:36:57.795830+00:00"
+"seen_at": "2026-12-22T16:48:04.281640+00:00"
 },
 {
 "ad_id": "autoru_1161309390-097640e7",
@@ -45,7 +29,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-22T16:36:42.719645+00:00"
+"seen_at": "2026-12-22T16:47:51.280476+00:00"
+},
+{
+"ad_id": "autoru_1161290876-01870c8e",
+"source": "autoru",
+"brand": "Chevrolet",
+"model": "Aveo",
+"year": 2007,
+"price": 410000,
+"market_price": 162000,
+"url": "https://auto.ru/cars/used/sale/chevrolet/aveo/1161290876-01870c8e/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/17699839/7e4aab7cb80e08865247e7f87b588a62/1200x900n",
+"mileage_km": 216000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-22T16:36:57.795865+00:00"
 },
 {
 "ad_id": "autoru_1161317247-f18742f5",
@@ -94,21 +94,5 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-22T10:48:26.609507+00:00"
-},
-{
-"ad_id": "autoru_1161316912-35670103",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2018,
-"price": 440000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161316912-35670103/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19298886/222952ffab606c78143a4781f40ce0ae/1200x900n",
-"mileage_km": 326000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-22T10:48:12.686990+00:00"
 }
 ]
