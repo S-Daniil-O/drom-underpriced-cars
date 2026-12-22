@@ -70,9 +70,11 @@ END_WATCH_MIN = 20       # последние 20 минут любого пер�
 LOT_URL = re.compile(r"https?://(?:www\.)?(?:torgi\.cdtrf\.ru/trades/([0-9]+)|m-ets\.ru/([0-9]+-[0-9]+)|"
                      r"bankrot\.torggroup\.org/TradeLot/View/([0-9]+)|etp-profit\.ru/([a-z]{2,8})/([0-9]+)/lots/([0-9]+)|"
                      r"nistp\.ru/bankrot/trade_view\.php\?(?:[^#\s]*&)?trade_nid=([0-9]+)[^#\s]*(?:#lot([0-9]+))?|"
-                     r"scanlot\.ru/torgi/auto/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+/([0-9]+))")
+                     r"scanlot\.ru/torgi/auto/[A-Za-z0-9_-]+/[A-Za-z0-9_-]+/([0-9]+)|"
+                     r"torgi\.arbbitlot\.ru/public/public-offers/lots/view/([0-9]+)|"
+                     r"torgibankrot\.ru/public/public-offers/lots/view/([0-9]+))")
 # номер лота в «Моих лотах» (кнопки «⭐ В мои лоты» из поиска)
-FAV_KEY = re.compile(r"cdt-\d{1,12}|mets-\d{1,12}-\d{1,12}|tg-\d{1,12}|profit-[a-z]{2,8}-\d{1,12}-\d{1,12}|nis-\d{1,12}-\d{1,6}|scan-\d{1,12}")
+FAV_KEY = re.compile(r"cdt-\d{1,12}|mets-\d{1,12}-\d{1,12}|tg-\d{1,12}|profit-[a-z]{2,8}-\d{1,12}-\d{1,12}|nis-\d{1,12}-\d{1,6}|scan-\d{1,12}|arb-\d{1,12}|ug-\d{1,12}")
 
 
 FORUM = None   # id группы с темами (после /link): у каждого лота своя тема
@@ -268,6 +270,10 @@ def lot_id(url):
         return f"nis-{int(m.group(7))}-{int(m.group(8) or 1)}"
     if m.group(9):
         return f"scan-{int(m.group(9))}"
+    if m.group(10):
+        return f"arb-{int(m.group(10))}"
+    if m.group(11):
+        return f"ug-{int(m.group(11))}"
     return f"tg-{int(m.group(3))}"
 
 
@@ -838,6 +844,8 @@ def canonical_url(lid):
         return f"{tm.NIS_BASE}/trade_view.php?trade_nid={trade}#lot{lot}"
     if lid.startswith("scan-"):     # сайт сам перенаправит на адрес с маркой и моделью
         return f"{tm.SCAN_BASE}/torgi/auto/car/lot/{lid[5:]}/"
+    if tm.itender_url(lid):         # АрбБитЛот, Южная ЭТП
+        return tm.itender_url(lid)
     return f"https://bankrot.torggroup.org/TradeLot/View/{lid[3:]}"
 
 
@@ -911,7 +919,7 @@ def handle(st, msg, allowed):
         st.d["wants"].append({"id": st.d["want_seq"], "uid": user, "text": req, "q": q, "seen": []})
         st.dirty = True
         tg("sendMessage", chat_id=chat, text=f"🎯 Запрос №{st.d['want_seq']}: {wants.describe(q)}\n"
-                                              "Ищу на ЦДТ, МЭТС, НИС и площадках ScanLot (ТоргГрупп, Альфалот и др.). "
+                                              "Ищу на ЦДТ, МЭТС, НИС, Профите, АрбБитЛот, Южной ЭТП и площадках ScanLot (ТоргГрупп, Альфалот и др.). "
                                               "Битые и проблемные лоты пропускаю. Сейчас пришлю список одним сообщением и буду его дополнять "
                                               "после каждого сбора (раз в день): новые лоты — сверху с 🆕, закончившиеся убираю.")
         st.d["wants_now"] = True
@@ -979,7 +987,7 @@ def handle(st, msg, allowed):
             tg("sendMessage", chat_id=chat, text="Чтобы задать свою цену лоту: нажмите кнопку с ценой под графиком в теме лота, "
                "или напишите сумму прямо в теме лота, или здесь: /цена <номер лота> <сумма>.")
             return
-        tg("sendMessage", chat_id=chat, text="Не нашёл ссылку на лот (ЦДТ, МЭТС, ТоргГрупп, Профит, НИС, Сканлот). "
+        tg("sendMessage", chat_id=chat, text="Не нашёл ссылку на лот (ЦДТ, МЭТС, ТоргГрупп, Профит, НИС, Сканлот, АрбБитЛот, Южная ЭТП). "
            "Перешлите пост из канала или пришлите ссылку.")
         return
     lid = scan_to_etp(lid)

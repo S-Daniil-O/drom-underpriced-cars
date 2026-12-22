@@ -156,6 +156,7 @@ USE_CDT = True     # torgi.cdtrf.ru
 USE_METS = True    # m-ets.ru
 USE_TG = True      # bankrot.torggroup.org (ТоргГрупп)
 USE_PROFIT = True  # etp-profit.ru (Профит)
+USE_ITENDER = True  # АрбБитЛот и Южная ЭТП (площадки на движке iTender)
 # ======================================================================
 
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
@@ -262,7 +263,7 @@ def _nuxt_lot(page):
     return None
 
 
-LOT_CLOSED = re.compile(r"заверш|продан|отмен|не\s*состоял|состоял|подведен|аннулир|итог|"
+LOT_CLOSED = re.compile(r"заверш|окончен|продан|отмен|не\s*состоял|состоял|подведен|аннулир|итог|"
                         r"при[её]м заявок (?:окончен|завершен)|договор", re.I)
 LOT_PAUSED = re.compile(r"обработк|приостан|рассмотр|определени\w* участник", re.I)
 
@@ -719,6 +720,170 @@ def profit_detail(row, any_lot=False):
         "region": region, "region_name": region,
         "image": pics[0] if pics else None, "photos": pics, "files": [],
         "schedule": sched, "requests": None, "deposit_info": "",
+    }
+
+
+# ---------------------------------------------------------------- АрбБитЛот и Южная ЭТП (один движок — iTender)
+ITENDER = {"arb": ("АрбБитЛот", "https://torgi.arbbitlot.ru"), "ug": ("Южная ЭТП", "https://torgibankrot.ru")}
+ITENDER_STATUSES = ("Прием заявок", "Извещение опубликовано", "Прием заявок на интервале не активен")
+ITENDER_MAX_PAGES = 80
+ITENDER_LOT = re.compile(r'href=["\'](/public/public-offers/lots/view/(\d+)/)["\']')
+_itender_courts = {}
+
+
+def itender_url(lid):
+    """arb-47432 → https://torgi.arbbitlot.ru/public/public-offers/lots/view/47432/ (не наш номер — None)."""
+    m = re.fullmatch(r"([a-z]+)-(\d+)", lid or "")
+    return f"{ITENDER[m.group(1)][1]}/public/public-offers/lots/view/{m.group(2)}/" if m and m.group(1) in ITENDER else None
+
+
+def _itender_form(page):
+    """Поля формы страницы — движок листает и фильтрует отправкой всей формы."""
+    data = {}
+    for tag in re.findall(r"<input[^>]*>", page):
+        a = dict(re.findall(r'([\w-]+)="([^"]*)"', tag))
+        if a.get("name") and a.get("type", "text") in ("hidden", "text"):
+            data[html.unescape(a["name"])] = html.unescape(a.get("value", ""))
+    for name, opts in re.findall(r'<select[^>]*name="([^"]*)"[^>]*>(.*?)</select>', page, re.S):
+        m = re.search(r'<option[^>]*selected="[^"]*"[^>]*value="([^"]*)"', opts) or re.search(r'<option[^>]*value="([^"]*)"', opts)
+        data[html.unescape(name)] = html.unescape(m.group(1)) if m else ""
+    return data
+
+
+def itender_list(site):
+    """Живые публичные предложения площадки (по 20 на страницу, все виды имущества; машины — по названию)."""
+    src, base = ITENDER[site]
+    url = base + "/public/public-offers-all/"
+    s = requests.Session()
+    s.headers["User-Agent"] = SCAN_UA
+
+    def post(data):
+        time.sleep(1)
+        r = s.post(url, data=data, timeout=60)
+        r.raise_for_status()
+        return r.text
+    r = s.get(url, timeout=60)
+    r.raise_for_status()
+    start = r.text
+    sel = re.search(r'<select[^>]*name="([^"]*PurchaseStatusID[^"]*)"[^>]*>(.*?)</select>', start, re.S | re.I)
+    btn = re.search(r'<input type="submit" name="([^"]*SearchButton)" value="([^"]*)"', start)
+    if not sel or not btn:
+        raise requests.RequestException(f"{src}: на странице нет фильтра по статусу")
+    opts = {strip_html(n): v for v, n in re.findall(r'<option[^>]*value="([^"]*)"[^>]*>([^<]*)', sel.group(2))}
+    rows, seen = [], set()
+    for status in ITENDER_STATUSES:
+        if not opts.get(status):
+            continue
+        t = post({**_itender_form(start), html.unescape(sel.group(1)): opts[status], html.unescape(btn.group(1)): html.unescape(btn.group(2))})
+        for page in range(1, ITENDER_MAX_PAGES + 1):
+            new = 0
+            for tr in re.findall(r'<tr class="gridRow">.*?</tr>', t, re.S):
+                m = ITENDER_LOT.search(tr)
+                td = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S)
+                if not m or len(td) < 9 or m.group(2) in seen:
+                    continue
+                if strip_html(td[8]) != status:        # фильтр не сработал — не тащим весь архив площадки
+                    raise requests.RequestException(f"{src}: фильтр по статусу не применился")
+                seen.add(m.group(2))
+                new += 1
+                trade = re.search(r"/public/public-offers/view/(\d+)/", tr)
+                rows.append({"site": site, "lot_id": m.group(2), "trade": trade.group(1) if trade else None,
+                             "name": strip_html(td[3]), "status": status})
+            links = {strip_html(n): html.unescape(a) for a, n in
+                     re.findall(r"__doPostBack\(&#39;([^&]*PurchasesSearchResult[^&]*)&#39;[^>]*>([^<]*)</a>", t)}
+            nxt = links.get(str(page + 1)) or (links.get(">>") if page % 10 == 0 else None)
+            if not nxt or not new:
+                break
+            t = post({**_itender_form(t), "__EVENTTARGET": nxt, "__EVENTARGUMENT": ""})
+        else:
+            log(f"{src}: больше {ITENDER_MAX_PAGES} страниц «{status}» — остальные не прочитаны")
+    log(f"{src}: {len(rows)} лотов публичного предложения (все категории)")
+    return rows
+
+
+def itender_court(site, trade):
+    """Регион по арбитражному суду со страницы торгов (один запрос на торги)."""
+    if not trade:
+        return ""
+    if (site, trade) not in _itender_courts:
+        court = ""
+        try:
+            r = requests.get(f"{ITENDER[site][1]}/public/public-offers/view/{trade}/", headers={"User-Agent": SCAN_UA}, timeout=60)
+            m = re.search(r"Арбитражный суд\s+([А-ЯЁа-яё .\-–]{5,80})", strip_html(r.text)) if r.ok else None
+            court = m.group(1).strip() if m else ""
+        except requests.RequestException:
+            pass
+        court = re.sub(r"\b(?:города|г\.)\s*Москвы\b", "г. Москва", court)
+        court = re.sub(r"\b(?:города|г\.)\s*Санкт-Петербурга\b", "Санкт-Петербург", court)
+        court = re.split(r"\s+(?:ИНН|Номер|Дата|Должник|Сведения|Основание|Наименование|№)", court)[0]
+        _itender_courts[site, trade] = court + " (по суду)" if court else ""
+    return _itender_courts[site, trade]
+
+
+def itender_detail(row, any_lot=False):
+    """Карточка лота АрбБитЛот / Южной ЭТП: описание, график снижения, статус, число заявок."""
+    name = row.get("name") or ""
+    if not any_lot and not parse_car(name):
+        return None
+    src, base = ITENDER[row["site"]]
+    lid = f"{row['site']}-{row['lot_id']}"
+    url = itender_url(lid)
+    try:
+        r = requests.get(url, headers={"User-Agent": SCAN_UA}, timeout=60)
+        r.raise_for_status()
+    except requests.RequestException:
+        return None
+    body = re.sub(r"<script.*?</script>|<style.*?</style>", "", r.text, flags=re.S)
+    text = strip_html(body)
+    text = text[max(text.find("Информация о лоте №"), 0):]
+
+    def field(label, until):
+        m = re.search(re.escape(label) + r":?\s*(.*?)\s*(?:" + until + ")", text, re.S)
+        return m.group(1).strip() if m else ""
+    title = field("Наименование:", "Дата окончания последнего интервала|Статус:|Текущая цена|Начальная цена") or name
+    desc = field("Сведения об имуществе должника, его составе, характеристиках, описание, порядок ознакомления",
+                 "Классификатор ЕФРСБ|Интервалы снижения цены")
+    kind = field("Классификатор ЕФРСБ", "Интервалы снижения цены|Обеспечение заявки")
+    status = field("Статус:", "Текущая цена|Начальная цена|Дата") or row.get("status", "")
+    if not any_lot and not parse_car(title):
+        return None
+    sched = []
+    i = body.find("Интервалы снижения цены")
+    tbl = body[i:body.find("</table>", i)] if i >= 0 else ""
+    head, col = [], {}
+    for tr in re.findall(r"<tr[^>]*>(.*?)</tr>", tbl, re.S):
+        td = [strip_html(x) for x in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)]
+        if not head:
+            head = [x.lower() for x in td]
+            for key, words in (("a", "дата начала приема"), ("b", "дата окончания приема"), ("p", "цена на интервале"), ("d", "задаток")):
+                col[key] = next((n for n, x in enumerate(head) if x.startswith(words)), None)
+            if None in (col["a"], col["b"], col["p"]):
+                break
+            continue
+        if len(td) == len(head) and _dt(td[col["a"]]) and _dt(td[col["b"]]):
+            sched.append([td[col["a"]][:16], td[col["b"]][:16], to_float(td[col["p"]]),
+                          to_float(td[col["d"]]) if col["d"] is not None else None])
+    sched = [x for x in sched if x[2]]
+    req = re.search(r"Всего подано заявок на участие:\s*(\d+)", text)
+    requests_n = int(req.group(1)) if req else None
+    if not sched:
+        return {"status": status, "requests": requests_n} if any_lot and lot_state(status) else None
+    prices = [x[2] for x in sched]
+    trade = row.get("trade") or (re.search(r"/public/public-offers/view/(\d+)/", r.text) or [None, None])[1]
+    # адрес самой машины; просто «по адресу …» часто адрес управляющего — тогда регион по суду
+    addr = re.search(r"(?:мест\w*\s*(?:нахожден|хранен)\w*(?:\s+(?:имущества|лота|тс|автомобиля|транспортного средства))?(?:\s+по адресу)?|"
+                     r"(?:находится|расположен\w*|хранится)\s+по адресу)[:\s]+(.{5,90})", title + " " + desc, re.I)
+    place = re.split(r"\s*(?:,\s*(?:в период|по предвар|тел)|согл|по предвар|тел[.:е]|либо|ежеднев|в рабоч|в период|[;(])",
+                     addr.group(1), maxsplit=1)[0].strip(" ,.") if addr else ""
+    court = itender_court(row["site"], trade) if region_km({"region": place}) is None else ""
+    region = place if not court else court          # дальний регион (Сибирь и т.п.) остаётся — виден в «/хочу»
+    return {
+        "source": src, "id": lid, "url": url, "title": title[:600], "trade": trade,
+        "description": (title + ". " + desc)[:3000] if len(title) > 600 else desc[:3000],
+        "start_price": prices[0], "current_price": (hot_info({"schedule": sched}) or {}).get("current_price") or prices[0],
+        "min_price": min(prices), "end_date": sched[-1][1][:10], "status": status, "category": kind,
+        "region": region, "region_name": region, "image": None, "photos": [], "files": [],
+        "schedule": sched, "requests": requests_n, "deposit_info": "",
     }
 
 
@@ -1591,7 +1756,8 @@ CITY_STEMS = {"Воронежская": "воронеж", "Белгородск�
 
 
 PRICE_TAGS = [(100_000, "#до100тыс"), (300_000, "#до300тыс"), (500_000, "#до500тыс"), (1_000_000, "#до1млн")]
-SOURCE_TAGS = {"ЦДТ": "#ЦДТ", "МЭТС": "#МЭТС", "ТоргГрупп": "#ТоргГрупп", "НИС": "#НИС", "Сканлот": "#Сканлот", "Профит": "#Профит"}
+SOURCE_TAGS = {"ЦДТ": "#ЦДТ", "МЭТС": "#МЭТС", "ТоргГрупп": "#ТоргГрупп", "НИС": "#НИС", "Сканлот": "#Сканлот", "Профит": "#Профит",
+               "АрбБитЛот": "#АрбБитЛот", "Южная ЭТП": "#ЮжнаяЭТП"}
 
 
 def _is_moscow_city(d):
@@ -2133,6 +2299,8 @@ def fav_fetch(lid, v, img_dir, market=True, files=False):
             d = tg_via_scan(lid, v) or d
     elif lid.startswith("profit-"):
         d = profit_detail({"lot_id": lid.rsplit("-", 1)[-1], "path": profit_path(lid), "name": v.get("name", "")}, any_lot=True)
+    elif itender_url(lid):
+        d = itender_detail({"site": lid.split("-")[0], "lot_id": lid.split("-")[1], "name": v.get("name", "")}, any_lot=True)
     elif lid.startswith("nis-"):
         d = nis_fav_detail(lid)
     elif lid.startswith("scan-"):
@@ -2384,6 +2552,13 @@ def main():
                 pf = [x for x in ex.map(profit_detail, rows) if x]
             log(f"Профит: легковых с графиком снижения: {len(pf)}")
             lots += pf
+        if USE_ITENDER and not only_nis:
+            for site, (src, _) in ITENDER.items():
+                rows = with_retries(src, lambda site=site: itender_list(site)) or []
+                with ThreadPoolExecutor(2) as ex:
+                    it = [x for x in ex.map(itender_detail, rows) if x]
+                log(f"{src}: легковых с графиком снижения: {len(it)}")
+                lots += it
         # один лот — одна запись (списки площадок постраничные и могут повторять лоты)
         uniq = {}
         for lot in lots:

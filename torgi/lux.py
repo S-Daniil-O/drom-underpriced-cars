@@ -173,8 +173,16 @@ def from_profit():
     return [x for x in (tm.profit_detail(r) for r in rows) if x and price_of(x) >= LUX_MIN]
 
 
+def from_itender(site):
+    src = tm.ITENDER[site][0]
+    snap = snapshot("main", src)
+    if snap is not None:
+        return [x for x in snap if price_of(x) >= LUX_MIN]
+    return [x for x in (tm.itender_detail(r) for r in tm.itender_list(site)) if x and price_of(x) >= LUX_MIN]
+
+
 SOURCES = {"ЦДТ": from_cdt, "МЭТС": from_mets, "НИС": from_nis, "Сканлот": from_scan, "ТоргГрупп": from_tg,
-           "Профит": from_profit}
+           "Профит": from_profit, "АрбБитЛот": lambda: from_itender("arb"), "Южная ЭТП": lambda: from_itender("ug")}
 
 
 def collect(out):
@@ -207,7 +215,9 @@ def etp_id(url):
     """Номер лота у нас по ссылке на площадку: https://m-ets.ru/247028-10 → mets-247028-10."""
     for pat, pre in ((r"m-ets\.ru/(\d+-\d+)", "mets-"), (r"cdtrf\.ru/trades/(\d+)", "cdt-"),
                      (r"torggroup\.org/TradeLot/View/(\d+)", "tg-"),
-                     (r"etp-profit\.ru/([a-z]+/\d+)/lots/(\d+)", "profit-")):
+                     (r"etp-profit\.ru/([a-z]+/\d+)/lots/(\d+)", "profit-"),
+                     (r"torgi\.arbbitlot\.ru/public/public-offers/lots/view/(\d+)", "arb-"),
+                     (r"torgibankrot\.ru/public/public-offers/lots/view/(\d+)", "ug-")):
         m = re.search(pat, url or "")
         if m:
             return pre + "-".join(m.groups()).replace("/", "-")
