@@ -13057,7 +13057,80 @@
     "tg-24608",
     "tg-21219",
     "scan-7159"
-   ]
+   ],
+   "items": {
+    "cdt-379393": {
+     "end": "2026-12-23T10:00",
+     "source": "ЦДТ",
+     "vin": "WBA5V72030FJ64690",
+     "t": "Bmw 320D, 2020",
+     "b": "bmw",
+     "m": "320d",
+     "y": 2020,
+     "fuel": "diesel",
+     "p": 2880000.0,
+     "min": 2000000.0,
+     "url": "https://torgi.cdtrf.ru/trades/379393",
+     "reg": "Хабаровский край",
+     "notes": [
+      "объём не указан"
+     ]
+    },
+    "cdt-379389": {
+     "end": "2026-12-23T10:00",
+     "source": "ЦДТ",
+     "vin": "WBA5V72030FJ64690",
+     "t": "Bmw 320D, 2020",
+     "b": "bmw",
+     "m": "320d",
+     "y": 2020,
+     "fuel": "diesel",
+     "p": 2880000.0,
+     "min": 2000000.0,
+     "url": "https://torgi.cdtrf.ru/trades/379389",
+     "reg": "Хабаровский край",
+     "notes": [
+      "объём не указан"
+     ]
+    },
+    "mets-251047-1": {
+     "source": "МЭТС",
+     "vin": "WBAJC31000CD16301",
+     "t": "Bmw 5, 2019",
+     "b": "bmw",
+     "m": "5",
+     "y": 2019,
+     "hp": 190,
+     "gear": "auto",
+     "fuel": "diesel",
+     "p": 2427964.88,
+     "min": 1277877.0,
+     "url": "https://m-ets.ru/251047-1",
+     "notes": [
+      "объём не указан"
+     ]
+    },
+    "mets-251047-2": {
+     "source": "МЭТС",
+     "vin": "X4XJD19420WF67382",
+     "t": "Bmw 530D, 2019",
+     "b": "bmw",
+     "m": "530d_xdrive 530d",
+     "y": 2019,
+     "hp": 249,
+     "fuel": "diesel",
+     "p": 3781237.51,
+     "min": 1990125.0,
+     "url": "https://m-ets.ru/251047-2",
+     "notes": [
+      "объём не указан"
+     ]
+    }
+   },
+   "asof": "2026-12-22T14:33",
+   "page": 0,
+   "msg": 2874,
+   "shown": "71850a75795c7208b1cca41ebb20cb97c5564c2a"
   },
   {
    "id": 2,
@@ -13068,7 +13141,8 @@
     "year_min": 2008,
     "year_max": 2022,
     "fuel": "diesel",
-    "brand": "bmw"
+    "brand": "bmw",
+    "series": "3"
    },
    "seen": [
     "cdt-400479",
@@ -13133,7 +13207,45 @@
     "mets-252794-1",
     "scan-6646",
     "profit-otpp-24288-42613"
-   ]
+   ],
+   "items": {
+    "mets-249312-1": {
+     "source": "МЭТС",
+     "vin": "X4XPK1441AVK33307",
+     "t": "Bmw 3, 2010",
+     "b": "bmw",
+     "m": "3",
+     "y": 2010,
+     "hp": 218,
+     "gear": "auto",
+     "p": 1047600.0,
+     "min": 1015200.0,
+     "url": "https://m-ets.ru/249312-1",
+     "notes": [
+      "топливо не указано"
+     ]
+    },
+    "profit-otpp-23938-42149": {
+     "end": "2027-02-17T23:59",
+     "source": "Профит",
+     "vin": "WBA8C51020P842915",
+     "t": "Bmw 3, 2015",
+     "b": "bmw",
+     "m": "3",
+     "y": 2015,
+     "p": 1511460.0,
+     "min": 839700.0,
+     "url": "https://etp-profit.ru/otpp/23938/lots/42149",
+     "reg": "г. Москва (по суду)",
+     "notes": [
+      "топливо не указано"
+     ]
+    }
+   },
+   "asof": "2026-12-22T14:33",
+   "page": 0,
+   "msg": 2875,
+   "shown": "54f4fb8f1ae0e11a8a9324ef066a6e0663765c3e"
   },
   {
    "id": 3,
@@ -13142,8 +13254,7 @@
    "q": {
     "price_max": 2000000,
     "year_min": 2014,
-    "brand": "mercedes-benz",
-    "model": "benz"
+    "brand": "mercedes-benz"
    },
    "seen": [
     "cdt-402542",
@@ -13153,7 +13264,105 @@
     "mets-247247-1",
     "mets-244670-1",
     "nis-510818-1"
-   ]
+   ],
+   "items": {
+    "cdt-402542": {
+     "end": "2027-01-19T09:00",
+     "source": "ЦДТ",
+     "vin": "WDC2539491F146167",
+     "t": "Mercedes-Benz Glc, 2016",
+     "b": "mercedes-benz",
+     "m": "glc",
+     "y": 2016,
+     "p": 2220000.0,
+     "min": 1332000.0,
+     "url": "https://torgi.cdtrf.ru/trades/402542",
+     "reg": "Республика Татарстан (Татарстан)"
+    },
+    "cdt-395142": {
+     "end": "2027-01-12T00:00",
+     "source": "ЦДТ",
+     "vin": "WDC0J4KB6KF667331",
+     "t": "Mercedes-Benz Glcz00, 2019",
+     "b": "mercedes-benz",
+     "m": "glcz00",
+     "y": 2019,
+     "p": 3647794.5,
+     "min": 1823897.25,
+     "url": "https://torgi.cdtrf.ru/trades/395142",
+     "reg": "Хабаровский край"
+    },
+    "mets-252814-1": {
+     "source": "МЭТС",
+     "vin": "WDC1569461J154725",
+     "t": "Mercedes-Benz Gla Class, 2015",
+     "b": "mercedes-benz",
+     "m": "gla-class",
+     "y": 2015,
+     "hp": 211,
+     "p": 926100.0,
+     "min": 661500.0,
+     "url": "https://m-ets.ru/252814-1"
+    },
+    "mets-250352-1": {
+     "source": "МЭТС",
+     "vin": "WDD2050402R128754",
+     "t": "Mercedes-Benz C Klass, 2015",
+     "b": "mercedes-benz",
+     "m": "c-klass",
+     "y": 2015,
+     "hp": 156,
+     "p": 1546290.0,
+     "min": 859050.0,
+     "url": "https://m-ets.ru/250352-1"
+    },
+    "mets-247247-1": {
+     "source": "МЭТС",
+     "vin": "WDD1760421J337753",
+     "t": "Mercedes-Benz A Klass, 2014",
+     "b": "mercedes-benz",
+     "m": "a-klass",
+     "y": 2014,
+     "hp": 90,
+     "p": 551799.0,
+     "min": 543132.0,
+     "url": "https://m-ets.ru/247247-1"
+    },
+    "mets-244670-1": {
+     "source": "МЭТС",
+     "vin": "Z9M2130875L001102",
+     "t": "Mercedes-Benz E Klass, 2019",
+     "b": "mercedes-benz",
+     "m": "e-klass",
+     "y": 2019,
+     "vol": 2.0,
+     "hp": 197,
+     "gear": "auto",
+     "fuel": "petrol",
+     "p": 1728090.0,
+     "min": 1234350.0,
+     "url": "https://m-ets.ru/244670-1"
+    },
+    "nis-510818-1": {
+     "end": "2027-01-31T00:00",
+     "source": "НИС",
+     "vin": "WDC1569431J036776",
+     "t": "Mercedes-Benz Gla, 2014",
+     "b": "mercedes-benz",
+     "m": "gla",
+     "y": 2014,
+     "vol": 1.6,
+     "hp": 115,
+     "p": 1254600.0,
+     "min": 250920.0,
+     "url": "https://nistp.ru/bankrot/trade_view.php?trade_nid=510818#lot1",
+     "reg": "Город Москва"
+    }
+   },
+   "asof": "2026-12-22T14:33",
+   "page": 0,
+   "msg": 2876,
+   "shown": "f71d91eb19d215e0442d065deeae202da57b525a"
   }
  ],
  "want_seq": 3,
@@ -13162,5 +13371,6 @@
   "date": "2026-12-18",
   "n": 1
  },
- "fight_cursor": 5217
+ "fight_cursor": 5217,
+ "wants_warn": "Сканлот сейчас не отвечает: новые лоты ТоргГрупп, Альфалот и др. пока не добавляются"
 }
