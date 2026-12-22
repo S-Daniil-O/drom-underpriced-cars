@@ -12996,7 +12996,7 @@
    "tried": true
   }
  },
- "offset": 177675691,
+ "offset": 177675692,
  "seq": 139,
  "forum": -1004498088083,
  "owners": [
@@ -13127,13 +13127,26 @@
     "scan-6646",
     "profit-otpp-24288-42613"
    ]
+  },
+  {
+   "id": 3,
+   "uid": 1188456401,
+   "text": "Mercedes Benz до 2000000 от 2014 года",
+   "q": {
+    "price_max": 2000000,
+    "year_min": 2014,
+    "brand": "mercedes-benz",
+    "model": "benz"
+   },
+   "seen": []
   }
  ],
- "want_seq": 2,
+ "want_seq": 3,
  "ap_low": "2026-12-18",
  "avc_day": {
   "date": "2026-12-18",
   "n": 1
  },
- "fight_cursor": 5217
+ "fight_cursor": 5217,
+ "wants_now": true
 }
