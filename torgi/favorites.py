@@ -63,6 +63,7 @@ EDITORS = {u.strip().lstrip("@").lower() for u in os.environ.get("TORGI_FAV_EDIT
 API = f"https://api.telegram.org/bot{TOKEN}"
 WARN_HOURS = 24          # предупреждение за столько часов до окончания приёма заявок
 CHECK_EVERY_MIN = 30     # как часто проверять сроки
+REQ_WAIT_DAYS = 3        # столько ждём решения по заявке, если счётчик заявок площадка не обнуляет (ЦДТ)
 FIGHT_HOURS = 24         # последние сутки периода: заявки по лоту проверяются каждую минуту
 FIGHT_EVERY_SEC = 60
 FIGHT_MAX_LOTS = 30      # не больше стольких лотов в минутной проверке
@@ -1588,34 +1589,95 @@ def ask_bought(st, v, text):
     st.dirty = True
 
 
-def after_requests(st, v, now):
-    """Заявки поданы, а период сменился — победитель определён по цене прошлого периода, торги по лоту
-    закончены: отслеживать дальше незачем. Возвращает True, если лот закрыт."""
+def is_open(status):
+    """Площадка прямо пишет, что приём заявок идёт."""
+    return bool(isinstance(status, str) and not tm.lot_state(status)
+                and re.search(r"стадии\s+пр[иё][её]?ма\s+заявок|пр[иё][её]?м\s+заявок\s*$|ид[её]т\s+пр[иё][её]?м", status, re.I))
+
+
+def forget_requests(v):
+    """Заявки прошлого периода учтены: следующая заявка — новая, о ней снова придёт уведомление."""
+    for k in ("req_period", "req_period_end", "req_price", "req_wait"):
+        v.pop(k, None)
+    for k in [k for k in v.get("sent") or {} if k.startswith("req:")]:
+        del v["sent"][k]
+    v["req_done"] = v.get("requests") if isinstance(v.get("requests"), int) else 0
+
+
+def after_requests(st, v, now, status=None):
+    """Период с заявками закончился. Это ещё не продажа: заявку могут не допустить, и лот продаётся дальше.
+    Поэтому лот не закрываем — его закроет только статус площадки (lot_status), а здесь одно сообщение,
+    что ждём решения, и одно — если лот продолжает продаваться. status — только что прочитанный с площадки."""
     req = v.get("requests")
-    if v.get("ended") or not isinstance(req, int):
-        return False
-    if req <= 0:
+    if v.get("ended") or not isinstance(req, int) or (v.get("sent") or {}).get("paused"):
+        return
+    def say(t):
+        r = tg("sendMessage", text=t, **place(v))
+        if r.get("ok"):
+            v.setdefault("msgs", []).append(r["result"]["message_id"])
+        st.dirty = True
+    name = f"№{v['n']}" + (f" {v['name']}" if has_name(v) else "")
+    cur = cur_period(v, now)
+    wait = v.get("req_wait")
+    if wait and is_open(status):
+        since = parse_dt(wait["end"])
+        if req < wait["n"] or (since and now - since >= timedelta(days=REQ_WAIT_DAYS)):
+            newer = {k: v[k] for k in ("req_period", "req_period_end", "req_price") if k in v} if req > wait["n"] else {}
+            forget_requests(v)
+            if newer:                          # пока ждали, подали ещё заявку — за её периодом следим дальше
+                v.update(newer, req_done=wait["n"])
+            say(f"♻️ Лот {name} продолжает продаваться: после заявки по {money(wait['price'])} (период до {wait['end']}) "
+                "продажи нет, на площадке идёт приём заявок."
+                + (f"\nЦена сейчас {money(cur[2])} до {cur[1]}." if cur else "") + f"\nЗаявок на площадке: {req}.")
+            log(f"лот №{v['n']}: заявка не привела к продаже — отслеживаем дальше")
+            return
+    if req < (v.get("req_done") or 0):         # площадка обнулила счётчик (новый период)
+        v["req_done"] = req
+        st.dirty = True
+    if req <= (v.get("req_done") or 0):        # новых заявок нет
         if v.pop("req_period", None):          # заявки отозвали — ждём новых
             st.dirty = True
-        return False
-    cur = cur_period(v, now)
+        return
     if not cur:
-        return False
+        return
     if not v.get("req_period"):
         v.update(req_period=cur[0], req_period_end=cur[1], req_price=cur[2])
         st.dirty = True
-        return False
+        return
     if v["req_period"] == cur[0]:
-        return False
-    name = v["name"] if has_name(v) else ""
-    ask_bought(st, v, f"🏁 Лот №{v['n']} {name}: в периоде до {v.get('req_period_end')} по цене {money(v.get('req_price'))} "
-                      f"были заявки ({req}), период сменился — торги по лоту, скорее всего, закончились. "
-                      "Отслеживание остановлено.\n#завершено")
-    v["ended"] = True
-    st.dirty = True
-    log(f"лот №{v['n']}: период с заявками закончился — лот закрыт")
-    update_topic(st, v)
-    return True
+        return
+    n, end, price = req - (v.get("req_done") or 0), v.get("req_period_end"), v.get("req_price")
+    forget_requests(v)
+    v["req_wait"] = {"n": req, "end": end, "price": price}
+    say(f"⏳ Лот {name}: период до {end} по цене {money(price)} закончился с заявками ({n}). Жду решения площадки "
+        "и слежу дальше: если лот продан — закрою, если заявка не прошла — напишу.")
+    log(f"лот №{v['n']}: период с заявками закончился — ждём решения площадки")
+
+
+def reopen_by_requests(st, now):
+    """Раньше лот закрывался сам, как только заканчивался период с заявкой. Такие лоты, если они ещё
+    продаются, вернуть в работу (МЭТС отсюда не открыть: вернуть сразу, а «завершено» увидит iMac)."""
+    for lid, v in list(st.d["lots"].items()):
+        end = parse_dt(v["end"]) if v.get("end") else None
+        if not (v.get("ended") and v.get("req_period")) or v.get("closed_status") or v.get("removed") or v.get("bought") \
+                or not end or end <= now or v.get("reopen_tries", 0) >= 10:
+            continue
+        v["reopen_tries"] = v.get("reopen_tries", 0) + 1
+        st.dirty = True
+        status = None
+        if not lid.startswith("mets-"):
+            try:
+                status = (tm.fav_fetch(lid, {**v, "photos_done": True}, DIRECT_DIR, market=False) or {}).get("status")
+            except Exception as e:  # noqa: BLE001 — сбой площадки не должен ронять бота
+                log(f"возврат {lid}: {type(e).__name__}")
+            if tm.lot_state(status) == "closed":     # действительно продан — больше не проверяем
+                v["closed_status"] = status
+            if not is_open(status):
+                continue
+        forget_requests(v)
+        if lid.startswith("mets-"):            # МЭТС обнуляет счётчик в новом периоде; точное число пришлёт iMac
+            v.update(requests=None, req_max=0, req_done=0)
+        reopen(st, v, status)
 
 
 def note_requests(st, v, n, sched=None):
@@ -1703,13 +1765,19 @@ def lot_status(st, v, status, state, requests=None):
             sent["paused"] = status
             st.dirty = True
         return True
-    if sent.pop("paused", None):           # приём заявок возобновился
+    if sent.get("paused") and status and not tm.lot_state(status):   # приём заявок возобновился
+        sent.pop("paused")
+        forget_requests(v)
+        cur = cur_period(v, now_msk())
+        say(f"♻️ Лот №{v['n']}: приём заявок снова идёт — лот продолжает продаваться."
+            + (f"\nЦена сейчас {money(cur[2])} до {cur[1]}." if cur else ""))
         st.dirty = True
     return False
 
 
 def poll_requests(st):
     """Заявки и статус лотов — прямо с площадок (МЭТС закрыта для GitHub: раз в день с iMac)."""
+    reopen_by_requests(st, now_msk())
     deadline = time.time() + 180          # не дольше 3 минут, чтобы бот не переставал отвечать
     todo = [(k, v) for k, v in st.d["lots"].items()
             if not v.get("ended") and not v.get("removed") and not k.startswith("mets-")]
@@ -1731,13 +1799,15 @@ def poll_one(st, lid, v):
             d = tm.tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
         else:       # Профит, НИС, Сканлот: статус (завершён/приостановлен) и заявки, если площадка их показывает
             d = tm.fav_fetch(lid, {**v, "photos_done": True}, DIRECT_DIR, market=False)
+        if d and d.get("status"):
+            v["st_at"] = time.time()           # статус прочитан сейчас — суточный с iMac уже не нужен
         if d and tm.lot_state(d.get("status")):
             lot_status(st, v, d["status"], tm.lot_state(d["status"]), d.get("requests"))
         elif d and d.get("requests") is not None:
             lot_status(st, v, d.get("status"), None)
             note_requests(st, v, d["requests"], d.get("schedule"))
             v["req_at"] = time.time()          # свежий счётчик прямо с площадки — важнее суточных данных iMac
-        after_requests(st, v, now_msk())
+        after_requests(st, v, now_msk(), (d or {}).get("status"))
     except Exception as e:  # noqa: BLE001 — сбой площадки или одного лота не должен ронять бота
         log(f"заявки {lid}: {type(e).__name__}")
 
@@ -1764,6 +1834,8 @@ def mets_round(st, inbox):
                 or x["at"] <= v.get("mets_at", ""):
             continue
         v["mets_at"] = x["at"]
+        if x.get("status"):
+            v["st_at"] = time.time()
         st.dirty = True
         status, req = x.get("status"), x.get("requests")
         state = tm.lot_state(status) if isinstance(status, str) else None
@@ -1779,7 +1851,7 @@ def mets_round(st, inbox):
         if isinstance(req, int):
             note_requests(st, v, req, v.get("sched"))
             v["req_at"] = time.time()           # свежее суточных данных iMac
-        after_requests(st, v, now_msk())
+        after_requests(st, v, now_msk(), status)
 
 
 def fight_lots(st, now):
@@ -1921,12 +1993,13 @@ def reopen(st, v, status):
     v.pop("ask_bought", None)
     if FORUM and v.get("topic") and v.pop("closed", None):
         tg("reopenForumTopic", chat_id=FORUM, message_thread_id=v["topic"])
-    r = tg("sendMessage", text=f"♻️ Лот №{v['n']} снова отслеживается: статус «{old}» был ошибочным, "
+    why = f"статус «{old}» был ошибочным" if old else "заявка была, но торги не закончились"
+    r = tg("sendMessage", text=f"♻️ Лот №{v['n']} снова отслеживается: {why}, "
                                f"на площадке сейчас «{status or 'идёт приём заявок'}».", **place(v))
     if r.get("ok"):
         v.setdefault("msgs", []).append(r["result"]["message_id"])
     st.dirty = True
-    log(f"лот №{v['n']}: возвращён в работу (был закрыт по статусу «{old}»)")
+    log(f"лот №{v['n']}: возвращён в работу (был закрыт: {old or 'период с заявкой'})")
     update_topic(st, v)
 
 
@@ -1956,6 +2029,8 @@ def check(st, live, img_dir):
         if info.get("name") and not has_name(v):
             v["name"] = info["name"]
             st.dirty = True
+        if time.time() - (v.get("st_at") or 0) < 6 * 3600:   # статус только что прочитан с площадки — суточный устарел
+            info = {**info, "status": None, "closed": None}
         state = info.get("closed") or (tm.lot_state(info.get("status")) if info.get("status") else None)
         if state == "closed":           # торги прошли раньше конца графика (продано, отменены) — закрыть и молчать
             lot_status(st, v, info.get("status") or "завершены", "closed", info.get("requests"))
@@ -2005,8 +2080,7 @@ def check(st, live, img_dir):
             if info.get("requests") is not None and not quiet:
                 note_requests(st, v, info["requests"], sched)
             st.dirty = True
-            if after_requests(st, v, now):
-                continue
+            after_requests(st, v, now)
             update_schedule(st, v, sched, now, info.get("requests") if info.get("requests") is not None else v.get("requests"))
             if info.get("market"):
                 try:

@@ -218,7 +218,7 @@ def etp_id(url):
                      (r"etp-profit\.ru/([a-z]+/\d+)/lots/(\d+)", "profit-"),
                      (r"torgi\.arbbitlot\.ru/public/public-offers/lots/view/(\d+)", "arb-"),
                      (r"torgibankrot\.ru/public/public-offers/lots/view/(\d+)", "ug-")):
-        m = re.search(pat, url or "")
+        m = re.match(r"(?:https?://)?(?:[\w-]+\.)*" + pat, url or "")     # адрес сайта — только в начале ссылки
         if m:
             return pre + "-".join(m.groups()).replace("/", "-")
     m = re.search(r"nistp\.ru/.*trade_nid=(\d+)#lot(\d+)", url or "")
