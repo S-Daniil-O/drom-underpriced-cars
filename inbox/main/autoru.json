@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161294723-eaab7c8b",
-"source": "autoru",
-"brand": "SsangYong",
-"model": "Actyon Sports",
-"year": 2012,
-"price": 650000,
-"market_price": 891000,
-"url": "https://auto.ru/cars/used/sale/ssang_yong/actyon_sport/1161294723-eaab7c8b/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/83aa90f4f5dba872cd7d36cd9640bd71/1200x900n",
-"mileage_km": 140000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-23T17:03:49.992083+00:00"
-},
-{
 "ad_id": "autoru_1161306591-49967581",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -29,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:49.992052+00:00"
+"seen_at": "2026-12-23T17:15:03.272023+00:00"
 },
 {
 "ad_id": "autoru_1161310080-25988fc8",
@@ -45,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-23T17:03:49.992037+00:00"
+"seen_at": "2026-12-23T17:15:03.272007+00:00"
 },
 {
 "ad_id": "autoru_1160590322-36e317de",
@@ -61,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:49.992013+00:00"
+"seen_at": "2026-12-23T17:15:03.271982+00:00"
 },
 {
 "ad_id": "autoru_1161318043-dcb373e9",
@@ -77,23 +61,39 @@
 "owners_display": null,
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:49.991995+00:00"
+"seen_at": "2026-12-23T17:15:03.271961+00:00"
+},
+{
+"ad_id": "autoru_1161294723-eaab7c8b",
+"source": "autoru",
+"brand": "SsangYong",
+"model": "Actyon Sports",
+"year": 2012,
+"price": 650000,
+"market_price": 891000,
+"url": "https://auto.ru/cars/used/sale/ssang_yong/actyon_sport/1161294723-eaab7c8b/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/83aa90f4f5dba872cd7d36cd9640bd71/1200x900n",
+"mileage_km": 140000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-23T17:15:03.271946+00:00"
 },
 {
 "ad_id": "autoru_1161297353-57042559",
 "source": "autoru",
-"brand": "Renault",
-"model": "Megane",
+"brand": "Skoda",
+"model": "Octavia",
 "year": 2017,
 "price": 1490000,
 "market_price": 1495500,
-"url": "https://auto.ru/cars/used/sale/renault/megane/1161318067-f45a9579/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19847934/92c690f72b433c21f4ceeea2a56daece/1200x900n",
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161297353-57042559/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18090779/9d6c4e266e7f53f6b98b0427d19ee368/1200x900n",
 "mileage_km": 103000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:49.991984+00:00"
+"seen_at": "2026-12-23T17:15:03.271918+00:00"
 },
 {
 "ad_id": "autoru_1161299896-b041b08a",
@@ -109,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:49.991971+00:00"
+"seen_at": "2026-12-23T17:15:03.271902+00:00"
 },
 {
 "ad_id": "autoru_1161179225-05171360",
@@ -125,7 +125,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:49.991958+00:00"
+"seen_at": "2026-12-23T17:15:03.271886+00:00"
 },
 {
 "ad_id": "autoru_1161300221-c4b43b3d",
@@ -141,7 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:49.991945+00:00"
+"seen_at": "2026-12-23T17:15:03.271870+00:00"
 },
 {
 "ad_id": "autoru_1161301859-83d5ef44",
@@ -157,7 +157,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:49.991905+00:00"
+"seen_at": "2026-12-23T17:15:03.271829+00:00"
 },
 {
 "ad_id": "autoru_1161062252-8b0f56d7",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:30.898259+00:00"
+"seen_at": "2026-12-23T17:14:43.014359+00:00"
 },
 {
 "ad_id": "autoru_1160749524-ba7f469f",
@@ -189,7 +189,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:30.898240+00:00"
+"seen_at": "2026-12-23T17:14:43.014341+00:00"
 },
 {
 "ad_id": "autoru_1161334419-c4be7138",
@@ -205,7 +205,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-23T17:03:30.898213+00:00"
+"seen_at": "2026-12-23T17:14:43.014314+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -221,7 +221,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:30.898200+00:00"
+"seen_at": "2026-12-23T17:14:43.014300+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -237,7 +237,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:30.898190+00:00"
+"seen_at": "2026-12-23T17:14:43.014289+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -253,7 +253,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:30.898180+00:00"
+"seen_at": "2026-12-23T17:14:43.014279+00:00"
 },
 {
 "ad_id": "autoru_1161335575-1f54e9a7",
@@ -269,7 +269,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:30.898169+00:00"
+"seen_at": "2026-12-23T17:14:43.014267+00:00"
 },
 {
 "ad_id": "autoru_1161336475-ffc5a897",
@@ -285,7 +285,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:30.898154+00:00"
+"seen_at": "2026-12-23T17:14:43.014249+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -301,7 +301,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T17:03:30.898097+00:00"
+"seen_at": "2026-12-23T17:14:43.014186+00:00"
 },
 {
 "ad_id": "autoru_1161335819-920a900d",
