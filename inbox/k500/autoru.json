@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T11:11:39.844703+00:00"
+"seen_at": "2026-12-23T11:22:53.395716+00:00"
 },
 {
 "ad_id": "autoru_1161322943-40200b93",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T11:11:26.044213+00:00"
+"seen_at": "2026-12-23T11:22:38.101464+00:00"
 },
 {
 "ad_id": "autoru_1161330469-8ada8166",
@@ -45,7 +45,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Калач",
-"seen_at": "2026-12-23T11:11:26.044183+00:00"
+"seen_at": "2026-12-23T11:22:38.101425+00:00"
+},
+{
+"ad_id": "autoru_1161331530-0f6540b2",
+"source": "autoru",
+"brand": "Audi",
+"model": "A6",
+"year": 1998,
+"price": 400000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/audi/a6/1161331530-0f6540b2/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/1987375/3465b60a5e165cb163c2a308d0cc5991/1200x900n",
+"mileage_km": 400000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T11:22:38.101402+00:00"
 },
 {
 "ad_id": "autoru_1161331959-2142bf64",
@@ -61,6 +77,6 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T11:11:26.044148+00:00"
+"seen_at": "2026-12-23T11:22:38.101360+00:00"
 }
 ]
