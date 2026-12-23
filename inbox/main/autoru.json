@@ -1,5 +1,21 @@
 [
 {
+"ad_id": "autoru_1161294723-eaab7c8b",
+"source": "autoru",
+"brand": "SsangYong",
+"model": "Actyon Sports",
+"year": 2012,
+"price": 650000,
+"market_price": 891000,
+"url": "https://auto.ru/cars/used/sale/ssang_yong/actyon_sport/1161294723-eaab7c8b/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/83aa90f4f5dba872cd7d36cd9640bd71/1200x900n",
+"mileage_km": 140000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-23T12:30:50.609271+00:00"
+},
+{
 "ad_id": "autoru_1161297353-57042559",
 "source": "autoru",
 "brand": "Skoda",
@@ -13,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:19:22.869217+00:00"
+"seen_at": "2026-12-23T12:30:50.609247+00:00"
 },
 {
 "ad_id": "autoru_1161299896-b041b08a",
@@ -29,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:19:22.869203+00:00"
+"seen_at": "2026-12-23T12:30:50.609234+00:00"
 },
 {
 "ad_id": "autoru_1161179225-05171360",
@@ -45,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:19:22.869189+00:00"
+"seen_at": "2026-12-23T12:30:50.609221+00:00"
 },
 {
 "ad_id": "autoru_1161300221-c4b43b3d",
@@ -61,23 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:19:22.869177+00:00"
-},
-{
-"ad_id": "autoru_1161294723-eaab7c8b",
-"source": "autoru",
-"brand": "SsangYong",
-"model": "Actyon Sports",
-"year": 2012,
-"price": 650000,
-"market_price": 891000,
-"url": "https://auto.ru/cars/used/sale/ssang_yong/actyon_sport/1161294723-eaab7c8b/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/83aa90f4f5dba872cd7d36cd9640bd71/1200x900n",
-"mileage_km": 140000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-23T12:19:22.869157+00:00"
+"seen_at": "2026-12-23T12:30:50.609211+00:00"
 },
 {
 "ad_id": "autoru_1161301859-83d5ef44",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:19:22.869131+00:00"
+"seen_at": "2026-12-23T12:30:50.609196+00:00"
 },
 {
 "ad_id": "autoru_1161306591-49967581",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:19:22.869111+00:00"
+"seen_at": "2026-12-23T12:30:50.609179+00:00"
 },
 {
 "ad_id": "autoru_1161310080-25988fc8",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-23T12:19:22.869091+00:00"
+"seen_at": "2026-12-23T12:30:50.609161+00:00"
 },
 {
 "ad_id": "autoru_1160590322-36e317de",
@@ -141,7 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:19:22.869038+00:00"
+"seen_at": "2026-12-23T12:30:50.609115+00:00"
 },
 {
 "ad_id": "autoru_1161318043-dcb373e9",
@@ -157,7 +157,7 @@
 "owners_display": null,
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:18:58.835390+00:00"
+"seen_at": "2026-12-23T12:30:21.103851+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:18:58.835375+00:00"
+"seen_at": "2026-12-23T12:30:21.103830+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -189,7 +189,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:18:58.835359+00:00"
+"seen_at": "2026-12-23T12:30:21.103819+00:00"
+},
+{
+"ad_id": "autoru_1160847336-8715d84f",
+"source": "autoru",
+"brand": "Renault Samsung",
+"model": "XM3",
+"year": 2023,
+"price": 1458000,
+"market_price": 1851500,
+"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
+"mileage_km": 39000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T12:30:21.103805+00:00"
 },
 {
 "ad_id": "autoru_1161062252-8b0f56d7",
@@ -205,7 +221,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:18:58.835343+00:00"
+"seen_at": "2026-12-23T12:30:21.103749+00:00"
 },
 {
 "ad_id": "autoru_1160749524-ba7f469f",
@@ -270,22 +286,6 @@
 "seller_type": "PRIVATE",
 "city": "Воронеж",
 "seen_at": "2026-12-23T12:18:58.835258+00:00"
-},
-{
-"ad_id": "autoru_1160847336-8715d84f",
-"source": "autoru",
-"brand": "Renault Samsung",
-"model": "XM3",
-"year": 2023,
-"price": 1458000,
-"market_price": 1851500,
-"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
-"mileage_km": 39000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T12:18:58.835200+00:00"
 },
 {
 "ad_id": "autoru_1161329829-09a59a13",
