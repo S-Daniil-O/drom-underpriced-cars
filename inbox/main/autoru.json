@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-23T12:30:50.609271+00:00"
+"seen_at": "2026-12-23T12:42:20.705034+00:00"
 },
 {
 "ad_id": "autoru_1161297353-57042559",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:30:50.609247+00:00"
+"seen_at": "2026-12-23T12:42:20.705012+00:00"
 },
 {
 "ad_id": "autoru_1161299896-b041b08a",
@@ -45,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:30:50.609234+00:00"
+"seen_at": "2026-12-23T12:42:20.705000+00:00"
 },
 {
 "ad_id": "autoru_1161179225-05171360",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:30:50.609221+00:00"
+"seen_at": "2026-12-23T12:42:20.704987+00:00"
 },
 {
 "ad_id": "autoru_1161300221-c4b43b3d",
@@ -77,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:30:50.609211+00:00"
+"seen_at": "2026-12-23T12:42:20.704977+00:00"
 },
 {
 "ad_id": "autoru_1161301859-83d5ef44",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:30:50.609196+00:00"
+"seen_at": "2026-12-23T12:42:20.704961+00:00"
 },
 {
 "ad_id": "autoru_1161306591-49967581",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:30:50.609179+00:00"
+"seen_at": "2026-12-23T12:42:20.704942+00:00"
 },
 {
 "ad_id": "autoru_1161310080-25988fc8",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-23T12:30:50.609161+00:00"
+"seen_at": "2026-12-23T12:42:20.704924+00:00"
 },
 {
 "ad_id": "autoru_1160590322-36e317de",
@@ -141,71 +141,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:30:50.609115+00:00"
-},
-{
-"ad_id": "autoru_1161318043-dcb373e9",
-"source": "autoru",
-"brand": "Opel",
-"model": "Astra",
-"year": 2020,
-"price": 1380000,
-"market_price": 1160000,
-"url": "https://auto.ru/cars/used/sale/opel/astra/1161318043-dcb373e9/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2105246/269d3614541f54f3f486f1cbb5eebc7c/1200x900n",
-"mileage_km": 113000,
-"owners_display": null,
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T12:30:21.103851+00:00"
-},
-{
-"ad_id": "autoru_1160847555-6a01a8c6",
-"source": "autoru",
-"brand": "Haval",
-"model": "M6",
-"year": 2023,
-"price": 1320000,
-"market_price": 1533000,
-"url": "https://auto.ru/cars/used/sale/haval/m6/1160847555-6a01a8c6/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19682479/4d6930f68c4bf0804d6b5408f8892b18/1200x900n",
-"mileage_km": 24000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T12:30:21.103830+00:00"
-},
-{
-"ad_id": "autoru_1160848320-36771256",
-"source": "autoru",
-"brand": "Volkswagen",
-"model": "Bora",
-"year": 2023,
-"price": 1430000,
-"market_price": 1564000,
-"url": "https://auto.ru/cars/used/sale/volkswagen/bora/1160848320-36771256/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2166065/30f35da7b91b14b8b80139a64584308a/1200x900n",
-"mileage_km": 16000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T12:30:21.103819+00:00"
+"seen_at": "2026-12-23T12:42:20.704874+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
 "source": "autoru",
-"brand": "Renault Samsung",
-"model": "XM3",
+"brand": "Honda",
+"model": "Civic",
 "year": 2023,
 "price": 1458000,
 "market_price": 1851500,
-"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
+"url": "https://auto.ru/cars/used/sale/honda/civic/1161315451-01674de8/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
 "mileage_km": 39000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:30:21.103805+00:00"
+"seen_at": "2026-12-23T12:42:01.057576+00:00"
 },
 {
 "ad_id": "autoru_1161062252-8b0f56d7",
@@ -221,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:30:21.103749+00:00"
+"seen_at": "2026-12-23T12:42:01.057559+00:00"
 },
 {
 "ad_id": "autoru_1160749524-ba7f469f",
@@ -237,7 +189,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:18:58.835321+00:00"
+"seen_at": "2026-12-23T12:42:01.057542+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -253,7 +205,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:18:58.835294+00:00"
+"seen_at": "2026-12-23T12:42:01.057518+00:00"
 },
 {
 "ad_id": "autoru_1161334419-c4be7138",
@@ -269,7 +221,55 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-23T12:18:58.835275+00:00"
+"seen_at": "2026-12-23T12:42:01.057493+00:00"
+},
+{
+"ad_id": "autoru_1161318043-dcb373e9",
+"source": "autoru",
+"brand": "Opel",
+"model": "Astra",
+"year": 2020,
+"price": 1380000,
+"market_price": 1160000,
+"url": "https://auto.ru/cars/used/sale/opel/astra/1161318043-dcb373e9/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2105246/269d3614541f54f3f486f1cbb5eebc7c/1200x900n",
+"mileage_km": 113000,
+"owners_display": null,
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T12:42:01.057461+00:00"
+},
+{
+"ad_id": "autoru_1160847555-6a01a8c6",
+"source": "autoru",
+"brand": "Haval",
+"model": "M6",
+"year": 2023,
+"price": 1320000,
+"market_price": 1533000,
+"url": "https://auto.ru/cars/used/sale/haval/m6/1160847555-6a01a8c6/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19682479/4d6930f68c4bf0804d6b5408f8892b18/1200x900n",
+"mileage_km": 24000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T12:42:01.057440+00:00"
+},
+{
+"ad_id": "autoru_1160848320-36771256",
+"source": "autoru",
+"brand": "Volkswagen",
+"model": "Bora",
+"year": 2023,
+"price": 1430000,
+"market_price": 1564000,
+"url": "https://auto.ru/cars/used/sale/volkswagen/bora/1160848320-36771256/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2166065/30f35da7b91b14b8b80139a64584308a/1200x900n",
+"mileage_km": 16000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T12:42:01.057387+00:00"
 },
 {
 "ad_id": "autoru_1161334452-4672839b",
