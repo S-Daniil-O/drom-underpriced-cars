@@ -12923,5 +12923,50 @@
     "mileage_km": 190000,
     "owners_display": "2",
     "image_url": "https://s12.auto.drom.ru/photo/v2/pNgiqMe2Wyi8Yev3wOTkACe4seKXozmYld0ulLDhNYz-66zueU5bAlEnC-WEacpRGPeoiFtaPW4WhsT9/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2107/535638570.html": {
+    "posted_at": "2026-12-23T21:09:56.677912+00:00",
+    "message_id": 910,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2107",
+    "year": 2002,
+    "price": 70000,
+    "median_price": 155500.125,
+    "median_sample_size": 1415,
+    "price_rating": null,
+    "mileage_km": 55555,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/FZuxCouyLHQH6rwn7M2smGPjgOLz_MRHhSO_kal7xQXIYeaCiahIsBcs5AXoQqw8Hq7JrEtsVIbv75xb/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2110/707521639.html": {
+    "posted_at": "2026-12-23T21:10:09.341568+00:00",
+    "message_id": 911,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2110",
+    "year": 2003,
+    "price": 65000,
+    "median_price": 135187.8125,
+    "median_sample_size": 3961,
+    "price_rating": null,
+    "mileage_km": 195665,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/0JI-4trlpxnlu7acFS1iD_Ebom4WElGWEJQ1NgrUpKf7v6LownhytRWC37qj0Z1TrbwV2rhh_GkSllFm/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/toyota/camry_gracia/322134719.html": {
+    "posted_at": "2026-12-23T21:10:22.555679+00:00",
+    "message_id": 912,
+    "deleted_at": null,
+    "brand": "Toyota",
+    "model": "Camry Gracia",
+    "year": 1996,
+    "price": 230000,
+    "median_price": 295000.0,
+    "median_sample_size": 770,
+    "price_rating": "хорошая цена",
+    "mileage_km": 400000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/jmajftoxXHad_6Lw12Ln1il0-RhGqAIg_ZkkFbeYKCZNd_rLkArbSozGgSBYyk5uIc-VZJxcOEouuvyK/gen272wb.jpg"
   }
 }
