@@ -12382,8 +12382,9 @@
    "req_price": 151200.0,
    "hit_target": true,
    "mets_closed_seen": "Торги завершены",
-   "ended": false,
-   "reopened": true
+   "ended": true,
+   "reopened": true,
+   "removed": true
   },
   "mets-251699-1": {
    "n": 124,
@@ -14313,7 +14314,7 @@
    "hit_target": true
   }
  },
- "offset": 177675760,
+ "offset": 177675764,
  "seq": 140,
  "forum": -1004498088083,
  "owners": [
