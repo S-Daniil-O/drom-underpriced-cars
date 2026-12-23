@@ -1,101 +1,5 @@
 [
 {
-"ad_id": "autoru_1161297353-57042559",
-"source": "autoru",
-"brand": "Skoda",
-"model": "Octavia",
-"year": 2017,
-"price": 1490000,
-"market_price": 1495500,
-"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161297353-57042559/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18090779/9d6c4e266e7f53f6b98b0427d19ee368/1200x900n",
-"mileage_km": 103000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T10:59:57.598989+00:00"
-},
-{
-"ad_id": "autoru_1161299896-b041b08a",
-"source": "autoru",
-"brand": "Ford",
-"model": "Focus",
-"year": 2012,
-"price": 775000,
-"market_price": 702000,
-"url": "https://auto.ru/cars/used/sale/ford/focus/1161299896-b041b08a/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20784906/91fa396caa56e15cf95b480fe0eefd06/1200x900n",
-"mileage_km": 136000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T10:59:57.598975+00:00"
-},
-{
-"ad_id": "autoru_1161179225-05171360",
-"source": "autoru",
-"brand": "Omoda",
-"model": "C5",
-"year": 2023,
-"price": 1450000,
-"market_price": 1374500,
-"url": "https://auto.ru/cars/used/sale/omoda/c5/1161179225-05171360/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/4361593/a42abd007264c087ac9790e7661a1eb2/1200x900n",
-"mileage_km": 100000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T10:59:57.598960+00:00"
-},
-{
-"ad_id": "autoru_1161300221-c4b43b3d",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2018,
-"price": 580000,
-"market_price": 409500,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161300221-c4b43b3d/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21074985/bc0e6e2e9801f92accf2d1c250dbca4d/1200x900n",
-"mileage_km": 118000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T10:59:57.598948+00:00"
-},
-{
-"ad_id": "autoru_1161301859-83d5ef44",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Vesta",
-"year": 2018,
-"price": 750000,
-"market_price": 684000,
-"url": "https://auto.ru/cars/used/sale/vaz/vesta/1161301859-83d5ef44/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20680164/72c68dfc616a8fef5e2b112d9c19d430/1200x900n",
-"mileage_km": 135000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T10:59:57.598932+00:00"
-},
-{
-"ad_id": "autoru_1161306591-49967581",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2019,
-"price": 620000,
-"market_price": 460500,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161306591-49967581/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/19816019/09e877d06c7fc6a9b937475ef0af1b32/1200x900n",
-"mileage_km": 137500,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T10:59:57.598912+00:00"
-},
-{
 "ad_id": "autoru_1161310080-25988fc8",
 "source": "autoru",
 "brand": "Lada (ВАЗ)",
@@ -103,13 +7,13 @@
 "year": 2024,
 "price": 1250000,
 "market_price": 892500,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1161310080-25988fc8/",
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1133152900-c0ab9f8a/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/2142835/318520beb0d2a9e6f5fec5cd108df754/1200x900n",
 "mileage_km": 23000,
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-23T10:59:57.598892+00:00"
+"seen_at": "2026-12-23T11:11:10.833112+00:00"
 },
 {
 "ad_id": "autoru_1160590322-36e317de",
@@ -125,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:59:57.598865+00:00"
+"seen_at": "2026-12-23T11:11:10.833082+00:00"
 },
 {
 "ad_id": "autoru_1161294723-eaab7c8b",
@@ -141,7 +45,103 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-23T10:59:57.598815+00:00"
+"seen_at": "2026-12-23T11:11:10.833013+00:00"
+},
+{
+"ad_id": "autoru_1161297353-57042559",
+"source": "autoru",
+"brand": "Skoda",
+"model": "Octavia",
+"year": 2017,
+"price": 1490000,
+"market_price": 1495500,
+"url": "https://auto.ru/cars/used/sale/skoda/octavia/1161297353-57042559/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18090779/9d6c4e266e7f53f6b98b0427d19ee368/1200x900n",
+"mileage_km": 103000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T11:11:10.832974+00:00"
+},
+{
+"ad_id": "autoru_1161299896-b041b08a",
+"source": "autoru",
+"brand": "Ford",
+"model": "Focus",
+"year": 2012,
+"price": 775000,
+"market_price": 702000,
+"url": "https://auto.ru/cars/used/sale/ford/focus/1161299896-b041b08a/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20784906/91fa396caa56e15cf95b480fe0eefd06/1200x900n",
+"mileage_km": 136000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T11:11:10.832955+00:00"
+},
+{
+"ad_id": "autoru_1161179225-05171360",
+"source": "autoru",
+"brand": "Omoda",
+"model": "C5",
+"year": 2023,
+"price": 1450000,
+"market_price": 1374500,
+"url": "https://auto.ru/cars/used/sale/omoda/c5/1161179225-05171360/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/4361593/a42abd007264c087ac9790e7661a1eb2/1200x900n",
+"mileage_km": 100000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T11:11:10.832933+00:00"
+},
+{
+"ad_id": "autoru_1161300221-c4b43b3d",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2018,
+"price": 580000,
+"market_price": 409500,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161300221-c4b43b3d/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21074985/bc0e6e2e9801f92accf2d1c250dbca4d/1200x900n",
+"mileage_km": 118000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T11:11:10.832913+00:00"
+},
+{
+"ad_id": "autoru_1161301859-83d5ef44",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Vesta",
+"year": 2018,
+"price": 750000,
+"market_price": 684000,
+"url": "https://auto.ru/cars/used/sale/vaz/vesta/1161301859-83d5ef44/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20680164/72c68dfc616a8fef5e2b112d9c19d430/1200x900n",
+"mileage_km": 135000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T11:11:10.832881+00:00"
+},
+{
+"ad_id": "autoru_1161306591-49967581",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2019,
+"price": 620000,
+"market_price": 460500,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161306591-49967581/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/19816019/09e877d06c7fc6a9b937475ef0af1b32/1200x900n",
+"mileage_km": 137500,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T11:11:10.832800+00:00"
 },
 {
 "ad_id": "autoru_1161318043-dcb373e9",
@@ -157,7 +157,7 @@
 "owners_display": null,
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:59:36.923909+00:00"
+"seen_at": "2026-12-23T11:10:49.379937+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:59:36.923896+00:00"
+"seen_at": "2026-12-23T11:10:49.379924+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -189,7 +189,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:59:36.923886+00:00"
+"seen_at": "2026-12-23T11:10:49.379915+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -205,7 +205,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:59:36.923876+00:00"
+"seen_at": "2026-12-23T11:10:49.379904+00:00"
 },
 {
 "ad_id": "autoru_1161062252-8b0f56d7",
@@ -221,7 +221,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:59:36.923858+00:00"
+"seen_at": "2026-12-23T11:10:49.379886+00:00"
 },
 {
 "ad_id": "autoru_1160749524-ba7f469f",
@@ -237,7 +237,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:59:36.923833+00:00"
+"seen_at": "2026-12-23T11:10:49.379865+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -253,7 +253,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:59:36.923758+00:00"
+"seen_at": "2026-12-23T11:10:49.379801+00:00"
 },
 {
 "ad_id": "autoru_1161329829-09a59a13",
