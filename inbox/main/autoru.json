@@ -1,21 +1,5 @@
 [
 {
-"ad_id": "autoru_1161294723-eaab7c8b",
-"source": "autoru",
-"brand": "SsangYong",
-"model": "Actyon Sports",
-"year": 2012,
-"price": 650000,
-"market_price": 891000,
-"url": "https://auto.ru/cars/used/sale/ssang_yong/actyon_sport/1161294723-eaab7c8b/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/83aa90f4f5dba872cd7d36cd9640bd71/1200x900n",
-"mileage_km": 140000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Россошь",
-"seen_at": "2026-12-23T10:48:33.561636+00:00"
-},
-{
 "ad_id": "autoru_1161297353-57042559",
 "source": "autoru",
 "brand": "Skoda",
@@ -29,7 +13,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:33.561614+00:00"
+"seen_at": "2026-12-23T10:59:57.598989+00:00"
 },
 {
 "ad_id": "autoru_1161299896-b041b08a",
@@ -45,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:33.561601+00:00"
+"seen_at": "2026-12-23T10:59:57.598975+00:00"
 },
 {
 "ad_id": "autoru_1161179225-05171360",
@@ -61,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:33.561588+00:00"
+"seen_at": "2026-12-23T10:59:57.598960+00:00"
 },
 {
 "ad_id": "autoru_1161300221-c4b43b3d",
@@ -77,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:33.561576+00:00"
+"seen_at": "2026-12-23T10:59:57.598948+00:00"
 },
 {
 "ad_id": "autoru_1161301859-83d5ef44",
@@ -93,7 +77,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:33.561560+00:00"
+"seen_at": "2026-12-23T10:59:57.598932+00:00"
 },
 {
 "ad_id": "autoru_1161306591-49967581",
@@ -109,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:33.561543+00:00"
+"seen_at": "2026-12-23T10:59:57.598912+00:00"
 },
 {
 "ad_id": "autoru_1161310080-25988fc8",
@@ -125,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-23T10:48:33.561525+00:00"
+"seen_at": "2026-12-23T10:59:57.598892+00:00"
 },
 {
 "ad_id": "autoru_1160590322-36e317de",
@@ -141,7 +125,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:33.561475+00:00"
+"seen_at": "2026-12-23T10:59:57.598865+00:00"
+},
+{
+"ad_id": "autoru_1161294723-eaab7c8b",
+"source": "autoru",
+"brand": "SsangYong",
+"model": "Actyon Sports",
+"year": 2012,
+"price": 650000,
+"market_price": 891000,
+"url": "https://auto.ru/cars/used/sale/ssang_yong/actyon_sport/1161294723-eaab7c8b/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20657148/83aa90f4f5dba872cd7d36cd9640bd71/1200x900n",
+"mileage_km": 140000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Россошь",
+"seen_at": "2026-12-23T10:59:57.598815+00:00"
 },
 {
 "ad_id": "autoru_1161318043-dcb373e9",
@@ -157,7 +157,7 @@
 "owners_display": null,
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:17.868103+00:00"
+"seen_at": "2026-12-23T10:59:36.923909+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:17.868089+00:00"
+"seen_at": "2026-12-23T10:59:36.923896+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -189,39 +189,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:17.868079+00:00"
-},
-{
-"ad_id": "autoru_1160749524-ba7f469f",
-"source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
-"year": 2004,
-"price": 550000,
-"market_price": 247000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160749524-ba7f469f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2155444/33a49ae9a98d702e0c8c9660eb231305/1200x900n",
-"mileage_km": 141800,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T10:48:17.868059+00:00"
+"seen_at": "2026-12-23T10:59:36.923886+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
 "source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Largus",
+"brand": "Renault Samsung",
+"model": "XM3",
 "year": 2023,
 "price": 1458000,
 "market_price": 1851500,
-"url": "https://auto.ru/cars/used/sale/vaz/largus/1161329829-09a59a13/",
+"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
 "mileage_km": 39000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:17.868035+00:00"
+"seen_at": "2026-12-23T10:59:36.923876+00:00"
 },
 {
 "ad_id": "autoru_1161062252-8b0f56d7",
@@ -237,7 +221,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:17.868015+00:00"
+"seen_at": "2026-12-23T10:59:36.923858+00:00"
+},
+{
+"ad_id": "autoru_1160749524-ba7f469f",
+"source": "autoru",
+"brand": "Hyundai",
+"model": "Elantra",
+"year": 2004,
+"price": 550000,
+"market_price": 247000,
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160749524-ba7f469f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2155444/33a49ae9a98d702e0c8c9660eb231305/1200x900n",
+"mileage_km": 141800,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T10:59:36.923833+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -253,7 +253,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T10:48:17.867954+00:00"
+"seen_at": "2026-12-23T10:59:36.923758+00:00"
 },
 {
 "ad_id": "autoru_1161329829-09a59a13",
