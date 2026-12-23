@@ -13,23 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:08:20.531812+00:00"
-},
-{
-"ad_id": "autoru_1161322943-40200b93",
-"source": "autoru",
-"brand": "Datsun",
-"model": "on-DO",
-"year": 2014,
-"price": 480000,
-"market_price": 291000,
-"url": "https://auto.ru/cars/used/sale/datsun/on_do/1161322943-40200b93/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21068024/f3527dfd5363dfa670516ebb84eae99d/1200x900n",
-"mileage_km": 101000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T12:08:01.768286+00:00"
+"seen_at": "2026-12-23T12:19:57.289332+00:00"
 },
 {
 "ad_id": "autoru_1161330469-8ada8166",
@@ -45,7 +29,23 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Калач",
-"seen_at": "2026-12-23T12:08:01.768255+00:00"
+"seen_at": "2026-12-23T12:19:41.300096+00:00"
+},
+{
+"ad_id": "autoru_1161322943-40200b93",
+"source": "autoru",
+"brand": "Renault",
+"model": "Scenic",
+"year": 2014,
+"price": 480000,
+"market_price": 291000,
+"url": "https://auto.ru/cars/used/sale/renault/scenic/1161331212-48c4a395/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21068024/f3527dfd5363dfa670516ebb84eae99d/1200x900n",
+"mileage_km": 101000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T12:19:41.300073+00:00"
 },
 {
 "ad_id": "autoru_1161331530-0f6540b2",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:08:01.768238+00:00"
+"seen_at": "2026-12-23T12:19:41.300047+00:00"
 },
 {
 "ad_id": "autoru_1161331959-2142bf64",
@@ -77,6 +77,6 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T12:08:01.768203+00:00"
+"seen_at": "2026-12-23T12:19:41.300013+00:00"
 }
 ]
