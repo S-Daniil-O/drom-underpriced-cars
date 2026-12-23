@@ -12289,10 +12289,11 @@
     4163,
     4168,
     4169,
-    4308
+    4308,
+    4312
    ],
    "topic": 3902,
-   "title": "🏁 Lada Granta, 2017 · мин 151 т.р. · до 26.12 · №123",
+   "title": "Lada Granta, 2017 · мин 151 т.р. · до 26.12 · №123",
    "tried": true,
    "mets_at": "2026-12-23T13:52",
    "requests": 1,
@@ -12381,10 +12382,8 @@
    "req_price": 151200.0,
    "hit_target": true,
    "mets_closed_seen": "Торги завершены",
-   "ask_bought": 4308,
-   "ended": true,
-   "closed_status": "Торги завершены",
-   "closed": true
+   "ended": false,
+   "reopened": true
   },
   "mets-251699-1": {
    "n": 124,
@@ -14423,10 +14422,10 @@
      "first": "2026-12-23T12:01"
     }
    },
-   "asof": "2026-12-23T12:16",
+   "asof": "2026-12-23T13:36",
    "page": 0,
    "msg": 2874,
-   "shown": "6e1eeb7351c549bf1b4b84a882ceadf79651af93",
+   "shown": "9bc6e0a83e2808b9112cf2b0a644d319b6100796",
    "news": 2883
   },
   {
@@ -14557,10 +14556,10 @@
      "first": "2026-12-23T12:01"
     }
    },
-   "asof": "2026-12-23T12:16",
+   "asof": "2026-12-23T13:36",
    "page": 0,
    "msg": 2875,
-   "shown": "75e2dd4a6c82abb854cf216bd22404352119d4f8",
+   "shown": "8abcdeb4a1680523e7a7614141d2f9f44a79adc7",
    "news": 2884
   },
   {
@@ -14662,10 +14661,10 @@
      "reg": "Город Москва"
     }
    },
-   "asof": "2026-12-23T12:16",
+   "asof": "2026-12-23T13:36",
    "page": 0,
    "msg": 2876,
-   "shown": "53cb879b116a84975c63cf54bff18070d5faa2b0"
+   "shown": "165a3982e44f8249bd0a5f20f911b84e4c6131b0"
   }
  ],
  "want_seq": 3,
