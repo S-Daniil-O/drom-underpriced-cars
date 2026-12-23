@@ -12908,5 +12908,20 @@
     "mileage_km": null,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/3i5pC0uHSxwLEVKSIi9bl2q7sCMNOAx6ZpmqXER6RIfUS7at6AtHgcvSFmj5hs5CFnt7yzgO5HTeBBw2/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/chevrolet/lacetti/640701735.html": {
+    "posted_at": "2026-12-23T19:24:49.683759+00:00",
+    "message_id": 909,
+    "deleted_at": null,
+    "brand": "Chevrolet",
+    "model": "Lacetti",
+    "year": 2012,
+    "price": 370000,
+    "median_price": 569250.0,
+    "median_sample_size": 5,
+    "price_rating": null,
+    "mileage_km": 190000,
+    "owners_display": "2",
+    "image_url": "https://s12.auto.drom.ru/photo/v2/pNgiqMe2Wyi8Yev3wOTkACe4seKXozmYld0ulLDhNYz-66zueU5bAlEnC-WEacpRGPeoiFtaPW4WhsT9/gen272wb.jpg"
   }
 }
