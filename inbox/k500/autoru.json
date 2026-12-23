@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T14:04:28.213691+00:00"
+"seen_at": "2026-12-23T14:15:46.372285+00:00"
 },
 {
 "ad_id": "autoru_1161322943-40200b93",
@@ -29,7 +29,39 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T14:03:53.878096+00:00"
+"seen_at": "2026-12-23T14:15:30.324427+00:00"
+},
+{
+"ad_id": "autoru_1161331530-0f6540b2",
+"source": "autoru",
+"brand": "ГАЗ",
+"model": "3102 «Волга»",
+"year": 1998,
+"price": 400000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/gaz/3102/1161325186-48cbcbba/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21167286/b3cfe5bea36ffdfa4409ca490ae7dae4/1200x900n",
+"mileage_km": 400000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T14:15:30.324383+00:00"
+},
+{
+"ad_id": "autoru_1161331959-2142bf64",
+"source": "autoru",
+"brand": "Geely",
+"model": "Emgrand EC7",
+"year": 2012,
+"price": 350000,
+"market_price": 198000,
+"url": "https://auto.ru/cars/used/sale/geely/emgrand_ec7/1161331959-2142bf64/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21020531/9fd5ea2f5f8593f65cc8ee182bcbf531/1200x900n",
+"mileage_km": 226000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T14:15:30.324350+00:00"
 },
 {
 "ad_id": "autoru_1161330469-8ada8166",
@@ -46,37 +78,5 @@
 "seller_type": "PRIVATE",
 "city": "Калач",
 "seen_at": "2026-12-23T14:03:53.878076+00:00"
-},
-{
-"ad_id": "autoru_1161331530-0f6540b2",
-"source": "autoru",
-"brand": "ГАЗ",
-"model": "3102 «Волга»",
-"year": 1998,
-"price": 400000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/gaz/3102/1161325186-48cbcbba/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21167286/b3cfe5bea36ffdfa4409ca490ae7dae4/1200x900n",
-"mileage_km": 400000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T14:03:53.878051+00:00"
-},
-{
-"ad_id": "autoru_1161331959-2142bf64",
-"source": "autoru",
-"brand": "Geely",
-"model": "Emgrand EC7",
-"year": 2012,
-"price": 350000,
-"market_price": 198000,
-"url": "https://auto.ru/cars/used/sale/geely/emgrand_ec7/1161331959-2142bf64/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21020531/9fd5ea2f5f8593f65cc8ee182bcbf531/1200x900n",
-"mileage_km": 226000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T14:03:53.878018+00:00"
 }
 ]
