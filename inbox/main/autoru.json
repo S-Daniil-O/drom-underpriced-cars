@@ -13,39 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-23T09:52:06.954617+00:00"
-},
-{
-"ad_id": "autoru_1161310080-25988fc8",
-"source": "autoru",
-"brand": "Toyota",
-"model": "RAV4",
-"year": 2024,
-"price": 1250000,
-"market_price": 892500,
-"url": "https://auto.ru/cars/used/sale/toyota/rav_4/1161295754-d800d404/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/2142835/318520beb0d2a9e6f5fec5cd108df754/1200x900n",
-"mileage_km": 23000,
-"owners_display": "2",
-"seller_type": "PRIVATE",
-"city": "Борисоглебск",
-"seen_at": "2026-12-23T09:52:06.954596+00:00"
-},
-{
-"ad_id": "autoru_1160590322-36e317de",
-"source": "autoru",
-"brand": "Lada (ВАЗ)",
-"model": "Granta",
-"year": 2026,
-"price": 780000,
-"market_price": null,
-"url": "https://auto.ru/cars/used/sale/vaz/granta/1160590322-36e317de/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20467659/f7cd7ba478549d82052a2c24e0cdf57a/1200x900n",
-"mileage_km": 1,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T09:52:06.954570+00:00"
+"seen_at": "2026-12-23T10:03:18.559021+00:00"
 },
 {
 "ad_id": "autoru_1161297353-57042559",
@@ -61,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:52:06.954546+00:00"
+"seen_at": "2026-12-23T10:03:18.558997+00:00"
 },
 {
 "ad_id": "autoru_1161299896-b041b08a",
@@ -77,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:52:06.954530+00:00"
+"seen_at": "2026-12-23T10:03:18.558985+00:00"
 },
 {
 "ad_id": "autoru_1161179225-05171360",
@@ -93,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:52:06.954512+00:00"
+"seen_at": "2026-12-23T10:03:18.558973+00:00"
 },
 {
 "ad_id": "autoru_1161300221-c4b43b3d",
@@ -109,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:52:06.954498+00:00"
+"seen_at": "2026-12-23T10:03:18.558961+00:00"
 },
 {
 "ad_id": "autoru_1161301859-83d5ef44",
@@ -125,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:52:06.954478+00:00"
+"seen_at": "2026-12-23T10:03:18.558946+00:00"
 },
 {
 "ad_id": "autoru_1161306591-49967581",
@@ -141,7 +109,39 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:52:06.954428+00:00"
+"seen_at": "2026-12-23T10:03:18.558929+00:00"
+},
+{
+"ad_id": "autoru_1161310080-25988fc8",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2024,
+"price": 1250000,
+"market_price": 892500,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1161310080-25988fc8/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/2142835/318520beb0d2a9e6f5fec5cd108df754/1200x900n",
+"mileage_km": 23000,
+"owners_display": "2",
+"seller_type": "PRIVATE",
+"city": "Борисоглебск",
+"seen_at": "2026-12-23T10:03:18.558910+00:00"
+},
+{
+"ad_id": "autoru_1160590322-36e317de",
+"source": "autoru",
+"brand": "Lada (ВАЗ)",
+"model": "Granta",
+"year": 2026,
+"price": 780000,
+"market_price": null,
+"url": "https://auto.ru/cars/used/sale/vaz/granta/1160590322-36e317de/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20467659/f7cd7ba478549d82052a2c24e0cdf57a/1200x900n",
+"mileage_km": 1,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T10:03:18.558862+00:00"
 },
 {
 "ad_id": "autoru_1161318043-dcb373e9",
@@ -157,7 +157,7 @@
 "owners_display": null,
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:51:38.241249+00:00"
+"seen_at": "2026-12-23T10:03:03.176202+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -173,7 +173,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:51:38.241229+00:00"
+"seen_at": "2026-12-23T10:03:03.176181+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -189,7 +189,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:51:38.241220+00:00"
+"seen_at": "2026-12-23T10:03:03.176172+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -205,7 +205,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:51:38.241209+00:00"
+"seen_at": "2026-12-23T10:03:03.176162+00:00"
 },
 {
 "ad_id": "autoru_1161062252-8b0f56d7",
@@ -221,7 +221,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:51:38.241189+00:00"
+"seen_at": "2026-12-23T10:03:03.176146+00:00"
 },
 {
 "ad_id": "autoru_1160749524-ba7f469f",
@@ -237,7 +237,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:51:38.241166+00:00"
+"seen_at": "2026-12-23T10:03:03.176121+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -253,7 +253,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T09:51:38.241093+00:00"
+"seen_at": "2026-12-23T10:03:03.176050+00:00"
 },
 {
 "ad_id": "autoru_1161329829-09a59a13",
