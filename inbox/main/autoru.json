@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T02:09:47.073755+00:00"
+"seen_at": "2026-12-23T02:21:06.032203+00:00"
 },
 {
 "ad_id": "autoru_1161306591-49967581",
@@ -29,7 +29,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T02:09:47.073730+00:00"
+"seen_at": "2026-12-23T02:21:06.032171+00:00"
 },
 {
 "ad_id": "autoru_1161310080-25988fc8",
@@ -45,7 +45,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-23T02:09:47.073687+00:00"
+"seen_at": "2026-12-23T02:21:06.032112+00:00"
 },
 {
 "ad_id": "autoru_1160590322-36e317de",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T02:09:29.549178+00:00"
+"seen_at": "2026-12-23T02:20:47.693149+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
@@ -77,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T02:09:29.549165+00:00"
+"seen_at": "2026-12-23T02:20:47.693136+00:00"
 },
 {
 "ad_id": "autoru_1161318043-dcb373e9",
@@ -93,7 +93,7 @@
 "owners_display": null,
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T02:09:29.549147+00:00"
+"seen_at": "2026-12-23T02:20:47.693118+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -109,7 +109,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T02:09:29.549132+00:00"
+"seen_at": "2026-12-23T02:20:47.693104+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -125,7 +125,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T02:09:29.549122+00:00"
+"seen_at": "2026-12-23T02:20:47.693094+00:00"
 },
 {
 "ad_id": "autoru_1160847336-8715d84f",
@@ -141,23 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T02:09:29.549111+00:00"
-},
-{
-"ad_id": "autoru_1161062252-8b0f56d7",
-"source": "autoru",
-"brand": "Nissan",
-"model": "Kicks",
-"year": 2023,
-"price": 1357000,
-"market_price": 1538000,
-"url": "https://auto.ru/cars/used/sale/nissan/kicks/1161062252-8b0f56d7/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
-"mileage_km": 5000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T02:09:29.549087+00:00"
+"seen_at": "2026-12-23T02:20:47.693083+00:00"
 },
 {
 "ad_id": "autoru_1161059852-046f26f1",
@@ -173,7 +157,23 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-23T02:09:29.549016+00:00"
+"seen_at": "2026-12-23T02:20:47.693069+00:00"
+},
+{
+"ad_id": "autoru_1161062252-8b0f56d7",
+"source": "autoru",
+"brand": "Nissan",
+"model": "Kicks",
+"year": 2023,
+"price": 1357000,
+"market_price": 1538000,
+"url": "https://auto.ru/cars/used/sale/nissan/kicks/1161062252-8b0f56d7/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
+"mileage_km": 5000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T02:20:47.693012+00:00"
 },
 {
 "ad_id": "autoru_1160966402-c55d6b0c",
