@@ -4655,11 +4655,13 @@
     "deleted_at": "2026-12-23T09:20:29.569602+00:00"
   },
   "https://auto.drom.ru/voronezh/lada/2114/715745868.html": {
-    "posted_at": null,
-    "message_id": null,
+    "posted_at": "2026-12-23T22:09:10.980113+00:00",
+    "message_id": 669,
     "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-21T07:25:29.873696+00:00"
+    "rejected": false,
+    "checked_at": "2026-12-23T22:09:10.980113+00:00",
+    "vk_post_id": 490,
+    "vk_deleted_at": null
   },
   "_pitch_2026-12-21": {
     "posted_at": "2026-12-21T09:11:38.764679+00:00",
@@ -4800,6 +4802,15 @@
     "rejected": false,
     "checked_at": "2026-12-23T21:10:18.658059+00:00",
     "vk_post_id": 488,
+    "vk_deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/lada/2112/702526373.html": {
+    "posted_at": "2026-12-23T22:09:03.838170+00:00",
+    "message_id": 668,
+    "deleted_at": null,
+    "rejected": false,
+    "checked_at": "2026-12-23T22:09:03.838170+00:00",
+    "vk_post_id": 489,
     "vk_deleted_at": null
   }
 }

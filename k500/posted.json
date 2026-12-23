@@ -12968,5 +12968,35 @@
     "mileage_km": 400000,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/jmajftoxXHad_6Lw12Ln1il0-RhGqAIg_ZkkFbeYKCZNd_rLkArbSozGgSBYyk5uIc-VZJxcOEouuvyK/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2112/702526373.html": {
+    "posted_at": "2026-12-23T22:08:58.882895+00:00",
+    "message_id": 913,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2112",
+    "year": 2003,
+    "price": 60000,
+    "median_price": 100492.205,
+    "median_sample_size": 1941,
+    "price_rating": null,
+    "mileage_km": 364756,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/BO_DA0FecEwjCBoNv6sSvtc3qrtj88oDs_IbR_Wx5T-tbnCMGZ82m29lTPbPEiLJwlSr5w5-nXtfiqmx/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2114/715745868.html": {
+    "posted_at": "2026-12-23T22:09:05.747272+00:00",
+    "message_id": 914,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2114 Самара",
+    "year": 2011,
+    "price": 145000,
+    "median_price": 173000.0,
+    "median_sample_size": 7427,
+    "price_rating": null,
+    "mileage_km": 218000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/_U1bf-VtW-3da4fL6DK080jBwgxcQecRgsl3hUHjXMWWCDXkMUx1_3XECAatPn0qzCYI_2mupJ0m3G30/gen272wb.jpg"
   }
 }
