@@ -13,7 +13,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Россошь",
-"seen_at": "2026-12-23T18:45:11.196923+00:00"
+"seen_at": "2026-12-23T18:56:25.538677+00:00"
 },
 {
 "ad_id": "autoru_1161297353-57042559",
@@ -29,7 +29,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:45:11.196886+00:00"
+"seen_at": "2026-12-23T18:56:25.538654+00:00"
 },
 {
 "ad_id": "autoru_1161299896-b041b08a",
@@ -45,7 +45,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:45:11.196863+00:00"
+"seen_at": "2026-12-23T18:56:25.538640+00:00"
 },
 {
 "ad_id": "autoru_1161179225-05171360",
@@ -61,7 +61,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:45:11.196840+00:00"
+"seen_at": "2026-12-23T18:56:25.538626+00:00"
 },
 {
 "ad_id": "autoru_1161300221-c4b43b3d",
@@ -77,7 +77,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:45:11.196820+00:00"
+"seen_at": "2026-12-23T18:56:25.538615+00:00"
 },
 {
 "ad_id": "autoru_1161301859-83d5ef44",
@@ -93,7 +93,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:45:11.196792+00:00"
+"seen_at": "2026-12-23T18:56:25.538599+00:00"
 },
 {
 "ad_id": "autoru_1161306591-49967581",
@@ -109,7 +109,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:45:11.196738+00:00"
+"seen_at": "2026-12-23T18:56:25.538580+00:00"
 },
 {
 "ad_id": "autoru_1161310080-25988fc8",
@@ -125,7 +125,7 @@
 "owners_display": "2",
 "seller_type": "PRIVATE",
 "city": "Борисоглебск",
-"seen_at": "2026-12-23T18:45:11.196661+00:00"
+"seen_at": "2026-12-23T18:56:25.538562+00:00"
 },
 {
 "ad_id": "autoru_1160590322-36e317de",
@@ -141,7 +141,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:45:11.196617+00:00"
+"seen_at": "2026-12-23T18:56:25.538535+00:00"
 },
 {
 "ad_id": "autoru_1161318043-dcb373e9",
@@ -157,71 +157,39 @@
 "owners_display": null,
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:45:11.196552+00:00"
+"seen_at": "2026-12-23T18:56:25.538493+00:00"
 },
 {
 "ad_id": "autoru_1160749524-ba7f469f",
 "source": "autoru",
-"brand": "Hyundai",
-"model": "Elantra",
+"brand": "Renault",
+"model": "Megane",
 "year": 2004,
 "price": 550000,
 "market_price": 247000,
-"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160749524-ba7f469f/",
+"url": "https://auto.ru/cars/used/sale/renault/megane/1161318067-f45a9579/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/2155444/33a49ae9a98d702e0c8c9660eb231305/1200x900n",
 "mileage_km": 141800,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:44:55.847879+00:00"
-},
-{
-"ad_id": "autoru_1161336475-ffc5a897",
-"source": "autoru",
-"brand": "Chevrolet",
-"model": "Monza",
-"year": 2023,
-"price": 1146000,
-"market_price": 1343000,
-"url": "https://auto.ru/cars/used/sale/chevrolet/monza/1161336475-ffc5a897/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/18176076/82f3eda4b3669f2a8c12214ea4aaa974/1200x900n",
-"mileage_km": 45000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T18:44:55.847799+00:00"
-},
-{
-"ad_id": "autoru_1161062252-8b0f56d7",
-"source": "autoru",
-"brand": "Nissan",
-"model": "Kicks",
-"year": 2023,
-"price": 1357000,
-"market_price": 1538000,
-"url": "https://auto.ru/cars/used/sale/nissan/kicks/1161062252-8b0f56d7/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
-"mileage_km": 5000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T18:44:55.847779+00:00"
+"seen_at": "2026-12-23T18:56:09.769702+00:00"
 },
 {
 "ad_id": "autoru_1160847771-0e8f35b1",
 "source": "autoru",
-"brand": "Nissan",
-"model": "Teana",
+"brand": "Hyundai",
+"model": "Elantra",
 "year": 2023,
 "price": 1390000,
 "market_price": 1670000,
-"url": "https://auto.ru/cars/used/sale/nissan/teana/1161167713-06b5680f/",
+"url": "https://auto.ru/cars/used/sale/hyundai/elantra/1160847771-0e8f35b1/",
 "image_url": "https://avatars.avto.ru/get-autoru-vos/2166065/230c5344f454a60687ed2940c557ca4b/1200x900n",
 "mileage_km": 24000,
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:44:55.847749+00:00"
+"seen_at": "2026-12-23T18:56:09.769654+00:00"
 },
 {
 "ad_id": "autoru_1161334419-c4be7138",
@@ -237,7 +205,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Павловск",
-"seen_at": "2026-12-23T18:44:55.847723+00:00"
+"seen_at": "2026-12-23T18:56:09.769624+00:00"
 },
 {
 "ad_id": "autoru_1160847555-6a01a8c6",
@@ -253,7 +221,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:44:55.847696+00:00"
+"seen_at": "2026-12-23T18:56:09.769599+00:00"
 },
 {
 "ad_id": "autoru_1160848320-36771256",
@@ -269,23 +237,7 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:44:55.847676+00:00"
-},
-{
-"ad_id": "autoru_1160847336-8715d84f",
-"source": "autoru",
-"brand": "Renault Samsung",
-"model": "XM3",
-"year": 2023,
-"price": 1458000,
-"market_price": 1851500,
-"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
-"image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
-"mileage_km": 39000,
-"owners_display": "1",
-"seller_type": "PRIVATE",
-"city": "Воронеж",
-"seen_at": "2026-12-23T18:44:55.847649+00:00"
+"seen_at": "2026-12-23T18:56:09.769579+00:00"
 },
 {
 "ad_id": "autoru_1161335575-1f54e9a7",
@@ -301,7 +253,55 @@
 "owners_display": "1",
 "seller_type": "PRIVATE",
 "city": "Воронеж",
-"seen_at": "2026-12-23T18:44:55.847514+00:00"
+"seen_at": "2026-12-23T18:56:09.769558+00:00"
+},
+{
+"ad_id": "autoru_1161336475-ffc5a897",
+"source": "autoru",
+"brand": "Chevrolet",
+"model": "Monza",
+"year": 2023,
+"price": 1146000,
+"market_price": 1343000,
+"url": "https://auto.ru/cars/used/sale/chevrolet/monza/1161336475-ffc5a897/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/18176076/82f3eda4b3669f2a8c12214ea4aaa974/1200x900n",
+"mileage_km": 45000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T18:56:09.769532+00:00"
+},
+{
+"ad_id": "autoru_1161062252-8b0f56d7",
+"source": "autoru",
+"brand": "Nissan",
+"model": "Kicks",
+"year": 2023,
+"price": 1357000,
+"market_price": 1538000,
+"url": "https://auto.ru/cars/used/sale/nissan/kicks/1161062252-8b0f56d7/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/20444157/075da86ff1b2bf59d29019f172c8011f/1200x900n",
+"mileage_km": 5000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T18:56:09.769499+00:00"
+},
+{
+"ad_id": "autoru_1160847336-8715d84f",
+"source": "autoru",
+"brand": "Renault Samsung",
+"model": "XM3",
+"year": 2023,
+"price": 1458000,
+"market_price": 1851500,
+"url": "https://auto.ru/cars/used/sale/samsung/xm3/1160847336-8715d84f/",
+"image_url": "https://avatars.avto.ru/get-autoru-vos/21221080/dd6560fb72c90dcbd05dfe7acafe1a7d/1200x900n",
+"mileage_km": 39000,
+"owners_display": "1",
+"seller_type": "PRIVATE",
+"city": "Воронеж",
+"seen_at": "2026-12-23T18:56:09.769402+00:00"
 },
 {
 "ad_id": "autoru_1161335819-920a900d",
