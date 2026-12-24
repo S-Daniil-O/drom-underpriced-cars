@@ -12816,7 +12816,8 @@
    "reopened": true,
    "ask_bought": 4362,
    "closed_status": "Торги завершены",
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "mets-253639-1": {
    "n": 135,
@@ -14471,7 +14472,7 @@
    "tried": true
   }
  },
- "offset": 177675800,
+ "offset": 177675801,
  "seq": 141,
  "forum": -1004498088083,
  "owners": [
