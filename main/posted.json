@@ -6757,7 +6757,7 @@
   "autoru_1161306650-772d1b60": {
     "posted_at": "2026-12-21T14:58:53.836890+00:00",
     "message_id": 481,
-    "deleted_at": null,
+    "deleted_at": "2026-12-24T14:59:31.024031+00:00",
     "brand": "Volkswagen",
     "model": "Polo",
     "year": 2015,
@@ -6858,5 +6858,20 @@
     "mileage_km": 229000,
     "owners_display": "2",
     "image_url": "https://s31.auto.drom.ru/photo/v2/N04dGkUvx1OIhBGPd8kNCGESQJ5u5LdqxraF0HXWIhyGhTgEH6v5CxAyf8wK4LHfZ-uQVFaZ7ve5FSou/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2121_4x4_niva/538813449.html": {
+    "posted_at": "2026-12-24T15:01:42.006329+00:00",
+    "message_id": 488,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "4x4 2121 Нива",
+    "year": 2018,
+    "price": 510000,
+    "median_price": 620420.5,
+    "median_sample_size": 1210,
+    "price_rating": "хорошая цена",
+    "mileage_km": 160000,
+    "owners_display": "1",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/b9IdOymUeIHiX_tBXBipil-B40QzEUJ9MUcAasSAyd7YzhXTU487IfvibSvJNQ5aHfmOtXev7ZPb7KBO/gen272wb.jpg"
   }
 }
