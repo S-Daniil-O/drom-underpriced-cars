@@ -12705,10 +12705,11 @@
     4352,
     4353,
     4354,
-    4356
+    4356,
+    4360
    ],
    "topic": 4089,
-   "title": "🏁 Hyundai Solaris, 2020 · мин 510 т.р. · до 28.01 · №134",
+   "title": "Hyundai Solaris, 2020 · мин 510 т.р. · до 28.01 · №134",
    "tried": true,
    "mets_at": "2026-12-24T09:31",
    "st_at": 1798094022.917155,
@@ -12807,10 +12808,8 @@
    "req_period_end": "29.12.2026 09:00",
    "req_price": 680415.36,
    "mets_closed_seen": "Торги завершены",
-   "ask_bought": 4356,
-   "ended": true,
-   "closed_status": "Торги завершены",
-   "closed": true
+   "ended": false,
+   "reopened": true
   },
   "mets-253639-1": {
    "n": 135,
