@@ -11998,10 +11998,11 @@
     3961,
     4329,
     4332,
-    4337
+    4337,
+    4343
    ],
    "topic": 3861,
-   "title": "🏁 Lada Granta, 2025 · мин 112 т.р. · до 10.02 · №121",
+   "title": "Lada Granta, 2025 · мин 112 т.р. · до 10.02 · №121",
    "ap_done": "2026-12-18",
    "ip_numbers": [],
    "restr": false,
@@ -12165,10 +12166,8 @@
    "req_period_end": "27.12.2026 00:00",
    "req_price": 530100.0,
    "mets_closed_seen": "Торги завершены",
-   "ask_bought": 4337,
-   "ended": true,
-   "closed_status": "Торги завершены",
-   "closed": true
+   "ended": false,
+   "reopened": true
   },
   "cdt-394049": {
    "n": 122,
@@ -14350,7 +14349,8 @@
    "head": null,
    "msgs": [],
    "topic": 4340,
-   "title": "Лот №141"
+   "title": "Лот №141",
+   "tried": true
   }
  },
  "offset": 177675785,
