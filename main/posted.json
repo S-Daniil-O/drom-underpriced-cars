@@ -6873,5 +6873,20 @@
     "mileage_km": 160000,
     "owners_display": "1",
     "image_url": "https://s31.auto.drom.ru/photo/v2/b9IdOymUeIHiX_tBXBipil-B40QzEUJ9MUcAasSAyd7YzhXTU487IfvibSvJNQ5aHfmOtXev7ZPb7KBO/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/chevrolet/niva/435872112.html": {
+    "posted_at": "2026-12-24T22:15:50.217512+00:00",
+    "message_id": 489,
+    "deleted_at": null,
+    "brand": "Chevrolet",
+    "model": "Niva",
+    "year": 2016,
+    "price": 680000,
+    "median_price": 808820.0,
+    "median_sample_size": 2924,
+    "price_rating": "нормальная цена",
+    "mileage_km": 93000,
+    "owners_display": "2",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/3bkl9zqWbXDz1oe5tLCCWc-7HCSq7mcxTHmrqpbSXewYuzlirN0wtsEI8tM0NSPArvpTczgAAG1hyImG/gen272wb.jpg"
   }
 }
