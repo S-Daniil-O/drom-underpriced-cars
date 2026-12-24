@@ -14474,10 +14474,26 @@
    "topic": 4340,
    "title": "Лот №141",
    "tried": true
+  },
+  "cdt-404763": {
+   "n": 142,
+   "url": "https://torgi.cdtrf.ru/trades/404763",
+   "name": "Skoda Octavia, 2013",
+   "vin": "XW8AC6NE6EH012864",
+   "target": 673470,
+   "card": 4380,
+   "added": "2026-12-24T19:55",
+   "end": "2027-03-09T23:59",
+   "sent": {},
+   "btn": 6,
+   "head": 4381,
+   "msgs": [],
+   "topic": 4379,
+   "title": "Skoda Octavia, 2013 · до 09.03 · №142"
   }
  },
- "offset": 177675806,
- "seq": 141,
+ "offset": 177675807,
+ "seq": 142,
  "forum": -1004498088083,
  "owners": [
   1188456401
