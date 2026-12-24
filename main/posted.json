@@ -6843,5 +6843,20 @@
     "mileage_km": 45000,
     "owners_display": "1",
     "image_url": "https://avatars.avto.ru/get-autoru-vos/18176076/82f3eda4b3669f2a8c12214ea4aaa974/1200x900n"
+  },
+  "https://auto.drom.ru/voronezh/lada/largus/528117353.html": {
+    "posted_at": "2026-12-24T12:16:09.897072+00:00",
+    "message_id": 487,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "Ларгус",
+    "year": 2021,
+    "price": 700000,
+    "median_price": 750000.0,
+    "median_sample_size": 135,
+    "price_rating": "отличная цена",
+    "mileage_km": 229000,
+    "owners_display": "2",
+    "image_url": "https://s31.auto.drom.ru/photo/v2/N04dGkUvx1OIhBGPd8kNCGESQJ5u5LdqxraF0HXWIhyGhTgEH6v5CxAyf8wK4LHfZ-uQVFaZ7ve5FSou/gen272wb.jpg"
   }
 }
