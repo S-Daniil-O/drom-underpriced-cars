@@ -14335,10 +14335,26 @@
    "vc_msg": 4284,
    "vc_text": "🔎 <b>Проверка по VIN — лот №137</b>\n<code>KNEJC521865548112</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 1\n   • 11.12.2026–26.03.2027 публичное предложение, открыт прием заявок · <a href=\"https://fedresurs.ru/biddings/1f6260af-1df8-4de9-8702-0352793264df\">25160</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>",
    "hit_target": true
+  },
+  "tg-25412": {
+   "n": 141,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/25412",
+   "name": "https://bankrot.torggroup.org/TradeLot/View/25412",
+   "vin": null,
+   "target": null,
+   "card": 4341,
+   "added": "2026-12-24T08:35",
+   "end": null,
+   "sent": {},
+   "btn": 6,
+   "head": null,
+   "msgs": [],
+   "topic": 4340,
+   "title": "Лот №141"
   }
  },
- "offset": 177675784,
- "seq": 140,
+ "offset": 177675785,
+ "seq": 141,
  "forum": -1004498088083,
  "owners": [
   1188456401
