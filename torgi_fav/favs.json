@@ -12171,7 +12171,8 @@
    "reopened": true,
    "ask_bought": 4345,
    "closed_status": "Торги завершены",
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "cdt-394049": {
    "n": 122,
@@ -14359,7 +14360,7 @@
    "tried": true
   }
  },
- "offset": 177675791,
+ "offset": 177675792,
  "seq": 141,
  "forum": -1004498088083,
  "owners": [
