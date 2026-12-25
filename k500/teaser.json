@@ -4691,17 +4691,10 @@
     "vk_post_id": 483,
     "vk_deleted_at": null
   },
-  "https://auto.drom.ru/voronezh/ford/fusion/935454515.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-22T21:35:33.084526+00:00"
-  },
   "https://auto.drom.ru/voronezh/chevrolet/niva/336123904.html": {
     "posted_at": "2026-12-22T21:35:38.777384+00:00",
     "message_id": 661,
-    "deleted_at": null,
+    "deleted_at": "2026-12-25T21:35:48.961008+00:00",
     "rejected": false,
     "checked_at": "2026-12-22T21:35:38.777384+00:00",
     "vk_post_id": 484,
@@ -4710,7 +4703,7 @@
   "https://auto.drom.ru/voronezh/lada/2107/688836822.html": {
     "posted_at": "2026-12-22T21:35:45.668777+00:00",
     "message_id": 662,
-    "deleted_at": null,
+    "deleted_at": "2026-12-25T21:35:48.961008+00:00",
     "rejected": false,
     "checked_at": "2026-12-22T21:35:45.668777+00:00",
     "vk_post_id": 485,
@@ -4846,5 +4839,12 @@
     "posted_at": "2026-12-25T09:10:35.444265+00:00",
     "message_id": 678,
     "deleted_at": null
+  },
+  "https://auto.drom.ru/voronezh/ford/fusion/935454515.html": {
+    "posted_at": null,
+    "message_id": null,
+    "deleted_at": null,
+    "rejected": true,
+    "checked_at": "2026-12-25T21:39:02.730434+00:00"
   }
 }
