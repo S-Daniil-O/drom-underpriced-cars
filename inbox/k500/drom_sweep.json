@@ -8,7 +8,7 @@
 "mileage_km": 1,
 "price_rating": "нормальная цена",
 "url": "https://auto.drom.ru/voronezh/mitsubishi/lancer/872938781.html",
-"image_url": "https://s12.auto.drom.ru/photo/v2/RPS3meaWi0labmzk-2n-Maqbq84k2hUpbPYn0A6sRmke9ZzB1ZvB0pALLuOpUt_EhAAwBKrMsoYyCBko/gen272wb.jpg",
+"image_url": "https://s31.auto.drom.ru/photo/v2/RPS3meaWi0labmzk-2n-Maqbq84k2hUpbPYn0A6sRmke9ZzB1ZvB0pALLuOpUt_EhAAwBKrMsoYyCBko/gen272wb.jpg",
 "market_price": 380000,
 "market_ref_km": 290000,
 "median_sample_size": 7,
@@ -17,7 +17,27 @@
 "description": "Все работает. Двигатель новый, заказывал с завода. Документы в порядке",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-25T03:21:35.231793+00:00"
+"seen_at": "2026-12-25T06:35:24.261075+00:00"
+},
+{
+"ad_id": "https://auto.drom.ru/voronezh/lada/priora/699067922.html",
+"brand": "Лада",
+"model": "Приора",
+"year": 2010,
+"price": 300000,
+"mileage_km": 200000,
+"price_rating": "нормальная цена",
+"url": "https://auto.drom.ru/voronezh/lada/priora/699067922.html",
+"image_url": "https://s31.auto.drom.ru/photo/v2/k4NrUyhna62AKipVP6c6q-nqgaGY5qkJ-mGnM4SGUIGafnzVz4cXj1Mfcfcp3nnxiAOPbs32jtl7dMKo/gen272wb.jpg",
+"market_price": 320000,
+"market_ref_km": 220000,
+"median_sample_size": 13,
+"owners": 4,
+"owners_display": "4 и более",
+"description": "Машина на полном уверенном ходу, есть косячки по кузову но не креативные, хороший торг, но только у капота.",
+"special_marks": "",
+"source": "drom",
+"seen_at": "2026-12-25T06:35:24.261075+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/skoda/octavia/575775552.html",
@@ -28,7 +48,7 @@
 "mileage_km": 150000,
 "price_rating": "нормальная цена",
 "url": "https://auto.drom.ru/voronezh/skoda/octavia/575775552.html",
-"image_url": "https://s12.auto.drom.ru/photo/v2/-7pN7bLsiOPm9yAz6PptyfIA0IgIxj9rtpkOMYadOLjT1HaI7l-Xyg9w1PNp1SRGUHlOm-yq4poOk--4/gen272wb.jpg",
+"image_url": "https://s31.auto.drom.ru/photo/v2/-7pN7bLsiOPm9yAz6PptyfIA0IgIxj9rtpkOMYadOLjT1HaI7l-Xyg9w1PNp1SRGUHlOm-yq4poOk--4/gen272wb.jpg",
 "market_price": 450000,
 "market_ref_km": 290000,
 "median_sample_size": 5,
@@ -37,6 +57,6 @@
 "description": "на ходу. мотор контрактный, ГРМ, помпа, все жидкости, тормоза вкруг поменяны. два комплекта колёс.собственник.",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-25T03:21:35.231793+00:00"
+"seen_at": "2026-12-25T06:35:24.261075+00:00"
 }
 ]
