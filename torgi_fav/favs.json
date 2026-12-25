@@ -14771,10 +14771,26 @@
    "vc_lease": [],
    "vc_msg": 4445,
    "vc_text": "🔎 <b>Проверка по VIN — лот №143</b>\n<code>XTAGFL110MY501410</code>\n\n✅ Лизинг не найден\n🔨 Торги банкротства с этим VIN: 3 (раньше выставлялась 2 раза)\n   • 13.10.2026–17.11.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/c0bcdfe2-70d4-4e7b-93ff-8abbc4681284\">385296</a>\n   • 18.11.2026–23.12.2026 открытый аукцион, завершенные · <a href=\"https://fedresurs.ru/biddings/f6461698-04d2-4bef-a8cd-f19d31f9201f\">395242</a>\n   • 11.01.2027–10.02.2027 публичное предложение, объявлены торги · <a href=\"https://fedresurs.ru/biddings/2018c3f3-18e9-4f17-a236-b13b67d67ea3\">405027</a> ← этот лот\n\nНе проверено (там капча): <a href=\"https://xn--90adear.xn--p1ai/check/auto\">ГИБДД</a> — владельцы, ДТП, ограничения, розыск · <a href=\"https://www.reestr-zalogov.ru/search\">реестр залогов</a>"
+  },
+  "tg-17906": {
+   "n": 144,
+   "url": "https://bankrot.torggroup.org/TradeLot/View/17906",
+   "name": "https://bankrot.torggroup.org/TradeLot/View/17906",
+   "vin": null,
+   "target": null,
+   "card": 4451,
+   "added": "2026-12-25T11:44",
+   "end": null,
+   "sent": {},
+   "btn": 6,
+   "head": null,
+   "msgs": [],
+   "topic": 4450,
+   "title": "Лот №144"
   }
  },
- "offset": 177675834,
- "seq": 143,
+ "offset": 177675835,
+ "seq": 144,
  "forum": -1004498088083,
  "owners": [
   1188456401
