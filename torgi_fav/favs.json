@@ -13824,7 +13824,8 @@
    "reopened": true,
    "ask_bought": 4432,
    "closed_status": "Торги завершены",
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "apro-10533": {
    "n": 128,
@@ -14670,7 +14671,7 @@
    "req_at": 1798184073.8154244
   }
  },
- "offset": 177675826,
+ "offset": 177675827,
  "seq": 143,
  "forum": -1004498088083,
  "owners": [
