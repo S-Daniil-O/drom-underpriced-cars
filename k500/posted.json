@@ -12882,7 +12882,7 @@
   "https://auto.drom.ru/voronezh/lada/kalina/474359047.html": {
     "posted_at": "2026-12-22T19:04:13.205279+00:00",
     "message_id": 907,
-    "deleted_at": null,
+    "deleted_at": "2026-12-25T19:04:56.234844+00:00",
     "brand": "Лада",
     "model": "Калина",
     "year": 2008,
@@ -13088,5 +13088,20 @@
     "mileage_km": 25200,
     "owners_display": "4 и более",
     "image_url": "https://s.auto.drom.ru/photo/v2/QJll_mNeIEux0Vdf6JgTz1ee03rgdA3HLGMswRiEJ9heEWX-KyGTVfeVuA0i4ES6BrPRdfl7rKAHBUb3/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/skoda/fabia/123669394.html": {
+    "posted_at": "2026-12-25T19:08:01.108351+00:00",
+    "message_id": 921,
+    "deleted_at": null,
+    "brand": "Skoda",
+    "model": "Fabia",
+    "year": 2005,
+    "price": 210000,
+    "median_price": 289800.0,
+    "median_sample_size": 807,
+    "price_rating": "отличная цена",
+    "mileage_km": 193000,
+    "owners_display": "4 и более",
+    "image_url": "https://s.auto.drom.ru/photo/v2/m-6zXNyNuex_BMbVazJyMKf96irj8eC20hJTntzghrdj2uNohomyq1FfHTCM-ldG30k9SAWnzMUv4HqF/gen272wb.jpg"
   }
 }
