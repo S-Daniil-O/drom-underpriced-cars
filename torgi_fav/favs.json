@@ -14224,7 +14224,8 @@
    "req_price": 190000.0,
    "ask_bought": 4419,
    "ended": true,
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "ug-78843": {
    "n": 132,
@@ -14671,7 +14672,7 @@
    "req_at": 1798184073.8154244
   }
  },
- "offset": 177675831,
+ "offset": 177675832,
  "seq": 143,
  "forum": -1004498088083,
  "owners": [
