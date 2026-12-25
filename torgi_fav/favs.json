@@ -13710,15 +13710,16 @@
     4417,
     4418,
     4422,
-    4430
+    4430,
+    4432
    ],
    "topic": 4030,
-   "title": "Skoda Octavia, 2014 · мин 40 т.р. · до 18.01 · №127",
+   "title": "🏁 Skoda Octavia, 2014 · мин 40 т.р. · до 18.01 · №127",
    "tried": true,
    "scan": "12772",
    "photos_done": true,
-   "mets_at": "2026-12-25T09:42",
-   "st_at": 1798180992.6072853,
+   "mets_at": "2026-12-25T10:00",
+   "st_at": 1798182358.5082254,
    "requests": 1,
    "req_max": 1,
    "req_at": 1798179132.6297,
@@ -13819,8 +13820,11 @@
    "req_period_end": "29.12.2026 09:00",
    "req_price": 634410.0,
    "mets_closed_seen": "Торги завершены",
-   "ended": false,
-   "reopened": true
+   "ended": true,
+   "reopened": true,
+   "ask_bought": 4432,
+   "closed_status": "Торги завершены",
+   "closed": true
   },
   "apro-10533": {
    "n": 128,
