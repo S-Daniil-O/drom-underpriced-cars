@@ -1,23 +1,20 @@
 [
 {
-"ad_id": "https://auto.drom.ru/voronezh/mitsubishi/lancer/872938781.html",
-"brand": "Mitsubishi",
-"model": "Lancer",
+"ad_id": "https://auto.drom.ru/voronezh/lada/2112/261574553.html",
+"brand": "Лада",
+"model": "2112",
 "year": 2006,
-"price": 380000,
-"mileage_km": 1,
-"price_rating": "нормальная цена",
-"url": "https://auto.drom.ru/voronezh/mitsubishi/lancer/872938781.html",
-"image_url": "https://s31.auto.drom.ru/photo/v2/RPS3meaWi0labmzk-2n-Maqbq84k2hUpbPYn0A6sRmke9ZzB1ZvB0pALLuOpUt_EhAAwBKrMsoYyCBko/gen272wb.jpg",
-"market_price": 380000,
-"market_ref_km": 290000,
+"price": 145000,
+"mileage_km": null,
+"price_rating": "хорошая цена",
+"url": "https://auto.drom.ru/voronezh/lada/2112/261574553.html",
+"image_url": "https://s31.auto.drom.ru/photo/v2/RF16_4_UTTlOUqg6NhQw5NOi0Ytd3q6nppZyculXwcWP_xzyI9yuSIBpb22LwPD1wQ-4O7PSczLTt6Q9/gen272wb.jpg",
+"market_price": 250000,
+"market_ref_km": 200000,
 "median_sample_size": 7,
-"owners": 3,
-"owners_display": "3",
-"description": "Все работает. Двигатель новый, заказывал с завода. Документы в порядке",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-26T11:43:37.288410+00:00"
+"seen_at": "2026-12-26T14:55:40.965917+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/skoda/octavia/575775552.html",
@@ -32,12 +29,9 @@
 "market_price": 467500,
 "market_ref_km": 287500.0,
 "median_sample_size": 6,
-"owners": 2,
-"owners_display": "2",
-"description": "на ходу. мотор контрактный, ГРМ, помпа, все жидкости, тормоза вкруг поменяны. два комплекта колёс.собственник.",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-26T11:43:37.288410+00:00"
+"seen_at": "2026-12-26T14:55:40.965917+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/lada/priora/699067922.html",
@@ -57,7 +51,7 @@
 "description": "Машина на полном уверенном ходу, есть косячки по кузову но не креативные, хороший торг, но только у капота.",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-26T11:43:37.288410+00:00"
+"seen_at": "2026-12-26T14:55:40.965917+00:00"
 },
 {
 "ad_id": "https://auto.drom.ru/voronezh/skoda/octavia/719047299.html",
@@ -72,11 +66,8 @@
 "market_price": 462500,
 "market_ref_km": 281000.0,
 "median_sample_size": 8,
-"owners": 1,
-"owners_display": "1",
-"description": "Возможен обмен на ваш авто!!\n\nконтрактный двигатель!!",
 "special_marks": "",
 "source": "drom",
-"seen_at": "2026-12-26T11:43:37.288410+00:00"
+"seen_at": "2026-12-26T14:55:40.965917+00:00"
 }
 ]
