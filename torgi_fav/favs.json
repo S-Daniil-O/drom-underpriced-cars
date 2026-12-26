@@ -14924,10 +14924,26 @@
    "requests": 0,
    "req_max": 0,
    "req_at": 1798299478.7880187
+  },
+  "profit-otpp-24418-42787": {
+   "n": 145,
+   "url": "https://etp-profit.ru/otpp/24418/lots/42787",
+   "name": "Lada Granta, 2019",
+   "vin": "XTA219010L0644863",
+   "target": 232155,
+   "card": 4513,
+   "added": "2026-12-26T23:50",
+   "end": null,
+   "sent": {},
+   "btn": 6,
+   "head": 4514,
+   "msgs": [],
+   "topic": 4512,
+   "title": "Lada Granta, 2019 · №145"
   }
  },
- "offset": 177675873,
- "seq": 144,
+ "offset": 177675874,
+ "seq": 145,
  "forum": -1004498088083,
  "owners": [
   1188456401
