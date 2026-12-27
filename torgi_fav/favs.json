@@ -12706,7 +12706,8 @@
    "hit_target": true,
    "ask_bought": 4494,
    "ended": true,
-   "closed": true
+   "closed": true,
+   "removed": true
   },
   "mets-253491-1": {
    "n": 134,
@@ -14987,7 +14988,7 @@
    "st_at": 1798353011.4230187
   }
  },
- "offset": 177675876,
+ "offset": 177675877,
  "seq": 145,
  "forum": -1004498088083,
  "owners": [
