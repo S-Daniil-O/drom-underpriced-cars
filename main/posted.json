@@ -6888,5 +6888,20 @@
     "mileage_km": 93000,
     "owners_display": "2",
     "image_url": "https://s31.auto.drom.ru/photo/v2/3bkl9zqWbXDz1oe5tLCCWc-7HCSq7mcxTHmrqpbSXewYuzlirN0wtsEI8tM0NSPArvpTczgAAG1hyImG/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/kia/rio/532186209.html": {
+    "posted_at": "2026-12-28T15:03:49.035048+00:00",
+    "message_id": 490,
+    "deleted_at": null,
+    "brand": "Kia",
+    "model": "Rio",
+    "year": 2015,
+    "price": 825000,
+    "median_price": 1041525.364125,
+    "median_sample_size": 6,
+    "price_rating": "отличная цена",
+    "mileage_km": 138369,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/C_EucoNDuN_60xerEz_B_xLX_M0eWUMCCS1uuQwwv7S4Aeoax3m3TFwt_QbLmxe_RsxXymhbdRRg8r3E/gen272wb.jpg"
   }
 }
