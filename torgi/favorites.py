@@ -1070,6 +1070,22 @@ def handle(st, msg, allowed):
 
 
 # ---------------------------------------------------------------- график и фото
+# площадки, которые не публикуют число заявок: пишем это прямо, чтобы молчание не выглядело как «заявок нет»
+NO_REQ_SITES = {"torgibankrot.ru": "8 (800) 333-70-92", "au-pro.ru": ""}
+
+
+def no_req_text(v, short=False):
+    """«Число заявок площадка не показывает» (и куда звонить) — или пустая строка для остальных площадок."""
+    site = next((s for s in NO_REQ_SITES if f"//{s}/" in (v.get("url") or "")), None)
+    if not site or isinstance(v.get("requests"), int):
+        return ""
+    if short:
+        return "📭 число заявок площадка не показывает"
+    phone = NO_REQ_SITES[site]
+    num = f", торги №{v['trade']}" if v.get("trade") else ""
+    return "📭 Число заявок площадка не показывает" + (f". Узнать: {phone}{num}" if phone else " — уточняйте у организатора")
+
+
 def schedule_text(v, sched, now, req):
     """График снижения цены: прошедшие периоды, текущий (▶️), будущие, минимум."""
     rows = sorted(sched, key=lambda r: parse_dt(r[0]))
@@ -1098,6 +1114,8 @@ def schedule_text(v, sched, now, req):
         lines.append(f"🎯 Ваша цена {money(v['target'])}: " + (f"с {parse_dt(hit[0]):%d.%m.%Y}" if hit else "по графику не достигается"))
     if isinstance(req, int):
         lines.append("📭 Заявок нет" if req == 0 else f"📨 Заявок: {req}")
+    elif no_req_text(v):
+        lines.append(html.escape(no_req_text(v)))
     return "\n".join(lines)
 
 
@@ -1846,6 +1864,9 @@ def poll_one(st, lid, v):
             d = tm.tg_detail({"lot_id": lid[3:], "name": v.get("name", ""), "status": ""}, any_lot=True)
         else:       # Профит, НИС, Сканлот: статус (завершён/приостановлен) и заявки, если площадка их показывает
             d = tm.fav_fetch(lid, {**v, "photos_done": True}, DIRECT_DIR, market=False)
+        if d and d.get("trade") and not v.get("trade"):
+            v["trade"] = d["trade"]
+            st.dirty = True
         if d and d.get("status"):
             v["st_at"] = time.time()           # статус прочитан сейчас — суточный с iMac уже не нужен
         if d and tm.lot_state(d.get("status")):
@@ -1955,7 +1976,7 @@ def soon_rows(st, now, mark=False):
         name = html.escape(v["name"]) if has_name(v) else "лот"
         rows.append(f'• <a href="{html.escape(topic_link(v))}">№{v["n"]} {name}</a> — сейчас <b>{money(cur[2])}</b> '
                     f"(ваша {money(v['target'])}), до {parse_dt(cur[1]):%d.%m %H:%M} — через {left_text(left)}"
-                    + ("" if req is None else ", 📭 заявок нет" if req == 0 else f", 📨 заявок: {req}"))
+                    + ((f", {no_req_text(v, short=True)}" if no_req_text(v) else "") if req is None else ", 📭 заявок нет" if req == 0 else f", 📨 заявок: {req}"))
     return rows, new
 
 
@@ -2191,15 +2212,17 @@ def check(st, live, img_dir):
                 req = v.get("requests")
                 say(f"📉 Лот №{v['n']}: новый период — цена {money(cur[2])} до {cur[1]}"
                     + (f"\nМинимальная по графику: {money(v['min_price'])}" if v.get("min_price") else "")
-                    + ("" if req is None else "\n📭 Заявок нет" if req == 0 else f"\n📨 Заявок: {req}"))
+                    + ((f"\n{no_req_text(v)}" if no_req_text(v) else "") if req is None else "\n📭 Заявок нет" if req == 0 else f"\n📨 Заявок: {req}"))
                 sent[key] = 1
                 st.dirty = True
             if v.get("target") and cur[2] <= v["target"] and not v.get("hit_target") and not quiet:
-                say(f"🎯 Лот №{v['n']}: цена {money(cur[2])} — дошла до вашей ({money(v['target'])}). Заявки до {cur[1]}.")
+                say(f"🎯 Лот №{v['n']}: цена {money(cur[2])} — дошла до вашей ({money(v['target'])}). Заявки до {cur[1]}."
+                    + (f"\n{no_req_text(v)}" if no_req_text(v) else ""))
                 v["hit_target"] = True
                 st.dirty = True
         if end and "warn" not in sent and not quiet and timedelta(0) < end - now <= timedelta(hours=WARN_HOURS):
-            say(f"⏰ Лот №{v['n']} {v.get('name', '')}: приём заявок заканчивается {end:%d.%m.%Y %H:%M} МСК — меньше чем через {WARN_HOURS} ч.\n{v['url']}")
+            say(f"⏰ Лот №{v['n']} {v.get('name', '')}: приём заявок заканчивается {end:%d.%m.%Y %H:%M} МСК — меньше чем через {WARN_HOURS} ч."
+                + (f"\n{no_req_text(v)}" if no_req_text(v) else "") + f"\n{v['url']}")
             sent["warn"] = 1
             st.dirty = True
         if end and now >= end:

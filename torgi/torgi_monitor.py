@@ -940,6 +940,7 @@ def itender_detail(row, any_lot=False):
         return None
     body = re.sub(r"<script.*?</script>|<style.*?</style>", "", r.text, flags=re.S)
     text = strip_html(body)
+    trade_no = (re.search(r"Информация о публичном предложении №\s*(\d+)", text) or [None, None])[1]   # номер, который называют площадке
     text = text[max(text.find("Информация о лоте №"), 0):]
 
     def field(label, until):
@@ -983,7 +984,7 @@ def itender_detail(row, any_lot=False):
     court = itender_court(row["site"], trade) if region_km({"region": place}) is None else ""
     region = place if not court else court          # дальний регион (Сибирь и т.п.) остаётся — виден в «/хочу»
     return {
-        "source": src, "id": lid, "url": url, "title": title[:600], "trade": trade,
+        "source": src, "id": lid, "url": url, "title": title[:600], "trade": trade_no or trade,
         "description": (title + ". " + desc)[:3000] if len(title) > 600 else desc[:3000],
         "start_price": prices[0], "current_price": (hot_info({"schedule": sched}) or {}).get("current_price") or prices[0],
         "min_price": min(prices), "end_date": sched[-1][1][:10], "status": status, "category": kind,
