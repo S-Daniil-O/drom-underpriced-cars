@@ -4828,20 +4828,6 @@
     "vk_post_id": 497,
     "vk_deleted_at": null
   },
-  "https://auto.drom.ru/voronezh/daewoo/nexia/462076046.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-26T21:23:10.492007+00:00"
-  },
-  "https://auto.drom.ru/voronezh/volkswagen/passat/232892073.html": {
-    "posted_at": null,
-    "message_id": null,
-    "deleted_at": null,
-    "rejected": true,
-    "checked_at": "2026-12-26T21:23:10.492007+00:00"
-  },
   "https://auto.drom.ru/voronezh/lada/2115/838645391.html": {
     "posted_at": null,
     "message_id": null,
@@ -4945,5 +4931,21 @@
     "deleted_at": null,
     "rejected": true,
     "checked_at": "2026-12-29T19:03:57.007227+00:00"
+  },
+  "https://auto.drom.ru/voronezh/volkswagen/passat/232892073.html": {
+    "posted_at": null,
+    "message_id": null,
+    "deleted_at": null,
+    "rejected": true,
+    "checked_at": "2026-12-29T21:34:27.428631+00:00"
+  },
+  "https://auto.drom.ru/voronezh/lada/2107/926490284.html": {
+    "posted_at": "2026-12-29T21:34:35.858094+00:00",
+    "message_id": 695,
+    "deleted_at": null,
+    "rejected": false,
+    "checked_at": "2026-12-29T21:34:35.858094+00:00",
+    "vk_post_id": 504,
+    "vk_deleted_at": null
   }
 }
