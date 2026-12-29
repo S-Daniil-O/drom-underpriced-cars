@@ -8600,10 +8600,11 @@
     4579,
     4580,
     4581,
-    4584
+    4584,
+    4588
    ],
    "topic": 2720,
-   "title": "🏁 Renault Duster, 2021 · мин 614 т.р. · до 21.01 · №91",
+   "title": "Renault Duster, 2021 · мин 614 т.р. · до 21.01 · №91",
    "tried": true,
    "sched": [
     [
@@ -8694,10 +8695,8 @@
     "price": 819088.56
    },
    "mets_closed_seen": "Торги завершены",
-   "ask_bought": 4584,
-   "ended": true,
-   "closed_status": "Торги завершены",
-   "closed": true
+   "ended": false,
+   "reopened": true
   },
   "cdt-396765": {
    "n": 92,
