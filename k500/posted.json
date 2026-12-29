@@ -13313,5 +13313,20 @@
     "mileage_km": 201000,
     "owners_display": null,
     "image_url": "https://s12.auto.drom.ru/photo/v2/1yuf5McTEpI4fLP40oHbr28fUOWcPO2rhoB1sOBysTg9KLY9rGU6Te1k9FU0VhtEBPzFraCb8TSSbtJQ/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/lada/2104/928219098.html": {
+    "posted_at": "2026-12-29T13:04:06.514171+00:00",
+    "message_id": 936,
+    "deleted_at": null,
+    "brand": "Лада",
+    "model": "2104",
+    "year": 2005,
+    "price": 110000,
+    "median_price": 143157.75,
+    "median_sample_size": 1566,
+    "price_rating": "нормальная цена",
+    "mileage_km": 145000,
+    "owners_display": "2",
+    "image_url": "https://s.auto.drom.ru/photo/v2/5VBSqY8JY6x5oIMR-SIPqTa5yTGeeyMacZ6qC4JN9csws3jCb4goO9VQGEEybzXMmZnSAxn32xekbmIl/gen272wb.jpg"
   }
 }
