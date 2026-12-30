@@ -353,9 +353,41 @@ def parse_money(text):
     return int(round(val)) if 10_000 <= val <= 500_000_000 else None
 
 
+def typed_price(text):
+    """Цена, написанная владельцем рядом со ссылкой: «цена 500 000», «моя цена 450 тыс». Цены из текста поста
+    («Начальная цена: …», «Текущая цена: …») — не его цена: раньше бот брал первую из них, самую высокую."""
+    for m in re.finditer(r"^(?:.*\s)?((?:моя\s+)?цена\s*[:=-]?\s*\d[^\n]*)$", re.sub(r"https?://\S+", "\n", text or ""), re.I | re.M):
+        before = m.group(0)[:m.start(1) - m.start(0)].strip().lower()
+        if not re.search(r"[а-яё)]ая$|\)$", before) and parse_money(m.group(1).strip(" ,;.")):
+            return parse_money(m.group(1).strip(" ,;."))
+    return None
+
+
+def auto_target(st, v, sched):
+    """Пока владелец не выбрал цену сам, «ваша цена» — 3-я с конца ступень графика (как в «ТОРГИ»);
+    если ступеней не больше трёх — последняя."""
+    levels = sorted({int(round(r[2])) for r in sched if r[2]}, reverse=True)
+    if not levels or v.get("target_own"):
+        return
+    # лоты, добавленные до этого правила: цену, равную начальной, бот взял из текста поста — остальные выбраны вручную
+    if v.get("target") and not v.get("target_auto") and (v["target"] != levels[0] or len(levels) == 1):
+        v["target_own"] = True
+        st.dirty = True
+        return
+    want = int(round(tm.buy_price({"schedule": sched, "min_price": levels[-1]})))
+    if v.get("target") != want or not v.get("target_auto"):
+        if v.get("target") != want:
+            v.pop("hit_target", None)
+        v.update(target=want, target_auto=True)
+        st.dirty = True
+        log(f"лот №{v['n']}: цена {want} поставлена автоматически (3-я с конца)")
+
+
 def set_target(st, v, target):
     """Своя цена лота: сохранить и сразу перерисовать график с кнопками."""
     v["target"] = target or None
+    v["target_own"] = True               # выбрана (или сброшена) владельцем — автоматически больше не меняется
+    v.pop("target_auto", None)
     v.pop("hit_target", None)
     st.dirty = True
     if v.get("sched"):
@@ -638,7 +670,7 @@ def create_lot(st, lid, name=None, vin=None, target=None, end=None, copy_from=No
             tg("deleteForumTopic", chat_id=FORUM, message_thread_id=draft["topic"])
         st.d["seq"] -= 1
         return None
-    st.d["lots"][lid] = {"n": n, "url": url, "name": name, "vin": vin, "target": target, "card": card,
+    st.d["lots"][lid] = {"n": n, "url": url, "name": name, "vin": vin, "target": target, "target_own": bool(target), "card": card,
                          "added": now_msk().strftime("%Y-%m-%dT%H:%M"), "end": end, "sent": {},
                          "btn": 6, "head": head_id, "msgs": [],
                          "topic": draft.get("topic"), "title": draft.get("title")}
@@ -1035,8 +1067,8 @@ def handle(st, msg, allowed):
         return
     lid = scan_to_etp(lid)
     url = canonical_url(lid)
-    pm = re.search(r"цена\s*[:=]?\s*([\d\s]{4,})", text, re.I)
-    target = int(re.sub(r"\D", "", pm.group(1))) if pm else None
+    forwarded = bool(msg.get("forward_origin") or msg.get("forward_from_chat"))
+    target = None if forwarded else typed_price(text)
     if lid in lots and lots[lid].get("removed") and not owner:
         tg("sendMessage", chat_id=chat, text="Этот лот удалён владельцем. Вернуть его может только владелец.")
         return
@@ -1045,9 +1077,7 @@ def handle(st, msg, allowed):
             tg("sendMessage", chat_id=chat, text=f"Уже в «Моих лотах» (№{lots[lid]['n']}). Цену может менять только владелец.")
             return
         if target:
-            lots[lid]["target"] = target
-            lots[lid].pop("hit_target", None)
-            st.dirty = True
+            set_target(st, lots[lid], target)
         tg("sendMessage", chat_id=chat, text=f"Уже в «Моих лотах» (№{lots[lid]['n']})" + (f", цена обновлена: {money(target)}" if target else "."))
         return
 
@@ -1060,13 +1090,13 @@ def handle(st, msg, allowed):
         if e and len(em.group(1)) == 10:
             e = e.replace(hour=23, minute=59)
         end = e.strftime("%Y-%m-%dT%H:%M") if e else None
-    forwarded = bool(msg.get("forward_origin") or msg.get("forward_from_chat"))
     n = create_lot(st, lid, name, vin, target, end, (chat, msg["message_id"]) if forwarded else None)
     if not n:
         tg("sendMessage", chat_id=chat, text="Не удалось создать тему или карточку — проверьте права бота в группе.")
         return
     tg("sendMessage", chat_id=chat, text=f"✅ Добавлено: №{n} {name}"
-       + (f", ваша цена {money(target)}" if target else "") + ".\nГрафик и фото придут в течение нескольких минут (лоты МЭТС — после 10:00).")
+       + (f", ваша цена {money(target)}" if target else "") + "."
+       + ("" if target else "\nВашу цену поставлю сам, когда придёт график: 3-я с конца.") + "\nГрафик и фото придут в течение нескольких минут (лоты МЭТС — после 10:00).")
 
 
 # ---------------------------------------------------------------- график и фото
@@ -1112,6 +1142,9 @@ def schedule_text(v, sched, now, req):
     if v.get("target"):
         hit = next((r for r in rows if r[2] <= v["target"]), None)
         lines.append(f"🎯 Ваша цена {money(v['target'])}: " + (f"с {parse_dt(hit[0]):%d.%m.%Y}" if hit else "по графику не достигается"))
+        if v.get("target_auto"):
+            lines.append("Поставлена автоматически: " + ("3-я с конца" if len({r[2] for r in rows}) > tm.BUY_STEP_FROM_END else "последняя")
+                         + ". Другая — кнопкой ниже.")
     if isinstance(req, int):
         lines.append("📭 Заявок нет" if req == 0 else f"📨 Заявок: {req}")
     elif no_req_text(v):
@@ -1121,6 +1154,7 @@ def schedule_text(v, sched, now, req):
 
 def update_schedule(st, v, sched, now, req):
     """Одно сообщение с графиком на лот: создаётся один раз, дальше обновляется."""
+    auto_target(st, v, sched)
     text = schedule_text(v, sched, now, req)
     markup = kb_sched(v, sched, now)
     if v.get("sched_text") == text and v.get("sched_kb") == markup:
