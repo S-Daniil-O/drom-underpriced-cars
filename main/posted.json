@@ -6948,5 +6948,20 @@
     "mileage_km": 125000,
     "owners_display": "1",
     "image_url": "https://s12.auto.drom.ru/photo/v2/is6InyBClg1VUXB8eTcxXvQy6GPQtVd2bS4TYSn1sSAZgHw0beCGyPAvBoRx55iP2e7IDl7rjBvgdHZH/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/mazda/mazda3/187702322.html": {
+    "posted_at": "2026-12-31T00:43:44.630354+00:00",
+    "message_id": 494,
+    "deleted_at": null,
+    "brand": "Mazda",
+    "model": "Mazda3",
+    "year": 2011,
+    "price": 630000,
+    "median_price": 650000.0,
+    "median_sample_size": 152,
+    "price_rating": "отличная цена",
+    "mileage_km": 208000,
+    "owners_display": null,
+    "image_url": "https://s12.auto.drom.ru/photo/v2/0DVOTSydVS_NihP1kUOFQJ7fq7Ruzr6XmUBNBrDNaLuujIVTrx__iq9KnXNJqqOSNUWFCTP-sbtpBFoL/gen272wb.jpg"
   }
 }
