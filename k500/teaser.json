@@ -4877,7 +4877,7 @@
   "_pitch_2026-12-29": {
     "posted_at": "2026-12-29T09:01:22.862967+00:00",
     "message_id": 692,
-    "deleted_at": null
+    "deleted_at": "2027-01-01T09:06:17.264788+00:00"
   },
   "https://auto.drom.ru/voronezh/lada/2104/928219098.html": {
     "posted_at": "2026-12-29T13:04:12.707775+00:00",
@@ -4975,5 +4975,10 @@
     "deleted_at": null,
     "rejected": true,
     "checked_at": "2027-01-01T01:12:39.748298+00:00"
+  },
+  "_pitch_2027-01-01": {
+    "posted_at": "2027-01-01T09:07:29.361198+00:00",
+    "message_id": 704,
+    "deleted_at": null
   }
 }
