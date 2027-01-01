@@ -6978,5 +6978,20 @@
     "mileage_km": 228000,
     "owners_display": null,
     "image_url": "https://s31.auto.drom.ru/photo/v2/WRqeeAAHtARptAm44bkR1qUpEhwDr9rtpZWtrwN0sVi2dmOuogFojjJ2hBAytcJM1j3vkNmnttcqAYSX/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/chevrolet/niva/922085889.html": {
+    "posted_at": "2027-01-01T19:58:58.077323+00:00",
+    "message_id": 496,
+    "deleted_at": null,
+    "brand": "Chevrolet",
+    "model": "Niva",
+    "year": 2013,
+    "price": 510000,
+    "median_price": 628320.5,
+    "median_sample_size": 1105,
+    "price_rating": "хорошая цена",
+    "mileage_km": 136700,
+    "owners_display": "2",
+    "image_url": "https://s.auto.drom.ru/photo/v2/JMu4JN53XK_IxiISLc-twbIpTgd4-BkAMB7W4FPudNZTzfRhQBxzeeI8BlGNLtUkA_rN0KrFVE_NZSuEBEDzDgpMi3TAHy9hCzo/default.jpg"
   }
 }
