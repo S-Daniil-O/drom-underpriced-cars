@@ -4909,7 +4909,7 @@
   "https://auto.drom.ru/voronezh/lada/2109/651806212.html": {
     "posted_at": "2026-12-30T08:51:47.542718+00:00",
     "message_id": 696,
-    "deleted_at": null,
+    "deleted_at": "2027-01-02T09:00:58.756438+00:00",
     "rejected": false,
     "checked_at": "2026-12-30T08:51:47.542718+00:00",
     "vk_post_id": 505,
@@ -4982,5 +4982,10 @@
     "deleted_at": null,
     "rejected": true,
     "checked_at": "2027-01-01T22:57:03.553263+00:00"
+  },
+  "_pitch_2027-01-02": {
+    "posted_at": "2027-01-02T09:02:23.450625+00:00",
+    "message_id": 707,
+    "deleted_at": null
   }
 }
