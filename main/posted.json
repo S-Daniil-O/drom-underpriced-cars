@@ -6993,5 +6993,35 @@
     "mileage_km": 136700,
     "owners_display": "2",
     "image_url": "https://s.auto.drom.ru/photo/v2/JMu4JN53XK_IxiISLc-twbIpTgd4-BkAMB7W4FPudNZTzfRhQBxzeeI8BlGNLtUkA_rN0KrFVE_NZSuEBEDzDgpMi3TAHy9hCzo/default.jpg"
+  },
+  "https://auto.drom.ru/voronezh/volkswagen/jetta/100729608.html": {
+    "posted_at": "2027-01-02T04:32:29.635889+00:00",
+    "message_id": 497,
+    "deleted_at": null,
+    "brand": "Volkswagen",
+    "model": "Jetta",
+    "year": 2012,
+    "price": 760000,
+    "median_price": 1005164.9999999999,
+    "median_sample_size": 3139,
+    "price_rating": "хорошая цена",
+    "mileage_km": 135100,
+    "owners_display": null,
+    "image_url": "https://s.auto.drom.ru/photo/v2/qyTSXmvYNznB-sYU1ZswylX8_SLCmaV-rcopCkEuqX5pn8yTqPfVIkYxTm8XCA-VZFWw0MgO84q-g1ZG/gen272wb.jpg"
+  },
+  "https://auto.drom.ru/voronezh/ford/kuga/259393756.html": {
+    "posted_at": "2027-01-02T04:32:32.372137+00:00",
+    "message_id": 498,
+    "deleted_at": null,
+    "brand": "Ford",
+    "model": "Kuga",
+    "year": 2013,
+    "price": 965000,
+    "median_price": 1191400.0,
+    "median_sample_size": 3945,
+    "price_rating": "нормальная цена",
+    "mileage_km": 125000,
+    "owners_display": null,
+    "image_url": "https://s31.auto.drom.ru/photo/v2/HrisCf1afEYAhbrZw_dhLmwdY5VBDAAcO1lXesLkmHr7lh3w_nxRRCdEH0IJKgTYOq4SkTlUKSAjdvvF/gen272wb.jpg"
   }
 }
